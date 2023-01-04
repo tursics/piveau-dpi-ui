@@ -172,7 +172,7 @@ Vue.use(UniversalPiwik, {
   isPiwikPro,
   trackerUrl,
   siteId,
-  debug: process.env.NODE_ENV === 'development',
+  debug: import.meta.env.NODE_ENV === 'development',
   useSuspendFeature: true,
   pageViewOptions: {
     // Set this to true as long as navigating to the /datasets/ route
@@ -301,7 +301,7 @@ const useVueWithKeycloakPromise = new Promise((resolve, reject) => {
     init: {
       ...window.Cypress && { checkLoginIframe: !window.Cypress },
       onLoad: 'check-sso',
-      silentCheckSsoRedirectUri: `${window.location.origin}${process.env.buildconf.BASE_PATH}static/silent-check-sso.html`,
+      silentCheckSsoRedirectUri: `${window.location.origin}${import.meta.env.buildconf.BASE_PATH}static/silent-check-sso.html`,
     },
     onReady: () => {
       resolve();

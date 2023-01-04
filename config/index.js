@@ -21,7 +21,7 @@ module.exports = {
     productionCompression: false,
     productionBrotliExtensions: ['js', 'css', 'html', 'svg'],
     productionGzipExtensions: ['js', 'css', 'html', 'svg'],
-    bundleAnalyzerReport: process.env.npm_config_report
+    bundleAnalyzerReport: import.meta.env.npm_config_report
   },
   build: {
     env: require('./prod.env'),
@@ -34,6 +34,6 @@ module.exports = {
     productionCompression: false,
     productionBrotliExtensions: ['js', 'css', 'html', 'svg'],
     productionGzipExtensions: ['js', 'css', 'html', 'svg'],
-    bundleAnalyzerReport: process.env.npm_config_report
+    bundleAnalyzerReport: import.meta.env.npm_config_report
   }
 };

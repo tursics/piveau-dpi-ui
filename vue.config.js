@@ -1,13 +1,14 @@
+import { defineConfig } from "vite";
 const webpack = require('webpack');
-const { defineConfig } = require('@vue/cli-service');
+// const { defineConfig } = require('@vue/cli-service');
 const config = require('./config');
-const package = require('./package.json');
+// const package = require('./package.json');
 const path = require('path');
 const copy = require('copy-webpack-plugin');
 
 let buildMode;
-if (process.env.NODE_ENV === 'production') {
-  buildMode = process.env.BUILD_MODE === 'test' ? 'test' : 'build';
+if (import.meta.env.NODE_ENV === 'production') {
+  buildMode = import.meta.env.BUILD_MODE === 'test' ? 'test' : 'build';
 } else {
   buildMode = 'dev';
 }
@@ -22,10 +23,10 @@ module.exports = defineConfig({
   css: { extract: false },
   publicPath: buildConfig.BASE_PATH,
   configureWebpack: {
-    devtool: process.env.NODE_ENV === 'production' ? 'source-map' : 'eval-source-map',
+    devtool: import.meta.env.NODE_ENV === 'production' ? 'source-map' : 'eval-source-map',
     plugins: [
       new webpack.DefinePlugin({
-        'process.env.buildconf': JSON.stringify(buildConfig)
+        'import.meta.env.buildconf': JSON.stringify(buildConfig)
       }),
     ],
     module: {

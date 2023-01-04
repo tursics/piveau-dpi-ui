@@ -1,61 +1,61 @@
 /**
  * Configuration template file to bind specific properties to environment variables.
- * All values must have the prefix $VUE_APP_.
+ * All values must have the prefix $VITE_.
  * Their corresponding environment variable key labels must be the values without the $ character.
  * This object should be structurally identical (name and path) to the standard configuration file.
  */
 export default {
-  title: "$VUE_APP_TITLE",
-  description: "$VUE_APP_DESCRIPTION",
-  keywords: "$VUE_APP_KEYWORDS",
+  title: "$VITE_TITLE",
+  description: "$VITE_DESCRIPTION",
+  keywords: "$VITE_KEYWORDS",
   api: {
-    baseUrl: "$VUE_APP_API_BASE_URL",
-    qualityBaseUrl: "$VUE_APP_API_QUALITY_BASE_URL",
-    similarityBaseUrl: "$VUE_APP_API_SIMILARITY_BASE_URL",
-    gazetteerBaseUrl: "$VUE_APP_API_GAZETTEER_BASE_URL",
-    hubUrl: "$VUE_APP_API_HUB_URL",
-    catalogBaseUrl: "$VUE_APP_API_CATALOG_BASE_URL",
-    authToken: "$VUE_APP_API_AUTH_TOKEN",
-    vueAppCorsproxyApiUrl: "$VUE_APP_CORSPROXY_API_URL",
-    sparqlUrl: '$VUE_APP_SPARQL_URL',
-    fileUploadUrl: '$VUE_APP_FILEUPLOAD_URL',
+    baseUrl: "$VITE_API_BASE_URL",
+    qualityBaseUrl: "$VITE_API_QUALITY_BASE_URL",
+    similarityBaseUrl: "$VITE_API_SIMILARITY_BASE_URL",
+    gazetteerBaseUrl: "$VITE_API_GAZETTEER_BASE_URL",
+    hubUrl: "$VITE_API_HUB_URL",
+    catalogBaseUrl: "$VITE_API_CATALOG_BASE_URL",
+    authToken: "$VITE_API_AUTH_TOKEN",
+    vueAppCorsproxyApiUrl: "$VITE_CORSPROXY_API_URL",
+    sparqlUrl: '$VITE_SPARQL_URL',
+    fileUploadUrl: '$VITE_FILEUPLOAD_URL',
   },
   tracker: {
-    isPiwikPro: '$VUE_APP_TRACKER_IS_PIWIK_PRO',
-    siteId: '$VUE_APP_TRACKER_SITE_ID',
-    trackerUrl: '$VUE_APP_TRACKER_TRACKER_URL'
+    isPiwikPro: '$VITE_TRACKER_IS_PIWIK_PRO',
+    siteId: '$VITE_TRACKER_SITE_ID',
+    trackerUrl: '$VITE_TRACKER_TRACKER_URL'
   },
-  useAuthService: "$VUE_APP_USE_AUTH_SERVICE",
+  useAuthService: "$VITE_USE_AUTH_SERVICE",
   keycloak: {
-    enableLogin: "$VUE_APP_KEYCLOAK_ENABLE_LOGIN",
-    realm: "$VUE_APP_KEYCLOAK_REALM",
-    url: "$VUE_APP_KEYCLOAK_URL",
-    "ssl-required": "$VUE_APP_KEYCLOAK_SSL_REQUIRED",
-    clientId: "$VUE_APP_KEYCLOAK_CLIENT_ID",
-    "public-client": "$VUE_APP_KEYCLOAK_PUBLIC_CLIENT",
-    "verify-token-audience": "$VUE_APP_KEYCLOAK_VERIFY_TOKEN_AUDIENCE",
-    "use-resource-role-mappings": "$VUE_APP_KEYCLOAK_USE_RESOURCE_ROLE_MAPPINGS",
-    "confidential-port": "$VUE_APP_KEYCLOAK_CONFIDENTIAL_PORT"
+    enableLogin: "$VITE_KEYCLOAK_ENABLE_LOGIN",
+    realm: "$VITE_KEYCLOAK_REALM",
+    url: "$VITE_KEYCLOAK_URL",
+    "ssl-required": "$VITE_KEYCLOAK_SSL_REQUIRED",
+    clientId: "$VITE_KEYCLOAK_CLIENT_ID",
+    "public-client": "$VITE_KEYCLOAK_PUBLIC_CLIENT",
+    "verify-token-audience": "$VITE_KEYCLOAK_VERIFY_TOKEN_AUDIENCE",
+    "use-resource-role-mappings": "$VITE_KEYCLOAK_USE_RESOURCE_ROLE_MAPPINGS",
+    "confidential-port": "$VITE_KEYCLOAK_CONFIDENTIAL_PORT"
   },
   rtp: {
-    grand_type: "$VUE_APP_RTP_GRAND_TYPE",
-    audience: "$VUE_APP_RTP_AUDIENCE"
+    grand_type: "$VITE_RTP_GRAND_TYPE",
+    audience: "$VITE_RTP_AUDIENCE"
   },
   languages: {
-    useLanguageSelector: "$VUE_APP_LANGUAGES_USE_LANGUAGE_SELECTOR",
-    locale: "$VUE_APP_LANGUAGES_LOCALE",
-    fallbackLocale: "$VUE_APP_LANGUAGES_FALLBACK_LOCALE"
+    useLanguageSelector: "$VITE_LANGUAGES_USE_LANGUAGE_SELECTOR",
+    locale: "$VITE_LANGUAGES_LOCALE",
+    fallbackLocale: "$VITE_LANGUAGES_FALLBACK_LOCALE"
   },
   routerOptions: {
-    base: "$VUE_APP_ROUTER_OPTIONS_BASE",
-    mode: "$VUE_APP_ROUTER_OPTIONS_MODE"
+    base: "$VITE_ROUTER_OPTIONS_BASE",
+    mode: "$VITE_ROUTER_OPTIONS_MODE"
   },
   navigation: {
     top: {
       main: {
         data: {
           sparql: {
-            show: "$VUE_APP_NAVIGATION_TOP_MAIN_DATA_SPARQL_SHOW"
+            show: "$VITE_NAVIGATION_TOP_MAIN_DATA_SPARQL_SHOW"
           }
         }
       }
@@ -63,106 +63,106 @@ export default {
   },
   catalogs: {
     facets: {
-      useDatasetFacetsMap: "$VUE_APP_CATALOGS_FACETS_USE_DATASET_FACETS_MAP",
-      cutoff: "$VUE_APP_CATALOGS_FACETS_CUTOFF",
-      showClearButton: "$VUE_APP_CATALOGS_FACETS_SHOW_CLEAR_BUTTON",
-      showFacetsTitle: "$VUE_APP_CATALOGS_FACETS_SHOW_FACETS_TITLE"
+      useDatasetFacetsMap: "$VITE_CATALOGS_FACETS_USE_DATASET_FACETS_MAP",
+      cutoff: "$VITE_CATALOGS_FACETS_CUTOFF",
+      showClearButton: "$VITE_CATALOGS_FACETS_SHOW_CLEAR_BUTTON",
+      showFacetsTitle: "$VITE_CATALOGS_FACETS_SHOW_FACETS_TITLE"
     }
   },
   datasets: {
     facets: {
-      useDatasetFacetsMap: "$VUE_APP_DATASETS_FACETS_USE_DATASET_FACETS_MAP",
-      cutoff: "$VUE_APP_DATASETS_FACETS_CUTOFF",
-      showClearButton: "$VUE_APP_DATASETS_FACETS_SHOW_CLEAR_BUTTON",
-      showFacetsTitle: "$VUE_APP_DATASETS_FACETS_SHOW_FACETS_TITLE"
+      useDatasetFacetsMap: "$VITE_DATASETS_FACETS_USE_DATASET_FACETS_MAP",
+      cutoff: "$VITE_DATASETS_FACETS_CUTOFF",
+      showClearButton: "$VITE_DATASETS_FACETS_SHOW_CLEAR_BUTTON",
+      showFacetsTitle: "$VITE_DATASETS_FACETS_SHOW_FACETS_TITLE"
     }
   },
   datasetDetails: {
     header: {
-      navigation: "$VUE_APP_DATASETDETAILS_HEADER_NAVIGATION",
-      hidePublisher: "$VUE_APP_DATASETDETAILS_HEADER_HIDE_PUBLISHER",
-      hideDate: "$VUE_APP_DATASETDETAILS_HEADER_HIDE_DATE"
+      navigation: "$VITE_DATASETDETAILS_HEADER_NAVIGATION",
+      hidePublisher: "$VITE_DATASETDETAILS_HEADER_HIDE_PUBLISHER",
+      hideDate: "$VITE_DATASETDETAILS_HEADER_HIDE_DATE"
     },
     keywords: {
-      showTitle: "$VUE_APP_DATASETDETAILS_KEYWORDS_SHOW_TITLE"
+      showTitle: "$VITE_DATASETDETAILS_KEYWORDS_SHOW_TITLE"
     },
     description: {
-      enableMarkdownInterpretation: "$VUE_APP_DATASETDETAILS_DESCRIPTION_ENABLE_MARKDOWN_INTERPRETATION"
+      enableMarkdownInterpretation: "$VITE_DATASETDETAILS_DESCRIPTION_ENABLE_MARKDOWN_INTERPRETATION"
     },
     distributions: {
-      displayAll: "$VUE_APP_DATASETDETAILS_DISTRIBUTIONS_DISPLAY_ALL",
-      displayCount: "$VUE_APP_DATASETDETAILS_DISTRIBUTIONS_DISPLAY_COUNT",
-      incrementSteps: "$VUE_APP_DATASETDETAILS_DISTRIBUTIONS_INCREMENT_STEPS",
-      descriptionMaxLines: "$VUE_APP_DATASETDETAILS_DISTRIBUTIONS_DESCRIPTION_MAX_LINES",
-      descriptionMaxChars: "$VUE_APP_DATASETDETAILS_DISTRIBUTIONS_DESCRIPTION_MAX_CHARS",
-      showValidationButton: "$VUE_APP_DATASETDETAILS_DISTRIBUTIONS_SHOW_VALIDATION_BUTTON",
+      displayAll: "$VITE_DATASETDETAILS_DISTRIBUTIONS_DISPLAY_ALL",
+      displayCount: "$VITE_DATASETDETAILS_DISTRIBUTIONS_DISPLAY_COUNT",
+      incrementSteps: "$VITE_DATASETDETAILS_DISTRIBUTIONS_INCREMENT_STEPS",
+      descriptionMaxLines: "$VITE_DATASETDETAILS_DISTRIBUTIONS_DESCRIPTION_MAX_LINES",
+      descriptionMaxChars: "$VITE_DATASETDETAILS_DISTRIBUTIONS_DESCRIPTION_MAX_CHARS",
+      showValidationButton: "$VITE_DATASETDETAILS_DISTRIBUTIONS_SHOW_VALIDATION_BUTTON",
     },
     pages: {
-      isVisible: "$VUE_APP_DATASETDETAILS_PAGES_IS_VISIBLE",
-      displayAll: "$VUE_APP_DATASETDETAILS_PAGES_DISPLAY_ALL",
-      displayCount: "$VUE_APP_DATASETDETAILS_PAGES_DISPLAY_COUNT",
-      incrementSteps: "$VUE_APP_DATASETDETAILS_PAGES_INCREMENT_STEPS",
-      descriptionMaxLines: "$VUE_APP_DATASETDETAILS_PAGES_DESCRIPTION_MAX_LINES",
-      descriptionMaxChars: "$VUE_APP_DATASETDETAILS_PAGES_DESCRIPTION_MAX_CHARS",
+      isVisible: "$VITE_DATASETDETAILS_PAGES_IS_VISIBLE",
+      displayAll: "$VITE_DATASETDETAILS_PAGES_DISPLAY_ALL",
+      displayCount: "$VITE_DATASETDETAILS_PAGES_DISPLAY_COUNT",
+      incrementSteps: "$VITE_DATASETDETAILS_PAGES_INCREMENT_STEPS",
+      descriptionMaxLines: "$VITE_DATASETDETAILS_PAGES_DESCRIPTION_MAX_LINES",
+      descriptionMaxChars: "$VITE_DATASETDETAILS_PAGES_DESCRIPTION_MAX_CHARS",
     },
     visualisations: {
-      isVisible: "$VUE_APP_DATASETDETAILS_VISUALISATIONS_IS_VISIBLE",
-      displayAll: "$VUE_APP_DATASETDETAILS_VISUALISATIONS_DISPLAY_ALL",
-      displayCount: "$VUE_APP_DATASETDETAILS_VISUALISATIONS_DISPLAY_COUNT",
-      incrementSteps: "$VUE_APP_DATASETDETAILS_VISUALISATIONS_INCREMENT_STEPS",
-      descriptionMaxLines: "$VUE_APP_DATASETDETAILS_VISUALISATIONS_DESCRIPTION_MAX_LINES",
-      descriptionMaxChars: "$VUE_APP_DATASETDETAILS_VISUALISATIONS_DESCRIPTION_MAX_CHARS",
+      isVisible: "$VITE_DATASETDETAILS_VISUALISATIONS_IS_VISIBLE",
+      displayAll: "$VITE_DATASETDETAILS_VISUALISATIONS_DISPLAY_ALL",
+      displayCount: "$VITE_DATASETDETAILS_VISUALISATIONS_DISPLAY_COUNT",
+      incrementSteps: "$VITE_DATASETDETAILS_VISUALISATIONS_INCREMENT_STEPS",
+      descriptionMaxLines: "$VITE_DATASETDETAILS_VISUALISATIONS_DESCRIPTION_MAX_LINES",
+      descriptionMaxChars: "$VITE_DATASETDETAILS_VISUALISATIONS_DESCRIPTION_MAX_CHARS",
     },
     bulkDownload: {
-      buttonPosition: "$VUE_APP_DATASETDETAILS_BULKDOWNLOAD_BUTTON_POSITION",
-      MAX_FILE_TITLE_LENGTH: "$VUE_APP_DATASETDETAILS_BULKDOWNLOAD_MAX_FILE_TITLE_LENGTH",
-      MAX_REQUESTS_COUNT: "$VUE_APP_DATASETDETAILS_BULKDOWNLOAD_MAX_REQUESTS_COUNT",
-      INTERVAL_MS: "$VUE_APP_DATASETDETAILS_BULKDOWNLOAD_INTERVAL_MS",
-      TIMEOUT_MS: "$VUE_APP_DATASETDETAILS_BULKDOWNLOAD_TIMEOUT_MS",
+      buttonPosition: "$VITE_DATASETDETAILS_BULKDOWNLOAD_BUTTON_POSITION",
+      MAX_FILE_TITLE_LENGTH: "$VITE_DATASETDETAILS_BULKDOWNLOAD_MAX_FILE_TITLE_LENGTH",
+      MAX_REQUESTS_COUNT: "$VITE_DATASETDETAILS_BULKDOWNLOAD_MAX_REQUESTS_COUNT",
+      INTERVAL_MS: "$VITE_DATASETDETAILS_BULKDOWNLOAD_INTERVAL_MS",
+      TIMEOUT_MS: "$VITE_DATASETDETAILS_BULKDOWNLOAD_TIMEOUT_MS",
     },
   },
   maps: {
-    useAnimation: "$VUE_APP_MAPS_USE_ANIMATION",
-    urlTemplate: "$VUE_APP_MAPS_URL_TEMPLATE",
+    useAnimation: "$VITE_MAPS_USE_ANIMATION",
+    urlTemplate: "$VITE_MAPS_URL_TEMPLATE",
     options: {
-      id: "$VUE_APP_MAPS_OPTIONS_ID",
-      accessToken: "$VUE_APP_MAPS_OPTIONS_ACCESS_TOKEN",
-      attribution: "$VUE_APP_MAPS_OPTIONS_ATTRIBUTION"
+      id: "$VITE_MAPS_OPTIONS_ID",
+      accessToken: "$VITE_MAPS_OPTIONS_ACCESS_TOKEN",
+      attribution: "$VITE_MAPS_OPTIONS_ATTRIBUTION"
     },
-    location: "$VUE_APP_MAPS_LOCATION",
-    spatialType: "$VUE_APP_MAPS_SPATIAL_TYPE",
-    height: "$VUE_APP_MAPS_HEIGHT",
-    width: "$VUE_APP_MAPS_WIDTH",
-    mapContainerId: "$VUE_APP_MAPS_MAP_CONTAINER_ID",
+    location: "$VITE_MAPS_LOCATION",
+    spatialType: "$VITE_MAPS_SPATIAL_TYPE",
+    height: "$VITE_MAPS_HEIGHT",
+    width: "$VITE_MAPS_WIDTH",
+    mapContainerId: "$VITE_MAPS_MAP_CONTAINER_ID",
     mapStyle: {
-      color: "$VUE_APP_MAPS_MAP_STYLE_COLOR",
-      fillColor: "$VUE_APP_MAPS_MAP_STYLE_FILL_COLOR",
-      fillOpacity: "$VUE_APP_MAPS_MAP_STYLE_FILL_OPACITY",
-      weight: "$VUE_APP_MAPS_MAP_STYLE_WEIGHT",
-      radius: "$VUE_APP_MAPS_MAP_STYLE_RADIUS",
+      color: "$VITE_MAPS_MAP_STYLE_COLOR",
+      fillColor: "$VITE_MAPS_MAP_STYLE_FILL_COLOR",
+      fillOpacity: "$VITE_MAPS_MAP_STYLE_FILL_OPACITY",
+      weight: "$VITE_MAPS_MAP_STYLE_WEIGHT",
+      radius: "$VITE_MAPS_MAP_STYLE_RADIUS",
     },
     sender: {
-      startBounds: "$VUE_APP_MAPS_SENDER_START_BOUNDS",
-      height: "$VUE_APP_MAPS_SENDER_HEIGHT",
-      width: "$VUE_APP_MAPS_SENDER_WIDTH",
-      mapContainerId: "$VUE_APP_MAPS_SENDER_MAP_CONTAINER_ID",
+      startBounds: "$VITE_MAPS_SENDER_START_BOUNDS",
+      height: "$VITE_MAPS_SENDER_HEIGHT",
+      width: "$VITE_MAPS_SENDER_WIDTH",
+      mapContainerId: "$VITE_MAPS_SENDER_MAP_CONTAINER_ID",
     },
     receiver: {
-      startBounds: "$VUE_APP_MAPS_RECEIVER_START_BOUNDS",
-      height: "$VUE_APP_MAPS_RECEIVER_HEIGHT",
-      width: "$VUE_APP_MAPS_RECEIVER_WIDTH",
-      mapContainerId: "$VUE_APP_MAPS_RECEIVER_MAP_CONTAINER_ID",
-      attributionPosition: "$VUE_APP_MAPS_RECEIVER_ATTRIBUTION_POSITION",
+      startBounds: "$VITE_MAPS_RECEIVER_START_BOUNDS",
+      height: "$VITE_MAPS_RECEIVER_HEIGHT",
+      width: "$VITE_MAPS_RECEIVER_WIDTH",
+      mapContainerId: "$VITE_MAPS_RECEIVER_MAP_CONTAINER_ID",
+      attributionPosition: "$VITE_MAPS_RECEIVER_ATTRIBUTION_POSITION",
     },
   },
   upload: {
-    useUpload: "$VUE_APP_UPLOAD_USE_UPLOAD",
+    useUpload: "$VITE_UPLOAD_USE_UPLOAD",
     buttons: {
-      Dataset: "$VUE_APP_UPLOAD_BUTTONS_DATASET",
-      Catalogue: "$VUE_APP_UPLOAD_BUTTONS_CATALOGUE"
+      Dataset: "$VITE_UPLOAD_BUTTONS_DATASET",
+      Catalogue: "$VITE_UPLOAD_BUTTONS_CATALOGUE"
     }
   },
   doiRegistrationService: {
-    persistentIdentifierType: "$VUE_APP_DOI_REGISTRATION_SERVICE_PERSISTENT_IDENTIFIER_TYPE",
+    persistentIdentifierType: "$VITE_DOI_REGISTRATION_SERVICE_PERSISTENT_IDENTIFIER_TYPE",
   }
 }
