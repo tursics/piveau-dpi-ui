@@ -15,7 +15,7 @@ import Vue from 'vue';
 import Meta from 'vue-meta';
 import injector from 'vue-inject';
 import VeeValidate from 'vee-validate';
-import PiveauHeaderFooter from '@piveau/piveau-header-footer';
+import PiveauHeaderFooter from '@open-data-bayern/piveau-header-footer';
 import UniversalPiwik from '@piveau/piveau-universal-piwik';
 // import AppToast from '@/components/AppToast';
 // Import v-select
@@ -236,7 +236,7 @@ $(() => {
 
 require('@fortawesome/fontawesome-free/css/all.css');
 
-require('@piveau/piveau-header-footer/dist/piveau-header-footer.css');
+require('@open-data-bayern/piveau-header-footer/dist/piveau-header-footer.css');
 
 // OpenStreetMaps popup styles
 require('leaflet/dist/leaflet.css');
