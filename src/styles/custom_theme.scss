@@ -57,6 +57,15 @@ $tag-color:   #8F8F8F !default;
 $light-blue: #A4C1FD !default;
 $cookie-consent-blue: #196FD2 !default;
 
+// bayern/byte colors
+$bayern: #003f6f !default;
+$bayern-medium: #275C85 !default;
+$bayern-light: #487497 !default;
+$bayern-secondary: #fedd03 !default;
+$byte: #009fe3 !default;
+$byte-medium: #009fe3 !default;
+$byte-light: #009fe3 !default;
+
 $colors: () !default;
 $colors: map-merge((
   "blue":       $blue,
@@ -84,6 +93,13 @@ $colors: map-merge((
   "tag-color": $tag-color,
   "light-blue": $light-blue,
   "cookie-consent-blue": $cookie-consent-blue,
+  "bayern": $bayern,
+  "bayern-medium": $bayern-medium,
+  "bayern-light": $bayern-light,
+  "bayern-secondary": $bayern-secondary,
+  "byte": $byte,
+  "byte-medium": $byte-medium,
+  "byte-light": $byte-light,
 ), $colors);
 
 // Logo colors with gradient
@@ -94,9 +110,9 @@ $deu-dark-orange-gradient:  $dark-orange, #E7554D, #F15950, #FC5D54, #FF6259;
 $deu-logo-yellow-gradient:  $yellow, #ffce06, #ffd00c, #ffd212, #ffd418;
 $deu-badge-black-gradient:  $badge-black, #565967, #5f6272, #676b7c, #707587;
 
-$primary:       $piveau-color !default;
-$primary-light: lighten($piveau-color, 20%);
-$primary-dark:  darken($piveau-color, 7.5%);
+$primary:       $bayern !default;
+$primary-light: lighten($bayern, 20%);
+$primary-dark:  darken($bayern, 7.5%);
 $secondary:     $gray-600 !default;
 $highlight:     $highlight-orange;
 $success:       $green !default;
@@ -265,6 +281,7 @@ $transition-collapse:         height .35s ease !default;
 // stylelint-disable value-keyword-case
 $font-family-sans-serif:      -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol" !default;
 $font-family-monospace:       SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace !default;
+$font-family-noto-sans:       -apple-system, BlinkMacSystemFont, "Noto Sans" !default; // To-Do
 $font-family-base:            $font-family-sans-serif !default;
 // stylelint-enable value-keyword-case
 

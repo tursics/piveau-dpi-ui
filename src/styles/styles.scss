@@ -102,3 +102,40 @@
 #navbar-toggle {
   margin-bottom: 0 !important;
 }
+
+.facet-title {
+  // background-color: #C2EDFF !important;
+  // color: #ffffff !important;
+}
+
+.btn-color:hover {
+  background-color: #275c85 !important;
+}
+
+.search-button:hover {
+  background-color: var(--bayern-light) !important;
+}
+
+.search-button {
+  background-color: var(--byte) !important;
+  border-color: var(--byte) !important;
+}
+
+// .alert-primary {
+//   color: #003f6f !important;
+//   border-color: #003f6f !important;
+//   background-color: #487497 !important;
+// }
+
+.badge-highlight {
+  background-color: #fedd03 !important;
+}
+
+.list-group-item.active {
+  background-color: #275c85;
+  border-color: #275c85;
+}
+
+.dataset-info-box {
+  // border-left-color: #009FE3;
+}

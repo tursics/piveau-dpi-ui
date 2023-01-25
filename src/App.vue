@@ -9,6 +9,7 @@
       <piveau-header
         :show-catalogues="true"
         :show-metadata-quality="false"
+        :use-language-selector="false"
         :enable-authentication="authEnabled"
         :authenticated="isAuthenticated"
         @login="login"
