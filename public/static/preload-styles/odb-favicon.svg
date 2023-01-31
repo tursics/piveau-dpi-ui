@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Favicon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #009fe3;
+      }
+
+      .cls-2 {
+        fill: #003f6f;
+      }
+    </style>
+  </defs>
+  <g id="odb-favicon-256x256">
+    <g id="Zwei">
+      <path class="cls-2" d="M128,256c70.69,0,128-57.31,128-128H0c0,70.69,57.31,128,128,128Z"/>
+    </g>
+    <g id="Eins">
+      <path class="cls-1" d="M128,0C57.31,0,0,57.31,0,128H256C256,57.31,198.69,0,128,0Z"/>
+    </g>
+  </g>
+</svg>
