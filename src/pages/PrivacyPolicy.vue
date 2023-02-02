@@ -11,11 +11,6 @@
   <script>
   export default {
     name: "PrivacyPolicy",
-    methods: {
-      onClick() {
-        if (typeof this.action === "function") this.action();
-      }
-    }
   }
   </script>
   

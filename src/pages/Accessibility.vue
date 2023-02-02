@@ -11,11 +11,6 @@
   <script>
   export default {
     name: "Accessibility",
-    methods: {
-      onClick() {
-        if (typeof this.action === "function") this.action();
-      }
-    }
   }
   </script>
   

@@ -59,11 +59,6 @@
   <script>
   export default {
     name: "Imprint",
-    methods: {
-      onClick() {
-        if (typeof this.action === "function") this.action();
-      }
-    }
   }
   </script>
   
