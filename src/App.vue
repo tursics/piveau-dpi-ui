@@ -20,6 +20,7 @@
           class="content"
           :key="`${$route.fullPath}`"
       />
+      
       <piveau-footer
         :enable-authentication="authEnabled"
         :authenticated="isAuthenticated"
