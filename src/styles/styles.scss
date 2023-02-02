@@ -154,6 +154,12 @@
 .button-color-gray {
   background-color: var(--bayern) !important;
 }
+
+// not wanted for bayern
+.sub-navigation, .suggestion-input-group, .leaflet-container, .map-modal-button, .settings-facet, .facet-count {
+  display: none;
+}
+
 // .router-link-active {
 //   color: var(--bayern) !important;
 //   border-bottom: var(--bayern) !important;
