@@ -14,8 +14,8 @@ import {
   Catalogues,
   NotFound,
   SparqlSearch,
-  Imprint,
-  PrivacyPolicy,
+  // Imprint,
+  // PrivacyPolicy,
   DataProviderInterface,
   DataFetchingComponent,
   OverviewPage,
@@ -26,6 +26,9 @@ import {
   UserCataloguesPage,
   decode,
 } from "@piveau/piveau-hub-ui-modules";
+import Imprint from "./components/Imprint.vue"
+import Accessibility from "./components/Accessibility.vue"
+import PrivacyPolicy from "./components/PrivacyPolicy.vue"
 
 
 Vue.use(Router);
@@ -150,6 +153,14 @@ const router = new Router({
       path: '/privacypolicy',
       name: 'PrivacyPolicy',
       component: PrivacyPolicy,
+      meta: {
+        title,
+      },
+    },
+    {
+      path: '/accessibility',
+      name: 'Accessibility',
+      component: Accessibility,
       meta: {
         title,
       },
