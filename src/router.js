@@ -29,6 +29,7 @@ import {
 import Imprint from "./pages/Imprint.vue"
 import Accessibility from "./pages/Accessibility.vue"
 import PrivacyPolicy from "./pages/PrivacyPolicy.vue"
+import LandingPage from "./pages/LandingPage.vue"
 
 
 Vue.use(Router);
@@ -48,6 +49,14 @@ const router = new Router({
     {
       path: '/',
       redirect: { name: 'Datasets'  },
+      meta: {
+        title,
+      },
+    },
+    {
+      path: '/home',
+      name: 'LandingPage',
+      component: LandingPage,
       meta: {
         title,
       },
