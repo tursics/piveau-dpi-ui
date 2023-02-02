@@ -26,9 +26,9 @@ import {
   UserCataloguesPage,
   decode,
 } from "@piveau/piveau-hub-ui-modules";
-import Imprint from "./components/Imprint.vue"
-import Accessibility from "./components/Accessibility.vue"
-import PrivacyPolicy from "./components/PrivacyPolicy.vue"
+import Imprint from "./pages/Imprint.vue"
+import Accessibility from "./pages/Accessibility.vue"
+import PrivacyPolicy from "./pages/PrivacyPolicy.vue"
 
 
 Vue.use(Router);
