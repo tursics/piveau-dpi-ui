@@ -1,9 +1,16 @@
+.static-page {
+  font-family: 'Noto Sans';
+  color: #003F6F;
+}
+
+.bold-text {
+  font-family: 'Noto Sans Bold'
+}
+
 .title {
-    font-family: 'Noto Sans Bold';
     margin-bottom: 80px;
   }
   .container {
-      color: #003F6F;
   }
 
   section {
@@ -11,15 +18,15 @@
   }
 
   .feedback-box {
-    background-color: var(--byte);
-    color: white;
+    background-color: #FFF4AD;
+    color: var(--bayern);
     height: 48px;
     padding: 0 40px;
     font-size: 12px;
   }
 
   .feedback-button {
-    border: 1.5px solid white;
+    border: 1.5px solid var(--bayern);
     padding: 8px 16px;
     border-radius: 20px;
   }

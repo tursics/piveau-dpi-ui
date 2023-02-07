@@ -1,5 +1,5 @@
 <template>
-    <div class="container">
+    <div class="static-page container">
         <h1 class="title">Landing Page</h1>
         <!-- <h2>Herausgeber</h2> -->
         <p>
