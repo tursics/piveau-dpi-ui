@@ -8,9 +8,9 @@
               <span>aus Bayern <br>finden</span>
             </div>
             <span class="primary-button" role="button">Daten entdecken</span>
-            <div class="fl-anchor d-flex flex-column">
+            <div class="fl-anchor d-flex flex-column align-items-center">
               <span>Mehr über Open Data Bayern erfahren</span>
-              <span>V</span>
+              <img src="../assets/icon/icon-expand.svg" alt="">
             </div>
           </div>
           <div class="fl-side-image">
@@ -154,10 +154,13 @@
     }
     .first-layer {
       height: 687px;
+      z-index: 100;
     }
 
     .fl-container-left {
       margin-left: 120px;
+      z-index: 100;
+
     }
 
     .fl-banner {
@@ -177,8 +180,8 @@
       margin-top: 150px;
       color: #000000;
       font-size: 16px;
-      line-height: 150%
-;
+      line-height: 150%;
+      width:fit-content
     }
 
     .fl-side-image {
