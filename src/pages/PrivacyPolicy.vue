@@ -8,9 +8,9 @@
           Für nähere Informationen zur Verarbeitung Ihrer personenbezogenen Daten können Sie uns unter den genannten Kontaktdaten unter “Allgemeine Hinweise” erreichen.
         </p>
         <div class="main-section">
-          <h2 class="bold-text title">Allgemeine Hinweise</h2>
+          <h3 class="bold-text title">Allgemeine Hinweise</h3>
           <section>
-            <h3 class="bold-text">Name und Kontaktdaten des Verantwortlichen</h3><br>
+            <h4 class="bold-text">Name und Kontaktdaten des Verantwortlichen</h4><br>
             <p>
               byte – Bayerische Agentur für Digitales GmbH <br>
               Oskar-von-Miller-Ring 35 <br>
@@ -22,7 +22,7 @@
           </section>
 
           <section>
-            <h3 class="bold-text">Zwecke und Rechtsgrundlagen für die Verarbeitung personenbezogener Daten</h3><br>
+            <h4 class="bold-text">Zwecke und Rechtsgrundlagen für die Verarbeitung personenbezogener Daten</h4><br>
             <p>
               Bei der Verarbeitung Ihrer personenbezogenen Daten werden die Bestimmungen der Datenschutzgrundverordnung (DSGVO) und alle sonstigen geltenden datenschutzrechtlichen Bestimmungen eingehalten. Rechtsgrundlagen für die Datenverarbeitung ergeben sich insbesondere aus Art. 6 DSGVO. Wir verwenden Ihre Daten zur Geschäftsanbahnung, zur Erfüllung vertraglicher und gesetzlicher Pflichten, zur Durchführung des Vertragsverhältnisses, zum Anbieten von Produkten und Dienstleistungen sowie zur Stärkung der Kundenbeziehung, was auch Analysen zu Marketingzwecken und Direktwerbung beinhalten kann.
             </p>
@@ -35,7 +35,7 @@
           </section>
 
           <section>
-            <h3 class="bold-text">Empfänger von personenbezogenen Daten</h3><br>
+            <h4 class="bold-text">Empfänger von personenbezogenen Daten</h4><br>
             <p>
               Der technische Betrieb unserer Datenverarbeitungssysteme erfolgt durch:
             </p>
@@ -53,14 +53,14 @@
           </section>
 
           <section>
-            <h3 class="bold-text">Dauer der Speicherung der personenbezogenen Daten</h3><br>
+            <h4 class="bold-text">Dauer der Speicherung der personenbezogenen Daten</h4><br>
             <p>
               Ihre Daten werden nur so lange gespeichert, wie dies für die Erreichung des jeweiligen Speicherzwecks erforderlich ist oder dies durch gesetzliche Aufbewahrungsfristen vorgeschrieben ist.
             </p>
           </section>
 
           <section>
-            <h3 class="bold-text">Rechte der betroffenen Person</h3><br>
+            <h4 class="bold-text">Rechte der betroffenen Person</h4><br>
             <p>Soweit wir von Ihnen personenbezogene Daten verarbeiten, stehen Ihnen als Betroffener nachfolgende Rechte zu:</p>
             <p>
               <ul>
@@ -75,7 +75,7 @@
           </section>
 
           <section>
-            <h3 class="bold-text">Beschwerderecht bei der Aufsichtsbehörde</h3><br>
+            <h4 class="bold-text">Beschwerderecht bei der Aufsichtsbehörde</h4><br>
             <p>
               Weiterhin besteht ein Beschwerderecht beim Bayerischen Landesbeauftragten für den Datenschutz (BayLfD). Diesen können Sie unter folgenden Kontaktdaten erreichen:
             </p>
@@ -92,9 +92,9 @@
           </section>
         </div>
         <div class="main-section">
-          <h2 class="bold-text title">Hinweise zum Internetangebot</h2>
+          <h3 class="bold-text title">Hinweise zum Internetangebot</h3>
           <section>
-            <h3 class="bold-text">Technische Umsetzung</h3><br>
+            <h4 class="bold-text">Technische Umsetzung</h4><br>
             <p>
               Unser Web-Server wird durch die Daten-Kompetenzzentrum Städte und Regionen DKSR GmbH betrieben. Die von Ihnen im Rahmen des Besuchs unseres Webauftritts übermittelten personenbezogenen Daten werden daher in unserem Auftrag durch Daten-Kompetenzzentrum Städte und Regionen DKSR GmbH verarbeitet:
             </p>
@@ -106,7 +106,7 @@
           </section>
 
           <section>
-            <h3 class="bold-text">Protokollierung</h3><br>
+            <h4 class="bold-text">Protokollierung</h4><br>
             <p>
               Wenn Sie diese oder andere Internetseiten aufrufen, übermitteln Sie über Ihren Internetbrowser Daten an unseren Webserver. Die folgenden Daten werden während einer laufenden Verbindung zur Kommunikation zwischen Ihrem Internetbrowser und unserem Webserver aufgezeichnet:
             </p>
@@ -130,14 +130,14 @@
           </section>
 
           <section>
-            <h3 class="bold-text">Aktive Komponenten</h3><br>
+            <h4 class="bold-text">Aktive Komponenten</h4><br>
             <p>
               Wir verwenden aktive Komponenten wie Javascript, Java-Applets oder Active-X-Controls. Diese Funktion kann durch die Einstellung Ihres Internetbrowsers von Ihnen abgeschaltet werden.
             </p>
           </section>
 
           <section>
-            <h3 class="bold-text">Cookies</h3><br>
+            <h4 class="bold-text">Cookies</h4><br>
             <p>
               Beim Zugriff auf dieses Internetangebot werden von uns Cookies (kleine Dateien) auf Ihrer Festplatte mit einer Gültigkeitsdauer von 12 Monaten gespeichert. Wir verwenden diese ausschließlich dazu, Sie bei diesem und weiteren Besuchen unserer Webseite zu identifizieren. Die meisten Browser sind so eingestellt, dass sie die Verwendung von Cookies akzeptieren, diese Funktion kann aber durch die Einstellung des Internetbrowsers von Ihnen für die laufende Sitzung oder dauerhaft abgeschaltet werden.            </p>
           </section>
