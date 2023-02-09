@@ -1,10 +1,132 @@
 <template>
-    <div class="static-page container">
-        <h1 class="title">Landing Page</h1>
-        <!-- <h2>Herausgeber</h2> -->
-        <p>
-            under construction...
-        </p>
+  <!-- To-Do buttons!! -->
+    <div id="landing-page" class="">
+        <div class="first-layer d-flex justify-content-between align-items-between">
+          <div class="fl-container-left">
+            <div class="fl-banner">
+              <span class="byte-color">Offene Daten</span><br>
+              <span>aus Bayern <br>finden</span>
+            </div>
+            <span class="primary-button" role="button">Daten entdecken</span>
+            <div class="fl-anchor d-flex flex-column">
+              <span>Mehr über Open Data Bayern erfahren</span>
+              <span>V</span>
+            </div>
+          </div>
+          <div class="fl-side-image">
+            <img src="../assets/img/landing_page/hero-placeholder-00.png" alt="">
+          </div>
+        </div>
+
+        <div class="second-layer d-flex">
+          <div class="sl-side-image">
+            <img class="img-icon-data" src="../assets/img/landing_page/icon-data_900x900.png" alt="">
+          </div>
+          <div class="sl-text d-flex flex-column">
+            <span class="section-title">UNSERE VISION</span>
+            <span class="sl-banner">Wäre es nicht <br><span class="byte-color">toll</span>, wenn..</span>
+            <span class="sl-subtitle">...offene Daten aus Bayern von allen frei genutzt,<br>
+                  weiterverwendet und geteilt werden könnten?</span>
+          </div>
+        </div>
+        <div class="third-layer">
+          <!-- <div class="tl-image">
+            <img src="../assets/img/landing_page/illus-arrowedpath.png" alt="">
+          </div> -->
+          <div class="tl-text-left d-flex flex-column">
+            <span class="section-title">EURE IDEEN</span>
+            <span class="tl-banner">Open Data Bayern<br> mitgestralten</span>
+            <span class="tl-subtitle">Nur mit euren Ideen und Feedback <br>
+                  kann Open Data Bayern richtig gut <br>
+                  werden. Schreibt uns!</span>
+            <span class="primary-button byte" role="button">Ideen teilen</span>
+          </div>
+          <div class="tl-text-right d-flex flex-column justify-content-end">
+            <span>Open Data Bayern ist gerade noch ein “Minimum Viable <br> Product”, also eine erste Version. 
+              Feedback und Ideen <br> helfen uns, die Plattform immer besser zu machen. <br><br>
+            Interesse an einem Austausch zu Open Data?<br>
+            Wir freuen uns auch auf eine <a href=" mailto:open-data@byte.bayern">E-Mail</a>!</span>
+          </div>
+        </div>
+        <div class="fourth-layer">
+          <div class="fol-container d-flex flex-column align-items-center">
+            <div class="fol-header">Daten zum Loslegen</div>
+            <div class="fol-cards d-flex justify-content-around">
+              <div class="fol-card blue d-flex flex-column justify-content-between">
+                <div class="fol-card-image">
+                  <img src="../assets/img/landing_page/icon-cartogram_64x64.png" alt="">
+                </div>
+                <div class="fol-card-text">
+                  <span class="fol-card-header">Geologische Karte von Bayern</span><br>
+                  <span class="fol-card-subheader">Bayerisches Landesamt für Umwelt</span><br><br>
+                  <span class="fol-card-subtitle">Kartendaten im Maßstab 1:500.000 über die Gesteinsverbreitung in ganz Bayern.</span>
+                </div>
+                <div class="fold-card-icon" role="button">
+                    <img src="../assets/icon/icon-nextcircled.svg" alt="">
+                </div>
+              </div>
+              <div class="fol-card yellow d-flex flex-column justify-content-between">
+                <div class="fol-card-image">
+                  <img src="../assets/img/landing_page/icon-tap_64x64.png" alt="">
+                </div>
+                <div class="fol-card-text">
+                  <span class="fol-card-header">Brauereigasthöfe in Bayern</span><br>
+                  <span class="fol-card-subheader">Brauerbund Bayern</span><br><br>
+                  <span class="fol-card-subtitle">Standorte von über 400 Brauereigasthöfen und -wirtschaften mit bayerischem Bier.</span>
+                </div>
+                <div class="fold-card-icon" role="button">
+                    <img src="../assets/icon/icon-nextcircled.svg" alt="">
+                </div>
+              </div>
+              <div class="fol-card pink d-flex flex-column justify-content-between">
+                <div class="fol-card-image">
+                  <img src="../assets/img/landing_page/icon-castle_64x64.png" alt="">
+                </div>
+                <div class="fol-card-text">
+                  <span class="fol-card-header">Bayerische Schlösser in 3D</span><br>
+                  <span class="fol-card-subheader">Bayerisches Landesamt für Digitalisierung, Breitband und Vermessung</span><br><br>
+                  <span class="fol-card-subtitle">Hochauflösende und fotorealistische 3D-Modelle acht bayerischer Schlösser.</span>
+                </div>
+                <div class="fold-card-icon" role="button">
+                    <img src="../assets/icon/icon-nextcircled.svg" alt="">
+                </div>
+              </div>
+            </div>
+            <div class="fol-button primary-button" role="button">Mehr Daten entdecken</div>
+          </div>
+        </div>
+        <div class="fifth-layer d-flex flex-column align-items-center">
+          <div class="fil-header">Unsere starken Partner</div>
+          <!-- ToDo @click -->
+          <div class="fil-logos-container d-flex">
+            <img class="img-fluid" src="../assets/img/logos/StMD_RGB_Verbundlogo_Farbig_oS.png" alt="">
+            <img class="img-fluid" src="../assets/img/logos/Logo_Geoportal_transparent_300dpi.png" alt="">
+            <img class="img-fluid" src="" alt="">
+            <img class="img-fluid" src="" alt="">
+          </div>
+        </div>
+        <div class="sixth-layer d-flex flex-column align-items-center">
+          <div class="sl-header">Über Open Data Bayern</div>
+          <div class="sl-quote">
+            Daten sind offen, wenn sie von allen frei genutzt, weiterverwendet <br>
+            und geteilt werden können - eingeschränkt höchstens durch <br>
+            Maßnahmen, die Ursprung und Offenheit der Daten bewahren. <br>
+            <br><br>
+            <span>– nach der Open Definition</span>
+          </div>
+          <div class="sl-logo-text">
+            <span class="sl-logo">
+              <img src="../assets/img/logos/odb-logo-RGB.png" alt="">
+            </span>
+            <span class="sl-text">
+              Hallo! - Wir sind Chris, Nhien, Felix und Luis - das Open Data Team der Bayerischen Agentur für Digitales <br>
+              “byte”. Gemeinsam mit Verwaltung, der Open Data Community, dem Bayerischen Staatsministerium <br>
+              für Digitales und vielen weiteren wollen wir eine Plattform mit offenen Daten aus Bayern aufbauen. <br>
+              Mit dieser ersten Version stehen wir am Anfang, wir haben noch viel vor. Schreibt uns gern eine Mail, wir <br>
+              freuen uns auf den Austausch mit euch!
+            </span>
+          </div>
+        </div>
     </div>
   </template>
   
@@ -20,7 +142,273 @@
   </script>
   
   <style scoped>
-    @import "../styles/static_pages.scss";
+    /* @import "../styles/static_pages.scss"; */
+    .site-wrapper .content {
+      padding: 0 !important;
+      margin: 0 !important;
+    }
+
+    #landing-page {
+      color: var(--bayern);
+      font-display: 'Noto Sans';
+    }
+    .first-layer {
+      height: 687px;
+    }
+
+    .fl-container-left {
+      margin-left: 120px;
+    }
+
+    .fl-banner {
+      font-size: 60px;
+      font-family: 'Noto Sans Bold';
+      line-height: 125%;
+      color: var(--bayern);
+      margin-top: 100px;
+      margin-bottom: 40px;
+    }
+
+    .fl-banner > .top-line {
+      color: var(--byte);
+    }
+
+    .fl-anchor {
+      margin-top: 150px;
+      color: #000000;
+      font-size: 16px;
+      line-height: 150%
+;
+    }
+
+    .fl-side-image {
+      top: -108px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .second-layer {
+      background-color: #F0F8FF;
+      height: 547px;
+      /* width: 100%; */
+      z-index: 10;
+    }
+
+    .sl-side-image {
+      align-self: end;
+    }
+
+    .img-icon-data {
+      /* width: 450px; */
+      left: -390px;
+      bottom: -390px;
+      position: relative;
+      z-index: 0;
+    }
+
+    .sl-text {
+      z-index: 10;
+      margin-top: 100px;
+      margin-left: -250px;
+    }
+
+    .section-title {
+      font-size: 13px;
+      line-height: 150%;
+      z-index: 4;
+    }
+
+    .sl-banner {
+      font-size: 56px;
+      font-family: 'Noto Sans Bold';
+      line-height: 125%;
+      color: var(--bayern);
+      margin-top: 30px;
+      margin-bottom: 30px
+    }
+
+    .sl-subtitle {
+      size: 22px;
+      line-height: 150%;
+    }
+
+    .third-layer {
+      height: 772px;
+      color: white;
+      background-color: #003F6F;
+      background-image: url('../assets/img/landing_page/illus-arrowedpath.png');
+      background-repeat: no-repeat;
+      background-position: bottom 0 right 30%;
+      z-index: 4;
+    }
+
+    .tl-text-left {
+      margin-left: 90px;
+      padding-top: 100px;
+    }
+
+    .tl-image {
+      position: relative;
+      top: 100px;
+      justify-self: end;
+
+    }
+
+    .tl-banner {
+      font-size: 56px;
+      font-family: 'Noto Sans Bold';
+      line-height: 125%;
+      margin-top: 30px;
+      margin-bottom: 30px;
+      z-index: 4;
+    }
+
+    .tl-subtitle {
+      font-size: 22px;
+      line-height: 150%;
+      margin-bottom: 40px;
+      z-index: 4;
+    }
+
+    .tl-text-right {
+      text-align: end;
+      margin-right: 90px;
+      size: 16px;
+      line-height: 150%;
+    }
+
+    .third-layer a {
+      color: white;
+    }
+
+    .fourth-layer {
+      height: 885px;
+    }
+
+    .fol-container {
+      margin-top: 110px;
+    }
+
+    .fol-header {
+      font-size: 42px;
+      font-family: 'Noto Sans Bold';
+      line-height: 125%;
+      padding-bottom: 45px;
+    }
+
+    .fol-cards {
+      margin: 15px;
+      margin-bottom: 50px;
+    }
+
+    .fol-card {
+      padding: 25px;
+      margin: 10px;
+      height: 480px;
+      width: 300px;
+      border-radius: 12px;
+    }
+    .fol-card-image {
+      margin-bottom: 70px;
+    }
+    .fol-card.blue {
+      background-color: #E4F5FF;
+    }
+    .fol-card.yellow {
+      background-color: #FFF9D0;
+    }
+    .fol-card.pink {
+      background-color: #F0EDED;
+    }
+
+    .fol-card-text {
+      /* margin-top: 60px; */
+    }
+
+    .fol-card-header {
+      font-family: 'Noto Sans Bold';
+      font-size: 24px;
+      line-height: 125%;
+    }
+
+    .fol-card-subheader {
+      font-family: 'Noto Sans Italic';
+      font-size: 13px;
+      line-height: 150%;
+    }
+
+    .fol-card-subtitle {
+      font-size: 16px;
+    }
+
+    .fold-card-icon {
+      align-self: flex-end;
+    
+    }
+    .fold-card-icon img {
+      width: 150%;
+      filter: invert(15%) sepia(70%) saturate(2488%) hue-rotate(188deg) brightness(95%) contrast(102%);
+    }
+
+    .fifth-layer {
+      height: 431px;
+      background-color: #F0F8FF;
+    }
+
+    .fil-header, .sl-header {
+      font-family: 'Noto Sans Bold';
+      font-size: 42px;
+      line-height: 125%;
+      padding-top: 100px;
+    }
+
+    .fil-logos-container {
+      margin-top: 55px;
+    }
+
+    .fil-logos-container img {
+      height: 100px;
+    }
+
+    .sixth-layer {
+      height: 832px;
+    }
+
+    .sl-quote {
+      background-color: #FFF9D0;
+      font-size: 22px;
+      align-self: end;
+      padding: 15px 95px;
+      margin: 40px 0;
+    }
+
+    .sl-logo {
+      /* height: 40px; */
+      /* position: relative; */
+    }
+    .sl-quote span {
+      font-family: 'Noto Sans Italic';
+      font-size: 16px;
+    }
+    .primary-button {
+      color: white;
+      background-color: var(--bayern);
+      border: 1.5px solid var(--bayern);
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 16px;
+      letter-spacing: 4%;
+      width: fit-content;
+    }
+
+    .primary-button.byte {
+      background-color: var(--byte);
+      color: white;
+    }
+
+    .byte-color {
+      color: var(--byte);
+    }
 
   </style>
   

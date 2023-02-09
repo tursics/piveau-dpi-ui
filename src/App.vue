@@ -6,7 +6,6 @@
     <!-- <cookie-consent :piwik-instance="$piwik" /> -->
     <vue-progress-bar />
     <div class="site-wrapper">
-      <!-- To-Do @click ??? -->
       <div class="feedback-box d-flex justify-content-between align-items-center">
         <div class="feedback-text"> <b>Unser erste Version!</b> Feedback und Ideen helfen uns, die Plattform immer besser zu machen.</div>
         <div class="feedback-button" role="button">Schreibt uns gerne Feedback</div>
