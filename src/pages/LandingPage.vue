@@ -105,21 +105,44 @@
             <img class="img-fluid" src="" alt="">
           </div>
         </div>
-        <div class="sixth-layer d-flex flex-column align-items-center">
-          <div class="sl-header">Über Open Data Bayern</div>
-          <div class="sl-quote">
+        <!-- <div class="sixth-layer row">
+          <div class="sil-left col-4 sil-logo">
+            <img src="../assets/img/logos/odb-logo-RGB.png" alt="">
+          </div>
+          <div class="sil-right col-8 d-flex flex-column">
+            <div class="sil-header">Über Open Data Bayern</div>
+            <div class="sil-quote">
+              Daten sind offen, wenn sie von allen frei genutzt, weiterverwendet <br>
+              und geteilt werden können - eingeschränkt höchstens durch <br>
+              Maßnahmen, die Ursprung und Offenheit der Daten bewahren. <br>
+              <br>
+              <span>– nach der <a href="https://opendefinition.org/">Open Definition</a></span>
+            </div>
+            <div class="sil-text">
+                Hallo! - Wir sind Chris, Nhien, Felix und Luis - das Open Data Team der Bayerischen Agentur für Digitales <br>
+                “byte”. Gemeinsam mit Verwaltung, der Open Data Community, dem Bayerischen Staatsministerium <br>
+                für Digitales und vielen weiteren wollen wir eine Plattform mit offenen Daten aus Bayern aufbauen. <br>
+                Mit dieser ersten Version stehen wir am Anfang, wir haben noch viel vor. Schreibt uns gern eine Mail, wir <br>
+                freuen uns auf den Austausch mit euch!
+            </div>
+            <a href="mailto:open-data@byte.bayern"><span class="primary-button byte" role="button">Kontakt zum Team aufnehmen</span></a>
+          </div>
+        </div> -->
+        <div class="sixth-layer d-flex flex-column align-items-end">
+          <div class="sil-header col-8">Über Open Data Bayern</div>
+          <div class="sil-quote col-8">
             Daten sind offen, wenn sie von allen frei genutzt, weiterverwendet <br>
             und geteilt werden können - eingeschränkt höchstens durch <br>
             Maßnahmen, die Ursprung und Offenheit der Daten bewahren. <br>
             <br>
             <span>– nach der <a href="https://opendefinition.org/">Open Definition</a></span>
           </div>
-          <div class="sl-logo-text d-flex">
-            <div class="sl-logo">
+          <div class="sil-logo-text d-flex justify-content-end">
+            <div class="sil-logo">
               <img src="../assets/img/logos/odb-logo-RGB.png" alt="">
             </div>
 
-            <div class="sl-text">
+            <div class="sil-text col-8">
               Hallo! - Wir sind Chris, Nhien, Felix und Luis - das Open Data Team der Bayerischen Agentur für Digitales <br>
               “byte”. Gemeinsam mit Verwaltung, der Open Data Community, dem Bayerischen Staatsministerium <br>
               für Digitales und vielen weiteren wollen wir eine Plattform mit offenen Daten aus Bayern aufbauen. <br>
@@ -127,6 +150,8 @@
               freuen uns auf den Austausch mit euch!
             </div>
           </div>
+          <a href="mailto:open-data@byte.bayern" class="primary-button byte align-self-center col-8" role="button">Kontakt zum Team aufnehmen</a>
+          
         </div>
     </div>
   </template>
@@ -359,7 +384,7 @@
       background-color: #F0F8FF;
     }
 
-    .fil-header, .sl-header {
+    .fil-header, .sil-header {
       font-family: 'Noto Sans Bold';
       font-size: 42px;
       line-height: 125%;
@@ -375,28 +400,43 @@
     }
 
     .sixth-layer {
-      height: 832px;
+      /* height: 832px; */
+      width: 100%;
     }
 
-    .sl-quote {
+    .sil-quote {
       background-color: #FFF9D0;
       font-size: 22px;
       align-self: end;
       padding: 15px 95px;
       margin: 40px 0;
     }
-
-    .sl-logo {
+    .sil-quote span {
+      font-family: 'Noto Sans Italic';
+      font-size: 16px;
     }
 
-    .sl-logo img{
+    .sil-logo {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .sil-logo img{
       height: 80px;
 
       /* position: relative; */
     }
-    .sl-quote span {
-      font-family: 'Noto Sans Italic';
-      font-size: 16px;
+
+    .sil-text {
+      margin-left: 40px;
+    }
+
+    .sixth-layer .primary-button {
+      margin-top: 20px;
+      margin-bottom: 40px;
+    }
+    .col-8 {
+      flex: auto;
     }
     .primary-button {
       color: white;
@@ -411,6 +451,7 @@
 
     .primary-button.byte {
       background-color: var(--byte);
+      border-color: var(--byte);
       color: white;
     }
 
