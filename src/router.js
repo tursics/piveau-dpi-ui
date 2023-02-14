@@ -48,7 +48,7 @@ const router = new Router({
   routes: [
     {
       path: '/',
-      redirect: { name: 'Datasets'  },
+      redirect: { name: 'LandingPage'  },
       meta: {
         title,
       },

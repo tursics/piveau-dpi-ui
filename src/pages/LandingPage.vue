@@ -7,10 +7,10 @@
               <span class="byte-color">Offene Daten</span><br>
               <span>aus Bayern <br>finden</span>
             </div>
-            <span class="primary-button" role="button">Daten entdecken</span>
+            <router-link to="/datasets"><span class="primary-button" role="button">Daten entdecken</span></router-link> <a href="/datasets"></a>
             <div class="fl-anchor d-flex flex-column align-items-center">
               <span>Mehr über Open Data Bayern erfahren</span>
-              <img src="../assets/icon/icon-expand.svg" alt="">
+              <a href="#second-layer"><img src="../assets/icon/icon-expand.svg" alt=""/></a>
             </div>
           </div>
           <div class="fl-side-image">
@@ -18,7 +18,7 @@
           </div>
         </div>
 
-        <div class="second-layer d-flex">
+        <div class="second-layer d-flex" id="second-layer">
           <div class="sl-side-image">
             <img class="img-icon-data" src="../assets/img/landing_page/icon-data_900x900.png" alt="">
           </div>
@@ -92,15 +92,15 @@
                 </div>
               </div>
             </div>
-            <div class="fol-button primary-button" role="button">Mehr Daten entdecken</div>
+            <router-link to="/datasets"><div class="fol-button primary-button" role="button">Mehr Daten entdecken</div></router-link>
           </div>
         </div>
         <div class="fifth-layer d-flex flex-column align-items-center">
           <div class="fil-header">Unsere starken Partner</div>
           <!-- ToDo @click -->
           <div class="fil-logos-container d-flex">
-            <img class="img-fluid" src="../assets/img/logos/StMD_RGB_Verbundlogo_Farbig_oS.png" alt="">
-            <img class="img-fluid" src="../assets/img/logos/Logo_Geoportal_transparent_300dpi.png" alt="">
+            <a href="https://www.stmd.bayern.de/"><img class="img-fluid" src="../assets/img/logos/StMD_RGB_Verbundlogo_Farbig_oS.png" alt=""></a>
+            <a href="http://geoportal.bayern.de/"><img class="img-fluid" src="../assets/img/logos/Logo_Geoportal_transparent_300dpi.png" alt=""></a>
             <img class="img-fluid" src="" alt="">
             <img class="img-fluid" src="" alt="">
           </div>
@@ -111,20 +111,21 @@
             Daten sind offen, wenn sie von allen frei genutzt, weiterverwendet <br>
             und geteilt werden können - eingeschränkt höchstens durch <br>
             Maßnahmen, die Ursprung und Offenheit der Daten bewahren. <br>
-            <br><br>
-            <span>– nach der Open Definition</span>
+            <br>
+            <span>– nach der <a href="https://opendefinition.org/">Open Definition</a></span>
           </div>
-          <div class="sl-logo-text">
-            <span class="sl-logo">
+          <div class="sl-logo-text d-flex">
+            <div class="sl-logo">
               <img src="../assets/img/logos/odb-logo-RGB.png" alt="">
-            </span>
-            <span class="sl-text">
+            </div>
+
+            <div class="sl-text">
               Hallo! - Wir sind Chris, Nhien, Felix und Luis - das Open Data Team der Bayerischen Agentur für Digitales <br>
               “byte”. Gemeinsam mit Verwaltung, der Open Data Community, dem Bayerischen Staatsministerium <br>
               für Digitales und vielen weiteren wollen wir eine Plattform mit offenen Daten aus Bayern aufbauen. <br>
               Mit dieser ersten Version stehen wir am Anfang, wir haben noch viel vor. Schreibt uns gern eine Mail, wir <br>
               freuen uns auf den Austausch mit euch!
-            </span>
+            </div>
           </div>
         </div>
     </div>
@@ -177,7 +178,7 @@
     }
 
     .fl-anchor {
-      margin-top: 150px;
+      margin-top: 50px;
       color: #000000;
       font-size: 16px;
       line-height: 150%;
@@ -238,7 +239,7 @@
     .third-layer {
       height: 772px;
       color: white;
-      background-color: #003F6F;
+      background-color: var(--bayern);
       background-image: url('../assets/img/landing_page/illus-arrowedpath.png');
       background-repeat: no-repeat;
       background-position: bottom 0 right 30%;
@@ -386,7 +387,11 @@
     }
 
     .sl-logo {
-      /* height: 40px; */
+    }
+
+    .sl-logo img{
+      height: 80px;
+
       /* position: relative; */
     }
     .sl-quote span {
@@ -412,6 +417,5 @@
     .byte-color {
       color: var(--byte);
     }
-
   </style>
   
