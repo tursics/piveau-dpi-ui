@@ -1,11 +1,11 @@
 <template>
   <!-- To-Do buttons!! -->
     <div id="landing-page" class="">
-        <div class="first-layer d-flex justify-content-between align-items-between">
-          <div class="fl-container-left">
+        <div class="layer first-layer d-flex justify-content-between align-items-between">
+          <div class="fl-container-left d-flex flex-column">
             <div class="fl-banner">
               <span class="byte-color">Offene Daten</span><br>
-              <span>aus Bayern <br>finden</span>
+              <span>aus Bayern <br class="responsive-remove">finden.</span>
             </div>
             <router-link to="/datasets"><span class="primary-button" role="button">Daten entdecken</span></router-link> <a href="/datasets"></a>
             <div class="fl-anchor d-flex flex-column align-items-center">
@@ -13,14 +13,14 @@
               <a href="#second-layer"><img src="../assets/icon/icon-expand.svg" alt=""/></a>
             </div>
           </div>
-          <div class="fl-side-image">
+          <div class="fl-side-image responsive-remove">
             <img src="../assets/img/landing_page/hero-placeholder-00.png" alt="">
           </div>
         </div>
 
-        <div class="second-layer d-flex" id="second-layer">
-          <div class="sl-side-image">
-            <img class="img-icon-data" src="../assets/img/landing_page/icon-data_900x900.png" alt="">
+        <div class="layer second-layer d-flex" id="second-layer">
+          <div class="sl-side-image responsive-remove">
+            <img src="../assets/img/landing_page/icon-data_900x900.png" alt="">
           </div>
           <div class="sl-text d-flex flex-column">
             <span class="section-title">UNSERE VISION</span>
@@ -29,13 +29,13 @@
                   weiterverwendet und geteilt werden könnten?</span>
           </div>
         </div>
-        <div class="third-layer">
+        <div class="layer third-layer">
           <!-- <div class="tl-image">
             <img src="../assets/img/landing_page/illus-arrowedpath.png" alt="">
           </div> -->
           <div class="tl-text-left d-flex flex-column">
             <span class="section-title">EURE IDEEN</span>
-            <span class="tl-banner">Open Data Bayern<br> mitgestralten</span>
+            <span class="tl-banner">Open Data Bayern<br> mitgestalten</span>
             <span class="tl-subtitle">Nur mit euren Ideen und Feedback <br>
                   kann Open Data Bayern richtig gut <br>
                   werden. Schreibt uns!</span>
@@ -48,10 +48,10 @@
             Wir freuen uns auch auf eine <a href=" mailto:open-data@byte.bayern">E-Mail</a>!</span>
           </div>
         </div>
-        <div class="fourth-layer">
+        <div class="layer fourth-layer">
           <div class="fol-container d-flex flex-column align-items-center">
             <div class="fol-header">Daten zum Loslegen</div>
-            <div class="fol-cards d-flex justify-content-around">
+            <div class="fol-cards d-flex justify-content-around flex-wrap">
               <div class="fol-card blue d-flex flex-column justify-content-between">
                 <div class="fol-card-image">
                   <img src="../assets/img/landing_page/icon-cartogram_64x64.png" alt="">
@@ -95,12 +95,12 @@
             <router-link to="/datasets"><div class="fol-button primary-button" role="button">Mehr Daten entdecken</div></router-link>
           </div>
         </div>
-        <div class="fifth-layer d-flex flex-column align-items-center">
+        <div class="layer fifth-layer d-flex flex-column align-items-center">
           <div class="fil-header">Unsere starken Partner</div>
           <!-- ToDo @click -->
           <div class="fil-logos-container d-flex">
-            <a href="https://www.stmd.bayern.de/"><img class="img-fluid" src="../assets/img/logos/StMD_RGB_Verbundlogo_Farbig_oS.png" alt=""></a>
-            <a href="http://geoportal.bayern.de/"><img class="img-fluid" src="../assets/img/logos/Logo_Geoportal_transparent_300dpi.png" alt=""></a>
+            <a href="https://www.stmd.bayern.de/"><img class="img-fluid" src="../assets/img/logos/StMD_RGB_Verbundlogo_Farbig_oS.png" alt="Bayerisches Staatsministerium für Digitales Logo"></a>
+            <a href="http://geoportal.bayern.de/"><img class="img-fluid" src="../assets/img/logos/Logo_Geoportal_transparent_300dpi.png" alt="Geoportal Bayern Logo"></a>
             <img class="img-fluid" src="" alt="">
             <img class="img-fluid" src="" alt="">
           </div>
@@ -128,25 +128,25 @@
             <a href="mailto:open-data@byte.bayern"><span class="primary-button byte" role="button">Kontakt zum Team aufnehmen</span></a>
           </div>
         </div> -->
-        <div class="sixth-layer d-flex flex-column align-items-end">
+        <div class="layer sixth-layer d-flex flex-column align-items-end">
           <div class="sil-header col-8">Über Open Data Bayern</div>
           <div class="sil-quote col-8">
-            Daten sind offen, wenn sie von allen frei genutzt, weiterverwendet <br>
-            und geteilt werden können - eingeschränkt höchstens durch <br>
-            Maßnahmen, die Ursprung und Offenheit der Daten bewahren. <br>
+            Daten sind offen, wenn sie von allen frei genutzt, weiterverwendet 
+            und geteilt werden können - eingeschränkt höchstens durch 
+            Maßnahmen, die Ursprung und Offenheit der Daten bewahren. 
             <br>
             <span>– nach der <a href="https://opendefinition.org/">Open Definition</a></span>
           </div>
-          <div class="sil-logo-text d-flex justify-content-end">
+          <div class="sil-logo-text d-flex justify-content-end w-100">
             <div class="sil-logo">
               <img src="../assets/img/logos/odb-logo-RGB.png" alt="">
             </div>
 
             <div class="sil-text col-8">
-              Hallo! - Wir sind Chris, Nhien, Felix und Luis - das Open Data Team der Bayerischen Agentur für Digitales <br>
-              “byte”. Gemeinsam mit Verwaltung, der Open Data Community, dem Bayerischen Staatsministerium <br>
-              für Digitales und vielen weiteren wollen wir eine Plattform mit offenen Daten aus Bayern aufbauen. <br>
-              Mit dieser ersten Version stehen wir am Anfang, wir haben noch viel vor. Schreibt uns gern eine Mail, wir <br>
+              Hallo! - Wir sind Chris, Nhien, Felix und Luis - das Open Data Team der Bayerischen Agentur für Digitales 
+              “byte”. Gemeinsam mit Verwaltung, der Open Data Community, dem Bayerischen Staatsministerium 
+              für Digitales und vielen weiteren wollen wir eine Plattform mit offenen Daten aus Bayern aufbauen. 
+              Mit dieser ersten Version stehen wir am Anfang, wir haben noch viel vor. Schreibt uns gern eine Mail, wir 
               freuen uns auf den Austausch mit euch!
             </div>
           </div>
@@ -211,7 +211,9 @@
     }
 
     .fl-side-image {
-      top: -108px;
+      top: -106px;
+      overflow: hidden;
+      height: 793px;
       position: relative;
       z-index: 1;
     }
@@ -219,6 +221,7 @@
     .second-layer {
       background-color: #F0F8FF;
       height: 547px;
+      max-height: fit-content;
       /* width: 100%; */
       z-index: 10;
     }
@@ -227,7 +230,7 @@
       align-self: end;
     }
 
-    .img-icon-data {
+    .sl-side-image img {
       /* width: 450px; */
       left: -390px;
       bottom: -390px;
@@ -311,7 +314,8 @@
     }
 
     .fourth-layer {
-      height: 885px;
+      /* height: 885px; */
+      padding-bottom: 40px;
     }
 
     .fol-container {
@@ -402,6 +406,7 @@
     .sixth-layer {
       /* height: 832px; */
       width: 100%;
+      padding-bottom: 80px;
     }
 
     .sil-quote {
@@ -410,6 +415,7 @@
       align-self: end;
       padding: 15px 95px;
       margin: 40px 0;
+      padding-right: 120px;
     }
     .sil-quote span {
       font-family: 'Noto Sans Italic';
@@ -429,11 +435,12 @@
 
     .sil-text {
       margin-left: 40px;
+      padding-right: 60px;
     }
 
     .sixth-layer .primary-button {
-      margin-top: 20px;
-      margin-bottom: 40px;
+      margin-top: 60px;
+      margin-bottom: 60px;
     }
     .col-8 {
       flex: auto;
@@ -457,6 +464,90 @@
 
     .byte-color {
       color: var(--byte);
+    }
+
+    .layer {
+
+    }
+
+    @media screen and (max-width:991px) {
+      #landing-page {
+        /* padding: 0px 10px !important; */
+      }
+      .responsive-remove {
+        display: none;
+      }
+      .layer {
+        display: flex;
+        flex-direction: column;
+        align-content: center;
+        justify-content: center;
+        text-align: center;
+        margin: 0;
+        height: fit-content;
+        background-image: none;
+        padding: 60px 60px;
+        /* padding-bottom: 60px; */
+      }
+
+      .fl-container-left {
+        margin: 0;
+      }
+
+      .fl-banner, .sl-text, .tl-text-left, .fol-container, .fil-header, .sil-header {
+        margin-top: 0;
+        padding-top: 0;
+      }
+      .fl-anchor {
+        width: 100%;
+      }
+
+      .fl-side-image {
+        display: none;
+      }
+
+      .sl-text {
+        margin-left: 0;
+      }
+
+      .tl-text-left, .tl-text-right {
+        margin: 0;
+        text-align: center;
+        align-items: center;
+      }
+
+      .tl-text-left {
+        margin-bottom: 40px;
+      }
+
+      .fol-cards {
+        justify-content: center !important;
+      }
+
+      .sixth-layer .col-8 {
+        max-width: 100%;
+      }
+
+      .sil-quote {
+        padding: 40px 25px;
+      }
+      .sil-logo-text {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        width: 100%;
+      }
+
+      .sil-text {
+        margin-left: 0;
+        margin-top: 20px;
+        padding: 40px 25px;
+      }
+    }
+
+    @media screen and (max-width:576px) {
+      
     }
   </style>
   
