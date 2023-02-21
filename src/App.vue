@@ -7,8 +7,8 @@
     <vue-progress-bar />
     <div class="site-wrapper">
       <div class="feedback-box d-flex justify-content-between align-items-center">
-        <div class="feedback-text"> <b>Unser erste Version!</b> Feedback und Ideen helfen uns, die Plattform immer besser zu machen.</div>
-        <div class="feedback-button" role="button">Schreibt uns gerne Feedback</div>
+        <span class="feedback-text"> <b>Unsere erste Version!</b> <span class="responsive">Feedback und Ideen helfen uns, die Plattform immer besser zu machen.</span></span>
+        <span class="feedback-button">Schreibt uns gerne <a href="">Feedback</a></span>
       </div>
       <piveau-header
         :show-catalogues="true"

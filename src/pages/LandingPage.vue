@@ -1,20 +1,22 @@
 <template>
   <!-- To-Do buttons!! -->
     <div id="landing-page" class="">
-        <div class="layer first-layer d-flex justify-content-between align-items-between">
-          <div class="fl-container-left d-flex flex-column">
-            <div class="fl-banner">
-              <span class="byte-color">Offene Daten</span><br>
-              <span>aus Bayern <br class="responsive-remove">finden.</span>
+        <div class="layer first-layer d-flex justify-content-between align-items-center">
+          <div class="fl-container-left  d-flex flex-column justify-content-around h-100">
+            <div class="d-flex flex-column justify-content-around justify-self-center">
+              <div class="fl-banner">
+                <span class="byte-color">Offene Daten</span><br>
+                <span>aus Bayern <br class="responsive-remove">finden.</span>
+              </div>
+              <router-link to="/datasets"><span class="primary-button" role="button">Daten entdecken</span></router-link> <a href="/datasets"></a>
             </div>
-            <router-link to="/datasets"><span class="primary-button" role="button">Daten entdecken</span></router-link> <a href="/datasets"></a>
-            <div class="fl-anchor d-flex flex-column align-items-center">
-              <span>Mehr über Open Data Bayern erfahren</span>
-              <a href="#second-layer"><img src="../assets/icon/icon-expand.svg" alt=""/></a>
+            <div class="fl-anchor d-flex flex-column align-items-center justify-self-end">
+                <span>Mehr über Open Data Bayern erfahren</span>
+                <a href="#second-layer"><img src="../assets/icon/icon-expand.svg" alt=""/></a>
             </div>
           </div>
-          <div class="fl-side-image responsive-remove">
-            <img src="../assets/img/landing_page/hero-placeholder-00.png" alt="">
+          <div class="fl-side-image responsive-remove col-5">
+            <img src="../assets/img/landing_page/hero-landingpage.png" alt="">
           </div>
         </div>
 
@@ -45,7 +47,7 @@
             <span>Open Data Bayern ist gerade noch ein “Minimum Viable <br> Product”, also eine erste Version. 
               Feedback und Ideen <br> helfen uns, die Plattform immer besser zu machen. <br><br>
             Interesse an einem Austausch zu Open Data?<br>
-            Wir freuen uns auch auf eine <a href=" mailto:open-data@byte.bayern">E-Mail</a>!</span>
+            Wir freuen uns auch auf eine <a href=" mailto:open-data@byte.bayern"><u>E-Mail</u></a>!</span>
           </div>
         </div>
         <div class="layer fourth-layer">
@@ -61,7 +63,7 @@
                   <span class="fol-card-subheader">Bayerisches Landesamt für Umwelt</span><br><br>
                   <span class="fol-card-subtitle">Kartendaten im Maßstab 1:500.000 über die Gesteinsverbreitung in ganz Bayern.</span>
                 </div>
-                <div class="fold-card-icon" role="button">
+                <div class="fol-card-icon" role="button">
                     <img src="../assets/icon/icon-nextcircled.svg" alt="">
                 </div>
               </div>
@@ -71,10 +73,10 @@
                 </div>
                 <div class="fol-card-text">
                   <span class="fol-card-header">Brauereigasthöfe in Bayern</span><br>
-                  <span class="fol-card-subheader">Brauerbund Bayern</span><br><br>
+                  <span class="fol-card-subheader">Bayerischer Brauerbund</span><br><br>
                   <span class="fol-card-subtitle">Standorte von über 400 Brauereigasthöfen und -wirtschaften mit bayerischem Bier.</span>
                 </div>
-                <div class="fold-card-icon" role="button">
+                <div class="fol-card-icon" role="button">
                     <img src="../assets/icon/icon-nextcircled.svg" alt="">
                 </div>
               </div>
@@ -87,7 +89,7 @@
                   <span class="fol-card-subheader">Bayerisches Landesamt für Digitalisierung, Breitband und Vermessung</span><br><br>
                   <span class="fol-card-subtitle">Hochauflösende und fotorealistische 3D-Modelle acht bayerischer Schlösser.</span>
                 </div>
-                <div class="fold-card-icon" role="button">
+                <div class="fol-card-icon" role="button">
                     <img src="../assets/icon/icon-nextcircled.svg" alt="">
                 </div>
               </div>
@@ -101,33 +103,10 @@
           <div class="fil-logos-container d-flex">
             <a href="https://www.stmd.bayern.de/"><img class="img-fluid" src="../assets/img/logos/StMD_RGB_Verbundlogo_Farbig_oS.png" alt="Bayerisches Staatsministerium für Digitales Logo"></a>
             <a href="http://geoportal.bayern.de/"><img class="img-fluid" src="../assets/img/logos/Logo_Geoportal_transparent_300dpi.png" alt="Geoportal Bayern Logo"></a>
-            <img class="img-fluid" src="" alt="">
-            <img class="img-fluid" src="" alt="">
+            <img class="img-fluid" src="../assets/img/logos/DKSR_Logo_blau_kl.Rand.png" alt="">
+            <img class="img-fluid fraunhofer-logo" src="../assets/icon/fraunhofer_fokus_logo.svg" alt="">
           </div>
         </div>
-        <!-- <div class="sixth-layer row">
-          <div class="sil-left col-4 sil-logo">
-            <img src="../assets/img/logos/odb-logo-RGB.png" alt="">
-          </div>
-          <div class="sil-right col-8 d-flex flex-column">
-            <div class="sil-header">Über Open Data Bayern</div>
-            <div class="sil-quote">
-              Daten sind offen, wenn sie von allen frei genutzt, weiterverwendet <br>
-              und geteilt werden können - eingeschränkt höchstens durch <br>
-              Maßnahmen, die Ursprung und Offenheit der Daten bewahren. <br>
-              <br>
-              <span>– nach der <a href="https://opendefinition.org/">Open Definition</a></span>
-            </div>
-            <div class="sil-text">
-                Hallo! - Wir sind Chris, Nhien, Felix und Luis - das Open Data Team der Bayerischen Agentur für Digitales <br>
-                “byte”. Gemeinsam mit Verwaltung, der Open Data Community, dem Bayerischen Staatsministerium <br>
-                für Digitales und vielen weiteren wollen wir eine Plattform mit offenen Daten aus Bayern aufbauen. <br>
-                Mit dieser ersten Version stehen wir am Anfang, wir haben noch viel vor. Schreibt uns gern eine Mail, wir <br>
-                freuen uns auf den Austausch mit euch!
-            </div>
-            <a href="mailto:open-data@byte.bayern"><span class="primary-button byte" role="button">Kontakt zum Team aufnehmen</span></a>
-          </div>
-        </div> -->
         <div class="layer sixth-layer d-flex flex-column align-items-end">
           <div class="sil-header col-8">Über Open Data Bayern</div>
           <div class="sil-quote col-8">
@@ -143,11 +122,11 @@
             </div>
 
             <div class="sil-text col-8">
-              Hallo! - Wir sind Chris, Nhien, Felix und Luis - das Open Data Team der Bayerischen Agentur für Digitales 
-              “byte”. Gemeinsam mit Verwaltung, der Open Data Community, dem Bayerischen Staatsministerium 
-              für Digitales und vielen weiteren wollen wir eine Plattform mit offenen Daten aus Bayern aufbauen. 
-              Mit dieser ersten Version stehen wir am Anfang, wir haben noch viel vor. Schreibt uns gern eine Mail, wir 
-              freuen uns auf den Austausch mit euch!
+              Hallo! Wir sind das Open Data Team der Bayerischen Agentur für Digitales “byte”. 
+              Gemeinsam mit Verwaltung, der Open Data Community, 
+              dem Bayerischen Staatsministerium für Digitales und vielen weiteren wollen wir eine Plattform mit offenen Daten aus Bayern aufbauen. 
+              Mit dieser ersten Version stehen wir am Anfang, wir haben noch viel vor. 
+              Schreibt uns gern eine Mail, wir freuen uns auf den Austausch mit euch!
             </div>
           </div>
           <a href="mailto:open-data@byte.bayern" class="primary-button byte align-self-center col-8" role="button">Kontakt zum Team aufnehmen</a>
@@ -177,16 +156,19 @@
     #landing-page {
       color: var(--bayern);
       font-display: 'Noto Sans';
+      top: -154px;
+      position: relative;
     }
     .first-layer {
-      height: 687px;
-      z-index: 100;
+      height: 100vh;
+      position: relative;
+      /* background-color: bisque; */
+      z-index: 1;
     }
 
     .fl-container-left {
       margin-left: 120px;
       z-index: 100;
-
     }
 
     .fl-banner {
@@ -211,10 +193,10 @@
     }
 
     .fl-side-image {
-      top: -106px;
+      /* top: -106px; */
       overflow: hidden;
-      height: 793px;
-      position: relative;
+      height: 100%;
+      /* position: relative; */
       z-index: 1;
     }
 
@@ -374,11 +356,11 @@
       font-size: 16px;
     }
 
-    .fold-card-icon {
+    .fol-card-icon {
       align-self: flex-end;
     
     }
-    .fold-card-icon img {
+    .fol-card-icon img {
       width: 150%;
       filter: invert(15%) sepia(70%) saturate(2488%) hue-rotate(188deg) brightness(95%) contrast(102%);
     }
@@ -470,10 +452,15 @@
 
     }
 
+    .fraunhofer-logo {
+      height: 40fpx;
+    }
+
     @media screen and (max-width:991px) {
       #landing-page {
-        /* padding: 0px 10px !important; */
-      }
+      top: 0;
+      position: relative;
+    }
       .responsive-remove {
         display: none;
       }
@@ -488,6 +475,14 @@
         background-image: none;
         padding: 60px 60px;
         /* padding-bottom: 60px; */
+      }
+
+      .first-layer {
+      height: 100vh;
+      /* top: 0; */
+      /* position: relative; */
+      /* background-color: bisque; */
+      /* z-index: 1; */
       }
 
       .fl-container-left {
@@ -522,6 +517,12 @@
 
       .fol-cards {
         justify-content: center !important;
+      }
+
+      .fol-card-icon {
+        align-self: center;
+        position: relative;
+        left: -9px;
       }
 
       .sixth-layer .col-8 {
