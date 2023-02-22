@@ -228,6 +228,7 @@ require('bootstrap');
 
 require('./styles/styles.scss');
 
+require('../node_modules/@piveau/piveau-hub-ui-modules/dist/piveau-hub-ui-modules.css')
 
 $(() => {
   $('[data-toggle="popover"]').popover({ container: 'body' });
