@@ -104,20 +104,65 @@
 }
 
 // Overwriting Modules styles
+
+.alert-primary {
+  border-color: #F7F7F7 !important;
+  background-color: #F7F7F7 !important;
+}
+
+// not wanted for bayern
+.sub-navigation, .suggestion-input-group, .leaflet-container, .map-modal-button, .settings-facet {
+  display: none;
+}
+
+// DatasetFacets
+.list-group-item {
+  border: none !important;
+  border-top: 1px solid rgba(0,0,0,0.125) !important;
+  border-bottom: 1px solid rgba(0,0,0,0.125) !important;
+}
+
 .facet-title {
-  background-color: var(--byte-light) !important;
+  background-color: #F7F7F7 !important;
+  border: none !important;
   // color: #ffffff !important;
 }
 
-.btn-color {
-  background-color: var(--byte-medium) !important;
-  border-color: var(--byte-medium) !important;
-}
-.btn-color:hover {
-  background-color: var(--byte) !important;
-  border-color: var(--byte) !important;
+.facet-title .tooltip-icon {
+  margin: 4px;
+  font-size: 18px !important;
 }
 
+.list-group-item.active {
+  background-color: var(--bayern);
+  border-color: var(--bayern);
+}
+
+.dropdown-item:active {
+  background-color: var(--bayern) !important;
+}
+
+// DatasetsFilter
+
+.input-group > .form-control {
+  border-radius: 4px !important;
+  margin-right: 10px !important;
+}
+
+.btn-color {
+  background-color: #F7F7F7 !important;
+  border-color: #F7F7F7 !important;
+  color: #212529 !important;
+}
+
+.btn-color:hover {
+  background-color: var(--bayern) !important;
+  border-color: var(--bayern) !important;
+  color: white !important;
+}
+.btn-color:focus {
+  box-shadow: none !important;
+}
 .search-button {
   background-color: var(--bayern) !important;
   border-color: var(--bayern) !important;
@@ -127,40 +172,66 @@
   background-color: var(--byte) !important;
   border-color: var(--byte) !important;
 }
-
-.alert-primary {
-  // color: var(--byte-medium) !important;
-  // border-color: var(--byte) !important;
-  background-color: var(--byte-light) !important;
+.filters-group .router-link-active {
+  display: none !important;
 }
 
+.nav-tabs {
+  border: none !important;
+}
+.custom-button, .custom-middle-button, .custom-dropdown-button {
+  border-color: #00000029 !important;
+  padding: 5px 8px !important;
+}
+
+
+
+// SelectedFacetsOverview
 .badge-highlight {
   background-color: #fedd03 !important;
 }
 
-.list-group-item.active {
-  background-color: var(--bayern);
-  border-color: var(--bayern);
+.button-color-grey {
+  background-color: #D4EDFC !important;
 }
 
+
+
+// dataset info-box
 .dataset-info-box {
-  border-left-color: var(--bayern);
+  border: none !important;
+  border-bottom: 1px solid #e5e5e5 !important;
+  box-shadow: none !important;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
-.dropdown-item:active {
-  background-color: var(--bayern) !important;
+.dataset-info-box:hover {
+  box-shadow: 0 8px 16px rgb(0 0 0 / 25%), 0 4px 8px rgb(0 0 0 / 22%) !important;
+  cursor: pointer !important;
 }
 
-.button-color-gray {
-  background-color: var(--bayern) !important;
+.dataset-info-box-header {
+  color: var(--bayern) !important;
+  background-color: transparent !important;
+  border: none !important;
 }
 
-// not wanted for bayern
-.sub-navigation, .suggestion-input-group, .leaflet-container, .map-modal-button, .settings-facet, .facet-count {
-  display: none;
+.dataset-info-box-footer {
+  background-color: transparent !important;
+  border: none !important;
 }
 
-// .router-link-active {
-//   color: var(--bayern) !important;
-//   border-bottom: var(--bayern) !important;
-// }
+.format-badge {
+  color: #131313 !important;
+  background-color: #D4EDFC !important;
+}
+
+.dataset-info-box-footer-catalog {
+  display: none !important;
+}
+
+
+// externals / bootstrap
+.tooltip-inner {
+  text-align: left;
+}
