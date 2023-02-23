@@ -10,11 +10,12 @@
         <span class="feedback-text"> <b>Unsere erste Version!</b> <span class="responsive">Feedback und Ideen helfen uns, die Plattform immer besser zu machen.</span></span>
         <span class="feedback-button">Schreibt uns gerne <a href="">Feedback</a></span>
       </div>
+      <!-- enable-authentication -> false -> remove login button -->
       <piveau-header
         :show-catalogues="true"
         :show-metadata-quality="false"
         :use-language-selector="false"
-        :enable-authentication="authEnabled"
+        :enable-authentication="authEnabled" 
         :authenticated="isAuthenticated"
         @login="login"
         @logout="logout"

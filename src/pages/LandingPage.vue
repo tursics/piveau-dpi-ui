@@ -126,10 +126,11 @@
               Gemeinsam mit Verwaltung, der Open Data Community, 
               dem Bayerischen Staatsministerium für Digitales und vielen weiteren wollen wir eine Plattform mit offenen Daten aus Bayern aufbauen. 
               Mit dieser ersten Version stehen wir am Anfang, wir haben noch viel vor. 
-              Schreibt uns gern eine Mail, wir freuen uns auf den Austausch mit euch!
+              Schreibt uns gern eine Mail, wir freuen uns auf den Austausch mit euch! <br><br><br>
+              <a href="mailto:open-data@byte.bayern" class="primary-button byte align-self-start col-8" role="button">Kontakt zum Team aufnehmen</a>
+
             </div>
           </div>
-          <a href="mailto:open-data@byte.bayern" class="primary-button byte align-self-center col-8" role="button">Kontakt zum Team aufnehmen</a>
           
         </div>
     </div>
