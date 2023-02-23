@@ -41,7 +41,7 @@
             <span class="tl-subtitle">Nur mit euren Ideen und Feedback <br>
                   kann Open Data Bayern richtig gut <br>
                   werden. Schreibt uns!</span>
-            <span class="primary-button byte" role="button">Ideen teilen</span>
+            <a href="https://form.typeform.com/to/ldJB4nbY/" target="_blank"><span class="primary-button byte" role="button">Ideen teilen</span></a>
           </div>
           <div class="tl-text-right d-flex flex-column justify-content-end">
             <span>Open Data Bayern ist gerade noch ein “Minimum Viable <br> Product”, also eine erste Version. 
@@ -64,7 +64,9 @@
                   <span class="fol-card-subtitle">Kartendaten im Maßstab 1:500.000 über die Gesteinsverbreitung in ganz Bayern.</span>
                 </div>
                 <div class="fol-card-icon" role="button">
-                    <img src="../assets/icon/icon-nextcircled.svg" alt="">
+                    <a href="https://byte.dksr.city/datasets/2dce0ec9-927f-450c-9d2c-5a92da91ab62?locale=de">
+                      <img src="../assets/icon/icon-nextcircled.svg" alt="">
+                    </a>
                 </div>
               </div>
               <div class="fol-card yellow d-flex flex-column justify-content-between">
@@ -77,7 +79,9 @@
                   <span class="fol-card-subtitle">Standorte von über 400 Brauereigasthöfen und -wirtschaften mit bayerischem Bier.</span>
                 </div>
                 <div class="fol-card-icon" role="button">
-                    <img src="../assets/icon/icon-nextcircled.svg" alt="">
+                  <a href="https://byte.dksr.city/datasets/2dce0ec9-927f-450c-9d2c-5a92da91ab62?locale=de">
+                      <img src="../assets/icon/icon-nextcircled.svg" alt="">
+                  </a>
                 </div>
               </div>
               <div class="fol-card pink d-flex flex-column justify-content-between">
@@ -90,7 +94,9 @@
                   <span class="fol-card-subtitle">Hochauflösende und fotorealistische 3D-Modelle acht bayerischer Schlösser.</span>
                 </div>
                 <div class="fol-card-icon" role="button">
-                    <img src="../assets/icon/icon-nextcircled.svg" alt="">
+                  <a href="https://byte.dksr.city/datasets/2dce0ec9-927f-450c-9d2c-5a92da91ab62?locale=de">
+                      <img src="../assets/icon/icon-nextcircled.svg" alt="">
+                  </a>
                 </div>
               </div>
             </div>
@@ -103,8 +109,8 @@
           <div class="fil-logos-container d-flex">
             <a href="https://www.stmd.bayern.de/"><img class="img-fluid" src="../assets/img/logos/StMD_RGB_Verbundlogo_Farbig_oS.png" alt="Bayerisches Staatsministerium für Digitales Logo"></a>
             <a href="http://geoportal.bayern.de/"><img class="img-fluid" src="../assets/img/logos/Logo_Geoportal_transparent_300dpi.png" alt="Geoportal Bayern Logo"></a>
-            <img class="img-fluid" src="../assets/img/logos/DKSR_Logo_blau_kl.Rand.png" alt="">
-            <img class="img-fluid fraunhofer-logo" src="../assets/icon/fraunhofer_fokus_logo.svg" alt="">
+            <a href="https://www.dksr.city/"><img class="img-fluid" src="../assets/img/logos/DKSR_Logo_blau_kl.Rand.png" alt="DKSR Daten-Kompetenz für Städte und Regionen Logo"></a>
+            <!-- <img class="img-fluid fraunhofer-logo" src="../assets/icon/fraunhofer_fokus_logo.svg" alt=""> -->
           </div>
         </div>
         <div class="layer sixth-layer d-flex flex-column align-items-end">
@@ -298,7 +304,7 @@
 
     .fourth-layer {
       /* height: 885px; */
-      padding-bottom: 40px;
+      padding-bottom: 100px;
     }
 
     .fol-container {
@@ -380,6 +386,9 @@
 
     .fil-logos-container {
       margin-top: 55px;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
     }
 
     .fil-logos-container img {

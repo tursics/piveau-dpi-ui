@@ -7,9 +7,40 @@
 // Import Piveau modules
 @import "node_modules/@piveau/piveau-hub-ui-modules/dist/scss/main.scss";
 
+// Details Page
+.dsd-title-tag {
+  display: none !important;
+}
+
+.dataset-details-title {
+  color: var(--bayern) !important;
+}
+.dsd-header-info {
+  margin-top: 20px !important;
+  margin-bottom: 60px !important;
+}
+
+.dsd-header-catalogue .flag {
+  display: none;
+}
+
+.download-all-btn {
+  background-color: var(--byte) !important;
+  border-color: var(--byte) !important;
+}
+
 .distribution-dropdown-download-one-url {
   margin-top: -0.35rem;
   text-align: left;
+}
+
+.distributions__item {
+  padding-top: 20px !important;
+  padding-bottom: 20px !important;
+}
+
+.distribution-details-table {
+  margin-bottom: 20px !important;
 }
 
 .circle {
@@ -20,47 +51,55 @@
   font-size: 12px;
   line-height: 1px;
   border-radius: 50%;
-  background-color: #595959;
-  &[type="HTML"] {
-    background-color: #285C76;
-  }
-  &[type="JSON"] {
-    background-color: var(--dark-orange);
-  }
-  &[type="XML"] {
-    background-color: #8F4300;
-  }
-  &[type="TXT"] {
-    background-color: #2B5E73;
-  }
-  &[type="CSV"] {
-    background-color: var(--badge-green);
-  }
-  &[type="XLS"], &[type="Excel XLSX"] {
-    background-color: #1A6537;
-  }
-  &[type="ZIP"] {
-    background-color: #252525;
-  }
-  &[type="API"] {
-    background-color: #923560;
-  }
-  &[type="PDF"] {
-    background-color: #B30519;
-  }
-  &[type="SHP"] {
-    background-color: var(--badge-black);
-  }
-  &[type="RDF"],
-  &[type="NQUAD"],
-  &[type="NTRIPLES"],
-  &[type="TURTLE"] {
-    background-color: #0b4498;
-  }
+  background-color: var(--bayern);
+  // &[type="HTML"] {
+  //   background-color: #285C76;
+  // }
+  // &[type="JSON"] {
+  //   background-color: var(--dark-orange);
+  // }
+  // &[type="XML"] {
+  //   background-color: #8F4300;
+  // }
+  // &[type="TXT"] {
+  //   background-color: #2B5E73;
+  // }
+  // &[type="CSV"] {
+  //   background-color: var(--badge-green);
+  // }
+  // &[type="XLS"], &[type="Excel XLSX"] {
+  //   background-color: #1A6537;
+  // }
+  // &[type="ZIP"] {
+  //   background-color: #252525;
+  // }
+  // &[type="API"] {
+  //   background-color: #923560;
+  // }
+  // &[type="PDF"] {
+  //   background-color: #B30519;
+  // }
+  // &[type="SHP"] {
+  //   background-color: var(--badge-black);
+  // }
+  // &[type="RDF"],
+  // &[type="NQUAD"],
+  // &[type="NTRIPLES"],
+  // &[type="TURTLE"] {
+  //   background-color: #0b4498;
+  // }
+}
+
+.distributions-show-more-button.btn-secondary {
+  display: none !important;
 }
 
 .dsd-item {
   @extend .col-12, .col-lg-11, .offset-lg-1;
+}
+
+.dsd-item h2 {
+  color: var(--bayern)
 }
 
 .dsd-feature {
@@ -71,8 +110,17 @@
   font-size: 2rem;
   line-height: 1.2;
   margin-bottom: 0.5rem;
+  color: var(--bayern);
 }
 
+.keywords__item {
+  padding-right: 50px !important;
+  padding-left: 50px !important;
+  & .tag-color {
+    background-color: #D8F0FF !important;
+    color: black !important;
+  }
+}
 .dsd-properties .show-more {
   display: none;
 }
@@ -235,3 +283,5 @@
 .tooltip-inner {
   text-align: left;
 }
+
+
