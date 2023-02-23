@@ -62,7 +62,7 @@
               Im Rahmen eines Durchsetzungsverfahrens haben Sie die Möglichkeit, online einen Antrag auf Prüfung der Einhaltung der Anforderungen an die Barrierefreiheit zu stellen.
             </p>
             <p>
-              Antrag auf Prüfung der Anforderungen an die Barrierefreiheit gem. § 3 BayEGovV können Sie <a href="https://formularserver.bayern.de/intelliform/forms/rzsued/ldbv/ldbv/anforderungen_barrierefreiheit/index">hier</a> stellen.</p>
+              Antrag auf Prüfung der Anforderungen an die Barrierefreiheit gem. § 3 BayEGovV können Sie <a href="https://formularserver.bayern.de/intelliform/forms/rzsued/ldbv/ldbv/anforderungen_barrierefreiheit/index"><u>hier</u></a> stellen.</p>
             <p>
               Kontaktdaten der Durchsetzungsstelle: <br>
               Landesamt für Digitalisierung, Breitband und Vermessung <br>
