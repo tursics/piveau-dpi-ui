@@ -120,6 +120,9 @@ export default {
       INTERVAL_MS: "$VUE_APP_DATASETDETAILS_BULKDOWNLOAD_INTERVAL_MS",
       TIMEOUT_MS: "$VUE_APP_DATASETDETAILS_BULKDOWNLOAD_TIMEOUT_MS",
     },
+    downloadAs: {
+      enable: "$VUE_APP_DISTRIBUTION_DOWNLOAD_AS_ENABLE",
+    }
   },
   maps: {
     useAnimation: "$VUE_APP_MAPS_USE_ANIMATION",
