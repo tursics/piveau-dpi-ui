@@ -8,7 +8,7 @@
                 <span class="byte-color">Offene Daten</span><br>
                 <span>aus Bayern <br class="responsive-remove">finden.</span>
               </div>
-              <router-link to="/datasets"><span class="primary-button" role="button">Daten entdecken</span></router-link> <a href="/datasets"></a>
+              <router-link to="/datasets"><span class="primary-button" role="button">Daten entdecken</span></router-link>
             </div>
             <div class="fl-anchor d-flex flex-column align-items-center justify-self-end">
                 <span>Mehr über Open Data Bayern erfahren</span>
@@ -41,7 +41,7 @@
             <span class="tl-subtitle">Nur mit euren Ideen und Feedback <br>
                   kann Open Data Bayern richtig gut <br>
                   werden. Schreibt uns!</span>
-            <a href="https://form.typeform.com/to/ldJB4nbY/" target="_blank"><span class="primary-button byte" role="button">Ideen teilen</span></a>
+            <span class="primary-button byte" role="button"><a href="https://form.typeform.com/to/ldJB4nbY/" target="_blank">Ideen teilen</a></span>
           </div>
           <div class="tl-text-right d-flex flex-column justify-content-end">
             <span>Open Data Bayern ist gerade noch ein “Minimum Viable <br> Product”, also eine erste Version. 
@@ -79,7 +79,7 @@
                   <span class="fol-card-subtitle">Standorte von über 400 Brauereigasthöfen und -wirtschaften mit bayerischem Bier.</span>
                 </div>
                 <div class="fol-card-icon" role="button">
-                  <a href="https://byte.dksr.city/datasets/2dce0ec9-927f-450c-9d2c-5a92da91ab62?locale=de">
+                  <a href="https://byte.dksr.city/datasets/7c5e2da2-e7fc-4380-a757-4fd22f6ecc6b?locale=de">
                       <img src="../assets/icon/icon-nextcircled.svg" alt="">
                   </a>
                 </div>
@@ -94,7 +94,7 @@
                   <span class="fol-card-subtitle">Hochauflösende und fotorealistische 3D-Modelle acht bayerischer Schlösser.</span>
                 </div>
                 <div class="fol-card-icon" role="button">
-                  <a href="https://byte.dksr.city/datasets/2dce0ec9-927f-450c-9d2c-5a92da91ab62?locale=de">
+                  <a href="https://byte.dksr.city/datasets/c9a3cb66-17fc-4865-a745-f541eddb191f?locale=de">
                       <img src="../assets/icon/icon-nextcircled.svg" alt="">
                   </a>
                 </div>
