@@ -30,6 +30,7 @@ import Imprint from "./pages/Imprint.vue"
 import Accessibility from "./pages/Accessibility.vue"
 import PrivacyPolicy from "./pages/PrivacyPolicy.vue"
 import LandingPage from "./pages/LandingPage.vue"
+import DataProvider from "./pages/DataProvider.vue"
 
 
 Vue.use(Router);
@@ -57,6 +58,14 @@ const router = new Router({
       path: '/home',
       name: 'LandingPage',
       component: LandingPage,
+      meta: {
+        title,
+      },
+    },
+    {
+      path: '/dataprovider',
+      name: 'DataProvider',
+      component: DataProvider,
       meta: {
         title,
       },
