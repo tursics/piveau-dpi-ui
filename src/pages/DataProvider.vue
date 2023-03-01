@@ -31,7 +31,7 @@
                     <span>– nach der <a href="https://opendefinition.org/">Open Definition</a></span>
                 </div>
                 <div class="dp-section margin align-items-start d-flex col-8">
-                    <img src="../assets/img/landing_page/icon-castle_64x64.png" alt="">
+                    <img src="../assets/img/landing_page/icon-licence.png" alt="">
                     <div class="dp-section-text-container d-flex flex-column">
                         <div class="dp-section-text-header">Lizenzen</div>
                         <div class="dp-section-text">
@@ -45,7 +45,7 @@
                     </div>
                 </div>
                 <div class="dp-section margin align-items-start d-flex col-8">
-                    <img src="../assets/img/landing_page/icon-castle_64x64.png" alt="">
+                    <img src="../assets/img/landing_page/icon-tech.png" alt="">
                     <div class="dp-section-text-container d-flex flex-column">
                         <div class="dp-section-text-header">Technischer Hintergrund</div>
                         <div class="dp-section-text">
@@ -66,7 +66,7 @@
             <div class="dp-l3-header">Wie können wir anfangen?</div>
             <div class="d-flex flex-column align-items-end">
                 <div class="dp-section align-items-start d-flex col-8">
-                    <img src="../assets/img/landing_page/icon-castle_64x64.png" alt="">
+                    <img src="../assets/img/landing_page/icon-start-sign.png" alt="">
                     <div class="dp-section-text-container d-flex flex-column">
                         <div class="dp-section-text">
                             Um mit Open Data sichtbar zu werden, sind im ersten Schritt drei Fragen wichtig:
@@ -97,7 +97,7 @@
             <div class="dp-l5-header">Weitere Infos</div>
             <div class="d-flex flex-column align-items-center">
                 <div class="dp-section align-items-start justify-content-center d-flex col-8">
-                    <img src="../assets/img/landing_page/icon-castle_64x64.png" alt="">
+                    <img src="../assets/img/landing_page/icon-info-page.png" alt="">
                     <div class="dp-section-text-container d-flex flex-column">
                         <div class="dp-section-text-header">Hilfreiche Seiten</div>
                         <div class="dp-section-text">
@@ -257,6 +257,11 @@
         color: #000000 !important;
       }
       
+      .dp-section img {
+        width: 64px;
+        height: auto;
+        padding-top: 5px;
+      }
 
       /* ToDo move to shared stylesheet */
       .primary-button {
