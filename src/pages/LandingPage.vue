@@ -1,5 +1,4 @@
 <template>
-  <!-- To-Do buttons!! -->
     <div id="landing-page" class="">
         <div class="layer lp-first-layer d-flex justify-content-between align-items-center">
           <div class="fl-container-left  d-flex flex-column justify-content-around h-100">
@@ -155,5 +154,10 @@
   
   <style scoped>
     @import "../styles/landing_page.scss";
+
+  .site-wrapper .content {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
   </style>
   
