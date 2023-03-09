@@ -237,20 +237,30 @@ export default {
           return c.substring(name.length, c.length);
         }
       }
-      return "";
+      return "init";
     }
 
   },
   mounted() {
+    console.log(this.getCookie("noTracking"));
+
     if (this.getCookie("noTracking") == "true") {
       this.matomo = false;
     }
-    else { this.matomo = true }
+    else {
+      this.matomo = true
+    }
+    if (this.getCookie("noTracking") == "init") {
+      this.matomo = false
+      document.cookie = "noTracking=consent"
+    }
   }
+
 }
 </script>
   
-<style scoped>@import "../styles/static_pages.scss";
+<style scoped>
+@import "../styles/static_pages.scss";
 
 .main-section {
   margin-top: 65px;
@@ -258,5 +268,6 @@ export default {
 
 .mamoBtnP {
   margin: auto;
-}</style>
+}
+</style>
   
