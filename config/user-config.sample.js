@@ -386,8 +386,10 @@ const glueConfig = {
   },
   upload: {
     useUpload: true,
+    specification:"dcatapde",
+    annifIntegration: true,
     buttons: {
-      Dataset: true,
+      Dataset: false,
       Catalogue: false,
     },
     basePath: '/dpi',

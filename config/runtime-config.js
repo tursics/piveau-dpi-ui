@@ -160,6 +160,7 @@ export default {
   },
   upload: {
     useUpload: "$VUE_APP_UPLOAD_USE_UPLOAD",
+    annifIntegration:"$VUE_APP_UPLOAD_ANNIF_INTEGRATION",
     buttons: {
       Dataset: "$VUE_APP_UPLOAD_BUTTONS_DATASET",
       Catalogue: "$VUE_APP_UPLOAD_BUTTONS_CATALOGUE"
