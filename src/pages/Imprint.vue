@@ -117,23 +117,7 @@
           Die Verwendung der männlichen Form schließt die weibliche Form mit ein.
         </p>
       </section>
-      <section>
-        <h3 class="bold-text">Cookies und Tracking</h3><br>
-        <p>
-          Derzeit wird Ihr Besuch <span v-if="!matomo"><b>nicht</b></span> von Matomo Analytics erfasst. <br>
 
-          <span v-if="matomo">Durch Klick auf den Button „Ablehnen“ können Sie ihre Einwilligung mit Wirkung für die
-            Zukunft widerrufen.</span>
-          <span v-else>Wenn Sie damit einverstanden sind, dass wir zu Analysezwecken Cookies setzen und die gewonnen Daten
-            verarbeiten,
-            klicken Sie bitte auf den Button "Zustimmen".
-            Sie können Ihre Einwilligung später jederzeit mit Wirkung für die Zukunft widerrufen.</span>
-        </p>
-        <button class="btn btn-primary mamoBtnP" @click="matomoSwitch()">
-          <p class="mamoBtnP" v-if="matomo">Ablehnen</p>
-          <p class="mamoBtnP" v-else>Zustimmen</p>
-        </button>
-      </section>
     </div>
   </div>
 </template>
@@ -141,57 +125,11 @@
 <script>
 
 export default {
-
-
   name: "Imprint",
-  data() {
-    return {
-      matomo: true,
-
-    };
-  },
-  methods: {
-    matomoSwitch() {
-      if (this.matomo) {
-        document.cookie = "noTracking=true";
-        window._paq.push(['requireCookieConsent']);
-      } else {
-        document.cookie = "noTracking=false";
-      }
-      this.matomo = !this.matomo;
-      this.$router.go() 
-    },
-    getCookie(cname) {
-      let name = cname + "=";
-      let decodedCookie = decodeURIComponent(document.cookie);
-      let ca = decodedCookie.split(';');
-      for (let i = 0; i < ca.length; i++) {
-        let c = ca[i];
-        while (c.charAt(0) == ' ') {
-          c = c.substring(1);
-        }
-        if (c.indexOf(name) == 0) {
-          return c.substring(name.length, c.length);
-        }
-      }
-      return "";
-    }
-
-  },
-  mounted() {
-    if (this.getCookie("noTracking") == "true") {
-      this.matomo = false;
-    }
-    else { this.matomo = true }
-  }
 }
 </script>
   
 <style scoped>
 @import "../styles/static_pages.scss";
-
-.mamoBtnP {
-  margin: auto;
-}
 </style>
   
