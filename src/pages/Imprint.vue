@@ -154,11 +154,12 @@ export default {
     matomoSwitch() {
       if (this.matomo) {
         document.cookie = "noTracking=true";
+        window._paq.push(['requireCookieConsent']);
       } else {
         document.cookie = "noTracking=false";
       }
       this.matomo = !this.matomo;
-
+      this.$router.go() 
     },
     getCookie(cname) {
       let name = cname + "=";
