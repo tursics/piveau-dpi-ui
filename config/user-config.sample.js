@@ -28,9 +28,9 @@ const glueConfig = {
   tracker: {
     // Matomo/PiwikPro analytics config
     // If true, uses PiwikPro, if false, uses Matomo
-    isPiwikPro: true,
-    siteId: 'fed9dbb7-42d1-4ebc-a8bf-3c0b8fd03e09',
-    trackerUrl: 'https://opanalytics.containers.piwik.pro/'
+    isPiwikPro: false,
+    siteId: '1',
+    trackerUrl: 'https://matomo-byte.dksr.city/',
   },
   useAuthService: true,
   keycloak: {
@@ -155,7 +155,7 @@ const glueConfig = {
       ],
     },
     facets: {
-      cutoff: 5 ,
+      cutoff: 5,
       showClearButton: false,
       showFacetsTitle: false, // Title on top of the facets
       useDatasetFacets: true, // Enable / Disable the facets on the Datasets page
