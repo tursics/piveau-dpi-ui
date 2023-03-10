@@ -273,6 +273,8 @@ const glueConfig = {
       descriptionMaxLines: 3,
       descriptionMaxChars: 250,
       showValidationButton: false,
+      // Available variables: catalog, dataset, distribution, type, lang, accessUrl
+      geoLink: '/bayernatlas/?layers={type}||{accessUrl}',
     },
     pages: {
       isVisible: false,
