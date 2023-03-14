@@ -237,7 +237,25 @@
                             }
                         }
                     },
-                    "overview": "Übersicht über den Datensatz"
+                    "overview": "Übersicht über den Datensatz",
+                    "distoverview": {
+                        "name": "Distributionsübersicht"
+                    },
+                    "essential": {
+                        "name": "Wesentliche Eigenschaften"
+                    },
+                    "additional": {
+                        "name": "Zusätzliche Eigenschaften"
+                    },
+                    "advised": {
+                        "name": "Empfohlene Eigenschaften"
+                    },
+                    "step2": {
+                        "name": "@:message.dataupload.datasets.stepper.advised.name"
+                    },
+                    "step1": {
+                        "name": "@:message.dataupload.datasets.stepper.essential.name"
+                    }
                 },
                 "issued": {
                     "placeholder": "Datensatz Ausgegebener Platzhalter Text",
