@@ -388,6 +388,7 @@ const glueConfig = {
   },
   upload: {
     useUpload: true,
+    specification: "dcatapde",
     buttons: {
       Dataset: true,
       Catalogue: false,
