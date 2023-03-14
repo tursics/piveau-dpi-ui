@@ -235,7 +235,8 @@
                             "distribution2": {
                                 "name": "Zusätzliche Informationen"
                             }
-                        }
+                        },
+                        "name": "@:message.dataupload.datasets.stepper.additional.name"
                     },
                     "overview": "Übersicht über den Datensatz",
                     "distoverview": {
