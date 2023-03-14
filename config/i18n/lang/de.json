@@ -135,6 +135,31 @@
                 "defaultdescription": "Klicken Sie auf Information-icon, um eine ausführliche Erläuterung des Feldes anzuzeigen.",
                 "information": "Informationen"
             },
+            "distributions":{
+                "stepper": {
+                    "distoverview": {
+                        "name": "Distributionsübersicht"
+                    },
+                    "additional": {
+                        "name": "Zus. Eigenschaften"
+                    },
+                    "advised": {
+                        "name": "Empf. Eigenschaften"
+                    },
+                    "step3": {
+                        "name": "Zus. Eigenschaften"
+                    },
+                    "step2": {
+                        "name": "Empf. Eigenschaften"
+                    },
+                    "step1": {
+                        "name": "W. Eigenschaften"
+                    },
+                    "step4": {
+                        "name": "Datendienste"
+                    }
+                }
+            },
             "datasets": {
                 "step2": {
                     "type": {
@@ -1102,7 +1127,30 @@
             "subHeadlineText1": "Alle Metadaten von data.europa.eu werden als RDF-Tripel (<a href='https://www.w3.org/RDF/'>RDF</a>) gespeichert und können an diesem Endpunkt mit der SPARQL-Abfragesprache abgefragt werden. Anfragen können über den Suchredakteur (unt) oder über den maschinenlesbaren Endpunkt (<a href='https://data.europa.eu/sparql'>https://data.europa.eu/sparql</a>) durchgeführt werden."
         },
         "distributions": {
-            "footerLink": "Download"
+            "footerLink": "Download",
+            "stepper": {
+                "distoverview": {
+                    "name": "Distributionsübersicht"
+                },
+                "additional": {
+                    "name": "@:message.dataupload.datasets.stepper.additional.name"
+                },
+                "advised": {
+                    "name": "@:message.dataupload.datasets.stepper.advised.name"
+                },
+                "step3": {
+                    "name": "@:message.dataupload.datasets.stepper.additional.name"
+                },
+                "step2": {
+                    "name": "@:message.dataupload.datasets.stepper.advised.name"
+                },
+                "step1": {
+                    "name": "@:message.dataupload.datasets.stepper.essential.name"
+                },
+                "step4": {
+                    "name": "@:message.metadata.dataServices"
+                }
+            }
         },
         "distributionDetails": "{}",
         "spokenLanguage": "Englisch",
