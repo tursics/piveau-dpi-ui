@@ -104,6 +104,8 @@
                             <a href="https://www.govdata.de/web/guest/bibliothek"><u>Infos der deutschen Datenplattform GovData</u></a>
                             <br><br>
                             <a href="https://handbook.opendata.swiss/de/"><u>Handbuch zu Open Data von opendata.swiss</u></a>
+                            <br><br>
+                            <a href="https://www.freistaat.bayern/dokumente/lebenslage/782896999762318"><u>Infos zu Open Data im BayernPortal</u></a>
                         </div>
                     </div>
                 </div>

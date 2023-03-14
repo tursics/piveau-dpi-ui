@@ -230,7 +230,11 @@
   }
 
   .fil-logos-container img {
-    height: 100px;
+    /* height: 100px; */
+    max-height: 100px;
+    min-height: auto;
+    width: auto;
+
   }
 
   .lp-sixth-layer {
@@ -270,7 +274,6 @@
 
   .lp-sixth-layer .primary-button {
     margin-top: 60px;
-    margin-bottom: 60px;
   }
   .col-8 {
     flex: auto;
@@ -393,7 +396,13 @@
       margin-top: 20px;
       padding: 40px 25px;
     }
+
+    .sil-text a {
+      align-self: center !important;
+      margin-bottom: 60px;
+    }
   }
+
 
   @media screen and (max-width:576px) {
     
