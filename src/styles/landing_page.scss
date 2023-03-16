@@ -233,8 +233,11 @@
     /* height: 100px; */
     max-height: 100px;
     min-height: auto;
+    min-width: 150px;
     width: auto;
-
+  }
+  .fil-logos-container .fraunhofer-logo {
+    max-height: 75px;
   }
 
   .lp-sixth-layer {
@@ -262,8 +265,10 @@
   }
 
   .sil-logo img{
-    height: 80px;
-
+    max-height: 80px;
+    min-height: auto;
+    min-width: 100px;
+    width: auto;
     /* position: relative; */
   }
 
