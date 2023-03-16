@@ -104,12 +104,12 @@
         </div>
         <div class="layer lp-fifth-layer d-flex flex-column align-items-center">
           <div class="fil-header">Unsere starken Partner</div>
-          <!-- ToDo @click -->
           <div class="fil-logos-container d-flex">
             <a href="https://www.stmd.bayern.de/"><img class="img-fluid" src="../assets/img/logos/StMD_RGB_Verbundlogo_Farbig_oS.png" alt="Bayerisches Staatsministerium für Digitales Logo"></a>
             <a href="http://geoportal.bayern.de/"><img class="img-fluid" src="../assets/img/logos/Logo_Geoportal_transparent_300dpi.png" alt="Geoportal Bayern Logo"></a>
             <a href="https://www.dksr.city/"><img class="img-fluid" src="../assets/img/logos/DKSR_Logo_blau_kl.Rand.png" alt="DKSR Daten-Kompetenz für Städte und Regionen Logo"></a>
-            <!-- <img class="img-fluid fraunhofer-logo" src="../assets/icon/fraunhofer_fokus_logo.svg" alt=""> -->
+            <a href="https://www.fokus.fraunhofer.de/"><img class="fraunhofer-logo img-fluid" src="../assets/img/logos/fokus_rgb.png" alt="Frauenhofer Fokus Logo"></a>
+            
           </div>
         </div>
         <div class="layer lp-sixth-layer d-flex flex-column align-items-end">
@@ -123,7 +123,7 @@
           </div>
           <div class="sil-logo-text d-flex justify-content-end w-100">
             <div class="sil-logo">
-              <img src="../assets/img/logos/odb-logo-RGB.png" alt="">
+              <img src="../assets/img/logos/odb-logo-RGB.png" class="img-fluid" alt="">
             </div>
 
             <div class="sil-text col-8 d-flex flex-column">
