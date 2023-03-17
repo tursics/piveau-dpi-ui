@@ -160,9 +160,9 @@ const glueConfig = {
       showFacetsTitle: false, // Title on top of the facets
       useDatasetFacets: true, // Enable / Disable the facets on the Datasets page
       useDatasetFacetsMap: true, // Enable / Disable the map on the Datasets page
-      defaultFacetOrder: ['publisher', 'format', 'catalog', 'categories', 'keywords', 'dataScope', 'country', 'dataServices', 'scoring', 'license'],
+      defaultFacetOrder: ['publisher', 'format', 'catalog', 'categories', 'keywords',  'country', 'license'],
       scoringFacets: {
-        useScoringFacets: true, // Enable / Disable the scoring facets
+        useScoringFacets: false, // Enable / Disable the scoring facets
         defaultMinScore: 0, // Set the default mininimum score, the value should be one of the below listed minScores
         defaultScoringFacets: { // Set the properties of the scoring facets
           excellentScoring: {
@@ -348,7 +348,7 @@ const glueConfig = {
   },
   // Leaflet map configuration
   maps: {
-    mapVisible: true,
+    mapVisible: false,
     useAnimation: true,
     urlTemplate: 'https://gisco-services.ec.europa.eu/maps/wmts/1.0.0/WMTSCapabilities.xml/wmts/OSMCartoComposite/EPSG3857/{z}/{x}/{y}.png',
     options: {
