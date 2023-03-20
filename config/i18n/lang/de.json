@@ -875,13 +875,15 @@
             "scoring": "Wertung",
             "or": "oder",
             "europeanCatalogs": "Europäische Kataloge",
-            "operator": "Operator"
+            "operator": "Operator",
+            "moreFilters": "Mehr Filter",
+            "lessFilters": "Weniger Filter"
         },
         "header": {
             "navigation": {
                 "data": {
                     "euInternationalData": "EU- und internationale Daten",
-                    "datasets": "Datensätze",
+                    "datasets": "Daten entdecken",
                     "catalogs": "Kataloge",
                     "metadataquality": "Metadaten-Qualität",
                     "sparqleditor": "SPARQL-Editor",
@@ -1068,7 +1070,8 @@
         },
         "pagination": {
             "nextPage": "Vor",
-            "previousPage": "Zurück"
+            "previousPage": "Zurück",
+            "itemsPerPage": "Objekte pro Seite:"
         },
         "navigation": {
             "navItems": {
