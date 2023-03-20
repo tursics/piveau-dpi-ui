@@ -30,7 +30,7 @@ const glueConfig = {
     // If true, uses PiwikPro, if false, uses Matomo
     isPiwikPro: false,
     siteId: '1',
-    trackerUrl: 'https://matomo-byte.dksr.city/',
+    trackerUrl: 'matomo.opendata.bayern',
   },
   useAuthService: true,
   keycloak: {

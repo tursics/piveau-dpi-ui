@@ -182,9 +182,6 @@
           weiteren Besuchen unserer Webseite zu identifizieren. Die meisten Browser sind so eingestellt, dass sie die
           Verwendung von Cookies akzeptieren, diese Funktion kann aber durch die Einstellung des Internetbrowsers von
           Ihnen für die laufende Sitzung oder dauerhaft abgeschaltet werden. </p>
-      </section>
-      <section>
-        <h3 class="bold-text">Cookies und Tracking</h3><br>
         <p>
           Derzeit wird Ihr Besuch <span v-if="!matomo"><b>nicht</b></span> von Matomo Analytics erfasst. <br>
 
@@ -216,10 +213,10 @@ export default {
   methods: {
     matomoSwitch() {
       if (this.matomo) {
-        document.cookie = "noTracking=true";
+        document.cookie = "noTracking=true;expires="+new Date(+new Date + 864e5 * 256)+"";
         window._paq.push(['requireCookieConsent']);
       } else {
-        document.cookie = "noTracking=false";
+        document.cookie = "noTracking=false; expires:" + new Date(+new Date + 864e5 * 256) + "";
       }
       this.matomo = !this.matomo;
       this.$router.go()
@@ -242,8 +239,7 @@ export default {
 
   },
   mounted() {
-    console.log(this.getCookie("noTracking"));
-
+   
     if (this.getCookie("noTracking") == "true") {
       this.matomo = false;
     }
@@ -252,7 +248,7 @@ export default {
     }
     if (this.getCookie("noTracking") == "init") {
       this.matomo = false
-      document.cookie = "noTracking=consent"
+      document.cookie = "noTracking=consent;expires="+new Date(+new Date + 864e5 * 256)+"";
     }
   }
 
