@@ -182,9 +182,6 @@
           weiteren Besuchen unserer Webseite zu identifizieren. Die meisten Browser sind so eingestellt, dass sie die
           Verwendung von Cookies akzeptieren, diese Funktion kann aber durch die Einstellung des Internetbrowsers von
           Ihnen für die laufende Sitzung oder dauerhaft abgeschaltet werden. </p>
-      </section>
-      <section>
-        <h3 class="bold-text">Cookies und Tracking</h3><br>
         <p>
           Derzeit wird Ihr Besuch <span v-if="!matomo"><b>nicht</b></span> von Matomo Analytics erfasst. <br>
 
