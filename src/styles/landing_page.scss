@@ -21,7 +21,7 @@
     font-family: 'Noto Sans Bold';
     line-height: 125%;
     color: var(--bayern);
-    margin-top: 100px;
+    margin-top: 140px;
     margin-bottom: 40px;
   }
 
@@ -237,7 +237,10 @@
     width: auto;
   }
   .fil-logos-container .fraunhofer-logo {
-    max-height: 75px;
+    max-height: 60px;
+  }
+  .fil-logos-container .geoportal-log {
+    padding-bottom: 22px;
   }
 
   .lp-sixth-layer {
@@ -250,9 +253,10 @@
     background-color: #FFF9D0;
     font-size: 22px;
     align-self: end;
-    padding: 15px 95px;
+    padding: 40px 50px !important ;
+    font-family: 'Noto Sans Bold';
+    line-height: 150%;
     margin: 40px 0;
-    padding-right: 120px;
   }
   .sil-quote span {
     font-family: 'Noto Sans Italic';
