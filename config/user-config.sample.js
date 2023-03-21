@@ -160,7 +160,7 @@ const glueConfig = {
       showFacetsTitle: false, // Title on top of the facets
       useDatasetFacets: true, // Enable / Disable the facets on the Datasets page
       useDatasetFacetsMap: true, // Enable / Disable the map on the Datasets page
-      defaultFacetOrder: ['publisher', 'format', 'catalog', 'categories', 'keywords', 'dataScope', 'country', 'dataServices', 'scoring', 'license'],
+      defaultFacetOrder: ['license', 'format', 'categories', 'keywords', 'catalog', 'scoring', 'publisher', 'dataScope', 'country', 'dataServices'],
       scoringFacets: {
         useScoringFacets: true, // Enable / Disable the scoring facets
         defaultMinScore: 0, // Set the default mininimum score, the value should be one of the below listed minScores
