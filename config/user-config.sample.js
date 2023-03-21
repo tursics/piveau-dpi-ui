@@ -30,7 +30,7 @@ const glueConfig = {
     // If true, uses PiwikPro, if false, uses Matomo
     isPiwikPro: false,
     siteId: '1',
-    trackerUrl: 'https://matomo-byte.dksr.city/',
+    trackerUrl: 'matomo.opendata.bayern',
   },
   useAuthService: true,
   keycloak: {
@@ -162,7 +162,7 @@ const glueConfig = {
       useDatasetFacetsMap: true, // Enable / Disable the map on the Datasets page
       defaultFacetOrder: ['license', 'format', 'categories', 'keywords', 'catalog', 'scoring', 'publisher', 'dataScope', 'country', 'dataServices'],
       scoringFacets: {
-        useScoringFacets: true, // Enable / Disable the scoring facets
+        useScoringFacets: false, // Enable / Disable the scoring facets
         defaultMinScore: 0, // Set the default mininimum score, the value should be one of the below listed minScores
         defaultScoringFacets: { // Set the properties of the scoring facets
           excellentScoring: {
@@ -348,7 +348,7 @@ const glueConfig = {
   },
   // Leaflet map configuration
   maps: {
-    mapVisible: true,
+    mapVisible: false,
     useAnimation: true,
     urlTemplate: 'https://gisco-services.ec.europa.eu/maps/wmts/1.0.0/WMTSCapabilities.xml/wmts/OSMCartoComposite/EPSG3857/{z}/{x}/{y}.png',
     options: {
