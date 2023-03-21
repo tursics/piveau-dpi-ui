@@ -64,7 +64,7 @@
                   <span class="fol-card-subtitle">Kartendaten im Maßstab 1:500.000 über die Gesteinsverbreitung in ganz Bayern.</span>
                 </div>
                 <div class="fol-card-icon" role="button">
-                    <a href="https://byte.dksr.city/datasets/2dce0ec9-927f-450c-9d2c-5a92da91ab62?locale=de">
+                    <a href="/datasets/2dce0ec9-927f-450c-9d2c-5a92da91ab62?locale=de">
                       <img src="../assets/icon/icon-nextcircled.svg" alt="Zum Datensatz: Geologische Karte von Bayern">
                     </a>
                 </div>
@@ -79,7 +79,7 @@
                   <span class="fol-card-subtitle">Standorte von über 400 Brauereigasthöfen und -wirtschaften mit bayerischem Bier.</span>
                 </div>
                 <div class="fol-card-icon" role="button">
-                  <a href="https://byte.dksr.city/datasets/7c5e2da2-e7fc-4380-a757-4fd22f6ecc6b?locale=de">
+                  <a href="/datasets/7c5e2da2-e7fc-4380-a757-4fd22f6ecc6b?locale=de">
                       <img src="../assets/icon/icon-nextcircled.svg" alt="Zum Datensatz: Brauereigasthöfe in Bayern">
                   </a>
                 </div>
@@ -94,7 +94,7 @@
                   <span class="fol-card-subtitle">Hochauflösende und fotorealistische 3D-Modelle acht bayerischer Schlösser.</span>
                 </div>
                 <div class="fol-card-icon" role="button">
-                  <a href="https://byte.dksr.city/datasets/c9a3cb66-17fc-4865-a745-f541eddb191f?locale=de">
+                  <a href="/datasets/c9a3cb66-17fc-4865-a745-f541eddb191f~~1?locale=de">
                       <img src="../assets/icon/icon-nextcircled.svg" alt="Zum Datensatz: Bayerische Schlösser in 3D">
                   </a>
                 </div>
