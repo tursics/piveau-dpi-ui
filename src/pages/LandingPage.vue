@@ -10,8 +10,9 @@
               <router-link to="/datasets"><span class="primary-button" role="button">Daten entdecken</span></router-link>
             </div>
             <div class="anchor d-flex flex-column align-items-center justify-self-end">
+              <a class="anchor d-flex flex-column align-items-center justify-self-end" href="#lp-second-layer">
                 <span>Mehr über Open Data Bayern erfahren</span>
-                <a href="#lp-second-layer"><img src="../assets/icon/icon-expand.svg" alt=""/></a>
+                <img src="../assets/icon/icon-expand.svg" alt="Weiter, um mehr zu erfahren"/></a>
             </div>
           </div>
           <div class="fl-side-image responsive-remove col-5">
@@ -64,7 +65,7 @@
                 </div>
                 <div class="fol-card-icon" role="button">
                     <a href="https://byte.dksr.city/datasets/2dce0ec9-927f-450c-9d2c-5a92da91ab62?locale=de">
-                      <img src="../assets/icon/icon-nextcircled.svg" alt="">
+                      <img src="../assets/icon/icon-nextcircled.svg" alt="Zum Datensatz: Geologische Karte von Bayern">
                     </a>
                 </div>
               </div>
@@ -79,7 +80,7 @@
                 </div>
                 <div class="fol-card-icon" role="button">
                   <a href="https://byte.dksr.city/datasets/7c5e2da2-e7fc-4380-a757-4fd22f6ecc6b?locale=de">
-                      <img src="../assets/icon/icon-nextcircled.svg" alt="">
+                      <img src="../assets/icon/icon-nextcircled.svg" alt="Zum Datensatz: Brauereigasthöfe in Bayern">
                   </a>
                 </div>
               </div>
@@ -94,7 +95,7 @@
                 </div>
                 <div class="fol-card-icon" role="button">
                   <a href="https://byte.dksr.city/datasets/c9a3cb66-17fc-4865-a745-f541eddb191f?locale=de">
-                      <img src="../assets/icon/icon-nextcircled.svg" alt="">
+                      <img src="../assets/icon/icon-nextcircled.svg" alt="Zum Datensatz: Bayerische Schlösser in 3D">
                   </a>
                 </div>
               </div>
@@ -106,7 +107,7 @@
           <div class="fil-header">Unsere starken Partner</div>
           <div class="fil-logos-container d-flex">
             <a href="https://www.stmd.bayern.de/"><img class="img-fluid" src="../assets/img/logos/StMD_RGB_Verbundlogo_Farbig_oS.png" alt="Bayerisches Staatsministerium für Digitales Logo"></a>
-            <a href="http://geoportal.bayern.de/"><img class="img-fluid" src="../assets/img/logos/Logo_Geoportal_transparent_300dpi.png" alt="Geoportal Bayern Logo"></a>
+            <a href="http://geoportal.bayern.de/"><img class="geoportal-log img-fluid" src="../assets/img/logos/Logo_Geoportal_transparent_300dpi.png" alt="Geoportal Bayern Logo"></a>
             <a href="https://www.dksr.city/"><img class="img-fluid" src="../assets/img/logos/DKSR_Logo_blau_kl.Rand.png" alt="DKSR Daten-Kompetenz für Städte und Regionen Logo"></a>
             <a href="https://www.fokus.fraunhofer.de/"><img class="fraunhofer-logo img-fluid" src="../assets/img/logos/fokus_rgb.png" alt="Frauenhofer Fokus Logo"></a>
             
@@ -119,7 +120,7 @@
             und geteilt werden können - eingeschränkt höchstens durch 
             Maßnahmen, die Ursprung und Offenheit der Daten bewahren. 
             <br>
-            <span>– nach der <a href="https://opendefinition.org/">Open Definition</a></span>
+            <span>– nach der <a href="https://opendefinition.org/"><u>Open Definition</u></a></span>
           </div>
           <div class="sil-logo-text d-flex justify-content-end w-100">
             <div class="sil-logo">

@@ -7,6 +7,9 @@
 // Import Piveau modules
 @import "node_modules/@piveau/piveau-hub-ui-modules/dist/scss/main.scss";
 
+
+// Overwriting Modules styles
+
 // Details Page
 .dsd-title-tag {
   display: none !important;
@@ -151,8 +154,6 @@
   margin-bottom: 0 !important;
 }
 
-// Overwriting Modules styles
-
 .alert-primary {
   border-color: #F7F7F7 !important;
   background-color: #F7F7F7 !important;
@@ -251,6 +252,7 @@
   border-bottom: 1px solid #e5e5e5 !important;
   box-shadow: none !important;
   transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  margin-bottom: 30px;
 }
 
 .dataset-info-box:hover {
@@ -264,9 +266,15 @@
   border: none !important;
 }
 
+.dataset-info-box-body {
+  min-height: 80px;
+  padding-bottom: 5px;
+}
+
 .dataset-info-box-footer {
   background-color: transparent !important;
   border: none !important;
+  margin-bottom: 30px;
 }
 
 .format-badge {

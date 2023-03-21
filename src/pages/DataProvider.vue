@@ -14,8 +14,9 @@
             </div>
                 <span class="primary-button" role="button"><a href="https://form.typeform.com/to/j31zCx78" target="_blank">Termin vereinbaren</a></span>
               <div class="anchor d-flex flex-column align-items-center justify-self-end">
-                  <span>Hier geht’s zum ersten Einstieg zu “Open Data”</span>
-                  <a href="#dp-second-layer"><img src="../assets/icon/icon-expand.svg" alt=""/></a>
+                <a class="anchor d-flex flex-column align-items-center justify-self-end" href="#dp-second-layer">  
+                <span>Hier geht’s zum ersten Einstieg zu “Open Data”</span>
+                <img src="../assets/icon/icon-expand.svg" alt=""/></a>
             </div>
           </div>
   
@@ -23,14 +24,14 @@
             <div class="dp-l2-header responsive-remove">Was muss ich dafür wissen?</div>
             <div class="dp-l2-header-responsive">Über Open Data Bayern</div>
             <div class="dp-l2-content d-flex flex-column align-items-end">
-                <div class="quote-box col-8">
+                <div class="quote-box col-9">
                     Daten sind offen, wenn sie von allen frei genutzt, weiterverwendet 
                     und geteilt werden können - eingeschränkt höchstens durch 
                     Maßnahmen, die Ursprung und Offenheit der Daten bewahren. 
                     <br>
-                    <span>– nach der <a href="https://opendefinition.org/">Open Definition</a></span>
+                    <span>– nach der <a href="https://opendefinition.org/"><u>Open Definition</u></a></span>
                 </div>
-                <div class="dp-section margin align-items-start d-flex col-8">
+                <div class="dp-section margin align-items-start d-flex col-9">
                     <img src="../assets/img/landing_page/icon-licence.png" alt="">
                     <div class="dp-section-text-container d-flex flex-column">
                         <div class="dp-section-text-header">Lizenzen</div>
@@ -44,7 +45,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="dp-section margin align-items-start d-flex col-8">
+                <div class="dp-section margin align-items-start d-flex col-9">
                     <img src="../assets/img/landing_page/icon-tech.png" alt="">
                     <div class="dp-section-text-container d-flex flex-column">
                         <div class="dp-section-text-header">Technischer Hintergrund</div>
@@ -65,7 +66,7 @@
           <div class="layer dp-layer-3">
             <div class="dp-l3-header">Wie können wir anfangen?</div>
             <div class="d-flex flex-column align-items-end">
-                <div class="dp-section align-items-start d-flex col-8">
+                <div class="dp-section align-items-start d-flex col-9">
                     <img src="../assets/img/landing_page/icon-start-sign.png" alt="">
                     <div class="dp-section-text-container d-flex flex-column">
                         <div class="dp-section-text">
@@ -96,7 +97,7 @@
           <div class="layer dp-layer-5 d-flex flex-column">
             <div class="dp-l5-header">Weitere Infos</div>
             <div class="d-flex flex-column align-items-center">
-                <div class="dp-section align-items-start justify-content-center d-flex col-8">
+                <div class="dp-section align-items-start justify-content-center d-flex col-9">
                     <img src="../assets/img/landing_page/icon-info-page.png" alt="">
                     <div class="dp-section-text-container d-flex flex-column">
                         <div class="dp-section-text-header">Hilfreiche Seiten</div>
@@ -197,25 +198,28 @@
       .dp-l2-header-responsive {
         display: none;
       }
+
+      .dp-l2-content {
+
+      }
   
       /* ToDo move to shared style sheet */
       .quote-box {
         background-color: #FFF9D0;
         font-size: 22px;
         align-self: end;
-        padding: 40px 50px;
+        padding: 40px 15% 40px 50px;
         font-family: 'Noto Sans Bold';
         line-height: 150%;
         /* margin: 40px 0; */
-        /* padding-right: 120px; */
       }
       .quote-box span {
         font-family: 'Noto Sans Italic';
         font-size: 16px;
         margin-top: 16px;
       }
-      .dp-section, .dp-section {
-        padding: 0 40px;
+      .dp-section {
+        padding: 0 15% 0 40px;
       }
       .dp-section.margin {
         margin-top: 70px;
@@ -310,7 +314,7 @@
           padding: 80px 60px;
           /* padding-bottom: 60px; */
         }
-        .layer .col-8 {
+        .layer .col-9 {
             max-width: 100%;
         }
         .dp-l2-header-responsive, .dp-l3-header, .dp-l4-header, .dp-l5-header {
