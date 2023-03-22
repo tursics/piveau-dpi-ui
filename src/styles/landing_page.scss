@@ -235,13 +235,15 @@
     min-height: auto;
     min-width: 150px;
     width: auto;
-    margin: 5px;
+    margin: 10px;
   }
   .fil-logos-container .fraunhofer-logo {
-    max-height: 60px;
+    max-height: 55px;
+    margin-left: 5px
   }
   .fil-logos-container .geoportal-log {
     padding-bottom: 22px;
+    margin-left: 5px
   }
 
   .lp-sixth-layer {
@@ -254,7 +256,7 @@
     background-color: #FFF9D0;
     font-size: 22px;
     align-self: end;
-    padding: 40px 50px !important ;
+    padding: 40px 15% 40px 50px !important;
     font-family: 'Noto Sans Bold';
     line-height: 150%;
     margin: 40px 0;
@@ -285,7 +287,7 @@
   .lp-sixth-layer .primary-button {
     margin-top: 60px;
   }
-  .col-8 {
+  .col-8, .col-9 {
     flex: auto;
   }
   .primary-button {
@@ -386,7 +388,7 @@
       left: -9px;
     }
 
-    .lp-sixth-layer .col-8 {
+    .lp-sixth-layer .col-8, .lp-sixth-layer .col-9 {
       max-width: 100%;
     }
 
@@ -404,7 +406,7 @@
     .sil-text {
       margin-left: 0;
       margin-top: 20px;
-      padding: 40px 25px;
+      padding: 40px 25px !important;
     }
 
     .sil-text a {

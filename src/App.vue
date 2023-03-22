@@ -7,7 +7,7 @@
     <vue-progress-bar />
     <div class="site-wrapper">
       <div class="feedback-box d-flex justify-content-between align-items-center">
-        <span class="feedback-text"> <b>Unsere erste Version!</b> <span class="responsive">Feedback und Ideen helfen uns, die Plattform immer besser zu machen.</span></span>
+        <span class="feedback-text"> <strong>Unsere erste Version!</strong> <span class="responsive">Feedback und Ideen helfen uns, die Plattform immer besser zu machen.</span></span>
         <a href="https://form.typeform.com/to/ldJB4nbY/" target="_blank"><span class="feedback-button">Schreibt uns gerne <a href="https://form.typeform.com/to/ldJB4nbY/" target="_blank">Feedback</a></span></a>
       </div>
       <!-- enable-authentication -> false -> remove login button -->
