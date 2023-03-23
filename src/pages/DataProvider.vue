@@ -2,11 +2,13 @@
       <div id="data-provider" class="">
           <div class="layer dp-layer-1 d-flex flex-column justify-content-between align-items-center">
             <div class="dp-l1-text-container d-flex flex-column align-items-center">
-                <div class="dp-l1-header">Offene Daten</div>
-                <div class="dp-l1-subheader">
-                    ... schaffen die Basis für innovative Produkte. <br>
-                    Wir unterstützen Euch bei der Bereitstellung!
-                </div>
+                <h1>
+                  <div class="dp-l1-header">Offene Daten</div>
+                  <div class="dp-l1-subheader">
+                      ... schaffen die Basis für innovative Produkte. <br>
+                      Wir unterstützen Euch bei der Bereitstellung!
+                  </div>
+                </h1>
                 <div class="dp-l1-subtext">
                     Rechtliche, technische oder organisatorische Fragen?<br>
                     Wir helfen gerne.
@@ -21,8 +23,8 @@
           </div>
   
           <div class="layer dp-layer-2 d-flex flex-column" id="dp-second-layer">
-            <div class="dp-l2-header responsive-remove">Was muss ich dafür wissen?</div>
-            <div class="dp-l2-header-responsive">Über Open Data Bayern</div>
+            <h2 class="dp-l2-header responsive-remove">Was muss ich dafür wissen?</h2>
+            <h2 class="dp-l2-header-responsive">Über Open Data Bayern</h2>
             <div class="dp-l2-content d-flex flex-column align-items-end">
                 <div class="quote-box col-9">
                     Daten sind offen, wenn sie von allen frei genutzt, weiterverwendet 
@@ -34,11 +36,11 @@
                 <div class="dp-section margin align-items-start d-flex col-9">
                     <img src="../assets/img/landing_page/icon-licence.png" alt="">
                     <div class="dp-section-text-container d-flex flex-column">
-                        <div class="dp-section-text-header">Lizenzen</div>
+                        <h3 class="dp-section-text-header">Lizenzen</h3>
                         <div class="dp-section-text">
                             Damit Daten frei nachnutzbar sind und verarbeitet werden können, ist es wichtig, 
-                            eine <b>Lizenz für die Daten festzulegen</b> – am besten eine, die die Nachnutzbarkeit möglichst einfach macht. 
-                            Besonders verbreitet sind die <b>“Creative Commons”</b> -Lizenzen, besonders <b>“CC-BY”</b> (Weiterverwendung mit Namensnennung) und <b>“CC0”</b> (Weiterverwendung ohne Einschränkungen). 
+                            eine <strong>Lizenz für die Daten festzulegen</strong> – am besten eine, die die Nachnutzbarkeit möglichst einfach macht. 
+                            Besonders verbreitet sind die <strong>“Creative Commons”</strong> -Lizenzen, besonders <strong>“CC-BY”</strong> (Weiterverwendung mit Namensnennung) und <strong>“CC0”</strong> (Weiterverwendung ohne Einschränkungen). 
                             <br><br>
                             Unsicher wie Ihr das Thema Lizenzen angehen sollt? <br>
                             <a href="mailto:open-data@byte.bayern"><u>Tretet an uns heran</u></a> - wir beraten zu diesem Thema gerne!
@@ -48,9 +50,9 @@
                 <div class="dp-section margin align-items-start d-flex col-9">
                     <img src="../assets/img/landing_page/icon-tech.png" alt="">
                     <div class="dp-section-text-container d-flex flex-column">
-                        <div class="dp-section-text-header">Technischer Hintergrund</div>
+                        <h3 class="dp-section-text-header">Technischer Hintergrund</h3>
                         <div class="dp-section-text">
-                            Für Open Data in Deutschland gilt der <b>Metadatenstandard DCAT-AP.de</b>. Dieser legt fest, 
+                            Für Open Data in Deutschland gilt der <strong>Metadatenstandard DCAT-AP.de</strong>. Dieser legt fest, 
                             wie offene Datensätze beschrieben werden müssen und stellt damit auch den Standard für Open Data Bayern dar. 
                             Damit Datensätze erstmals veröffentlicht werden können braucht es nicht viel. 
                             Der Datensatz muss als Datei (möglichst in einem strukturierten, offenen Format wie CSV) öffentlich aufrufbar sein 
@@ -64,7 +66,7 @@
             </div>
           </div>
           <div class="layer dp-layer-3">
-            <div class="dp-l3-header">Wie können wir anfangen?</div>
+            <h2 class="dp-l3-header">Wie können wir anfangen?</h2>
             <div class="d-flex flex-column align-items-end">
                 <div class="dp-section align-items-start d-flex col-9">
                     <img src="../assets/img/landing_page/icon-start-sign.png" alt="">
@@ -72,19 +74,19 @@
                         <div class="dp-section-text">
                             Um mit Open Data sichtbar zu werden, sind im ersten Schritt drei Fragen wichtig:
                             <br><br><br>
-                            <b>
+                            <strong>
                                 Welche Daten können veröffentlicht werden?<br> 
                                 Welche Lizenzen sollen vergeben werden? <br>
                                 Wie können Datensätze und deren Beschreibung technisch veröffentlicht werden?<br>
                                 <br><br>
-                            </b>
+                            </strong>
                             Eine grobe Vorstellung dazu zu haben hilft – wir unterstützen dabei aber auch gerne. Inspiration beim Identifizieren von Daten können bestehende Open-Data-Plattformen wie die der Stadt München oder die Statistikdatenbank Bayerns liefern.                        </div>
                     </div>
                 </div>
             </div>
           </div>
           <div class="layer dp-layer-4 d-flex flex-column align-items-center">
-            <div class="dp-l4-header">Wir unterstützen gerne!</div>
+            <h2 class="dp-l4-header">Wir unterstützen gerne!</h2>
             <div class="dp-l4-text">
                 Noch Redebedarf, offene Fragen oder eigene Ideen? <br>
                 Wir freuen uns sehr auf jeden Austausch!
@@ -95,12 +97,12 @@
             </div>
           </div>
           <div class="layer dp-layer-5 d-flex flex-column">
-            <div class="dp-l5-header">Weitere Infos</div>
+            <h2 class="dp-l5-header">Weitere Infos</h2>
             <div class="d-flex flex-column align-items-center">
                 <div class="dp-section align-items-start justify-content-center d-flex col-9">
                     <img src="../assets/img/landing_page/icon-info-page.png" alt="">
                     <div class="dp-section-text-container d-flex flex-column">
-                        <div class="dp-section-text-header">Hilfreiche Seiten</div>
+                        <h3 class="dp-section-text-header">Hilfreiche Seiten</h3>
                         <div class="dp-section-text">
                             <a href="https://www.govdata.de/web/guest/bibliothek"><u>Infos der deutschen Datenplattform GovData</u></a>
                             <br><br>
@@ -156,6 +158,7 @@
         font-family: 'Noto Sans Bold';
         line-height: 125%;
         color: var(--byte);
+        text-align: center;
         /* margin-top: 80px; */
         /* margin-bottom: 40px; */
       }
@@ -164,6 +167,7 @@
         font-family: 'Noto Sans Bold';
         line-height: 150%;
         margin-top: 36px;
+        text-align: center;
       }
       .dp-l1-subtext {
         font-size: 22px;

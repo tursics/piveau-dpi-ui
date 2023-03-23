@@ -45,16 +45,25 @@
 .distribution-details-table {
   margin-bottom: 20px !important;
 }
-
+.distribution-format {
+  margin: 0px !important;
+  margin-top: -15px !important;
+  margin-left: 10px !important;
+  width: 100px;
+  white-space: nowrap;
+}
 .circle {
-  width: 40px;
-  height: 40px;
+  width: fit-content;
+  min-width: 40px;
+  height: 25px;
   margin: 0 auto;
-  padding: 20px 0;
+  padding: 5px;
   font-size: 12px;
-  line-height: 1px;
-  border-radius: 50%;
-  background-color: var(--bayern);
+  font-family: 'Noto Sans Bold';
+  line-height: normal;
+  border-radius: 6px;
+  background-color: #D8F0FF;
+  color: #131313 !important;
   // &[type="HTML"] {
   //   background-color: #285C76;
   // }
@@ -117,15 +126,30 @@
 }
 
 .keywords__item {
-  padding-right: 50px !important;
-  padding-left: 50px !important;
+  padding-right: 80px !important;
+  padding-left: 110px !important;
   & .tag-color {
     background-color: #D8F0FF !important;
     color: black !important;
   }
 }
-.dsd-properties .show-more {
-  display: none;
+
+.dsd-properties {
+  margin-left: -30px;
+}
+
+.dsd-properties .show-more, .dsd-feature.dsd-map {
+  display: none !important;
+}
+
+
+.additional-information-overlay {
+  width: 100%;
+  height: 30px !important;
+  position: absolute;
+  left: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0) 0, white 100%);
+  pointer-events: none;
 }
 
 @media screen and (max-width: 991px) { // less than lg
@@ -160,7 +184,7 @@
 }
 
 // not wanted for bayern
-.sub-navigation, .leaflet-container, .map-modal-button, .settings-facet {
+.sub-navigation, .leaflet-container, .map-modal-button, .settings-facet, .facets-show-more {
   display: none;
 }
 

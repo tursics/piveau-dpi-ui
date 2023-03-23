@@ -3,10 +3,10 @@
         <div class="layer lp-first-layer d-flex justify-content-between align-items-center">
           <div class="fl-container-left  d-flex flex-column justify-content-around h-100">
             <div class="d-flex flex-column justify-content-around justify-self-center">
-              <div class="fl-banner">
+              <h1 class="fl-banner">
                 <span class="byte-color">Offene Daten</span><br>
                 <span>aus Bayern <br class="responsive-remove">finden.</span>
-              </div>
+              </h1>
               <router-link to="/datasets"><span class="primary-button" role="button">Daten entdecken</span></router-link>
             </div>
             <div class="anchor d-flex flex-column align-items-center justify-self-end">
@@ -26,7 +26,7 @@
           </div>
           <div class="sl-text d-flex flex-column">
             <span class="section-title">UNSERE VISION</span>
-            <span class="sl-banner">Wäre es nicht <br><span class="byte-color">toll</span>, wenn..</span>
+            <h2 class="sl-banner"><span>Wäre es nicht <br><span class="byte-color">toll</span>, wenn..</span></h2>
             <span class="sl-subtitle">...offene Daten aus Bayern von allen frei genutzt,<br>
                   weiterverwendet und geteilt werden könnten?</span>
           </div>
@@ -37,7 +37,7 @@
           </div> -->
           <div class="tl-text-left d-flex flex-column">
             <span class="section-title">EURE IDEEN</span>
-            <span class="tl-banner">Open Data Bayern<br> mitgestalten</span>
+            <h2 class="tl-banner"><span>Open Data Bayern<br> mitgestalten</span></h2>
             <span class="tl-subtitle">Nur mit euren Ideen und Feedback <br>
                   kann Open Data Bayern richtig gut <br>
                   werden. Schreibt uns!</span>
@@ -52,7 +52,7 @@
         </div>
         <div class="layer lp-fourth-layer">
           <div class="fol-container d-flex flex-column align-items-center">
-            <div class="fol-header">Daten zum Loslegen</div>
+            <h2 class="fol-header">Daten zum Loslegen</h2>
             <div class="fol-cards d-flex justify-content-around flex-wrap">
               <div class="fol-card blue d-flex flex-column justify-content-between">
                 <div class="fol-card-image">
@@ -104,7 +104,7 @@
           </div>
         </div>
         <div class="layer lp-fifth-layer d-flex flex-column align-items-center">
-          <div class="fil-header">Unsere starken Partner</div>
+          <h2 class="fil-header">Unsere starken Partner</h2>
           <div class="fil-logos-container d-flex">
             <a href="https://www.stmd.bayern.de/"><img class="img-fluid" src="../assets/img/logos/StMD_RGB_Verbundlogo_Farbig_oS.png" alt="Bayerisches Staatsministerium für Digitales Logo"></a>
             <a href="http://geoportal.bayern.de/"><img class="geoportal-log img-fluid" src="../assets/img/logos/Logo_Geoportal_transparent_300dpi.png" alt="Geoportal Bayern Logo"></a>
@@ -114,8 +114,8 @@
           </div>
         </div>
         <div class="layer lp-sixth-layer d-flex flex-column align-items-end">
-          <div class="sil-header col-8">Über Open Data Bayern</div>
-          <div class="sil-quote col-8">
+          <h2 class="sil-header col-8">Über Open Data Bayern</h2>
+          <div class="sil-quote col-9">
             Daten sind offen, wenn sie von allen frei genutzt, weiterverwendet 
             und geteilt werden können - eingeschränkt höchstens durch 
             Maßnahmen, die Ursprung und Offenheit der Daten bewahren. 
@@ -127,7 +127,7 @@
               <img src="../assets/img/logos/odb-logo-RGB.png" class="img-fluid" alt="">
             </div>
 
-            <div class="sil-text col-8 d-flex flex-column">
+            <div class="sil-text col-9 d-flex flex-column">
               Hallo! Wir sind das Open Data Team der Bayerischen Agentur für Digitales “byte”. 
               Gemeinsam mit Verwaltung, der Open Data Community, 
               dem Bayerischen Staatsministerium für Digitales und vielen weiteren wollen wir eine Plattform mit offenen Daten aus Bayern aufbauen. 
