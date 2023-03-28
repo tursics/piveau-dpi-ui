@@ -15,7 +15,7 @@
         :show-catalogues="true"
         :show-metadata-quality="false"
         :use-language-selector="false"
-        :enable-authentication="authEnabled" 
+        :enable-authentication="authEnabled"
         :authenticated="isAuthenticated"
         @login="login"
         @logout="logout"
@@ -69,7 +69,7 @@ export default {
         return chunk ? `${chunk} - ${this.$env.title}` : this.$env.title;
       },
       meta: [
-        { name: 'description', vmid: 'description', content: 'piveau Hub-UI' },
+        { name: 'description', vmid: 'description', content: 'Open Data Bayern' },
         { name: 'keywords', vmid: 'keywords', content: this.$env.keywords },
       ],
       htmlAttrs: {
