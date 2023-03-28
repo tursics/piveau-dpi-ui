@@ -300,8 +300,8 @@ export default {
     initMatomo(){
 
       console.log(this);
-      console.log(this.trackerUrl);
-      console.log(this.siteId);
+      console.log(this.$parent);
+      console.log(this.$parent.matomoURL);
       const u = this.trackerUrl;
       window._paq.push(['requireConsent']);
       window._paq.push(['setTrackerUrl', `${u}matomo.php`]);
