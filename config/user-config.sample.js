@@ -8,7 +8,7 @@ import {
 import i18n from './i18n';
 
 const glueConfig = {
-  title: 'piveau Hub-UI',
+  title: 'Open Data Bayern',
   description: 'A modern and customizable web application for data management of extensive data catalogs.',
   keywords: 'Open Data',
   api: {
