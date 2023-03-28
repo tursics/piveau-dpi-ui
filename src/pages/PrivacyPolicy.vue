@@ -302,7 +302,10 @@ export default {
 
     },
     initMatomo(){
-      if (this.options.debug) console.log('init', this.type);
+
+      console.log(this);
+      console.log(this.trackerUrl);
+      console.log(this.siteId);
       const u = this.trackerUrl;
       window._paq.push(['requireConsent']);
       window._paq.push(['setTrackerUrl', `${u}matomo.php`]);
