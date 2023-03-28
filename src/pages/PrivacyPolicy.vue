@@ -300,12 +300,12 @@ export default {
     initMatomo(){
 
       console.log(this);
-      console.log(this.trackerUrl);
-      console.log(this.siteId);
-      const u = this.trackerUrl;
+      console.log(this.$parent);
+      console.log(this.$parent.matomoURL);
+      const u = this.$parent.matomoURL;
       window._paq.push(['requireConsent']);
       window._paq.push(['setTrackerUrl', `${u}matomo.php`]);
-      window._paq.push(['setSiteId', `${this.siteId}`]);
+      window._paq.push(['setSiteId', `${this.$parent.piwikId}`]);
       const d = document;
       const g = d.createElement('script');
       const s = d.getElementsByTagName('script')[0];

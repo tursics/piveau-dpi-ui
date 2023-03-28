@@ -186,7 +186,7 @@ const router = new Router({
       },
     },
     {
-      path: 'http://localhost:8081/de/legal-notice',
+      path: '/de/legal-notice',
       redirect: { name: 'PrivacyPolicy'  },
       meta: {
         title,
