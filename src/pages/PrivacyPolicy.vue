@@ -266,8 +266,8 @@ export default {
     matomoSwitch() {
       if (this.matomo) {
         this.setCookie("cookie_consent_drupal", "0")
-        //document.cookie = "noTracking=true;expires=" + new Date(+new Date + 864e5 * 256) + "";
-        window._paq.push(['requireCookieConsent']);
+        window._paq.push(['forgetConsentGiven'])
+        window._paq.push(['requireConsent']);
       } else {
         this.setCookie("cookie_consent_drupal", "2")
         this.initMatomo();
