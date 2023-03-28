@@ -302,10 +302,10 @@ export default {
       console.log(this);
       console.log(this.$parent);
       console.log(this.$parent.matomoURL);
-      const u = this.trackerUrl;
+      const u = this.$parent.matomoURL;
       window._paq.push(['requireConsent']);
       window._paq.push(['setTrackerUrl', `${u}matomo.php`]);
-      window._paq.push(['setSiteId', `${this.siteId}`]);
+      window._paq.push(['setSiteId', `${this.$parent.piwikId}`]);
       const d = document;
       const g = d.createElement('script');
       const s = d.getElementsByTagName('script')[0];
