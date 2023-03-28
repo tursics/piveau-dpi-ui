@@ -273,7 +273,7 @@ export default {
         //document.cookie = "noTracking=false; expires:" + new Date(+new Date + 864e5 * 256) + "";
       }
       this.matomo = !this.matomo;
-      this.$router.go()
+      //this.$router.go()
     },
     getCookie(cname) {
       let name = cname + "=";
