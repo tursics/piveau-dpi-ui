@@ -270,6 +270,12 @@ export default {
         window._paq.push(['requireCookieConsent']);
       } else {
         this.setCookie("noTracking", "false")
+
+        if(!(this.getCookie("cookie_consent_drupal") === "2")){
+          this.setCookie("cookie_consent_drupal","2");
+          this.initMatomo();
+          window._paq.push(['rememberConsentGiven']);
+        }
         //document.cookie = "noTracking=false; expires:" + new Date(+new Date + 864e5 * 256) + "";
       }
       this.matomo = !this.matomo;
@@ -294,6 +300,21 @@ export default {
 
       tinyCookie.set(`${key}`, `${value}`, { expires: "100D", secure: true  });
 
+    },
+    initMatomo(){
+      if (this.options.debug) console.log('init', this.type);
+      const u = this.trackerUrl;
+      window._paq.push(['requireConsent']);
+      window._paq.push(['setTrackerUrl', `${u}matomo.php`]);
+      window._paq.push(['setSiteId', `${this.siteId}`]);
+      const d = document;
+      const g = d.createElement('script');
+      const s = d.getElementsByTagName('script')[0];
+      g.type = 'text/javascript';
+      g.async = true;
+      g.defer = true;
+      g.src = `${u}matomo.js`;
+      s.parentNode.insertBefore(g, s);
     }
 
   },
