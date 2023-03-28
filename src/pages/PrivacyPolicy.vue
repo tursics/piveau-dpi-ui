@@ -265,17 +265,13 @@ export default {
   methods: {
     matomoSwitch() {
       if (this.matomo) {
-        this.setCookie("noTracking", "true")
+        this.setCookie("cookie_consent_drupal", "0")
         //document.cookie = "noTracking=true;expires=" + new Date(+new Date + 864e5 * 256) + "";
         window._paq.push(['requireCookieConsent']);
       } else {
-        this.setCookie("noTracking", "false")
-
-        if(!(this.getCookie("cookie_consent_drupal") === "2")){
-          this.setCookie("cookie_consent_drupal","2");
-          this.initMatomo();
-          window._paq.push(['rememberConsentGiven']);
-        }
+        this.setCookie("cookie_consent_drupal", "2")
+        this.initMatomo();
+        window._paq.push(['rememberConsentGiven']);
         //document.cookie = "noTracking=false; expires:" + new Date(+new Date + 864e5 * 256) + "";
       }
       this.matomo = !this.matomo;
@@ -323,22 +319,7 @@ export default {
   },
   mounted() {
 
-    if (this.getCookie("noTracking") === "true") {
-      this.matomo = false;
-    } else if (this.getCookie("noTracking") === "init") {
-      if (this.getCookie("cookie_consent_drupal") === "2") {
-        this.matomo = true
-        this.setCookie("noTracking", "false")
-        //document.cookie = "noTracking=false;expires=" + new Date(+new Date + 864e5 * 256) + "";
-      } else {
-        this.matomo = false
-        this.setCookie("noTracking", "true")
-        //document.cookie = "noTracking=true;expires=" + new Date(+new Date + 864e5 * 256) + "";
-      }
-
-    }else {
-      this.matomo = true
-    }
+    this.matomo = this.getCookie("cookie_consent_drupal") === "2";
   }
 
 }
