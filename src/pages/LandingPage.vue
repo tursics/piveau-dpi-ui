@@ -1,18 +1,19 @@
 <template>
     <div id="landing-page" class="">
-        <div class="layer lp-first-layer d-flex justify-content-between align-items-center">
-          <div class="fl-container-left  d-flex flex-column justify-content-around h-100">
-            <div class="d-flex flex-column justify-content-around justify-self-center">
+        <div class="layer lp-first-layer d-flex justify-content-between">
+          <div class="fl-container-left d-flex flex-column">
+            <div class="d-flex flex-column">
               <h1 class="fl-banner">
                 <span class="byte-color">Offene Daten</span><br>
-                <span>aus Bayern <br class="responsive-remove">finden.</span>
+                <span>aus Bayern</span>
               </h1>
-              <router-link to="/datasets"><span class="primary-button" role="button">Daten entdecken</span></router-link>
-            </div>
-            <div class="anchor d-flex flex-column align-items-center justify-self-end">
-              <a class="anchor d-flex flex-column align-items-center justify-self-end" href="#lp-second-layer">
-                <span>Mehr über Open Data Bayern erfahren</span>
-                <img src="../assets/icon/icon-expand.svg" alt="Weiter, um mehr zu erfahren"/></a>
+              <span class="fl-subtitle">
+                Hier finden Datenbegeisterte freie Datensätze - und die Verwaltung Unterstützung, um mehr zu teilen.
+              </span>
+              <div>
+                <router-link to="/datasets"><span class="primary-button" role="button">Daten entdecken</span></router-link>
+                <router-link to="/dataprovider"><span class="primary-button inverted" role="button">Daten liefern</span></router-link>
+              </div>
             </div>
           </div>
           <div class="fl-side-image responsive-remove col-5">
