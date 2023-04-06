@@ -43,6 +43,14 @@
     padding-right: 5em;
   }
 
+  .fl-btns-container {
+
+  }
+
+  .fl-main-btn:hover {
+    color: white !important;
+  }
+
   .fl-side-image {
     top: -106px;
     height: 100%;
@@ -306,14 +314,16 @@
     font-size: 16px;
     letter-spacing: 4%;
     width: fit-content;
+    margin-left: 10px;
+    margin-right: 10px;
   }
 
   .primary-button.inverted {
     background-color: transparent;
     border-color: transparent;
     color: var(--bayern);
-    font-family: 'Noto Sans';
-    margin-left: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
   }
 
   .primary-button.byte {
@@ -367,6 +377,11 @@
 
     .fl-container-left {
       margin: 0;
+    }
+
+    .fl-btns-container {
+      justify-content: center !important;
+      height: fit-content;
     }
 
     .fl-banner, .sl-text, .tl-text-left, .fol-container, .fil-header, .sil-header {
