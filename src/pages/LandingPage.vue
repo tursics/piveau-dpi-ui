@@ -8,7 +8,7 @@
                 <span>aus Bayern</span>
               </h1>
               <span class="fl-subtitle">
-                Hier finden Datenbegeisterte freie Datensätze - und die Verwaltung Unterstützung, um mehr zu teilen.
+                Hier finden Datenbegeisterte freie Datensätze - und die Verwaltung Unterstützung, um mehr Daten zu teilen.
               </span>
               <div>
                 <router-link to="/datasets"><span class="primary-button" role="button">Daten entdecken</span></router-link>
