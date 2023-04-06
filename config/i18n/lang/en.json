@@ -2024,6 +2024,12 @@
         },
         "imprint": {
             "msg": "INSERT IMPRINT HERE"
+        },
+        "cookieConsent": {
+            "accept": "Accept only essential cookies",
+            "decline": "Accept all cookies",
+            "text": "We use cookies on this site to enhance your user experience",
+            "more": "More"
         }
     }
 }
