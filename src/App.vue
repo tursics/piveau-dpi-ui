@@ -66,11 +66,11 @@ export default {
   metaInfo() {
     return {
       titleTemplate(chunk) {
-        return chunk ? `${chunk} - ${this.$env.metadata.title}` : this.$env.metadata.title;
+        return chunk ? `${chunk} - ${this.$env.title}` : this.$env.title;
       },
       meta: [
         { name: 'description', vmid: 'description', content: 'Open Data Bayern' },
-        { name: 'keywords', vmid: 'keywords', content: this.$env.metadata.keywords },
+        { name: 'keywords', vmid: 'keywords', content: this.$env.keywords },
       ],
       htmlAttrs: {
         lang: this.$route.query.locale,
@@ -84,7 +84,7 @@ export default {
       piwikId: this.$env.tracker.siteId,
       lastRoute: null,
       keycloak: this.$keycloak,
-      showSparql: this.$env.routing.navigation.showSparql,
+      showSparql: this.$env.navigation.top.main.data.sparql.show,
     };
   },
   computed: {
@@ -94,7 +94,7 @@ export default {
       'getKeycloak',
     ]),
     authEnabled() {
-      return this.$env?.authentication?.useService && this.$env.authentication?.login?.useLogin;
+      return this.$env?.useAuthService && this.$env.keycloak?.enableLogin;
     },
     isAuthenticated() {
       return this.authEnabled && this.keycloak?.authenticated;
@@ -156,6 +156,8 @@ export default {
 
 .app {
   background-color: #fff;
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
 .site-wrapper {
