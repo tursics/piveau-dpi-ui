@@ -31,16 +31,15 @@ import Accessibility from "./pages/Accessibility.vue"
 import PrivacyPolicy from "./pages/PrivacyPolicy.vue"
 import LandingPage from "./pages/LandingPage.vue"
 import DataProvider from "./pages/DataProvider.vue"
-// import DatasetDetails from "./components/DatasetDetails.vue"
 
 
 Vue.use(Router);
 
-const title = GLUE_CONFIG.metadata.title;
+const title = GLUE_CONFIG.title;
 
 const router = new Router({
   base: '/',
-  mode: GLUE_CONFIG.routing.routerOptions.mode,
+  mode: GLUE_CONFIG.routerOptions.mode,
   linkActiveClass: 'active',
   scrollBehavior(to, from, savedPosition) {
     if (to.matched.some(route => route.meta.scrollTop)) return { x: 0, y: 0 };
@@ -243,7 +242,7 @@ const router = new Router({
   ]
 });
 
-if (GLUE_CONFIG.content.dataProviderInterface.useService) {
+if (GLUE_CONFIG.upload.useUpload) {
   router.addRoute({
     path: '/dpi/draft',
     name: 'DataProviderInterface-Draft',
@@ -327,7 +326,7 @@ router.beforeEach((to, from, next) => {
   // Fixes https://gitlab.fokus.fraunhofer.de/viaduct/organisation/issues/432
   if (to?.redirectedFrom?.substring(0, 3) === '/#/') {
     let path = to.redirectedFrom.substring(2);
-    const base = `${GLUE_CONFIG.routing.routerOptions.base}/`;
+    const base = `${GLUE_CONFIG.routerOptions.base}/`;
     if (path.startsWith(base)) {
       // Restore standard Vue behavior when navigated to '/#/base'
       // so you are redirected to '/base' instead of '/base/base'
@@ -352,7 +351,7 @@ router.beforeEach((to, from, next) => {
     let returnPath = to.path.replace('/api', '')
       .replace(/(\.rdf|\.n3|\.jsonld|\.ttl|\.nt)/, '')
       .replace('?useNormalizedId=true', '');
-    window.location = `${window.location.protocol}//${window.location.host}${GLUE_CONFIG.routing.routerOptions.base}${returnPath}${locale}`;
+    window.location = `${window.location.protocol}//${window.location.host}${GLUE_CONFIG.routerOptions.base}${returnPath}${locale}`;
   }
 
   if (isLinkedDataRequest) {
@@ -366,7 +365,7 @@ router.beforeEach((to, from, next) => {
 
   // Authentication
   if (to.matched.some(record => record.meta.requiresAuth)) {
-    const auth = router.app.$env.authentication.useService
+    const auth = router.app.$env.useAuthService
       ? router.app.$keycloak.authenticated
       : null;
     if (!auth) {

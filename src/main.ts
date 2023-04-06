@@ -85,11 +85,11 @@ configureModules({
     similarityBaseUrl: env.api.similarityBaseUrl,
     gazetteerBaseUrl: env.api.gazetteerBaseUrl,
     hubUrl: env.api.hubUrl,
-    keycloak: env.authentication.keycloak,
-    rtp: env.authentication.rtp,
-    useAuthService: env.authentication.useService,
-    authToken: env.authentication.authToken,
-    defaultScoringFacets: env.content.datasets.facets.scoringFacets.defaultScoringFacets,
+    keycloak: env.keycloak,
+    rtp: env.rtp,
+    useAuthService: env.useAuthService,
+    authToken: env.api.authToken,
+    defaultScoringFacets: env.datasets.facets.scoringFacets.defaultScoringFacets,
   }
 });
 
@@ -313,8 +313,8 @@ const wait = ms => new Promise((resolve, reject) => waitTimeoutHandle = setTimeo
 const useVueWithKeycloakPromise = new Promise((resolve, reject) => {
   Vue.use(vueKeycloak, {
     config: {
-      rtp: env.authentication.rtp,
-      ...env.authentication.keycloak,
+      rtp: env.rtp,
+      ...env.keycloak,
     },
     init: {
       ...window.Cypress && { checkLoginIframe: !window.Cypress },
@@ -342,7 +342,7 @@ const useVueWithKeycloakWithTimeout = ms => Promise.race([
 
 // Attempt to load Vue with Keycloak using recover mechanism
 (async () => {
-  if (!env.authentication.useService) {
+  if (!env.useAuthService) {
     createVueApp().$mount('#app');
     return {};
   }
