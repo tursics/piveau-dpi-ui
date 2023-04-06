@@ -10,9 +10,9 @@
               <span class="fl-subtitle">
                 Hier finden Datenbegeisterte freie Datensätze - und die Verwaltung Unterstützung, um mehr Daten zu teilen.
               </span>
-              <div>
-                <router-link to="/datasets"><span class="primary-button" role="button">Daten entdecken</span></router-link>
-                <router-link to="/dataprovider"><span class="primary-button inverted" role="button">Daten liefern</span></router-link>
+              <div class="fl-btns-container d-flex flex-wrap">
+                <router-link class="primary-button fl-main-btn" to="/datasets">Daten entdecken</router-link>
+                <router-link class="primary-button inverted" to="/dataprovider">Daten liefern</router-link>
               </div>
             </div>
           </div>
