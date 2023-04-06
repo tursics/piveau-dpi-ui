@@ -36,15 +36,15 @@
   }
 
   .fl-subtitle {
-    size: 22px;
+    size: 1.25rem;
     line-height: 150%;
     margin-bottom: 60px;
     margin-top: 5px;
+    padding-right: 5em;
   }
 
   .fl-side-image {
     top: -106px;
-    
     height: 100%;
     position: relative;
     z-index: 0;
@@ -312,7 +312,7 @@
     background-color: transparent;
     border-color: transparent;
     color: var(--bayern);
-    font-family: 'Noto Sans Bold';
+    font-family: 'Noto Sans';
     margin-left: 20px;
   }
 
@@ -356,11 +356,13 @@
     }
 
     .lp-first-layer {
-    height: 100vh;
     /* top: 0; */
     /* position: relative; */
     /* background-color: bisque; */
     /* z-index: 1; */
+    }
+    .fl-subtitle {
+      padding-right: 0;
     }
 
     .fl-container-left {
