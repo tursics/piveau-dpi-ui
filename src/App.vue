@@ -157,7 +157,7 @@ export default {
 .app {
   background-color: #fff;
   max-width: 100%;
-    overflow-x: hidden;
+  overflow-x: hidden;
 }
 
 .site-wrapper {
