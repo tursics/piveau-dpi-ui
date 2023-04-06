@@ -19,7 +19,6 @@
             <img src="../assets/img/landing_page/hero-landingpage.png" alt="">
           </div>
         </div>
-
         <div class="layer lp-second-layer d-flex" id="lp-second-layer">
           <div class="sl-side-image responsive-remove">
             <img src="../assets/img/landing_page/icon-data_900x900.png" alt="">
