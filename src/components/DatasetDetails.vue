@@ -6,7 +6,7 @@
     >
     <dataset-details-navigation v-if="topTitle" :dataset-id="getID"/>
     <div class="container-fluid mb-5 pt-1 content dsd-content">
-      <h1>HELLO</h1>
+      <!-- <h1>HELLO</h1> -->
         <dataset-details-header />
         <dataset-details-navigation v-if="!topTitle" :dataset-id="getID"/>
         <hr v-if="topTitle" />
