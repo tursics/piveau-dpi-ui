@@ -56,7 +56,7 @@ import {
   dateFilters,
   AppSnackbar,
   AppConfirmationDialog,
-  vueKeycloak,
+ // vueKeycloak,
   bulkDownloadCorsProxyService,
   corsProxyService,
   runtimeConfigurationService,
@@ -75,6 +75,10 @@ import DatasetDetailsHeader from "@/components/datasetDetails/DatasetDetailsHead
 import DistributionDetails from "@/components/datasetDetails/distributions/DistributionDetails.vue";
 import Distribution from "@/components/datasetDetails/distributions/Distribution.vue";
 import DatasetDetailsDescription from "@/components/datasetDetails/DatasetDetailsDescription.vue";
+
+// Import custom services
+import vueKeycloak from "@/services/keycloakService"
+
 
 Vue.config.devtools = true;
 
@@ -203,7 +207,7 @@ Vue.use(UniversalPiwik, {
       }
       if (getCookie('noTracking') == "true") {
         _paq.push(['requireCookieConsent'])
-      } 
+      }
     },
   },
 });
