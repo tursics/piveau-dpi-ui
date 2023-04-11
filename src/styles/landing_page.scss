@@ -8,6 +8,7 @@
   }
   .lp-first-layer {
     height: calc(100vh - 154px);
+    min-height: 500px;
     z-index: 1;
   }
 
@@ -36,7 +37,7 @@
   }
 
   .fl-subtitle {
-    size: 1.25rem;
+    font-size: 1.25rem;
     line-height: 150%;
     margin-bottom: 60px;
     margin-top: 5px;
@@ -454,6 +455,6 @@
     }
 
     .fl-container-left {
-      margin-top: 40px;
+      margin-top: 20px;
     }
   }
