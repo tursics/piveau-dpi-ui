@@ -1169,7 +1169,7 @@
         },
         "cookieConsent": {
             "accept": "Alle Cookies akzeptieren",
-            "decline": "Ausgewählte Cookies akzeptieren",
+            "decline": "Nur technisch notwendige Cookies akzeptieren",
             "text": "Wir verwenden Cookies auf dieser Website, um Ihr Nutzererlebnis zu verbessern",
             "more": "Mehr Informationen"
         }
