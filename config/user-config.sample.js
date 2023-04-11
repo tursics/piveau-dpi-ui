@@ -42,15 +42,15 @@ const glueConfig = {
       loginTitle: 'Login',
       loginURL: '/login',
       loginRedirectUri: '/',
-      
-      logoutTitle: 'Logout',
+
+      logoutTitle: 'Abmelden',
       logoutURL: '/logout',
       logoutRedirectUri: '/',
     },
     keycloak: {
       realm: 'piveau',
       clientId: 'piveau-hub-ui',
-      url: 'https://keycloak-piveau.apps.osc.fokus.fraunhofer.de/auth',
+      url: 'https://keycloak.opendata.bayern',
 
       // TODO: Do we need to include these properties? They seem to be default values that never change #2763
       'ssl-required': 'external',
@@ -82,7 +82,7 @@ const glueConfig = {
     },
   },
   metadata: {
-    title: 'piveau Hub-UI',
+    title: 'Open Data Bayern',
     description: 'A modern and customizable web application for data management of extensive data catalogs.',
     keywords: 'Open Data',
   },
