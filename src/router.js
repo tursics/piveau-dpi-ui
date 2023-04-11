@@ -3,6 +3,7 @@ import Vue from 'vue';
 import Router from 'vue-router';
 import { glueConfig as GLUE_CONFIG } from '../config/user-config';
 import {
+  Auth,
   DatasetDetailsCategories,
   DatasetDetailsQuality,
   DatasetDetailsSimilarDatasets,
@@ -217,6 +218,15 @@ const router = new Router({
         title,
       },
     },
+    {
+      path: '/logout',
+      name: 'Logout',
+      component: Auth,
+      meta: {
+        title,
+      },
+    },
+
     // {
     //   path: '/login',
     //   name: 'login',
