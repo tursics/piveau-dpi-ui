@@ -56,7 +56,7 @@ import {
   dateFilters,
   AppSnackbar,
   AppConfirmationDialog,
-  vueKeycloak,
+ // vueKeycloak,
   bulkDownloadCorsProxyService,
   corsProxyService,
   runtimeConfigurationService,
@@ -71,6 +71,10 @@ import {
   configureModules,
   SelectedFacetsOverview
 } from '@piveau/piveau-hub-ui-modules';
+
+// Import custom services
+import vueKeycloak from "@/services/keycloakService"
+
 
 Vue.config.devtools = true;
 
@@ -193,7 +197,7 @@ Vue.use(UniversalPiwik, {
       }
       if (getCookie('noTracking') == "true") {
         _paq.push(['requireCookieConsent'])
-      } 
+      }
     },
   },
 });
