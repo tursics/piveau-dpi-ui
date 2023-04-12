@@ -151,6 +151,11 @@
   display: none !important;
 }
 
+.dsd-item.additional-information table {
+  margin-top: 40px;
+  max-height: none !important;
+  background-color: transparent !important;
+}
 
 .additional-information-overlay {
   display: none;
