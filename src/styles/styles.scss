@@ -30,6 +30,14 @@
   margin-bottom: 60px !important;
 }
 
+.dsd-description-show-more .small-icon {
+  float: none !important;
+}
+
+.dsd-description-show-more  {
+  box-shadow: none !important;
+}
+
 .dsd-download-all-distributions-button {
   display: none !important;
 }
@@ -168,6 +176,12 @@
 .cookie__bar__content{
   width: 50% !important;
 }
+
+// Catalogue page
+.catalog-flag {
+  display: none !important;
+}
+
 @media screen and (max-width:450px) {
   .cookie__bar__content, #deu-cookie-banner .cookie__bar__wrap{
     width: 100% !important;
