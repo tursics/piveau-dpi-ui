@@ -71,6 +71,10 @@ import {
   configureModules,
   SelectedFacetsOverview
 } from '@piveau/piveau-hub-ui-modules';
+import DatasetDetailsHeader from "@/components/datasetDetails/DatasetDetailsHeader.vue";
+import DistributionDetails from "@/components/datasetDetails/distributions/DistributionDetails.vue";
+import Distribution from "@/components/datasetDetails/distributions/Distribution.vue";
+import DatasetDetailsDescription from "@/components/datasetDetails/DatasetDetailsDescription.vue";
 
 Vue.config.devtools = true;
 
@@ -78,6 +82,12 @@ Vue.use(runtimeConfigurationService, runtimeConfig, { baseConfig: GLUE_CONFIG, d
 const env = Vue.prototype.$env;
 
 configureModules({
+  components: {
+    DatasetDetailsHeader: DatasetDetailsHeader, // Works
+    DatasetDetailsDescription: DatasetDetailsDescription, // Works
+    DistributionDetails: DistributionDetails,  // Works
+    Distribution: Distribution // Works
+  },
   services: GLUE_CONFIG.services,
   serviceParams: {
     baseUrl: env.api.baseUrl,
