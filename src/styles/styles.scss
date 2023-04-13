@@ -11,8 +11,14 @@
 // Overwriting Modules styles
 
 // Details Page
+.dsd-header > div.flex-row {
+  flex-direction: column !important;
+  align-items: flex-start !important;
+}
+
 .dsd-title-tag {
-  // display: none !important;
+  color: var(--bayern);
+  margin-bottom: 5px;
 }
 
 .dataset-details-title {
@@ -22,10 +28,6 @@
 .dsd-header-info {
   margin-top: 20px !important;
   margin-bottom: 60px !important;
-}
-
-.dsd-header-catalogue .flag {
-  display: none;
 }
 
 .dsd-download-all-distributions-button {
@@ -172,8 +174,15 @@
   }
 }
 @media screen and (max-width: 991px) {
-
   // less than lg
+
+  .dataset-details-title.d-none {
+    display: inline !important;
+  }
+  .dsd-title-tag.d-none {
+    display: inline !important;
+  }
+
   .dsd-nav-button button {
     min-width: 200px !important;
     margin-bottom: 8px !important;
