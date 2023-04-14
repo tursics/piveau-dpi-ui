@@ -379,3 +379,17 @@
 .tooltip-inner {
   text-align: left;
 }
+
+.form-label{
+  font-family: -apple-system, BlinkMacSystemFont, "Noto Sans", sans-serif;
+}
+
+button, .formulate-input-element--button--label{
+  font-family: -apple-system, BlinkMacSystemFont, "Noto Sans", sans-serif !important;
+}
+.submit-label{
+  font-family: -apple-system, BlinkMacSystemFont, "Noto Sans", sans-serif !important;
+  background-color: var(--bayern) !important;
+  border-color: var(--bayern) !important;
+}
+
