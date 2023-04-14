@@ -258,6 +258,7 @@ require('popper.js');
 require('bootstrap');
 
 require('./styles/styles.scss');
+require('./styles/dpi_styles.scss');
 
 require('../node_modules/@piveau/piveau-hub-ui-modules/dist/piveau-hub-ui-modules.css')
 
