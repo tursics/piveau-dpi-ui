@@ -85,6 +85,10 @@ import vueKeycloak from "@/services/keycloakService"
 import vueKeycloak from "@/services/keycloakService"
 
 
+// Import custom services
+import vueKeycloak from "@/services/keycloakService"
+
+
 Vue.config.devtools = true;
 
 Vue.use(runtimeConfigurationService, runtimeConfig, { baseConfig: GLUE_CONFIG, debug: false });
