@@ -179,6 +179,26 @@ const glueConfig = {
         geoLink: 'https://geoportal.bayern.de/bayernatlas/?layers={type}||{accessUrl}',
 
       },
+      downloadAs: {
+        // If true, enable it
+        enable: false,
+        // Corsproxy url
+        proxyUrl: 'https://piveau-corsproxy-piveau.apps.osc.fokus.fraunhofer.de',
+        // Convertion url
+        url: 'https://piveau-fifoc-piveau.apps.osc.fokus.fraunhofer.de/v1/convert',
+        // Converion formats
+        conversionFormats: [
+          { sourceFileFormat: 'HTML', targetFileFormat: [ 'html', 'pdf', 'docx', 'json', 'odt', 'rtf' ]},
+          { sourceFileFormat: 'CSV', targetFileFormat: [ 'csv', 'docx', 'html', 'json', 'odt', 'rtf', 'xls', 'xlsx', 'xml']},
+          { sourceFileFormat: 'JSON', targetFileFormat: [ 'json', 'xml', ]},
+          { sourceFileFormat: 'ODT', targetFileFormat: [ 'odt', 'docx', 'html', 'json', 'rtf' ]},
+          { sourceFileFormat: 'DOCX', targetFileFormat: [ 'docx', 'pptx', 'odt', 'pdf', 'txt', 'html', 'json', 'odt', 'rtf']},
+          { sourceFileFormat: 'XLSX', targetFileFormat: [ 'xlsx', 'csv',]},
+          { sourceFileFormat: 'XLS', targetFileFormat: [ 'xls', 'csv',]},
+          { sourceFileFormat: 'PDF', targetFileFormat: [ 'pdf', 'txt',]}
+        ]
+      },
+
       pages: {
         isVisible: false,
         displayAll: false,
