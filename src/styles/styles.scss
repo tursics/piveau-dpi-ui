@@ -11,8 +11,14 @@
 // Overwriting Modules styles
 
 // Details Page
+.dsd-header > div.flex-row {
+  flex-direction: column !important;
+  align-items: flex-start !important;
+}
+
 .dsd-title-tag {
-  // display: none !important;
+  color: var(--bayern);
+  margin-bottom: 5px;
 }
 
 .dataset-details-title {
@@ -24,8 +30,12 @@
   margin-bottom: 60px !important;
 }
 
-.dsd-header-catalogue .flag {
-  display: none;
+.dsd-description-show-more .small-icon {
+  float: none !important;
+}
+
+.dsd-description-show-more  {
+  box-shadow: none !important;
 }
 
 .dsd-download-all-distributions-button {
@@ -151,6 +161,11 @@
   display: none !important;
 }
 
+.dsd-item.additional-information table {
+  margin-top: 40px;
+  max-height: none !important;
+  background-color: transparent !important;
+}
 
 .additional-information-overlay {
   display: none;
@@ -161,14 +176,27 @@
 .cookie__bar__content{
   width: 50% !important;
 }
+
+// Catalogue page
+.catalog-flag {
+  display: none !important;
+}
+
 @media screen and (max-width:450px) {
   .cookie__bar__content, #deu-cookie-banner .cookie__bar__wrap{
     width: 100% !important;
   }
 }
 @media screen and (max-width: 991px) {
-
   // less than lg
+
+  .dataset-details-title.d-none {
+    display: inline !important;
+  }
+  .dsd-title-tag.d-none {
+    display: inline !important;
+  }
+
   .dsd-nav-button button {
     min-width: 200px !important;
     margin-bottom: 8px !important;
