@@ -1,15 +1,14 @@
 <template>
     <div class="position-relative">
       <!-- <h1> Distribution!!!</h1> -->
-      <div class="mb-3 d-flex flex-row flex-wrap flex-md-nowrap distributions__item">
-        <distribution-format
+      <div class="mb-3 d-flex flex-column flex-wrap flex-md-nowrap dsd-distribution-container">
+        <div class="dsd-distribution-details">
+          
+          <distribution-details
+          :getDistributionTitle="getDistributionTitle"
           :distribution="distribution"
           :getDistributionFormat="getDistributionFormat"
           :distributionFormatTruncated="distributionFormatTruncated"
-        />
-        <distribution-details
-          :getDistributionTitle="getDistributionTitle"
-          :distribution="distribution"
           :distributions="distributions"
           :distributionDescriptionIsExpanded="distributionDescriptionIsExpanded"
           :getDistributionDescription="getDistributionDescription"
@@ -30,7 +29,9 @@
         <distribution-added
           :date="addedDate"
         />
-        <distribution-actions
+        </div>
+        <div class="dsd-distribution-actions">
+          <distribution-actions
           :distribution="distribution"
           :distributions="distributions"
           :isUrlInvalid="isUrlInvalid"
@@ -47,6 +48,7 @@
           :replaceHttp="replaceHttp"
         />
       </div>
+        </div>
       <fading-distribution-overlay
         v-if="fading"
         :distributions="distributions"
@@ -75,10 +77,10 @@
   //   from "@/modules/datasetDetails/distributions/FadingDistributionOverlay";
   // import DistributionActions from "@/modules/datasetDetails/distributions/distributionActions/DistributionActions";
   // import DistributionAdded from "@/modules/datasetDetails/distributions/DistributionAdded";
+  import DistributionActions from "@/components/datasetDetails/distributions/DistributionActions.vue";
   import {
     truncate,
       DistributionAdded,
-      DistributionActions,
       FadingDistributionOverlay,
       DistributionFormat,
       DistributionDescription,
@@ -185,7 +187,7 @@
     font-size: 20px;
   }
   
-  .distributions__item {
+  .dsd-distribution-container {
     //position: relative;
     border-bottom: 1px solid rgba(0, 0, 0, 0.1);
   }

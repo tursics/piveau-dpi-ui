@@ -85,6 +85,7 @@
   <style scoped>
   .dsd-description-content {
     background-color: #F7F7F7;
+    padding: 30px 40px 40px 40px;
   }
 
   .dsd-description-content h2 {
@@ -96,6 +97,7 @@
   .dsd-description-show-more {
     width: 100%;
     color: black !important;
+    margin-top: 20px;
   }
 
   </style>

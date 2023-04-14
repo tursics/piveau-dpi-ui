@@ -63,8 +63,8 @@
 
 .distribution-format {
   margin: 0px !important;
-  margin-top: -15px !important;
-  margin-left: 10px !important;
+  // margin-top: -15px !important;
+  margin-left: 0 !important;
   width: 100px;
   white-space: nowrap;
 }
@@ -81,6 +81,7 @@
   border-radius: 6px;
   background-color: #D8F0FF;
   color: #131313 !important;
+  float: initial !important;
   // &[type="HTML"] {
   //   background-color: #285C76;
   // }
@@ -187,6 +188,13 @@
     width: 100% !important;
   }
 }
+
+@media screen and (min-width:768px) {
+  .distribution-format {
+    margin-top: -15px !important;
+  }
+}
+
 @media screen and (max-width: 991px) {
   // less than lg
 
