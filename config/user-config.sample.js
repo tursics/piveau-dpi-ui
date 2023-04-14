@@ -42,7 +42,7 @@ const glueConfig = {
       loginTitle: 'Login',
       loginURL: '/login',
       loginRedirectUri: '/',
-      
+
       logoutTitle: 'Abmelden',
       logoutURL: '/logout',
       logoutRedirectUri: '/',
