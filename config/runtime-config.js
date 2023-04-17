@@ -1,13 +1,13 @@
 /**
  * Configuration template file to bind specific properties from user-config.js to environment variables.
- * 
+ *
  * This object MUST be structurally identical to the standard user-config.sample.js file.
- * Each value MUST start with the $VUE_APP_ prefix and SHOULD be followed by their path, e.g. 
- * 
+ * Each value MUST start with the $VUE_APP_ prefix and SHOULD be followed by their path, e.g.
+ *
  * api: { baseUrl: '$VUE_APP_API_BASE_URL' }
- * 
+ *
  * Their corresponding environment variable keys MUST equal that value without the $ character, e.g.
- * 
+ *
  * VUE_APP_API_BASE_URL: '/base'
  */
 
@@ -58,6 +58,11 @@ export default {
     description: "$VUE_APP_METADATA_DESCRIPTION",
     keywords: "$VUE_APP_METADATA_KEYWORDS",
   },
+  datasetDetails: {
+    distributions: {
+      geoLink: "$VUE_APP_CONTENT_DATASETDETAILS_DISTRIBUTIONS_GEOLINK",
+    }
+  },
   content: {
     datasets: {
       facets: {
@@ -94,6 +99,7 @@ export default {
         descriptionMaxLines: "$VUE_APP_CONTENT_DATASETDETAILS_DISTRIBUTIONS_DESCRIPTION_MAX_LINES",
         descriptionMaxChars: "$VUE_APP_CONTENT_DATASETDETAILS_DISTRIBUTIONS_DESCRIPTION_MAX_CHARS",
         showValidationButton: "$VUE_APP_CONTENT_DATASETDETAILS_DISTRIBUTIONS_SHOW_VALIDATION_BUTTON",
+        geoLink: "$VUE_APP_CONTENT_DATASETDETAILS_DISTRIBUTIONS_GEOLINK",
       },
       pages: {
         isVisible: "$VUE_APP_CONTENT_DATASETDETAILS_PAGES_IS_VISIBLE",
@@ -163,7 +169,7 @@ export default {
       doiRegistrationService: {
         persistentIdentifierType: "$VUE_APP_CONTENT_DATA_PROVIDER_INTERFACE_DOI_REGISTRATION_SERVICE_PERSISTENT_IDENTIFIER_TYPE",
       },
-    }, 
+    },
   },
   languages: {
     useLanguageSelector: "$VUE_APP_LANGUAGES_USE_LANGUAGE_SELECTOR",
