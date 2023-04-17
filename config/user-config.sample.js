@@ -35,7 +35,7 @@ const glueConfig = {
     vueAppCorsproxyApiUrl: 'https://piveau-corsproxy-piveau.apps.osc.fokus.fraunhofer.de',
   },
   authentication: {
-    useService: true, 
+    useService: true,
     login: {
       useLogin: true,
 
@@ -54,10 +54,10 @@ const glueConfig = {
 
       // TODO: Do we need to include these properties? They seem to be default values that never change #2763
       'ssl-required': 'external',
-      'public-client': true, 
-      'verify-token-audience': true, 
-      'use-resource-role-mappings': true, 
-      'confidential-port': 0, 
+      'public-client': true,
+      'verify-token-audience': true,
+      'use-resource-role-mappings': true,
+      'confidential-port': 0,
     },
     rtp: {
       grand_type: 'urn:ietf:params:oauth:grant-type:uma-ticket',
@@ -70,7 +70,7 @@ const glueConfig = {
       base: '/', // TODO: Include piveau-header-footer instead of deu-header-footer to make test app working with default base path #2765
       mode: 'history',
     },
-    navigation: { 
+    navigation: {
       showSparql: false,
     },
     pagination: {
@@ -78,7 +78,7 @@ const glueConfig = {
       usePaginationArrows: true,
       useItemsPerPage: true,
       defaultItemsPerPage: 10, // TODO: Make use of this property #2764
-      defaultItemsPerPageOptions: [5, 10, 25, 50], 
+      defaultItemsPerPageOptions: [5, 10, 25, 50],
     },
   },
   metadata: {
@@ -86,27 +86,32 @@ const glueConfig = {
     description: 'A modern and customizable web application for data management of extensive data catalogs.',
     keywords: 'Open Data',
   },
+  datasetDetails: {
+    distributions: {
+      geoLink: 'https://geoportal.bayern.de/bayernatlas/?layers={type}||{accessUrl}',
+    }
+  },
   content: {
     datasets: {
       useSort: true,
-      useFeed: true, 
+      useFeed: true,
       useCatalogs: true,
       followKeywordLinks: 'nofollow',
-      maxKeywordLength: 15, 
+      maxKeywordLength: 15,
       facets: {
         useDatasetFacets: true,
         useDatasetFacetsMap: false,
-        showClearButton: false, 
-        showFacetsTitle: false, 
+        showClearButton: false,
+        showFacetsTitle: false,
         cutoff: 5 ,
-        MIN_FACET_LIMIT: 10, 
-        MAX_FACET_LIMIT: 50, 
-        FACET_OPERATORS: Object.freeze({ or: 'OR', and: 'AND' }), 
-        FACET_GROUP_OPERATORS: Object.freeze({ or: 'OR', and: 'AND' }), 
+        MIN_FACET_LIMIT: 10,
+        MAX_FACET_LIMIT: 50,
+        FACET_OPERATORS: Object.freeze({ or: 'OR', and: 'AND' }),
+        FACET_GROUP_OPERATORS: Object.freeze({ or: 'OR', and: 'AND' }),
         defaultFacetOrder: ['license', 'format', 'categories', 'catalog', 'publisher', 'country'],
         scoringFacets: {
           useScoringFacets: false, // TODO: Make use of this property #2764
-          defaultScoringFacets: { 
+          defaultScoringFacets: {
             excellentScoring: {
               id: 'excellentScoring',
               title: 'Excellent',
@@ -139,7 +144,7 @@ const glueConfig = {
         },
       },
     },
-    catalogs: { 
+    catalogs: {
       useSort: true, // TODO: Make use of this property #2764
       useCatalogCountries: true,
       defaultCatalogImagePath: '/flags',
@@ -157,7 +162,7 @@ const glueConfig = {
         defaultFacetOrder: ['country'],
       },
     },
-    datasetDetails: { 
+    datasetDetails: {
       header: {
         navigation: "top",
         hidePublisher: false,
@@ -246,7 +251,7 @@ const glueConfig = {
         },
       }
     },
-    maps: { 
+    maps: {
       mapVisible: false,
       useAnimation: true,
       location: [[52.526, 13.314], 10],
@@ -287,9 +292,9 @@ const glueConfig = {
       basePath: '/dpi',
       buttons: {
         Dataset: true,
-        Catalogue: false, 
+        Catalogue: false,
       },
-      doiRegistrationService: { 
+      doiRegistrationService: {
         persistentIdentifierType: 'eu-ra-doi',
       },
     },
