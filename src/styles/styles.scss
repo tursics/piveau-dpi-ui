@@ -310,6 +310,7 @@
   display: none !important;
 }
 
+
 .nav-tabs {
   border: none !important;
 }
@@ -393,3 +394,10 @@ button, .formulate-input-element--button--label{
   border-color: var(--bayern) !important;
 }
 
+.sub-navigation.navbar{
+  display: none;
+}
+
+.filters-group .router-link-inactive {
+  display: none !important;
+}
