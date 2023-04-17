@@ -3,11 +3,12 @@ import Vue from 'vue';
 import Router from 'vue-router';
 import { glueConfig as GLUE_CONFIG } from '../config/user-config';
 import {
+  Auth,
   DatasetDetailsCategories,
   DatasetDetailsQuality,
   DatasetDetailsSimilarDatasets,
   DatasetDetailsDataset,
-  // DatasetDetails,
+  DatasetDetails,
   MapBasic,
   MapBoundsReceiver,
   Datasets,
@@ -31,7 +32,7 @@ import Accessibility from "./pages/Accessibility.vue"
 import PrivacyPolicy from "./pages/PrivacyPolicy.vue"
 import LandingPage from "./pages/LandingPage.vue"
 import DataProvider from "./pages/DataProvider.vue"
-import DatasetDetails from "./components/DatasetDetails.vue"
+// import DatasetDetails from "./components/DatasetDetails.vue"
 
 
 Vue.use(Router);
@@ -217,6 +218,15 @@ const router = new Router({
         title,
       },
     },
+    {
+      path: '/logout',
+      name: 'Logout',
+      component: Auth,
+      meta: {
+        title,
+      },
+    },
+
     // {
     //   path: '/login',
     //   name: 'login',

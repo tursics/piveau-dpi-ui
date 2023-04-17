@@ -42,15 +42,15 @@ const glueConfig = {
       loginTitle: 'Login',
       loginURL: '/login',
       loginRedirectUri: '/',
-      
-      logoutTitle: 'Logout',
+
+      logoutTitle: 'Abmelden',
       logoutURL: '/logout',
       logoutRedirectUri: '/',
     },
     keycloak: {
       realm: 'piveau',
       clientId: 'piveau-hub-ui',
-      url: 'https://keycloak-piveau.apps.osc.fokus.fraunhofer.de/auth',
+      url: 'https://keycloak.opendata.bayern',
 
       // TODO: Do we need to include these properties? They seem to be default values that never change #2763
       'ssl-required': 'external',
@@ -82,7 +82,7 @@ const glueConfig = {
     },
   },
   metadata: {
-    title: 'piveau Hub-UI',
+    title: 'Open Data Bayern',
     description: 'A modern and customizable web application for data management of extensive data catalogs.',
     keywords: 'Open Data',
   },
@@ -103,7 +103,7 @@ const glueConfig = {
         MAX_FACET_LIMIT: 50, 
         FACET_OPERATORS: Object.freeze({ or: 'OR', and: 'AND' }), 
         FACET_GROUP_OPERATORS: Object.freeze({ or: 'OR', and: 'AND' }), 
-        defaultFacetOrder: ['license', 'format', 'categories', 'keywords', 'catalog', 'scoring', 'publisher', 'country'],
+        defaultFacetOrder: ['license', 'format', 'categories', 'catalog', 'publisher', 'country'],
         scoringFacets: {
           useScoringFacets: false, // TODO: Make use of this property #2764
           defaultScoringFacets: { 
@@ -176,7 +176,29 @@ const glueConfig = {
         descriptionMaxLines: 3,
         descriptionMaxChars: 250,
         showValidationButton: false, // TODO: Make use of this property #2764
+        geoLink: 'https://geoportal.bayern.de/bayernatlas/?layers={type}||{accessUrl}',
+
       },
+      downloadAs: {
+        // If true, enable it
+        enable: false,
+        // Corsproxy url
+        proxyUrl: 'https://piveau-corsproxy-piveau.apps.osc.fokus.fraunhofer.de',
+        // Convertion url
+        url: 'https://piveau-fifoc-piveau.apps.osc.fokus.fraunhofer.de/v1/convert',
+        // Converion formats
+        conversionFormats: [
+          { sourceFileFormat: 'HTML', targetFileFormat: [ 'html', 'pdf', 'docx', 'json', 'odt', 'rtf' ]},
+          { sourceFileFormat: 'CSV', targetFileFormat: [ 'csv', 'docx', 'html', 'json', 'odt', 'rtf', 'xls', 'xlsx', 'xml']},
+          { sourceFileFormat: 'JSON', targetFileFormat: [ 'json', 'xml', ]},
+          { sourceFileFormat: 'ODT', targetFileFormat: [ 'odt', 'docx', 'html', 'json', 'rtf' ]},
+          { sourceFileFormat: 'DOCX', targetFileFormat: [ 'docx', 'pptx', 'odt', 'pdf', 'txt', 'html', 'json', 'odt', 'rtf']},
+          { sourceFileFormat: 'XLSX', targetFileFormat: [ 'xlsx', 'csv',]},
+          { sourceFileFormat: 'XLS', targetFileFormat: [ 'xls', 'csv',]},
+          { sourceFileFormat: 'PDF', targetFileFormat: [ 'pdf', 'txt',]}
+        ]
+      },
+
       pages: {
         isVisible: false,
         displayAll: false,
@@ -218,7 +240,7 @@ const glueConfig = {
         displayAll: false,
         numberOfDisplayedQualityDistributions: 5,
         csvLinter: {
-          enable: true,
+          enable: false,
           displayAll: false,
           numberOfDisplayedValidationResults: 5,
         },

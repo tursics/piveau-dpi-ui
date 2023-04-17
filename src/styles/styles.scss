@@ -11,8 +11,14 @@
 // Overwriting Modules styles
 
 // Details Page
+.dsd-header > div.flex-row {
+  flex-direction: column !important;
+  align-items: flex-start !important;
+}
+
 .dsd-title-tag {
-  // display: none !important;
+  color: var(--bayern);
+  margin-bottom: 5px;
 }
 
 .dataset-details-title {
@@ -24,8 +30,16 @@
   margin-bottom: 60px !important;
 }
 
-.dsd-header-catalogue .flag {
-  display: none;
+.dsd-description-show-more .small-icon {
+  float: none !important;
+}
+
+.dsd-description-show-more  {
+  box-shadow: none !important;
+}
+
+.dsd-download-all-distributions-button {
+  display: none !important;
 }
 
 .download-all-btn {
@@ -49,8 +63,8 @@
 
 .distribution-format {
   margin: 0px !important;
-  margin-top: -15px !important;
-  margin-left: 10px !important;
+  // margin-top: -15px !important;
+  margin-left: 0 !important;
   width: 100px;
   white-space: nowrap;
 }
@@ -67,6 +81,7 @@
   border-radius: 6px;
   background-color: #D8F0FF;
   color: #131313 !important;
+  float: initial !important;
   // &[type="HTML"] {
   //   background-color: #285C76;
   // }
@@ -147,6 +162,11 @@
   display: none !important;
 }
 
+.dsd-item.additional-information table {
+  margin-top: 40px;
+  max-height: none !important;
+  background-color: transparent !important;
+}
 
 .additional-information-overlay {
   display: none;
@@ -157,14 +177,34 @@
 .cookie__bar__content{
   width: 50% !important;
 }
+
+// Catalogue page
+.catalog-flag {
+  display: none !important;
+}
+
 @media screen and (max-width:450px) {
   .cookie__bar__content, #deu-cookie-banner .cookie__bar__wrap{
     width: 100% !important;
   }
 }
-@media screen and (max-width: 991px) {
 
+@media screen and (min-width:768px) {
+  .distribution-format {
+    margin-top: -15px !important;
+  }
+}
+
+@media screen and (max-width: 991px) {
   // less than lg
+
+  .dataset-details-title.d-none {
+    display: inline !important;
+  }
+  .dsd-title-tag.d-none {
+    display: inline !important;
+  }
+
   .dsd-nav-button button {
     min-width: 200px !important;
     margin-bottom: 8px !important;
@@ -197,14 +237,7 @@
   background-color: #F7F7F7 !important;
 }
 
-// not wanted for bayern
-.sub-navigation,
-.leaflet-container,
-.map-modal-button,
-.settings-facet,
-.facets-show-more {
-  display: none;
-}
+
 
 // DatasetFacets
 .list-group-item {
@@ -269,6 +302,7 @@
 .filters-group .router-link-active {
   display: none !important;
 }
+
 
 .nav-tabs {
   border: none !important;
@@ -338,4 +372,31 @@
 // externals / bootstrap
 .tooltip-inner {
   text-align: left;
+}
+
+.form-label{
+  font-family: -apple-system, BlinkMacSystemFont, "Noto Sans", sans-serif;
+}
+
+button, .formulate-input-element--button--label{
+  font-family: -apple-system, BlinkMacSystemFont, "Noto Sans", sans-serif !important;
+}
+.submit-label{
+  font-family: -apple-system, BlinkMacSystemFont, "Noto Sans", sans-serif !important;
+  background-color: var(--bayern) !important;
+  border-color: var(--bayern) !important;
+}
+
+// not wanted for bayern
+.sub-navigation.navbar,
+.leaflet-container,
+.map-modal-button,
+.settings-facet,
+button.btn.facets-show-more {
+  display: none;
+}
+
+
+.filters-group .router-link-inactive {
+  display: none !important;
 }

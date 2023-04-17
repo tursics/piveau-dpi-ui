@@ -8,6 +8,7 @@
   }
   .lp-first-layer {
     height: calc(100vh - 154px);
+    min-height: 500px;
     z-index: 1;
   }
 
@@ -36,11 +37,19 @@
   }
 
   .fl-subtitle {
-    size: 1.25rem;
+    font-size: 1.25rem;
     line-height: 150%;
     margin-bottom: 60px;
     margin-top: 5px;
     padding-right: 5em;
+  }
+
+  .fl-btns-container {
+
+  }
+
+  .fl-main-btn:hover {
+    color: white !important;
   }
 
   .fl-side-image {
@@ -306,14 +315,16 @@
     font-size: 16px;
     letter-spacing: 4%;
     width: fit-content;
+    margin-left: 10px;
+    margin-right: 10px;
   }
 
   .primary-button.inverted {
     background-color: transparent;
     border-color: transparent;
     color: var(--bayern);
-    font-family: 'Noto Sans';
-    margin-left: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
   }
 
   .primary-button.byte {
@@ -367,6 +378,11 @@
 
     .fl-container-left {
       margin: 0;
+    }
+
+    .fl-btns-container {
+      justify-content: center !important;
+      height: fit-content;
     }
 
     .fl-banner, .sl-text, .tl-text-left, .fol-container, .fil-header, .sil-header {
@@ -439,6 +455,6 @@
     }
 
     .fl-container-left {
-      margin-top: 40px;
+      margin-top: 20px;
     }
   }

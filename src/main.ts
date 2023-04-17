@@ -56,7 +56,7 @@ import {
   dateFilters,
   AppSnackbar,
   AppConfirmationDialog,
-  vueKeycloak,
+ // vueKeycloak,
   bulkDownloadCorsProxyService,
   corsProxyService,
   runtimeConfigurationService,
@@ -71,6 +71,23 @@ import {
   configureModules,
   SelectedFacetsOverview
 } from '@piveau/piveau-hub-ui-modules';
+import DatasetDetailsHeader from "@/components/datasetDetails/DatasetDetailsHeader.vue";
+import DistributionDetails from "@/components/datasetDetails/distributions/DistributionDetails.vue";
+import DatasetDetailsDescription from "@/components/datasetDetails/DatasetDetailsDescription.vue";
+import Distribution from "@/components/datasetDetails/distributions/Distribution.vue";
+import DistributionActions from "@/components/datasetDetails/distributions/DistributionActions.vue";
+
+// Import custom services
+import vueKeycloak from "@/services/keycloakService"
+
+
+// Import custom services
+import vueKeycloak from "@/services/keycloakService"
+
+
+// Import custom services
+import vueKeycloak from "@/services/keycloakService"
+
 
 Vue.config.devtools = true;
 
@@ -78,6 +95,13 @@ Vue.use(runtimeConfigurationService, runtimeConfig, { baseConfig: GLUE_CONFIG, d
 const env = Vue.prototype.$env;
 
 configureModules({
+  components: {
+    DatasetDetailsHeader: DatasetDetailsHeader,
+    DatasetDetailsDescription: DatasetDetailsDescription,
+    DistributionDetails: DistributionDetails,
+    Distribution: Distribution,
+    DistributionActions: DistributionActions
+  },
   services: GLUE_CONFIG.services,
   serviceParams: {
     baseUrl: env.api.baseUrl,
@@ -193,7 +217,7 @@ Vue.use(UniversalPiwik, {
       }
       if (getCookie('noTracking') == "true") {
         _paq.push(['requireCookieConsent'])
-      } 
+      }
     },
   },
 });
@@ -244,6 +268,7 @@ require('popper.js');
 require('bootstrap');
 
 require('./styles/styles.scss');
+require('./styles/dpi_styles.scss');
 
 require('../node_modules/@piveau/piveau-hub-ui-modules/dist/piveau-hub-ui-modules.css')
 
