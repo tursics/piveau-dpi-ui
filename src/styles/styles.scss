@@ -364,7 +364,7 @@
   background-color: #D4EDFC !important;
 }
 
-.dataset-info-box-footer-catalog {
+.dataset-info-box-footer-catalog.d-flex {
   display: none !important;
 }
 
@@ -391,7 +391,7 @@ button, .formulate-input-element--button--label{
 .sub-navigation.navbar,
 .leaflet-container,
 .map-modal-button,
-.settings-facet,
+.settings-facet.row,
 button.btn.facets-show-more {
   display: none;
 }
