@@ -237,14 +237,7 @@
   background-color: #F7F7F7 !important;
 }
 
-// not wanted for bayern
-.sub-navigation,
-.leaflet-container,
-.map-modal-button,
-.settings-facet,
-.facets-show-more {
-  display: none;
-}
+
 
 // DatasetFacets
 .list-group-item {
@@ -394,9 +387,15 @@ button, .formulate-input-element--button--label{
   border-color: var(--bayern) !important;
 }
 
-.sub-navigation.navbar{
+// not wanted for bayern
+.sub-navigation.navbar,
+.leaflet-container,
+.map-modal-button,
+.settings-facet,
+button.btn.facets-show-more {
   display: none;
 }
+
 
 .filters-group .router-link-inactive {
   display: none !important;
