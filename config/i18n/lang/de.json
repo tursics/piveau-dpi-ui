@@ -15,7 +15,7 @@
             "relatedResources": "Zugehörige Resourcen",
             "pageDescriptionPublisher": "Fügen Sie Ihrem Datensatz Herausgebertyp, Name und Homepage hinzu!",
             "tooltipTitle": "Geben Sie hier den Titel Ihres Datensatzes ein!",
-            "linkedData": "Verknüpfte Daten",
+            "linkedData": "Beschreibung speichern",
             "numSeries": "Anzahl der Datenreihen",
             "releaseDate": "Veröffentlichungsdatum",
             "yes": "Ja",
@@ -1502,7 +1502,7 @@
             "cite": "Datensatz zitieren",
             "relatedResources": "Damit zusammenhängende Ressourcen",
             "share": "Teilen",
-            "geoVisualisation": "Geo-Visualisierung öffnen",
+            "geoVisualisation": "Im BayernAtlas sehen",
             "download": "Download",
             "intro": {
                 "distribution": "Im Folgenden sind die Qualitätsmessungen aller Distributionen des Datensatzes aufgeführt. Informationen zu den Parametern, die wir für Indikatormessungen verwenden, finden Sie auf unserer <a href='/mqa/methodology?locale={locale}'>Methodikseite</a>.",
@@ -2010,8 +2010,8 @@
             "msg": "HIER IMPRESSUM EINFÜGEN"
         },
         "cookieConsent": {
-            "accept": "Alle Cookies akzeptieren",
-            "decline": "Nur technisch notwendige Cookies akzeptieren",
+            "accept": "Nur technisch notwendige Cookies akzeptieren",
+            "decline": "Alle Cookies Akzeptieren",
             "text": "Wir verwenden Cookies auf dieser Website, um Ihr Nutzererlebnis zu verbessern",
             "more": "Mehr Informationen"
         }
