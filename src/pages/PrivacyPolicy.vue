@@ -294,7 +294,7 @@ export default {
     },
     setCookie(key, value) {
 
-      tinyCookie.set(`${key}`, `${value}`, { expires: "100D", secure: true  });
+      tinyCookie.set(`${key}`, `${value}`, { expires: "30D", secure: true  });
 
     },
     initMatomo(){

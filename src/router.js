@@ -13,7 +13,7 @@ import {
   MapBoundsReceiver,
   Datasets,
   Catalogues,
-  NotFound,
+  //NotFound,
   SparqlSearch,
   // Imprint,
   // PrivacyPolicy,
@@ -27,6 +27,7 @@ import {
   UserCataloguesPage,
   decode,
 } from "@piveau/piveau-hub-ui-modules";
+import NotFound from "./pages/NotFound.vue"
 import Imprint from "./pages/Imprint.vue"
 import Accessibility from "./pages/Accessibility.vue"
 import PrivacyPolicy from "./pages/PrivacyPolicy.vue"
