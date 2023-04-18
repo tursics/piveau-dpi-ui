@@ -327,6 +327,10 @@
     margin-right: 10px;
   }
 
+  .primary-button.underlined {
+    text-decoration: underline;
+  }
+
   .primary-button.byte {
     background-color: var(--byte);
     border-color: var(--byte);
