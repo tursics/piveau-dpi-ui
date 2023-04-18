@@ -12,7 +12,7 @@
               </span>
               <div class="fl-btns-container d-flex flex-wrap">
                 <router-link class="primary-button fl-main-btn" to="/datasets">Daten entdecken</router-link>
-                <router-link class="primary-button inverted" to="/dataprovider">Daten liefern</router-link>
+                <router-link class="primary-button inverted underlined" to="/dataprovider">Daten liefern</router-link>
               </div>
             </div>
           </div>
