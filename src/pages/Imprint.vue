@@ -106,6 +106,15 @@
           oder Nichtnutzung von Informationen Dritter entstehen, haftet allein der jeweilige Anbieter der Seite.
         </p>
       </section>
+
+      <section>
+        <h3 class="bold-text">Gender-Hinweis</h3><br>
+        <p>
+          Aus Gründen der leichteren Lesbarkeit und der Nutzerfreundlichkeit wird auf die gleichzeitige Verwendung der
+          männlichen und weiblichen Personenbezeichnung verzichtet.
+          Die Verwendung der männlichen Form schließt die weibliche Form mit ein.
+        </p>
+      </section>
     </div>
   </div>
 </template>
