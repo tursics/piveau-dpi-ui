@@ -35,7 +35,14 @@
   </template>
   
   <script>
-  import {AppLink, LinkedDataButtonsDropdown, DistributionDownload, DistributionOptionsDropdown} from "@piveau/piveau-hub-ui-modules"
+  import {AppLink, 
+    LinkedDataButtonsDropdown,
+    DistributionDownload, 
+    DistributionOptionsDropdown
+  } from "@piveau/piveau-hub-ui-modules"
+  // import DistributionOptionsDropdown from "./DistributionOptionsDropdown.vue"
+  // import DistributionDownload from "./DistributionDownload.vue"
+  // import LinkedDataButtonsDropdown from "./LinkedDataButtonsDropdown.vue"
 
   export default {
     name: "DistributionActions",

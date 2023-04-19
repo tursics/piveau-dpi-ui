@@ -77,7 +77,7 @@
   //   from "@/modules/datasetDetails/distributions/FadingDistributionOverlay";
   // import DistributionActions from "@/modules/datasetDetails/distributions/distributionActions/DistributionActions";
   // import DistributionAdded from "@/modules/datasetDetails/distributions/DistributionAdded";
-  import DistributionActions from "@/components/datasetDetails/distributions/DistributionActions.vue";
+  import DistributionActions from "@/components/datasetDetails/distributions/distributionActions/DistributionActions.vue";
   import {
     truncate,
       DistributionAdded,

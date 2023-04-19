@@ -75,7 +75,6 @@ import DatasetDetailsHeader from "@/components/datasetDetails/DatasetDetailsHead
 import DistributionDetails from "@/components/datasetDetails/distributions/DistributionDetails.vue";
 import DatasetDetailsDescription from "@/components/datasetDetails/DatasetDetailsDescription.vue";
 import Distribution from "@/components/datasetDetails/distributions/Distribution.vue";
-import DistributionActions from "@/components/datasetDetails/distributions/DistributionActions.vue";
 
 // Import custom services
 import vueKeycloak from "@/services/keycloakService"
@@ -100,7 +99,6 @@ configureModules({
     DatasetDetailsDescription: DatasetDetailsDescription,
     DistributionDetails: DistributionDetails,
     Distribution: Distribution,
-    DistributionActions: DistributionActions
   },
   services: GLUE_CONFIG.services,
   serviceParams: {

@@ -92,6 +92,7 @@
     color: var(--bayern);
     margin-top: 40px;
     margin-bottom: 40px;
+    font-size: 1.5rem;
   }
 
   .dsd-description-show-more {
