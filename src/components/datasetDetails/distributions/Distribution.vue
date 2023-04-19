@@ -1,6 +1,5 @@
 <template>
     <div class="position-relative">
-      <!-- <h1> Distribution!!!</h1> -->
       <div class="mb-3 d-flex flex-column flex-wrap flex-md-nowrap dsd-distribution-container">
         <div class="dsd-distribution-details">
           
@@ -166,6 +165,18 @@
     padding-left: 0 !important;
     padding-top: 1% !important;
     padding-bottom: 1% !important;
+  }
+
+  .dsd-distribution-actions {
+    margin: 10px 40px;
+    // padding-left: 30px;
+  }
+
+  @media screen and (max-width: 991px){
+    .dsd-distribution-actions {
+    margin: 10px 0;
+    // padding-left: 30px;
+    }
   }
   
   /*** BOOTSTRAP ***/
