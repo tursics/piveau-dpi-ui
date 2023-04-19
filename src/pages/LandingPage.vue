@@ -27,9 +27,13 @@
           </div>
           <div class="sl-text d-flex flex-column">
             <span class="section-title">UNSERE VISION</span>
-            <h2 class="sl-banner"><span>Wäre es nicht <br><span class="byte-color">toll</span>, wenn..</span></h2>
-            <span class="sl-subtitle">...offene Daten aus Bayern von allen frei genutzt,<br>
-                  weiterverwendet und geteilt werden könnten?</span>
+            <h2 class="sl-banner">
+              <span>Ein besseres Bayern</span>
+              <span>durch Daten: </span>
+              <span class="byte-color">Einfach,</span>
+              <span class="byte-color">vertrauens&shy;würdig,</span>
+              <span class="byte-color">vernetzt.</span>
+            </h2>
           </div>
         </div>
         <div class="layer lp-third-layer">
