@@ -3,9 +3,9 @@
     <h1 class="title bold-text">Impressum</h1>
     <div class="container">
       <section>
-        <h3 class="bold-text">Herausgeber</h3> <br>
         <p>
-          <b>byte – Bayerische Agentur für Digitales GmbH Oskar-von-Miller-Ring 35</b><br>
+          <b>byte – Bayerische Agentur für Digitales GmbH</b><br>
+          Oskar-von-Miller-Ring 35 <br>
           80333 München <br>
           Telefon: 0162 / 2019793 <br>
           E-Mail: <a href="mailto:kontakt@byte.bayern">kontakt@byte.bayern</a><br>
@@ -25,7 +25,6 @@
       <section>
         <h3 class="bold-text">Verantwortlich für den Inhalt</h3> <br>
         <p>
-          Vertretungsberechtigte: <br>
           Antonia Zierer (Geschäftsführerin) <br>
           Thorsten Kühnel (Geschäftsführer) <br>
         </p>
@@ -51,12 +50,12 @@
         </ul>
         </p>
         <p>
-          Sie dürfen von Ihnen nur zum privaten und sonstigen eigenen Gebrauch im Rahmen des § 53 Urheberrechtsgesetz
-          (UrhG) verwendet werden. Eine Vervielfältigung oder Verwendung dieser Seiten oder Teilen davon in anderen
-          elektronischen oder gedruckten Publikationen und deren Veröffentlichung ist nur mit unserer Einwilligung
-          gestattet. Diese erteilen auf Anfrage die für den Inhalt Verantwortlichen. Weiterhin können Texte, Bilder,
-          Grafiken und sonstige Dateien ganz oder teilweise dem Urheberrecht Dritter unterliegen. Auch über das Bestehen
-          möglicher Rechte Dritter geben Ihnen die für den Inhalt Verantwortlichen nähere Auskünfte.
+          Die dem Urheberrecht unterliegenden Internetseiten oder Teile davon dürfen von Ihnen nur zum privaten und
+          sonstigen eigenen Gebrauch im Rahmen des § 53 Urheberrechtsgesetz (UrhG) oder zu sonstigen gesetzlich gestatteten
+          Zwecken verwendet werden. Eine Vervielfältigung oder Verwendung in anderen elektronischen oder gedruckten Publikationen
+          und deren Veröffentlichung ist nur mit unserer Einwilligung gestattet. Diese erteilen auf Anfrage die für den Inhalt
+          Verantwortlichen. Weiterhin können Texte, Bilder, Grafiken und sonstige Dateien ganz oder teilweise dem Urheberrecht
+          Dritter unterliegen. Auch über das Bestehen möglicher Rechte Dritter geben Ihnen die für den Inhalt Verantwortlichen nähere Auskünfte.
         </p>
         <p>
           Der Nachdruck und die Auswertung von Pressemitteilungen und Reden sind mit Quellenangabe allgemein gestattet.
@@ -85,6 +84,8 @@
           Richtigkeit,
           Vollständigkeit und Verfügbarkeit der bereit gestellten Informationen können wir allerdings nicht übernehmen.
           Ein Vertragsverhältnis mit den Nutzern des Internetangebots kommt nicht zustande.
+        </p>
+        <p>
           Wir haften nicht für Schäden, die durch die Nutzung dieses Internetangebots entstehen.
           Dieser Haftungsausschluss gilt nicht, soweit die Vorschriften des § 839 BGB
           (Haftung bei Amtspflichtverletzung) einschlägig sind.
@@ -98,14 +99,11 @@
         <p>
           Von unseren eigenen Inhalten sind Querverweise („Links“) auf die Webseiten anderer Anbieter zu unterscheiden.
           Durch diese Links ermöglichen wir lediglich den Zugang zur Nutzung fremder Inhalte nach § 8 Telemediengesetz.
-          Bei der erstmaligen Verknüpfung mit diesen Internetangeboten haben wir diese fremden Inhalte daraufhin
-          überprüft,
-          ob durch sie eine mögliche zivilrechtliche oder strafrechtliche Verantwortlichkeit ausgelöst wird.
-          Wir können diese fremden Inhalte aber nicht ständig auf Veränderungen überprüfen und daher auch keine
-          Verantwortung dafür übernehmen.
-          Für illegale, fehlerhafte oder unvollständige Inhalte und insbesondere für Schäden,
-          die aus der Nutzung oder Nichtnutzung von Informationen Dritter entstehen, haftet allein der jeweilige Anbieter
-          der Seite.
+          Bei der erstmaligen Verknüpfung mit diesen Internetangeboten haben wir diese fremden Inhalte in zumutbarem Umfang
+          daraufhin überprüft, ob durch sie eine mögliche zivilrechtliche oder strafrechtliche Verantwortlichkeit ausgelöst wird.
+          Wir können diese fremden Inhalte aber nicht ständig auf Veränderungen überprüfen und daher auch keine Verantwortung
+          dafür übernehmen. Für illegale, fehlerhafte oder unvollständige Inhalte und insbesondere für Schäden, die aus der Nutzung
+          oder Nichtnutzung von Informationen Dritter entstehen, haftet allein der jeweilige Anbieter der Seite.
         </p>
       </section>
 
@@ -117,7 +115,6 @@
           Die Verwendung der männlichen Form schließt die weibliche Form mit ein.
         </p>
       </section>
-
     </div>
   </div>
 </template>
