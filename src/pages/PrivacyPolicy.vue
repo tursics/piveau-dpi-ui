@@ -3,13 +3,12 @@
     <h1 class="bold-text title">Datenschutzerklärung</h1>
     <p>
       Diese Datenschutzerklärung bezieht sich auf die Verarbeitung personenbezogener Daten im Rahmen
-      dieses
-      Internetauftritts,
-      einschließlich der dort angebotenen Dienste. <br>
-      <br>
+      dieses Internetauftritts, einschließlich der dort unmittelbar angebotenen Dienste. Sie bezieht nicht
+      auf die Verarbeitung personenbezogener Daten auf Seiten Dritter, auf die wir über Links verweisen.
+    </p>
+    <p>
       Für nähere Informationen zur Verarbeitung Ihrer personenbezogenen Daten können Sie uns unter
-      den genannten
-      Kontaktdaten unter “Allgemeine Hinweise” erreichen.
+      den genannten Kontaktdaten unter “Allgemeine Hinweise” erreichen.
     </p>
     <div class="main-section">
       <h3 class="bold-text title">Allgemeine Hinweise</h3>
@@ -29,45 +28,37 @@
         <h4 class="bold-text">Zwecke und Rechtsgrundlagen für die Verarbeitung personenbezogener
           Daten</h4><br>
         <p>
-          Bei der Verarbeitung Ihrer personenbezogenen Daten werden die Bestimmungen der
-          Datenschutzgrundverordnung
-          (DSGVO) und alle sonstigen geltenden datenschutzrechtlichen Bestimmungen eingehalten.
-          Rechtsgrundlagen für die
-          Datenverarbeitung ergeben sich insbesondere aus Art. 6 DSGVO. Wir verwenden Ihre Daten zur
-          Geschäftsanbahnung,
-          zur Erfüllung vertraglicher und gesetzlicher Pflichten, zur Durchführung des
-          Vertragsverhältnisses, zum Anbieten
-          von Produkten und Dienstleistungen sowie zur Stärkung der Kundenbeziehung, was auch
-          Analysen zu Marketingzwecken
-          und Direktwerbung beinhalten kann.
+          Bei der Verarbeitung Ihrer personenbezogenen Daten werden die Bestimmungen
+          der Datenschutzgrundverordnung (DSGVO) und alle sonstigen geltenden datenschutzrechtlichen
+          Bestimmungen eingehalten. Wir verwenden Ihre Daten zur ordnungsgemäßen Erbringung der von
+          uns angebotenen Dienste. Rechtsgrundlagen für die Datenverarbeitung sind insbesondere
+          Art. 6 Abs. 1 Buchst. f) und e) DSGVO.
         </p>
         <p>
-          Ihre Einwilligung stellt ebenfalls eine datenschutzrechtliche Erlaubnisvorschrift dar.
-          Hierbei klären wir Sie
-          über die Zwecke der Datenverarbeitung und über Ihr Widerrufsrecht auf. Sollte sich die
-          Einwilligung auch auf die
-          Verarbeitung besonderer Kategorien von personenbezogenen Daten beziehen, werden wir Sie in
-          der Einwilligung
-          ausdrücklich darauf hinweisen.
+          Sollten Sie in die Datenverarbeitung eingewilligt haben,
+          stützt sich die Datenverarbeitung auf Art. 6 Abs. 1 Buchstabe a) DSVGO.
         </p>
         <p>
-          Eine Verarbeitung besonderer Kategorien personenbezogener Daten i.S.v. Art. 9 Absatz 1
-          DSGVO erfolgt nur dann,
-          wenn dies aufgrund rechtlicher Vorschriften erforderlich ist und kein Grund zu der Annahme
-          besteht, dass Ihr
-          schutzwürdiges Interesse an dem Ausschluss der Verarbeitung überwiegt.
+          Eine Verarbeitung besonderer Kategorien personenbezogener Daten i.S.v. Art. 9 Absatz 1 DSGVO
+          erfolgt nur dann, wenn dies aufgrund rechtlicher Vorschriften erforderlich ist und kein Grund
+          zu der Annahme besteht, dass Ihr schutzwürdiges Interesse an dem Ausschluss der Verarbeitung überwiegt.
         </p>
       </section>
 
       <section>
-        <h4 class="bold-text">Empfänger von personenbezogenen Daten</h4><br>
+        <h4 class="bold-text">Empfänger und Kategorien von Empfängern der personenbezogenen Daten</h4><br>
         <p>
           Der technische Betrieb unserer Datenverarbeitungssysteme erfolgt durch:
         </p>
         <p>
           Daten-Kompetenzzentrum Städte und Regionen DKSR GmbH <br>
-          Am Karlsbad 16, D10785 Berlin <br>
-          E-Mail: <a href="mailto:info@dksr.city">info@dksr.city</a> <br>
+          Am Karlsbad 16, D10785 Berlin als Auftragsverarbeiter
+        </p>
+        <p>
+          mit Nutzung der Open Telekom Cloud <br>
+          T-Systems International GmbH <br>
+          Hahnstraße 43d <br>
+          D-60528 Frankfurt am Main
         </p>
         <p>
           Gegebenenfalls werden Ihre Daten an die zuständigen Aufsichts- und
@@ -87,8 +78,7 @@
         <h4 class="bold-text">Dauer der Speicherung der personenbezogenen Daten</h4><br>
         <p>
           Ihre Daten werden nur so lange gespeichert, wie dies für die Erreichung des jeweiligen
-          Speicherzwecks
-          erforderlich ist oder dies durch gesetzliche Aufbewahrungsfristen vorgeschrieben ist.
+          Speicherzwecks erforderlich oder durch gesetzliche Aufbewahrungsfristen vorgeschrieben ist.
         </p>
       </section>
 
@@ -97,41 +87,35 @@
         <p>Soweit wir von Ihnen personenbezogene Daten verarbeiten, stehen Ihnen als Betroffener
           nachfolgende Rechte zu:
         </p>
-        <p>
-          <ul>
-            <li>Werden Ihre personenbezogenen Daten verarbeitet, so haben Sie das Recht, Auskunft über
-              die zu Ihrer Person
-              gespeicherten Daten zu erhalten (Art. 15 DSGVO).
-            </li>
-            <li>Sollten unrichtige personenbezogene Daten verarbeitet werden, steht Ihnen ein Recht
-              auf Berichtigung zu.
-              Unter Berücksichtigung der Zwecke der Verarbeitung haben Sie ebenfalls das Recht, die
-              Vervollständigung
-              unvollständiger personenbezogener Daten – auch mittels einer ergänzenden Erklärung – zu
-              verlangen (Art. 16
-              DSGVO).
-            </li>
-            <li>Liegen die gesetzlichen Voraussetzungen vor, so können Sie die Löschung oder
-              Einschränkung der Verarbeitung
-              verlangen, sowie Widerspruch gegen die Verarbeitung einlegen (Art. 17, 18 und 21 DSGVO).
-            </li>
-            <li>Wenn Sie in die Verarbeitung eingewilligt haben oder ein Vertrag zur Datenverarbeitung
-              besteht und die
-              Datenverarbeitung mithilfe automatisierter Verfahren durchgeführt wird, steht Ihnen
-              gegebenenfalls ein Recht
-              auf Datenübertragbarkeit zu (Art. 20 DSGVO).
-            </li>
-            <li>Falls Sie in die Verarbeitung eingewilligt haben und die Verarbeitung auf dieser
-              Einwilligung beruht, können
-              Sie die Einwilligung jederzeit für die Zukunft widerrufen. Die Rechtmäßigkeit, der
-              aufgrund der Einwilligung
-              bis zum Widerruf erfolgten Datenverarbeitung wird durch diesen nicht berührt.
-            </li>
-          </ul>
-        </p>
-        <p>Ausführlichere Informationen zu diesen Rechten erteilt Ihnen auch unser behördlicher
-          Datenschutzbeauftragter.
-        </p>
+        <ul>
+          <li>Werden Ihre personenbezogenen Daten verarbeitet, so haben Sie das Recht, Auskunft über
+            die zu Ihrer Person
+            gespeicherten Daten zu erhalten (Art. 15 DSGVO).
+          </li>
+          <li>Sollten unrichtige personenbezogene Daten verarbeitet werden, steht Ihnen ein Recht
+            auf Berichtigung zu.
+            Unter Berücksichtigung der Zwecke der Verarbeitung haben Sie ebenfalls das Recht, die
+            Vervollständigung
+            unvollständiger personenbezogener Daten – auch mittels einer ergänzenden Erklärung – zu
+            verlangen (Art. 16
+            DSGVO).
+          </li>
+          <li>Liegen die gesetzlichen Voraussetzungen vor, so können Sie die Löschung oder
+            Einschränkung der Verarbeitung
+            verlangen, sowie Widerspruch gegen die Verarbeitung einlegen (Art. 17, 18 und 21 DSGVO).
+          </li>
+          <li>Wenn Sie in die Verarbeitung eingewilligt haben oder ein Vertrag zur Datenverarbeitung
+            besteht und die
+            Datenverarbeitung mithilfe automatisierter Verfahren durchgeführt wird, steht Ihnen
+            gegebenenfalls ein Recht
+            auf Datenübertragbarkeit zu (Art. 20 DSGVO).
+          </li>
+          <li>
+            Falls Sie in die Verarbeitung eingewilligt haben und die Verarbeitung auf dieser Einwilligung beruht,
+            können Sie die Einwilligung jederzeit für die Zukunft widerrufen. Die Rechtmäßigkeit, der aufgrund der
+            Einwilligung bis zum Widerruf erfolgten Datenverarbeitung wird durch diesen nicht berührt.
+          </li>
+        </ul>
       </section>
 
       <section>
@@ -142,38 +126,20 @@
           können Sie unter folgenden Kontaktdaten erreichen:
         </p>
         <p>
-          Postanschrift: <br>
-          Postfach 22 12 19, <br>
-          80502 München <br>
+          Postanschrift: Postfach 22 12 19, 80502 München <br>
           Adresse: Wagmüllerstraße 18, 80538 München <br>
           Telefon: 089 / 212672-0 <br>
           Telefax: 089 / 212672-50 <br>
-          E-Mail: <a
-          href="mailto:poststelle@datenschutz-bayern.de">poststelle@datenschutz-bayern.de</a> <br>
+          E-Mail: <a href="mailto:poststelle@datenschutz-bayern.de">poststelle@datenschutz-bayern.de</a> <br>
           Internet: <a href="https://www.datenschutz-bayern.de/">www.datenschutz-bayern.de</a> <br>
         </p>
       </section>
     </div>
     <div class="main-section">
-      <h3 class="bold-text title">Hinweise zum Internetangebot</h3>
-      <section>
-        <h4 class="bold-text">Technische Umsetzung</h4><br>
-        <p>
-          Unser Web-Server wird durch die Daten-Kompetenzzentrum Städte und Regionen DKSR GmbH
-          betrieben. Die von Ihnen im
-          Rahmen des Besuchs unseres Webauftritts übermittelten personenbezogenen Daten werden daher
-          in unserem Auftrag
-          durch Daten-Kompetenzzentrum Städte und Regionen DKSR GmbH verarbeitet:
-        </p>
-        <p>
-          Daten-Kompetenzzentrum Städte und Regionen DKSR GmbH <br>
-          Am Karlsbad 16, D10785 Berlin <br>
-          E-Mail: <a href="mailto:info@dksr.city">info@dksr.city</a><br>
-        </p>
-      </section>
+      <h3 class="bold-text title">Besondere Hinweise zum Internetangebot</h3>
 
       <section>
-        <h4 class="bold-text">Protokollierung</h4><br>
+        <h4 class="bold-text">Bereitstellung der Webseite - Protokollierung</h4>
         <p>
           Wenn Sie diese oder andere Internetseiten aufrufen, übermitteln Sie über Ihren
           Internetbrowser Daten an unseren
@@ -181,7 +147,6 @@
           zwischen Ihrem
           Internetbrowser und unserem Webserver aufgezeichnet:
         </p>
-        <p>
         <ul>
           <li>Datum und Uhrzeit der Anforderung</li>
           <li>Name der angeforderten Datei</li>
@@ -191,23 +156,34 @@
           <li>vollständige IP-Adresse des anfordernden Rechners</li>
           <li>übertragene Datenmenge</li>
         </ul>
-        </p>
         <p>
-          Aus Gründen der technischen Sicherheit, insbesondere zur Abwehr von Angriffsversuchen auf
-          unseren Webserver,
-          werden diese Daten von uns gespeichert. Nach spätestens sieben Tagen werden die Daten
-          durch Verkürzung der
-          IP-Adresse auf Domain-Ebene anonymisiert, so dass es nicht mehr möglich ist, einen Bezug
-          auf einzelne Nutzer
-          herzustellen.
+          Aus Gründen der technischen Sicherheit, insbesondere zur Abwehr von Angriffsversuchen
+          auf unseren Webserver, werden diese Daten von uns gespeichert. Die IP-Adresse des anfordernden
+          Rechners wird übertragen, aber durch uns sofort ersetzt,so dass es nicht mehr möglich ist, einen
+          Bezug auf einzelne Nutzer herzustellen. Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. f) DSGVO.
         </p>
-        <p>
-          Zur Abwehr von Gefahren für die Sicherheit in der Informationstechnik werden die Daten an
-          das Landesamt für
-          Sicherheit in der Informationstechnik weitergeleitet und dort auf Grundlage der Art. 12
-          ff. des Bayerischen
-          E-Government-Gesetzes verarbeitet.
-        </p>
+      </section>
+
+      <section>
+        <h4 class="bold-text">Kontakt</h4>
+        <ol>
+          <li>
+            Sie können über E-Mailauf unserer Webseite mit uns in Kontakt treten. Wir verarbeiten dann
+            die Daten, die Sie mit uns teilen (z. B. Nachname, Vorname, E-Mail-Adresse, Nachricht,
+            Zeitpunkt der Anfrage). Bei der Terminanfrage über Typeform werden Ihre Daten in Typeforms
+            Verantwortung verarbeitet.
+          </li>
+          <li>
+            Rechtsgrundlage für die Verarbeitung ist Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung).
+            Die Daten verwenden wir ausschließlich, um Ihre Anfrage zu bearbeiten und zu beantworten.
+          </li>
+          <li>
+            Wir verarbeiten die von Ihnen zur Kontaktaufnahme erhaltenen personenbezogenen Daten nur solange,
+            bis wir Ihre Anfrage abschließend beantwortet haben. Darüber hinaus speichern wir personenbezogene
+            Daten nur zur Geltendmachung von oder Verteidigung gegen rechtliche Ansprüche oder solange gesetzliche
+            Pflichten zur Speicherung bestehen.
+          </li>
+        </ol>
       </section>
 
       <section>
@@ -220,17 +196,54 @@
       </section>
 
       <section>
-        <h4 class="bold-text">Cookies</h4><br>
+        <h4 class="bold-text">Typeform</h4>
         <p>
-          Beim Zugriff auf dieses Internetangebot werden von uns Cookies (kleine Dateien) auf Ihrer
-          Festplatte mit einer
-          Gültigkeitsdauer von 12 Monaten gespeichert. Wir verwenden diese ausschließlich dazu, Sie
-          bei diesem und
-          weiteren Besuchen unserer Webseite zu identifizieren. Die meisten Browser sind so
-          eingestellt, dass sie die
-          Verwendung von Cookies akzeptieren, diese Funktion kann aber durch die Einstellung des
-          Internetbrowsers von
-          Ihnen für die laufende Sitzung oder dauerhaft abgeschaltet werden. </p>
+          Ihr Feedback und die Terminbuchung ermitteln wir unter Nutzung des Dienstleisters Typeform.
+          Er verarbeitet Ihre personenbezogenen Daten in eigener Verantwortung.
+        </p>
+      </section>
+
+      <section>
+        <h4 class="bold-text">Cookies und ähnliche Technologien</h4><br>
+        <ol>
+          <li>
+            Ein Teil unserer Online-Dienste erfordert es, dass wir sog. Cookies oder
+            ähnliche Technologien (zusammen: „Cookies") einsetzen. Cookies in diesem Sinne sind
+            kleine Dateien oder andere Technologien, die Informationen auf Ihrem Gerät speichern
+            oder von diesem erhalten, wenn Sie auf der Website surfen.
+          </li>
+          <li>
+            Rechtsgrundlage der Verarbeitung ist Art. 6 Abs. 1. S. 1 lit. a DSGVO.
+          </li>
+          <li>
+            Eine Liste der von uns genutzten Cookies, Beschreibungen der Zwecke der Cookies
+            sowie weitere Informationen zu den jeweiligen Cookies (z.B. die Speicherdauer) finden Sie hier.
+            <ul>
+              <li>
+                cookie_consent_drupal – Speichert, ob das Banner für die Cookie-Zustimmung
+                angezeigt werden soll. Speicherdauer: 3 Monate.
+              </li>
+              <li>
+                mtm_consent,mtm_consent_removed – Speichert für das Analyticstool Matomo, ob der User getrackt
+                werden dürfen oder nicht, jederzeit widerrufbar. Speicherdauer: 30 Jahre.
+              </li>
+              <li>
+                _pk_id.1.e8e2 - Speichert bei Zustimmung zum Tracking eine besuchsübergreifende User-ID.
+                Speicherdauer: 13 Monate.
+              </li>
+              <li>
+                _pk_ses.1.e8e2 - Speichert bei Zustimmung zum Tracking Daten über den aktuellen Besuch.
+                Speicherdauer: 30 Minuten.
+              </li>
+            </ul>
+          </li>
+        </ol>
+        <p>
+          Sie können beim ersten Besuch unserer Website und dann jederzeit hier den Analyse-Cookie
+          akzeptieren oder ablehnen. Diese Einstellung wird auf Ihrem Computer oder mobilen Gerät gespeichert.
+          Sie müssen diese daher erneut vornehmen, wenn Sie Ihren Browserverlauf löschen oder ein anderes Gerät
+          oder einen anderen Internetbrowser verwenden.
+        </p>
         <p>
           Derzeit wird Ihr Besuch <span v-if="!matomo"><b>nicht</b></span> von Matomo Analytics
           erfasst. <br>
