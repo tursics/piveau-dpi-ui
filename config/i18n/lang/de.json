@@ -1809,7 +1809,8 @@
             "noResult": "Keine Datensätze gefunden für {query}",
             "findLocation": "Nach Ort filtern",
             "searchBar": {
-                "placeholder": "Nach Datensätzen suchen"
+                "placeholder": "Nach Datensätzen suchen",
+                "icon": "Suchen"
             },
             "createCatalogue": "Katalog erstellen",
             "saveQuery": "Suchanfrage speichern"
