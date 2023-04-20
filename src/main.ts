@@ -72,10 +72,11 @@ import {
   SelectedFacetsOverview
 } from '@piveau/piveau-hub-ui-modules';
 import DatasetDetailsHeader from "@/components/datasetDetails/DatasetDetailsHeader.vue";
+import Distribution from "@/components/datasetDetails/distributions/Distribution.vue";
 import DistributionDetails from "@/components/datasetDetails/distributions/DistributionDetails.vue";
 import DatasetDetailsDescription from "@/components/datasetDetails/DatasetDetailsDescription.vue";
-import Distribution from "@/components/datasetDetails/distributions/Distribution.vue";
-import DistributionActions from "@/components/datasetDetails/distributions/DistributionActions.vue";
+import DatasetDetailsProperties from "@/components/datasetDetails/DatasetDetailsProperties.vue";
+import DatasetDetailsFeatureHeader from "@/components/datasetDetails/DatasetDetailsFeatureHeader.vue";
 
 // Import custom services
 import vueKeycloak from "@/services/keycloakService"
@@ -100,7 +101,8 @@ configureModules({
     DatasetDetailsDescription: DatasetDetailsDescription,
     DistributionDetails: DistributionDetails,
     Distribution: Distribution,
-    DistributionActions: DistributionActions
+    DatasetDetailsProperties: DatasetDetailsProperties,
+    DatasetDetailsFeatureHeader: DatasetDetailsFeatureHeader,
   },
   services: GLUE_CONFIG.services,
   serviceParams: {

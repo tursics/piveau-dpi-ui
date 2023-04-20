@@ -1,6 +1,5 @@
 <template>
     <div class="position-relative">
-      <!-- <h1> Distribution!!!</h1> -->
       <div class="mb-3 d-flex flex-column flex-wrap flex-md-nowrap dsd-distribution-container">
         <div class="dsd-distribution-details">
           
@@ -77,7 +76,7 @@
   //   from "@/modules/datasetDetails/distributions/FadingDistributionOverlay";
   // import DistributionActions from "@/modules/datasetDetails/distributions/distributionActions/DistributionActions";
   // import DistributionAdded from "@/modules/datasetDetails/distributions/DistributionAdded";
-  import DistributionActions from "@/components/datasetDetails/distributions/DistributionActions.vue";
+  import DistributionActions from "@/components/datasetDetails/distributions/distributionActions/DistributionActions.vue";
   import {
     truncate,
       DistributionAdded,
@@ -166,6 +165,18 @@
     padding-left: 0 !important;
     padding-top: 1% !important;
     padding-bottom: 1% !important;
+  }
+
+  .dsd-distribution-actions {
+    margin: 10px 40px;
+    // padding-left: 30px;
+  }
+
+  @media screen and (max-width: 991px){
+    .dsd-distribution-actions {
+    margin: 10px 0;
+    // padding-left: 30px;
+    }
   }
   
   /*** BOOTSTRAP ***/

@@ -62,12 +62,13 @@
 //     from "@/modules/datasetDetails/distributions/distributionDetails/DistributionVisibleContent";
   import DistributionExpand from "./DistributionExpand.vue";
   import DistributionDescription from "./DistributionDescription.vue";
+  import DistributionFormat from "./DistributionFormat.vue";
 
   import {
     // DistributionDescription,
     DistributionExpandedContent,
     DistributionVisibleContent,
-    DistributionFormat,
+    // DistributionFormat,
     } from "@piveau/piveau-hub-ui-modules";
   export default {
     name: "DistributionDetails",
@@ -104,6 +105,10 @@
   </script>
   
   <style scoped>
+
+  .dsd-distribution-details-header h3 {
+    font-size: 1.3rem;
+  }
 
 @media screen and (min-width:992px) {
   .distribution-details-container {

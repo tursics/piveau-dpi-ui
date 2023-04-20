@@ -126,26 +126,29 @@
 
 .dsd-item {
   @extend .col-12, .col-lg-11, .offset-lg-1;
+  margin-left: 30px !important;
 }
 
 .dsd-item h2 {
-  color: var(--bayern)
+  color: var(--bayern);
+  font-size: 1.5rem;
 }
 
 .dsd-feature {
   @extend .d-flex, .flex-wrap, .mt-5;
 }
 
+// component is later overwritten and class is removed
 .dsd-feature-title {
-  font-size: 2rem;
+  padding-left: 20px;
+  font-size: 1.5rem;
   line-height: 1.2;
   margin-bottom: 0.5rem;
   color: var(--bayern);
 }
 
 .keywords__item {
-  padding-right: 80px !important;
-  padding-left: 110px !important;
+  padding: 0 90px !important;
 
   & .tag-color {
     background-color: #D8F0FF !important;
@@ -168,9 +171,6 @@
   background-color: transparent !important;
 }
 
-.additional-information-overlay {
-  display: none;
-}
 #deu-cookie-banner .cookie__bar__wrap {
   width: 85% !important;
 }
@@ -210,6 +210,10 @@
     margin-bottom: 8px !important;
   }
 
+  .dsd-item {
+    margin-left: 0px !important;
+  }
+
   .dsd-features {
     .row {
 
@@ -218,6 +222,9 @@
     }
   }
 
+  .keywords__item {
+    padding: 0 20px !important;
+  }
 }
 
 .mt-4 {

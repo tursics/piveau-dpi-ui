@@ -29,7 +29,7 @@
   
   <style scoped lang="scss">
   .dataset-details-title {
-    font-size: 1.4rem;
+    font-size: 1.75rem;
     margin-bottom: 0.5rem;
     font-family: inherit;
     font-weight: 500;
@@ -38,13 +38,13 @@
   }
   @media (min-width: 768px) {
     .dataset-details-title {
-      font-size: 1.5rem;
+      // font-size: 1.5rem;
     }
   }
   
   @media (min-width: 992px) {
     .dataset-details-title {
-      font-size: 1.75rem;
+      // font-size: 1.75rem;
     }
   }
   
