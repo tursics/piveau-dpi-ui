@@ -1,51 +1,21 @@
 <template>
-  <distribution-dropdown-download
-       :distribution="distribution"
-       :title="$t('message.tooltip.datasetDetails.distributions.download')"
-       :message="$t('message.datasetDetails.download')"
-       :isOnlyOneUrl="isOnlyOneUrl(distribution)"
-       :getDownloadUrl="getDownloadUrl"
-       @trackGoto="trackGoto"
-       bgLight="true"
-  >
-    <span class="dropdown-item px-3 d-flex align-items-center"
+  <div class="position-relative d-inline-block ml-1 mb-1">
+<div>
+    <button class="primary-button d-flex justify-content-between btn btn-sm btn-primary p-0 pl-2 w-100 rounded-lg btn-color dropdown-button"
+            type="button"
         v-if="showAccessUrls(distribution)">
-      <app-link class="text-dark text-decoration-none d-flex justify-content-between w-100"
+      <app-link class="text-decoration-none d-flex justify-content-between w-100 text-white"
                 :to="replaceHttp(distribution.accessUrl[0])"
                 target="_blank"
                 rel="dcat:distribution noopener"
-                :matomo-track-download="{ format: distribution?.format?.id }"
                 @after-click="$emit('trackGoto')">
-        <span>
-          <i class="material-icons align-bottom">open_in_new</i>
-          <i class=" copy-text material-icons align-bottom" @click="setClipboard(distribution.accessUrl[0])">file_copy</i>
-        </span>
-        <span>
-          <small class="px-2" property="dcat:mediaType" :content="getDistributionFormat">accessURL</small>
-        </span>
+        {{  $t('message.datasetDetails.download') }}&nbsp;&nbsp;&nbsp;
       </app-link>
       <!-- <i class="material-icons help-icon ml-3" data-toggle="tooltip" data-placement="bottom" :title="$t('message.datasetDetails.accessURLTooltip')">help_outline</i> -->
-    </span>
-    <span class="dropdown-item d-block px-3 d-flex align-items-center"
-      v-for="(downloadURL, i) in distribution.downloadUrls"
-      :key="i">
-        <app-link class="text-dark text-decoration-none d-flex justify-content-between w-100"
-                  :to="replaceHttp(downloadURL)"
-                  target="_blank"
-                  :matomo-track-download="{ format: distribution?.format?.id }"
-                  @after-click="$emit('trackGoto')">
-          <span>
-            <i class="material-icons align-bottom">open_in_new</i>
-            <i class=" copy-text material-icons align-bottom" @click="setClipboard(downloadURL)">file_copy</i>
-          </span>
-          <span>
-            <small class="px-2" property="dcat:mediaType">downloadURL</small>
-          </span>
-        </app-link>
-        <!-- <i class="material-icons help-icon ml-3" data-toggle="tooltip" data-placement="bottom" :title="$t('message.datasetDetails.downloadURLTooltip')">help_outline</i> -->
-    </span>
-   <distribution-download-as v-if="this.$env.content.datasetDetails.downloadAs.enable" :distribution="distribution" />
-  </distribution-dropdown-download>
+    </button>
+
+  </div>
+  </div>
 </template>
 
 <script>
@@ -105,4 +75,9 @@ export default {
   .copy-text {
     cursor: pointer;
   }
+  .primary-button:hover {
+    background-color: #ffffff;
+    border-color: #196fd2;
+  }
+
 </style>

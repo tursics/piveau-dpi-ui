@@ -33,15 +33,15 @@
       </div>
     </div>
   </template>
-  
+
   <script>
-  import {AppLink, 
+  import {AppLink,
     LinkedDataButtonsDropdown,
-    DistributionDownload, 
+    //DistributionDownload,
     // DistributionOptionsDropdown
   } from "@piveau/piveau-hub-ui-modules"
   import DistributionOptionsDropdown from "./DistributionOptionsDropdown.vue"
-  // import DistributionDownload from "./DistributionDownload.vue"
+  import DistributionDownload from "./DistributionDownload.vue"
   // import LinkedDataButtonsDropdown from "./LinkedDataButtonsDropdown.vue"
 
   export default {
@@ -70,7 +70,7 @@
     }
   }
   </script>
-  
+
   <style lang="scss">
     .distribution-action-btn > button, .distribution-action-btn > div > .dropdown-button {
     padding: 6px 14px;
@@ -92,4 +92,3 @@
     color: white !important;
   }
   </style>
-  
