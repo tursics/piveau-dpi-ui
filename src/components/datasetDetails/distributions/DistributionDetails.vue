@@ -60,9 +60,9 @@
 //     from "@/modules/datasetDetails/distributions/distributionDetails/DistributionExpandedContent";
 //   import DistributionVisibleContent
 //     from "@/modules/datasetDetails/distributions/distributionDetails/DistributionVisibleContent";
-  import DistributionExpand from "./DistributionExpand.vue";
-  import DistributionDescription from "./DistributionDescription.vue";
-  import DistributionFormat from "./DistributionFormat.vue";
+  import DistributionExpand from "../distributions/DistributionExpand.vue";
+  import DistributionDescription from "../distributions/DistributionDescription.vue";
+  import DistributionFormat from "../distributions/DistributionFormat.vue";
 
   import {
     // DistributionDescription,
@@ -107,7 +107,9 @@
   <style scoped>
 
   .dsd-distribution-details-header h3 {
-    font-size: 1.3rem;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 150%;
   }
 
 @media screen and (min-width:992px) {
