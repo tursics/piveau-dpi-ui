@@ -34,7 +34,7 @@
   float: none !important;
 }
 
-.dsd-description-show-more  {
+.dsd-description-show-more {
   box-shadow: none !important;
   display: flex !important;
   flex-direction: column;
@@ -182,7 +182,8 @@
 #deu-cookie-banner .cookie__bar__wrap {
   width: 85% !important;
 }
-.cookie__bar__content{
+
+.cookie__bar__content {
   width: 50% !important;
 }
 
@@ -191,13 +192,13 @@
   display: none !important;
 }
 
-@media screen and (max-width:450px) {
-  .cookie__bar__content, #deu-cookie-banner .cookie__bar__wrap{
+@media screen and (max-width: 450px) {
+  .cookie__bar__content, #deu-cookie-banner .cookie__bar__wrap {
     width: 100% !important;
   }
 }
 
-@media screen and (min-width:768px) {
+@media screen and (min-width: 768px) {
   .distribution-format {
     margin-top: -15px !important;
   }
@@ -253,7 +254,6 @@
 }
 
 
-
 // DatasetFacets
 .list-group-item {
   border: none !important;
@@ -283,7 +283,7 @@
 
 // DatasetsFilter
 
-.input-group>.form-control {
+.input-group > .form-control {
   border-radius: 4px !important;
   margin-right: 10px !important;
 }
@@ -331,7 +331,6 @@
 }
 
 
-
 // SelectedFacetsOverview
 .badge-highlight {
   background-color: #fedd03 !important;
@@ -340,7 +339,6 @@
 .button-color-grey {
   background-color: #D4EDFC !important;
 }
-
 
 
 // dataset info-box
@@ -389,14 +387,15 @@
   text-align: left;
 }
 
-.form-label{
+.form-label {
   font-family: -apple-system, BlinkMacSystemFont, "Noto Sans", sans-serif;
 }
 
-button, .formulate-input-element--button--label{
+button, .formulate-input-element--button--label {
   font-family: -apple-system, BlinkMacSystemFont, "Noto Sans", sans-serif !important;
 }
-.submit-label{
+
+.submit-label {
   font-family: -apple-system, BlinkMacSystemFont, "Noto Sans", sans-serif !important;
   background-color: var(--bayern) !important;
   border-color: var(--bayern) !important;
@@ -416,6 +415,14 @@ button.btn.facets-show-more {
   display: none !important;
 }
 
-hr{
+hr {
   max-width: fit-content;
+}
+
+table.distribution-details-table > tr {
+  display: block;
+}
+
+table.distribution-details-table > tr > th, table.distribution-details-table > tr > td {
+  display: block;
 }
