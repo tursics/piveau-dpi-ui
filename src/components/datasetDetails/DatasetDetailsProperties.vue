@@ -43,7 +43,12 @@
                 </div>
               </td>
             </tr>
-            <tr v-if="showObject(getPublisher)">
+            <!-- TODO chack why it shows empty -->
+            <tr v-if="showObject(getPublisher) && 
+                                        ((has(getPublisher, 'name') && !isNil(getPublisher.name)) 
+                                        || has(getPublisher, 'email') && !isNil(getPublisher.email)
+                                        || has(getPublisher, 'homepage') && !isNil(getPublisher.homepage)
+                                        )">
               <td class="w-25 font-weight-bold">
                 <tooltip :title="$t('message.tooltip.datasetDetails.publisher')">
                   {{ $t('message.metadata.publisher') }}
@@ -700,13 +705,13 @@
           <!-- <div class="additional-information-overlay" ref="overlay" v-show="showMoreVisible && !expanded"></div> -->
         </div>
       </div>
-      <pv-show-more
+      <!-- <pv-show-more
         v-if="showMoreVisible"
         :label="expanded? $t('message.metadata.showLess') : $t('message.metadata.showMore')"
         :upArrow="expanded"
         :action="toggleExpanded"
         class="row text-primary"
-      />
+      /> -->
     </div>
   </template>
   
@@ -720,7 +725,11 @@
 //   import DatasetDetailsFeatureHeader
 //     from "@/modules/datasetDetails/features/DatasetDetailsFeatureHeader";
   import {
-    removeMailtoOrTel, truncate, appendCurrentLocaleToURL, getTranslationFor, formatDatetime, // helpers
+    // removeMailtoOrTel,
+    truncate,
+    // appendCurrentLocaleToURL,
+    getTranslationFor,
+    // formatDatetime,
     // DatasetDetailsFeatureHeader,
     Tooltip,
     AppLink,
@@ -821,31 +830,74 @@
       truncate,
       isString,
       has,
-      removeMailtoOrTel,
-      appendCurrentLocaleToURL,
+      // removeMailtoOrTel,
+      // appendCurrentLocaleToURL,
       getTranslationFor,
-      formatDatetime,
+      // formatDatetime,
+      removeMailtoOrTel(str) {
+        return str.replace(/^(mailto|tel):/, '');
+      },
+      appendCurrentLocaleToURL(url) {
+        try {
+          const urlHost = new URL(url).host;
+          const baseUrlHost = new URL(this.$env.api.baseUrl).host;
+          const isOurHostname = urlHost === baseUrlHost;
+          if (isOurHostname) {
+            return `${url}?locale=${this.$route.query.locale}`;
+          }
+          return url;
+        } catch {
+          // when there is no hostname then it should link to our website
+          return `${url}?locale=${this.$route.query.locale}`;
+        }
+      },
+      addPrecedingZero(value) {
+        return `${parseInt(value, 10) < 10 ? 0 : ''}${parseInt(value, 10)}`;
+      },
+      formatDatetime(datetime) {
+          let date = datetime.split('T')[0].substr(1,);
+
+          const year = date.split('Y')[0];
+          date = date.split('Y')[1];
+
+          const month = this.addPrecedingZero(date.split('M')[0]);
+          date = date.split('M')[1];
+
+          const day = this.addPrecedingZero(date.split('D')[0]);
+
+          let time = datetime.split('T')[1];
+
+          const hour = this.addPrecedingZero(time.split('H')[0]);
+          time = time.split('H')[1];
+
+          const minute = this.addPrecedingZero(time.split('M')[0]);
+          time = time.split('M')[1];
+
+          const second = this.addPrecedingZero(time.split('S')[0]);
+
+          return `${hour}:${minute}:${second} - ${day}.${month}.${year}`;
+        },
       toggleInfo() {
         this.infoVisible = !this.infoVisible;
       },
       showContactPoint(contactPoints) {
         return Object.keys(contactPoints[0]).filter(contactPoint => contactPoint !== 'resource' && contactPoint !== 'type').length > 0;
       },
-      toggleExpanded() {
-        this.expanded = ! this.expanded;
-        this.adaptHeight();
-      },
-      adaptHeight() {
-        this.$refs.dsdProperties.style['flex'] = this.expanded ? "0 0 100%": `0 0 ${this.restrictedHeight}px`;
-        this.$refs.dsdProperties.style['max-height'] = this.expanded ? "100%": `${this.restrictedHeight}px`;
-        // this.$refs.dsdProperties.style['overflow-y'] = this.expanded ? "auto": "hidden";
-      }
+      // toggleExpanded() {
+      //   this.expanded = ! this.expanded;
+      //   this.adaptHeight();
+      // },
+      // adaptHeight() {
+      //   this.$refs.dsdProperties.style['flex'] = this.expanded ? "0 0 100%": `0 0 ${this.restrictedHeight}px`;
+      //   this.$refs.dsdProperties.style['max-height'] = this.expanded ? "100%": `${this.restrictedHeight}px`;
+      //   // this.$refs.dsdProperties.style['overflow-y'] = this.expanded ? "auto": "hidden";
+      // }
     },
-    mounted() {
-      this.initialHeight = this.$refs.dsdProperties.clientHeight;
-      this.$refs.overlay.style.bottom = (this.$refs.dsdProperties.offsetHeight - this.$refs.dsdProperties.clientHeight) + "px";
-      this.adaptHeight();
-    }
+    // mounted() {
+    //   this.initialHeight = this.$refs.dsdProperties.clientHeight;
+    //   this.$refs.overlay.style.bottom = (this.$refs.dsdProperties.offsetHeight - this.$refs.dsdProperties.clientHeight) + "px";
+    //   this.adaptHeight();
+    // }
   }
   </script>
   

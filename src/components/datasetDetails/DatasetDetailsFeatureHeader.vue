@@ -1,5 +1,5 @@
 <template>
-   <div class="d-flex w-100 heading">
+   <div class="d-flex w-100">
           <h2 class="dsd-feature-title">{{ title }}</h2>
     </div>
   </template>
@@ -17,16 +17,13 @@
   </script>
   
   <style lang="scss" scoped>
-  .heading {
-    cursor: pointer;
-  }
-  .arrow {
-    padding-right: 0;
-  }
 
   .dsd-feature-title {
     color: var(--bayern);
-    padding-left: 60px 
+    padding-left: 60px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 150%;
   }
 
   @media screen and (max-width: 991px) {

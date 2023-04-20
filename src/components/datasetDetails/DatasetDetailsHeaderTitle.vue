@@ -29,11 +29,11 @@
   
   <style scoped lang="scss">
   .dataset-details-title {
-    font-size: 1.75rem;
+    font-size: 28px;
     margin-bottom: 0.5rem;
     font-family: inherit;
-    font-weight: 500;
-    line-height: 1.2;
+    font-weight: 600;
+    line-height: 120%;
     color: inherit;
   }
   @media (min-width: 768px) {
