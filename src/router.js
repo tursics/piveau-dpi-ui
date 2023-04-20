@@ -8,7 +8,7 @@ import {
   DatasetDetailsQuality,
   DatasetDetailsSimilarDatasets,
   DatasetDetailsDataset,
-  DatasetDetails,
+  //DatasetDetails,
   MapBasic,
   MapBoundsReceiver,
   Datasets,
@@ -32,6 +32,7 @@ import Accessibility from "./pages/Accessibility.vue"
 import PrivacyPolicy from "./pages/PrivacyPolicy.vue"
 import LandingPage from "./pages/LandingPage.vue"
 import DataProvider from "./pages/DataProvider.vue"
+import DatasetDetails from "./components/DatasetDetails.vue"
 // import DatasetDetails from "./components/DatasetDetails.vue"
 
 

@@ -9,18 +9,18 @@
       <!-- <h1>HELLO</h1> -->
         <dataset-details-header />
         <dataset-details-navigation v-if="!topTitle" :dataset-id="getID"/>
-        <hr v-if="topTitle" />
+
         <router-view name="datasetDetailsSubpages"></router-view>
     </div>
 </div>
   </template>
-  
+
   <script>
   import { mapGetters } from 'vuex';
-  import DatasetDetailsHeader from "@piveau/piveau-hub-ui-modules";
+  import DatasetDetailsHeader from "./datasetDetails/DatasetDetailsHeader.vue";
   import DatasetDetailsNavigation from "@piveau/piveau-hub-ui-modules";
   import { getRepresentativeLocaleOf, getTranslationFor } from "@piveau/piveau-hub-ui-modules";
-  
+
   export default {
     name: 'datasetDetails',
     components: {
@@ -62,7 +62,7 @@
     },
   };
   </script>
-  
+
   <style lang="scss" scoped>
     .content {
       padding: 30px 30px 0 30px;
@@ -71,4 +71,3 @@
       background-color: white;
     }
   </style>
-  
