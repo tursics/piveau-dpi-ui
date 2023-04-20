@@ -93,12 +93,25 @@
   }
 
   .sl-banner {
-    font-size: 56px;
+    font-size: clamp(32px, 4vw, 56px);
     font-family: 'Noto Sans Bold';
     line-height: 125%;
     color: var(--bayern);
     margin-top: 30px;
-    margin-bottom: 30px
+    margin-bottom: 30px;
+    hyphens: manual;
+  }
+
+  .sl-banner span:nth-child(2) {
+    display: inline-block !important;
+  }
+
+  .sl-banner span:nth-child(3) {
+    display: inline-block !important;
+  }
+
+  .sl-banner span {
+    display: block !important;
   }
 
   .sl-subtitle {
@@ -401,6 +414,10 @@
       display: none;
     }
 
+    .sl-banner span {
+      display: inline !important;
+    }
+
     .sl-text {
       margin-left: 0;
     }
@@ -432,6 +449,7 @@
     .sil-quote {
       padding: 40px 25px;
     }
+
     .sil-logo-text {
       flex-direction: column;
       align-items: center;
