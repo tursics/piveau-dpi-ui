@@ -43,7 +43,12 @@
                 </div>
               </td>
             </tr>
-            <tr v-if="showObject(getPublisher)">
+            <!-- TODO chack why it shows empty -->
+            <tr v-if="showObject(getPublisher) && 
+                                        ((has(getPublisher, 'name') && !isNil(getPublisher.name)) 
+                                        || has(getPublisher, 'email') && !isNil(getPublisher.email)
+                                        || has(getPublisher, 'homepage') && !isNil(getPublisher.homepage)
+                                        )">
               <td class="w-25 font-weight-bold">
                 <tooltip :title="$t('message.tooltip.datasetDetails.publisher')">
                   {{ $t('message.metadata.publisher') }}
