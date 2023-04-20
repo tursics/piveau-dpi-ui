@@ -1,7 +1,6 @@
 <template>
-    <div class="row mt-5 dsd-properties">
-        <h1>HELLOOOO</h1>
-      <div class="col-12 mb-2 p-0 dsd-properties-list">
+    <div class="mt-5 dsd-properties">
+      <div class="mb-2 p-0 dsd-properties-list">
         <dataset-details-feature-header
           :title="$t('message.datasetDetails.additionalInfo')"
           :arrowDown="!infoVisible"
@@ -698,7 +697,7 @@
               </td>
             </tr>
           </table>
-          <div class="additional-information-overlay" ref="overlay" v-show="showMoreVisible && !expanded"></div>
+          <!-- <div class="additional-information-overlay" ref="overlay" v-show="showMoreVisible && !expanded"></div> -->
         </div>
       </div>
       <pv-show-more
@@ -714,14 +713,17 @@
   <script>
   import {isArray, isNil, isString, has} from "lodash";
   import {mapGetters} from "vuex";
+  import DatasetDetailsFeatureHeader from "./DatasetDetailsFeatureHeader.vue"
 //   import {removeMailtoOrTel, truncate, appendCurrentLocaleToURL, getTranslationFor, formatDatetime } from "@/modules/utils/helpers";
 //   import AppLink from "@/modules/widgets/AppLink";
 //   import Tooltip from "@/modules/widgets/Tooltip";
 //   import DatasetDetailsFeatureHeader
 //     from "@/modules/datasetDetails/features/DatasetDetailsFeatureHeader";
   import {
-      removeMailtoOrTel, truncate, appendCurrentLocaleToURL, getTranslationFor, formatDatetime,
-    DatasetDetailsFeatureHeader, Tooltip, AppLink,
+    removeMailtoOrTel, truncate, appendCurrentLocaleToURL, getTranslationFor, formatDatetime, // helpers
+    // DatasetDetailsFeatureHeader,
+    Tooltip,
+    AppLink,
   } from "@piveau/piveau-hub-ui-modules";
   // import PvShowMore from "@/modules/widgets/PvShowMore";
   
@@ -848,17 +850,21 @@
   </script>
   
   <style scoped lang="scss">
-  .arrow {
-    cursor: pointer;
+  .dsd-item.additional-information {
+    padding: 0 15px;
+    margin-left: 50px !important;
   }
-  
-  .additional-information-overlay {
-    width: 100%;
-    height: 200px;
-    position: absolute;
-    left: 0;
-    background: linear-gradient(to bottom, rgba(0,0,0,0) 0, white 100%);
-    pointer-events: none;
+
+  @media screen and (max-width: 991px) {
+    // less than lg
+    .dsd-properties {
+      padding: 0 15px
+    }
+
+    .dsd-item.additional-information {
+    margin-left: 0 !important;
+    }
   }
+
   </style>
   

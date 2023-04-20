@@ -169,7 +169,13 @@ const glueConfig = {
         hideDate: false
       },
       keywords: {
-        showTitle: false
+        isVisible: false,
+        showTitle: false,
+        collapsed: true,  // displayAll
+      },
+      categoriesKey: {
+        isVisible: true,
+        collapsed: true,  // displayAll
       },
       description: {
         enableMarkdownInterpretation: true,
