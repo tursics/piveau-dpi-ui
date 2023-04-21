@@ -39,7 +39,7 @@
       </div>
     </div>
   </template>
-  
+
   <script>
 //   import AppMarkdownContent from "@/modules/datasetDetails/AppMarkdownContent";
 //   import filtersMixin from "@/modules/mixins/filters";
@@ -54,8 +54,8 @@
     data() {
       return {
         isDatasetDescriptionExpanded: false,
-        datasetDescriptionLength: 1500,
-        INITIAL_DATASET_DESCRIPTION_LENGTH: 1500,
+        datasetDescriptionLength: 500,
+        INITIAL_DATASET_DESCRIPTION_LENGTH: 500,
         MAX_DATASET_DESCRIPTION_LENGTH: 100000
       }
     },
@@ -81,7 +81,7 @@
     }
   }
   </script>
-  
+
   <style scoped>
   .dsd-description-content {
     background-color: #F7F7F7;
@@ -109,4 +109,3 @@
       }
     }
   </style>
-  

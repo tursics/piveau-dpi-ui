@@ -6,10 +6,10 @@
              v-if="showOptionsDropdown(distribution)"
   >
     <span data-toggle="tooltip" data-placement="top" :title="showTooltipVisualiseButton(isUrlInvalid(getVisualisationLink(distribution)))">
-      <a @click.prevent="openIfValidUrl(!isUrlInvalid(getVisualisationLink(distribution)), 
-          previewLinkCallback, distribution, $event)"  
-        :class="{ disabled: isUrlInvalid(getVisualisationLink(distribution)) }" 
-        ref="previewLink" 
+      <a @click.prevent="openIfValidUrl(!isUrlInvalid(getVisualisationLink(distribution)),
+          previewLinkCallback, distribution, $event)"
+        :class="{ disabled: isUrlInvalid(getVisualisationLink(distribution)) }"
+        ref="previewLink"
         class="dropdown-item px-3 d-flex justify-content-end align-items-center"
         :href="getVisualisationLink(distribution)"
         target="_blank"
@@ -64,9 +64,6 @@ export default {
       ],
       geoLinkFormats: {
         wms: 'WMS',
-        geojson: 'GeoJSON',
-        fiware_cb: 'fiware_cb',
-        'fiware-cb': 'fiware_cb',
       },
       geoLink: this.$env?.datasetDetails?.distributions?.geoLink,
     };
