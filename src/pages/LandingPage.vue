@@ -50,7 +50,7 @@
             <span class="primary-button byte" role="button"><a href="https://form.typeform.com/to/ldJB4nbY/" target="_blank">Ideen teilen</a></span>
           </div>
           <div class="tl-text-right d-flex flex-column justify-content-end">
-            <span>Open Data Bayern ist gerade noch ein “Minimum Viable <br> Product”, also eine erste Version. 
+            <span>Open Data Bayern ist gerade noch ein “Minimum Viable <br> Product”, also eine erste Version.
               Feedback und Ideen <br> helfen uns, die Plattform immer besser zu machen. <br><br>
             Interesse an einem Austausch zu Open Data?<br>
             Wir freuen uns auch auf eine <a href=" mailto:open-data@byte.bayern"><u>E-Mail</u></a>!</span>
@@ -112,7 +112,7 @@
         <div class="layer lp-fifth-layer d-flex flex-column align-items-center">
           <h2 class="fil-header">Unsere starken Partner</h2>
           <div class="fil-logos-container d-flex">
-            <a href="https://www.fokus.fraunhofer.de/"><img class="fraunhofer-logo img-fluid" src="../assets/img/logos/fokus_rgb.png" alt="Frauenhofer Fokus Logo"></a>
+            <a href="https://www.fokus.fraunhofer.de/"><img class="fraunhofer-logo img-fluid" src="../assets/img/logos/fokus_rgb.png" alt="Fraunhofer Fokus Logo"></a>
             <a href="https://www.gdi.bayern.de/"><img class="gdiby-logo img-fluid" src="../assets/img/logos/Logo_GDI-BY_2014_300dpi_transparent.png" alt="Geodateninfrastruktur Bayern Logo"></a>
             <a href="https://www.stmd.bayern.de/"><img class="img-fluid" src="../assets/img/logos/StMD_RGB_Verbundlogo_Farbig_oS.png" alt="Bayerisches Staatsministerium für Digitales Logo"></a>
             <a href="https://www.dksr.city/"><img class="img-fluid" src="../assets/img/logos/DKSR_Logo_blau_kl.Rand.png" alt="DKSR Daten-Kompetenz für Städte und Regionen Logo"></a>
@@ -122,9 +122,9 @@
         <div class="layer lp-sixth-layer d-flex flex-column align-items-end">
           <h2 class="sil-header col-8">Über Open Data Bayern</h2>
           <div class="sil-quote col-9">
-            Daten sind offen, wenn sie von allen frei genutzt, weiterverwendet 
-            und geteilt werden können - eingeschränkt höchstens durch 
-            Maßnahmen, die Ursprung und Offenheit der Daten bewahren. 
+            Daten sind offen, wenn sie von allen frei genutzt, weiterverwendet
+            und geteilt werden können - eingeschränkt höchstens durch
+            Maßnahmen, die Ursprung und Offenheit der Daten bewahren.
             <br>
             <span>– nach der <a href="https://opendefinition.org/"><u>Open Definition</u></a></span>
           </div>
@@ -134,19 +134,19 @@
             </div>
 
             <div class="sil-text col-9 d-flex flex-column">
-              Hallo! Wir sind das Open Data Team der Bayerischen Agentur für Digitales “byte”. 
-              Gemeinsam mit Verwaltung, der Open Data Community, 
-              dem Bayerischen Staatsministerium für Digitales und vielen weiteren wollen wir eine Plattform mit offenen Daten aus Bayern aufbauen. 
-              Mit dieser ersten Version stehen wir am Anfang, wir haben noch viel vor. 
+              Hallo! Wir sind das Open Data Team der Bayerischen Agentur für Digitales “byte”.
+              Gemeinsam mit Verwaltung, der Open Data Community,
+              dem Bayerischen Staatsministerium für Digitales und vielen weiteren wollen wir eine Plattform mit offenen Daten aus Bayern aufbauen.
+              Mit dieser ersten Version stehen wir am Anfang, wir haben noch viel vor.
               Schreibt uns gern eine Mail, wir freuen uns auf den Austausch mit euch! <br><br><br>
               <a href="mailto:open-data@byte.bayern" class="primary-button byte align-self-start" role="button">Kontakt zum Team aufnehmen</a>
             </div>
           </div>
-          
+
         </div>
     </div>
   </template>
-  
+
   <script>
   export default {
     name: "LandingPage",
@@ -157,7 +157,7 @@
     }
   }
   </script>
-  
+
   <style scoped>
     @import "../styles/landing_page.scss";
 
@@ -166,4 +166,3 @@
     margin: 0 !important;
   }
   </style>
-  
