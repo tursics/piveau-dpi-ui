@@ -112,11 +112,11 @@
         <div class="layer lp-fifth-layer d-flex flex-column align-items-center">
           <h2 class="fil-header">Unsere starken Partner</h2>
           <div class="fil-logos-container d-flex">
-            <a href="https://www.stmd.bayern.de/"><img class="img-fluid" src="../assets/img/logos/StMD_RGB_Verbundlogo_Farbig_oS.png" alt="Bayerisches Staatsministerium für Digitales Logo"></a>
-            <a href="http://geoportal.bayern.de/"><img class="geoportal-log img-fluid" src="../assets/img/logos/Logo_Geoportal_transparent_300dpi.png" alt="Geoportal Bayern Logo"></a>
-            <a href="https://www.dksr.city/"><img class="img-fluid" src="../assets/img/logos/DKSR_Logo_blau_kl.Rand.png" alt="DKSR Daten-Kompetenz für Städte und Regionen Logo"></a>
             <a href="https://www.fokus.fraunhofer.de/"><img class="fraunhofer-logo img-fluid" src="../assets/img/logos/fokus_rgb.png" alt="Frauenhofer Fokus Logo"></a>
-            
+            <a href="https://www.gdi.bayern.de/"><img class="gdiby-logo img-fluid" src="../assets/img/logos/Logo_GDI-BY_2014_300dpi_transparent.png" alt="Geodateninfrastruktur Bayern Logo"></a>
+            <a href="https://www.stmd.bayern.de/"><img class="img-fluid" src="../assets/img/logos/StMD_RGB_Verbundlogo_Farbig_oS.png" alt="Bayerisches Staatsministerium für Digitales Logo"></a>
+            <a href="https://www.dksr.city/"><img class="img-fluid" src="../assets/img/logos/DKSR_Logo_blau_kl.Rand.png" alt="DKSR Daten-Kompetenz für Städte und Regionen Logo"></a>
+            <a href="https://www.stmfh.bayern.de/"><img class="stmfh-logo img-fluid" src="../assets/img/logos/stmfh_wappen.png" alt="Bayerisches Staatsministerium der Finanzen und für Heimat Logo"></a>
           </div>
         </div>
         <div class="layer lp-sixth-layer d-flex flex-column align-items-end">
