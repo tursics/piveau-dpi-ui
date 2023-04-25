@@ -1,6 +1,6 @@
 <template>
     <div class="row mt-4 mb-4 dsd-description" data-cy="dataset-description">
-      <div v-if="getDatasetDescription !== 'No description available'" class="col-12 col-lg-11 offset-lg-1 dsd-description-content" property="dc:description">
+      <div v-if="getDatasetDescription !== 'No description available'" class="col-12 col-lg-10 offset-lg-1 dsd-description-content" property="dc:description">
         <h2>Über diesen Datensatz</h2>
         <app-markdown-content
           v-if="$env.content.datasetDetails.description.enableMarkdownInterpretation"
@@ -83,9 +83,14 @@
   </script>
 
   <style scoped>
-  .dsd-description-content {
+  .dsd-description {
+    justify-content: center;
     background-color: #F7F7F7;
-    padding: 50px 40px;
+
+  }
+
+  .dsd-description-content {
+    padding: 50px 0;
     margin-left: 40px;
   }
 
@@ -106,6 +111,7 @@
     @media screen and (max-width: 991px){
       .dsd-description-content {
         margin-left: 0px;
+        padding: 50px 25px;
       }
     }
   </style>

@@ -1,5 +1,5 @@
 <template>
-    <div class="text-center" v-if="distributionCanShowMore(distribution)" @click="toggleDistribution(distribution.id)">
+    <div class="text-left distribution-expand" v-if="distributionCanShowMore(distribution)" @click="toggleDistribution(distribution.id)">
       <small class="arrow" v-if="distributionIsExpanded(distribution.id)">
         {{ $t('message.metadata.showLess') }}
         <i class="material-icons align-middle small-icon">keyboard_arrow_up</i>
@@ -26,6 +26,10 @@
   <style scoped>
     div, .arrow {
       cursor: pointer;
+    }
+
+    .distribution-expand {
+      padding-left: 12px;
     }
   </style>
   

@@ -16,11 +16,11 @@
   }
   </script>
   
-  <style lang="scss" scoped>
+  <style lang="scss">
 
   .dsd-feature-title {
     color: var(--bayern);
-    padding-left: 60px;
+    padding-left: 15px;
     font-size: 20px;
     font-weight: 700;
     line-height: 150%;

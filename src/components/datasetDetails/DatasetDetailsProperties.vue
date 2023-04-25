@@ -904,7 +904,7 @@
   <style scoped lang="scss">
   .dsd-item.additional-information {
     padding: 0 15px;
-    margin-left: 50px !important;
+    margin-left: 20px !important;
   }
 
   @media screen and (max-width: 991px) {
