@@ -37,9 +37,9 @@
 .dsd-description-show-more {
   box-shadow: none !important;
   display: flex !important;
-  flex-direction: column;
+  // flex-direction: column;
   align-items: center;
-  justify-content: center;
+  // justify-content: center;
   font-size: 12px !important;
   font-weight: 700 !important;
 }
@@ -131,8 +131,7 @@
 }
 
 .dsd-item {
-  @extend .col-12, .col-lg-11, .offset-lg-1;
-  margin-left: 30px !important;
+  @extend .col-12, .col-lg-11;
 }
 
 .dsd-item h2 {
@@ -147,16 +146,20 @@
 }
 
 // component is later overwritten and class is removed
-.dsd-feature-title {
-  padding-left: 20px;
-  font-size: 1.5rem;
-  line-height: 1.2;
-  margin-bottom: 0.5rem;
-  color: var(--bayern);
+// .dsd-feature-title {
+//   padding-left: 20px;
+//   font-size: 1.5rem;
+//   line-height: 1.2;
+//   margin-bottom: 0.5rem;
+//   color: var(--bayern);
+// }
+
+.dsd-properties .dsd-feature-title{
+  padding-left: 0px;
 }
 
 .keywords__item {
-  padding: 0 90px !important;
+  padding: 0 80px !important;
 
   & .tag-color {
     background-color: #D8F0FF !important;
@@ -201,6 +204,11 @@
 @media screen and (min-width: 768px) {
   .distribution-format {
     margin-top: -15px !important;
+  }
+}
+@media screen and (min-width: 992px) {
+  .dsd-distributions, .dsd-features, .dsd-properties {
+    margin-left: 8.33333333% !important;
   }
 }
 
@@ -425,4 +433,6 @@ table.distribution-details-table > tr {
 
 table.distribution-details-table > tr > th, table.distribution-details-table > tr > td {
   display: block;
+  padding-top: 0;
+  padding-bottom: 0;
 }
