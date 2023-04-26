@@ -1405,15 +1405,18 @@
             },
             "type": "Typ",
             "preview": "Vorangegangener Schritt",
-            "submit": "Reichen Sie bitte ein",
+            "submit": "Absenden",
             "publishdataset": "Datensatz veröffentlichen",
             "validationtitle": "Validierung",
             "publishdraft": "Entwurf veröffentlichen",
+            "publishcatalogue": "Katalog veröffentlichen",
             "newDistribution": "Weitere Distribution hinzufügen",
             "validationerror": "Es liegt ein Fehler bei der Validierung Ihres Formulars vor!",
             "createDataset": "Datensatz erstellen",
             "defineDatasetProperties": "Festlegung der Eigenschaften des Datensatzes",
-            "createDistributions": "Erstellen Sie Distributionen"
+            "createDistributions": "Erstellen Sie Distributionen",
+            "generalInformation": "Generelle Informationen",
+            "additionalInformation": "Zusätzliche Informationen"
         },
         "datasetDetails": {
             "subnav": {
