@@ -100,7 +100,7 @@
                   <span class="fol-card-subtitle">Hochauflösende und fotorealistische 3D-Modelle acht bayerischer Schlösser.</span>
                 </div>
                 <div class="fol-card-icon" role="button">
-                  <a href="/datasets/c9a3cb66-17fc-4865-a745-f541eddb191f~~1?locale=de">
+                  <a href="/datasets/c9a3cb66-17fc-4865-a745-f541eddb191f?locale=de">
                       <img src="../assets/icon/icon-nextcircled.svg" alt="Zum Datensatz: Bayerische Schlösser in 3D">
                   </a>
                 </div>
