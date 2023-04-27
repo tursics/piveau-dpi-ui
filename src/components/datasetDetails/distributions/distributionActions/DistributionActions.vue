@@ -72,23 +72,5 @@
   </script>
 
   <style lang="scss">
-    .distribution-action-btn > button, .distribution-action-btn > div > .dropdown-button {
-    padding: 6px 14px;
-    height: 30px;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    background-color: transparent !important;
-    color: var(--bayern) !important;
-    font-size: 13px;
-    font-weight: 600 !important;
-    line-height: 18px;
-    border: 2px solid var(--bayern) !important;
-    margin: 0;
-  }
-
-  .distribution-action-btn > div > .dropdown-button {
-    background-color: var(--bayern) !important;
-    color: white !important;
-  }
+    
   </style>

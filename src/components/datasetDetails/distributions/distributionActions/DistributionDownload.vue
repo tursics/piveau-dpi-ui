@@ -1,20 +1,33 @@
 <template>
-  <div class="position-relative d-inline-block ml-1 mb-1">
-<div>
-    <button class="primary-button d-flex justify-content-between btn btn-sm btn-primary p-0 pl-2 w-100 rounded-lg btn-color dropdown-button"
-            type="button"
-        v-if="showAccessUrls(distribution)">
-      <app-link class="text-decoration-none d-flex justify-content-between w-100 text-white"
-                :to="replaceHttp(distribution.accessUrl[0])"
-                target="_blank"
-                rel="dcat:distribution noopener"
-                @after-click="$emit('trackGoto')">
-        {{  $t('message.datasetDetails.download') }}&nbsp;&nbsp;&nbsp;
-      </app-link>
-      <!-- <i class="material-icons help-icon ml-3" data-toggle="tooltip" data-placement="bottom" :title="$t('message.datasetDetails.accessURLTooltip')">help_outline</i> -->
+  <div class=" position-relative d-inline-block ml-1 mb-1">
+    <div class="distribution-download-btns-container d-flex">
+        <!-- accessURL button -->
+        <button class="access-url-btn primary-button d-flex justify-content-between btn btn-sm btn-primary p-0 pl-2 w-100 rounded-lg btn-color dropdown-button"
+                type="button"
+            v-if="showAccessUrls(distribution)">
+          <app-link class="text-decoration-none d-flex justify-content-between w-100 text-white"
+                    :to="replaceHttp(distribution.accessUrl[0])"
+                    target="_blank"
+                    rel="dcat:distribution noopener"
+                    @after-click="$emit('trackGoto')">
+            {{  $t('message.datasetDetails.download') }}&nbsp;&nbsp;&nbsp;
+          </app-link>
+        </button>
+        <!-- DownloadURLs button(s) -->
+        <button class="download-url-btn primary-button d-flex justify-content-between btn btn-sm btn-primary p-0 pl-2 w-100 rounded-lg btn-color dropdown-button"
+          v-for="(downloadURL, i) in distribution.downloadUrls"
+          :key="i"
+          type="button">
+        <app-link class="text-decoration-none d-flex justify-content-between w-100 text-white"
+                  :to="replaceHttp(downloadURL)"
+                  target="_blank"
+                  @after-click="$emit('trackGoto')">
+          <span>
+            {{  $t('message.datasetDetails.download') }}&nbsp;&nbsp;&nbsp;
+          </span>
+        </app-link>
     </button>
-
-  </div>
+    </div>
   </div>
 </template>
 
@@ -62,22 +75,5 @@ export default {
 </script>
 
 <style scoped lang="scss">
-  /*** MATERIAL ICONS ***/
-  %modal-icon {
-    font-size: 18px;
-    cursor: default;
-  }
-
-  .help-icon {
-    @extend %modal-icon;
-  }
-
-  .copy-text {
-    cursor: pointer;
-  }
-  .primary-button:hover {
-    background-color: #ffffff;
-    border-color: #196fd2;
-  }
 
 </style>
