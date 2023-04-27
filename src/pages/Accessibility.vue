@@ -2,9 +2,9 @@
     <div class="static-page container">
       <h1 class="bold-text title">Erklärung zur Barrierefreiheit</h1>
         <p>
-          Die byte - Bayerische Agentur für Digitales GmbH (byte) legt großen Wert auf die barrierefreie Nutzbarkeit ihres Angebots für alle Bürgerinnen und Bürger sowie Nutzerinnen und Nutzer. 
-          Als öffentliche Stelle im Sinne der Richtlinie (EU) 2016/2102 sind wir bemüht, 
-          unsere Websites und mobilen Anwendungen zur Umsetzung der Richtlinie 
+          Die byte - Bayerische Agentur für Digitales GmbH (byte) legt großen Wert auf die barrierefreie Nutzbarkeit ihres Angebots für alle Bürgerinnen und Bürger sowie Nutzerinnen und Nutzer.
+          Als öffentliche Stelle im Sinne der Richtlinie (EU) 2016/2102 sind wir bemüht,
+          unsere Websites und mobilen Anwendungen zur Umsetzung der Richtlinie
           (EU) 2016/2102 barrierefrei zugänglich zu machen. <br>
           Rechtsgrundlage für die barrierefreie Gestaltung ist die Bayerische E-Government-Verordnung (BayEGovV). <br>
           Diese Erklärung zur Barrierefreiheit gilt für den Internetauftritt unter <a href="https://www.opendata.bayern/">www.opendata.bayern</a>.
@@ -13,33 +13,37 @@
         <section>
             <h4 class="bold-text">Erstellung dieser Erklärung zur Barrierefreiheit</h4><br>
             <p>
-              Diese Erklärung wurde am 03.02.2023 erstellt. <br><br>
-              Diese Internetseite wurde vom Open User Lab des Fraunhofer-Instituts für offene Kommunikationssysteme nach der Methode des BITV-Tests durchgeführt. 
-              Geprüft wurden die Kriterien der zum Zeitpunkt des Tests aktuellen BITV/WCAG in 92 Schritten. 
-              Erforderliche Anpassungen an der Webseite werden im Rahmen der laufenden Weiterentwicklungen vorgenommen.
+              Diese Erklärung wurde am 27.04.2023 erstellt. <br><br>
+              Diese Internetseite wurde vom Open User Lab des
+              Fraunhofer-Instituts für offene Kommunikationssysteme
+              nach der Methode des BITV-Tests getestet/überprüft.
+              Geprüft wurden die Kriterien nach BITV 2.0 sowie
+              EN 301549 sowie WCAG 2.2. Erforderliche Anpassungen
+              an der Webseite werden im Rahmen der laufenden
+              Weiterentwicklungen vorgenommen.
             </p>
           </section>
 
           <section>
             <h4 class="bold-text">Stand der Vereinbarkeit mit den Anforderungen</h4><br>
             <p>
-              [Diese] [Website(s)] [mobile(n) Anwendung(en)] [ist] [sind] mit [xxx] vollständig vereinbar. <br>
-              [Diese] [Website(s)] [mobile(n) Anwendung(en)] [ist] [sind] wegen der folgenden [Unvereinbarkeiten] [und/oder] [Ausnahmen] teilweise mit [xxx] vereinbar. <br>
-              [Diese] [Website(s)] [mobile(n) Anwendung(en)] [ist] [sind] nicht mit [xxx] vereinbar. Die [Unvereinbarkeiten] [und/oder] [Ausnahmen] sind nachstehend aufgeführt. <br>
+              Diese Website ist wegen der folgenden Unvereinbarkeiten teilweise mit WCAG Level A vereinbar.
             </p>
           </section>
 
           <section>
             <h4 class="bold-text">Nicht barrierefreie Inhalte</h4><br>
-            <p>
-            ToDo
-            </p>
+            <ul>
+              <li>Auf mehreren Seiten sind HTML-Syntax-Fehler vorhanden</li>
+              <li>Auf der Detailseite fehlt die logische Verknüpfung von Metadatentitel und Metadateninhalt</li>
+              <li>Die Startseite hat keinen individuellen Dokumenttitel</li>
+            </ul>
           </section>
 
           <section>
             <h4 class="bold-text">Barrieren melden sowie Informationen zur Barrierefreiheit dieser Website</h4><br>
             <p>
-              Sie möchten uns bestehende Barrieren mitteilen oder Informationen zur Umsetzung der Barrierefreiheit erfragen? 
+              Sie möchten uns bestehende Barrieren mitteilen oder Informationen zur Umsetzung der Barrierefreiheit erfragen?
               Für Ihr Feedback sowie alle weiteren Informationen sprechen Sie unsere verantwortlichen Kontaktpersonen unter <a href="mailto:kontakt@byte.bayern">kontakt@byte.bayern</a>  an.
             </p>
           </section>
@@ -86,15 +90,14 @@
           </section>
     </div>
   </template>
-  
+
   <script>
   export default {
     name: "Accessibility",
   }
   </script>
-  
+
   <style scoped>
     @import "../styles/static_pages.scss";
 
   </style>
-  
