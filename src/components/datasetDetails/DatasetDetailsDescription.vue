@@ -84,15 +84,12 @@
 
   <style scoped>
   .dsd-description {
-    justify-content: center;
     background-color: #F7F7F7;
-
   }
 
   .dsd-description-content {
-    padding: 50px 0;
-    margin-left: 40px;
-  }
+    padding: 50px 15px;
+    }
 
   .dsd-description-content h2 {
     color: var(--bayern);
@@ -111,7 +108,7 @@
     @media screen and (max-width: 991px){
       .dsd-description-content {
         margin-left: 0px;
-        padding: 50px 25px;
+        padding: 50px 15px;
       }
     }
   </style>
