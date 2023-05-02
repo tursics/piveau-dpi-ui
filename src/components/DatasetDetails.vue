@@ -4,12 +4,11 @@
       :data-cy="getRepresentativeLocaleOf(getTitle, $route.query.locale, getLanguages)
       && `dataset@${getRepresentativeLocaleOf(getTitle, $route.query.locale, getLanguages)}`"
     >
-    <dataset-details-navigation v-if="topTitle" :dataset-id="getID"/>
+    <!-- Navigation not wanted from bayern -->
+    <!-- <dataset-details-navigation v-if="topTitle" :dataset-id="getID"/> -->
     <div class="container-fluid mb-5 pt-1 content dsd-content">
-      <!-- <h1>HELLO</h1> -->
         <dataset-details-header />
-        <dataset-details-navigation v-if="!topTitle" :dataset-id="getID"/>
-
+        <!-- <dataset-details-navigation v-if="!topTitle" :dataset-id="getID"/> -->
         <router-view name="datasetDetailsSubpages"></router-view>
     </div>
 </div>
@@ -18,8 +17,8 @@
   <script>
   import { mapGetters } from 'vuex';
   import DatasetDetailsHeader from "./datasetDetails/DatasetDetailsHeader.vue";
-  import DatasetDetailsNavigation from "@piveau/piveau-hub-ui-modules";
-  import { getRepresentativeLocaleOf, getTranslationFor } from "@piveau/piveau-hub-ui-modules";
+  import { DatasetDetailsNavigation, helpers } from "@piveau/piveau-hub-ui-modules";
+  const { getRepresentativeLocaleOf, getTranslationFor } = helpers;
 
   export default {
     name: 'datasetDetails',
@@ -38,7 +37,7 @@
     },
     data() {
       return {
-        topTitle: this.$env.datasetDetails.header.navigation === "top"
+        topTitle: this.$env.content.datasetDetails.header.navigation === "top"
       };
     },
     props: {

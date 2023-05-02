@@ -738,7 +738,7 @@
   
   export default {
     name: "DatasetDetailsProperties",
-    components: {DatasetDetailsFeatureHeader, Tooltip, AppLink},
+    components: { DatasetDetailsFeatureHeader, Tooltip, AppLink },
     props: {
       filterDateFormatEU: Function,
       showObjectArray: Function,
