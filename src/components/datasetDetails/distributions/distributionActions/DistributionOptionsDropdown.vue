@@ -104,6 +104,7 @@ export default {
 
   .primary-button.distribution-btn {
     padding: 0 !important ;
+    margin: initial;
     height: 30px;
     flex-direction: row;
     justify-content: center;
@@ -114,7 +115,6 @@ export default {
     font-weight: 600 !important;
     line-height: 18px;
     border: 2px solid var(--bayern);
-    margin: 0;
     white-space: nowrap;
   }
 
