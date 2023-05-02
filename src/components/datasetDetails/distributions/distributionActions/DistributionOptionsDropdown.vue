@@ -1,36 +1,15 @@
 <template>
-  <dropdown
-             :title="$t('message.tooltip.datasetDetails.distributions.options')"
-             :message="$t('message.datasetDetails.options')"
-             bgLight="true"
-             v-if="showOptionsDropdown(distribution)"
-  >
-    <span data-toggle="tooltip" data-placement="top" :title="showTooltipVisualiseButton(isUrlInvalid(getVisualisationLink(distribution)))">
-      <a @click.prevent="openIfValidUrl(!isUrlInvalid(getVisualisationLink(distribution)),
-          previewLinkCallback, distribution, $event)"
-        :class="{ disabled: isUrlInvalid(getVisualisationLink(distribution)) }"
-        ref="previewLink"
-        class="dropdown-item px-3 d-flex justify-content-end align-items-center"
-        :href="getVisualisationLink(distribution)"
-        target="_blank"
-        v-if="showVisualisationLink(distribution)"
-      >
-        <button role="button" class="border-0 bg-transparent button" :disabled="isUrlInvalid(getVisualisationLink(distribution))" >
-          <small class="px-2">{{ $t('message.datasetDetails.preview') }}</small>
-          <i class="material-icons align-bottom">bar_chart</i>
+  <div>
+    <app-link class="text-decoration-none d-flex justify-content-between w-100 text-white"
+      :to="getGeoLink"
+      target="_blank"
+      @after-click="$emit('track-link', getGeoLink, 'link')"
+      v-if="showGeoLink(distribution)">
+        <button class="primary-button distribution-btn">
+          <small class="px-2">{{ $t('message.datasetDetails.geoVisualisation') }}</small>
         </button>
-      </a>
-    </span>
-    <a class="px-3 distribution-link d-flex align-items-center"
-              :href="getGeoLink"
-              target="_blank"
-              @click="$emit('track-link', getGeoLink, 'link')"
-              v-if="showGeoLink(distribution)">
-      <button class="primary-button distribution-btn">
-        <small class="px-2">{{ $t('message.datasetDetails.geoVisualisation') }}</small>
-      </button>
-    </a>
-  </dropdown>
+    </app-link>
+  </div>
 </template>
 
 <script>
@@ -124,7 +103,7 @@ export default {
   }
 
   .primary-button.distribution-btn {
-    padding: 6px 14px;
+    padding: 0 !important ;
     height: 30px;
     flex-direction: row;
     justify-content: center;
