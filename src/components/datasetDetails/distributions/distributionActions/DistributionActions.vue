@@ -1,5 +1,5 @@
 <template>
-    <div class="d-flex flex-sm-row flex-md-row flex-lg-row justify-content-start
+    <div class="d-flex flex-wrap flex-sm-row flex-md-row flex-lg-row justify-content-start
        mt-2 mb-2 ml-md-2 text-md-right col text-left distribution-actions">
        <distribution-download
         v-if="showDownloadDropdown(distribution)"
