@@ -7,8 +7,6 @@
     */
   }
   .lp-first-layer {
-    height: calc(100vh - 154px);
-    min-height: 650px;
     z-index: 1;
   }
 
@@ -45,7 +43,7 @@
   }
 
   .fl-btns-container {
-
+    margin-bottom: 90px;
   }
 
   .fl-main-btn:hover {
@@ -54,17 +52,19 @@
 
   .fl-side-image {
     top: -106px;
-    height: calc(100% + 106px);
     position: relative;
     z-index: 0;
     padding-left: 60px !important;
     padding-right: 0 !important;
     text-align: end;
+    height: calc(100% + 106px);
+    max-height: 550px;
   }
 
   .fl-side-image img {
     width: auto;
     height: 100%;
+    object-fit: cover;
   }
 
   .lp-second-layer {
@@ -398,10 +398,6 @@
       /* padding-bottom: 60px; */
     }
 
-    .lp-first-layer {
-      min-height: 500px;
-    }
-
     .fl-subtitle {
       padding-right: 0;
     }
@@ -413,6 +409,7 @@
     .fl-btns-container {
       justify-content: center !important;
       height: fit-content;
+      margin: 0;
     }
 
     .fl-banner, .sl-text, .tl-text-left, .fol-container, .fil-header, .sil-header {
@@ -491,5 +488,9 @@
 
     .fl-container-left {
       margin-top: 20px;
+    }
+
+    .fl-btns-container {
+      margin-bottom: 20px;
     }
   }
