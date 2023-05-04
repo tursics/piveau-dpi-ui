@@ -269,6 +269,14 @@ import * as tinyCookie from 'tiny-cookie'; // eslint-disable-line
 
 export default {
   name: "PrivacyPolicy",
+  metaInfo() {
+    const title = "Datenschutzerklärung - Open Data Bayern";
+    return {
+      titleTemplate(chunk) {
+        return  title;
+      },
+    };
+  },
   data() {
     return {
       matomo: true,

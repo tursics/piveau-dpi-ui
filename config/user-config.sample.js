@@ -295,6 +295,7 @@ const glueConfig = {
     },
     dataProviderInterface: {
       useService: true,
+      specification: "dcatapde",
       basePath: '/dpi',
       buttons: {
         Dataset: true,
