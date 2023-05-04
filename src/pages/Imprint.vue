@@ -118,15 +118,22 @@
     </div>
   </div>
 </template>
-  
+
 <script>
 
 export default {
   name: "Imprint",
+  metaInfo() {
+    const title = "Impressum - Open Data Bayern";
+    return {
+      titleTemplate(chunk) {
+        return  title;
+      },
+    };
+  }
 }
 </script>
-  
+
 <style scoped>
 @import "../styles/static_pages.scss";
 </style>
-  

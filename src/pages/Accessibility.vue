@@ -94,6 +94,14 @@
   <script>
   export default {
     name: "Accessibility",
+    metaInfo() {
+      const title = "Barrierefreiheit - Open Data Bayern";
+      return {
+        titleTemplate(chunk) {
+          return  title;
+        },
+      };
+    },
   }
   </script>
 

@@ -1409,11 +1409,40 @@
             "publishdataset": "Datensatz veröffentlichen",
             "validationtitle": "Validierung",
             "publishdraft": "Entwurf veröffentlichen",
+            "publishcatalogue": "Katalog veröffentlichen",
             "newDistribution": "Weitere Distribution hinzufügen",
             "validationerror": "Es liegt ein Fehler bei der Validierung Ihres Formulars vor!",
             "createDataset": "Datensatz erstellen",
+            "createnewDataset": "Neuen Datensatz erstellen",
+            "createnewCatalogue": "Neuen Katalog erstellen",
             "defineDatasetProperties": "Festlegung der Eigenschaften des Datensatzes",
-            "createDistributions": "Erstellen Sie Distributionen"
+            "createDistributions": "Erstellen Sie Distributionen",
+            "generalInformation": "Generelle Informationen",
+            "additionalInformation": "Zusätzliche Informationen",
+            "menu": {
+                "loggedInAs": "Eingeloggt als",
+                "deleteDataset": "Datensatz löschen",
+                "editDataset": "Datensatz bearbeiten",
+                "editCatalogue": "Katalog löschen",
+                "setToDraft": "Auf Entwurf setzen",
+                "registerDoi": "DOI registrieren",
+                "logout": "Ausloggen",
+                "dpi": "Datenanbieter-Schnittstelle",
+                "draftDatasets": "Datensatz entwerfen",
+                "datasetDeletion":
+                {
+                    "message": "Sind Sie sicher, dass Sie diesen Datensatz löschen wollen? Dies kann nicht rückgängig gemacht werden.",
+                    "confirm": "Datensatz löschen (unwiderruflich)"
+                },
+                "markAsDraft": {
+                    "message": "Sind Sie sicher, dass Sie diesen Datensatz als Entwurf markieren wollen?",
+                    "confirm": "Auf Entwurf setzen"
+                },
+                "registerADoi": {
+                    "message": "Sind Sie sicher, dass Sie eine DOI registrieren wollen? Dies kann nicht rückgängig gemacht werden.",
+                    "confirm": "DOI registrieren (unumkehrbar)"
+                }
+            }
         },
         "datasetDetails": {
             "subnav": {

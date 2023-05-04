@@ -16,20 +16,20 @@
             </div>
                 <span class="primary-button" role="button"><a href="https://form.typeform.com/to/j31zCx78" target="_blank">Termin vereinbaren</a></span>
               <div class="anchor d-flex flex-column align-items-center justify-self-end">
-                <a class="anchor d-flex flex-column align-items-center justify-self-end" href="#dp-second-layer">  
+                <a class="anchor d-flex flex-column align-items-center justify-self-end" href="#dp-second-layer">
                 <span>Hier geht’s zum ersten Einstieg zu “Open Data”</span>
                 <img src="../assets/icon/icon-expand.svg" alt=""/></a>
             </div>
           </div>
-  
+
           <div class="layer dp-layer-2 d-flex flex-column" id="dp-second-layer">
             <h2 class="dp-l2-header responsive-remove">Was muss ich dafür wissen?</h2>
             <h2 class="dp-l2-header-responsive">Über Open Data Bayern</h2>
             <div class="dp-l2-content d-flex flex-column align-items-end">
                 <div class="quote-box col-9">
-                    Daten sind offen, wenn sie von allen frei genutzt, weiterverwendet 
-                    und geteilt werden können - eingeschränkt höchstens durch 
-                    Maßnahmen, die Ursprung und Offenheit der Daten bewahren. 
+                    Daten sind offen, wenn sie von allen frei genutzt, weiterverwendet
+                    und geteilt werden können - eingeschränkt höchstens durch
+                    Maßnahmen, die Ursprung und Offenheit der Daten bewahren.
                     <br>
                     <span>– nach der <a href="https://opendefinition.org/"><u>Open Definition</u></a></span>
                 </div>
@@ -38,9 +38,9 @@
                     <div class="dp-section-text-container d-flex flex-column">
                         <h3 class="dp-section-text-header">Lizenzen</h3>
                         <div class="dp-section-text">
-                            Damit Daten frei nachnutzbar sind und verarbeitet werden können, ist es wichtig, 
-                            eine <strong>Lizenz für die Daten festzulegen</strong> – am besten eine, die die Nachnutzbarkeit möglichst einfach macht. 
-                            Besonders verbreitet sind die <strong>“Creative Commons”</strong> -Lizenzen, besonders <strong>“CC-BY”</strong> (Weiterverwendung mit Namensnennung) und <strong>“CC0”</strong> (Weiterverwendung ohne Einschränkungen). 
+                            Damit Daten frei nachnutzbar sind und verarbeitet werden können, ist es wichtig,
+                            eine <strong>Lizenz für die Daten festzulegen</strong> – am besten eine, die die Nachnutzbarkeit möglichst einfach macht.
+                            Besonders verbreitet sind die <strong>“Creative Commons”</strong> -Lizenzen, besonders <strong>“CC-BY”</strong> (Weiterverwendung mit Namensnennung) und <strong>“CC0”</strong> (Weiterverwendung ohne Einschränkungen).
                             <br><br>
                             Unsicher wie Ihr das Thema Lizenzen angehen sollt? <br>
                             <a href="mailto:open-data@byte.bayern"><u>Tretet an uns heran</u></a> - wir beraten zu diesem Thema gerne!
@@ -52,11 +52,11 @@
                     <div class="dp-section-text-container d-flex flex-column">
                         <h3 class="dp-section-text-header">Technischer Hintergrund</h3>
                         <div class="dp-section-text">
-                            Für Open Data in Deutschland gilt der <strong>Metadatenstandard DCAT-AP.de</strong>. Dieser legt fest, 
-                            wie offene Datensätze beschrieben werden müssen und stellt damit auch den Standard für Open Data Bayern dar. 
-                            Damit Datensätze erstmals veröffentlicht werden können braucht es nicht viel. 
-                            Der Datensatz muss als Datei (möglichst in einem strukturierten, offenen Format wie CSV) öffentlich aufrufbar sein 
-                            – z.B. über eine Website. Einige Beschreibungen (z.B. Titel, Beschreibung, Lizenz) müssen verfügbar sein. 
+                            Für Open Data in Deutschland gilt der <strong>Metadatenstandard DCAT-AP.de</strong>. Dieser legt fest,
+                            wie offene Datensätze beschrieben werden müssen und stellt damit auch den Standard für Open Data Bayern dar.
+                            Damit Datensätze erstmals veröffentlicht werden können braucht es nicht viel.
+                            Der Datensatz muss als Datei (möglichst in einem strukturierten, offenen Format wie CSV) öffentlich aufrufbar sein
+                            – z.B. über eine Website. Einige Beschreibungen (z.B. Titel, Beschreibung, Lizenz) müssen verfügbar sein.
                             <br><br>
                             Interessiert Ihr euch mehr für den technischen Hintergrund? <br>
                             <a href="mailto:open-data@byte.bayern"><u>Schreibt uns an</u></a> - wir unterstützen hier gerne!
@@ -75,7 +75,7 @@
                             Um mit Open Data sichtbar zu werden, sind im ersten Schritt drei Fragen wichtig:
                             <br><br><br>
                             <strong>
-                                Welche Daten können veröffentlicht werden?<br> 
+                                Welche Daten können veröffentlicht werden?<br>
                                 Welche Lizenzen sollen vergeben werden? <br>
                                 Wie können Datensätze und deren Beschreibung technisch veröffentlicht werden?<br>
                                 <br><br>
@@ -116,10 +116,18 @@
           </div>
       </div>
     </template>
-    
+
     <script>
     export default {
       name: "DataProvider",
+      metaInfo() {
+        const title = "Daten liefern - Open Data Bayern";
+        return {
+          titleTemplate(chunk) {
+            return  title;
+          },
+        };
+      },
       methods: {
         onClick() {
           if (typeof this.action === "function") this.action();
@@ -127,14 +135,14 @@
       }
     }
     </script>
-    
+
     <style scoped>
       /* @import "../styles/static_pages.scss"; */
       .site-wrapper .content {
         padding: 0 !important;
         margin: 0 !important;
       }
-  
+
       #data-provider {
         color: var(--bayern);
         font-display: 'Noto Sans';
@@ -152,7 +160,7 @@
         /* background-color: bisque; */
         /* z-index: 1; */
       }
-  
+
       .dp-l1-header {
         font-size: 60px;
         font-family: 'Noto Sans Bold';
@@ -177,7 +185,7 @@
         margin-top: 50px;
         margin-bottom: 40px;
       }
-  
+
       .anchor {
         margin-top: 50px;
         color: #000000;
@@ -185,8 +193,8 @@
         line-height: 150%;
         width:fit-content
       }
-  
-  
+
+
       .dp-layer-2 {
 
       }
@@ -206,7 +214,7 @@
       .dp-l2-content {
 
       }
-  
+
       /* ToDo move to shared style sheet */
       .quote-box {
         background-color: #FFF9D0;
@@ -266,7 +274,7 @@
       .dp-section-text a {
         color: #000000 !important;
       }
-      
+
       .dp-section img {
         width: 64px;
         height: auto;
@@ -288,13 +296,13 @@
       .primary-button a {
         color: white;
       }
-  
+
       .primary-button.byte {
         background-color: var(--byte);
         border-color: var(--byte);
         color: white;
       }
-  
+
       @media screen and (max-width:991px) {
         .responsive-remove {
           display: none;
@@ -334,9 +342,8 @@
             margin-top: 30px;
         }
       }
-  
+
       @media screen and (max-width:576px) {
-        
+
       }
     </style>
-    
