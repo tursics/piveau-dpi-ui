@@ -7,7 +7,7 @@
           unsere Websites und mobilen Anwendungen zur Umsetzung der Richtlinie
           (EU) 2016/2102 barrierefrei zugänglich zu machen. <br>
           Rechtsgrundlage für die barrierefreie Gestaltung ist die Bayerische E-Government-Verordnung (BayEGovV). <br>
-          Diese Erklärung zur Barrierefreiheit gilt für den Internetauftritt unter <a href="https://www.opendata.bayern/">www.opendata.bayern</a>.
+          Diese Erklärung zur Barrierefreiheit gilt für den Internetauftritt unter <a href="https://opendata.bayern/">https://opendata.bayern</a>.
         </p>
 
         <section>

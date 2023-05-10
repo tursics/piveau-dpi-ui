@@ -461,6 +461,11 @@ table.distribution-details-table > tr > th, table.distribution-details-table > t
   padding-bottom: 0;
 }
 
+.formulate-input[data-classification="select"] select option[value="file"] {
+  display: none;
+}
+//DPI
+
 .formulate-input-group-repeatable {}
 
 .formulate-input-group-repeatable-remove {
