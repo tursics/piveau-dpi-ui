@@ -1413,8 +1413,8 @@
             "newDistribution": "Weitere Distribution hinzufügen",
             "validationerror": "Es liegt ein Fehler bei der Validierung Ihres Formulars vor!",
             "createDataset": "Datensatz erstellen",
-            "createnewDataset": "Neuen Datensatz erstellen",
-            "createnewCatalogue": "Neuen Katalog erstellen",
+            "createNewDataset": "Neuen Datensatz erstellen",
+            "createNewCatalogue": "Neuen Katalog erstellen",
             "defineDatasetProperties": "Festlegung der Eigenschaften des Datensatzes",
             "createDistributions": "Erstellen Sie Distributionen",
             "generalInformation": "Generelle Informationen",
@@ -1428,7 +1428,7 @@
                 "registerDoi": "DOI registrieren",
                 "logout": "Ausloggen",
                 "dpi": "Datenanbieter-Schnittstelle",
-                "draftDatasets": "Datensatz entwerfen",
+                "draftDatasets": "Datensatzentwürfe",
                 "datasetDeletion":
                 {
                     "message": "Sind Sie sicher, dass Sie diesen Datensatz löschen wollen? Dies kann nicht rückgängig gemacht werden.",
@@ -2039,19 +2039,29 @@
             "msg": "HIER IMPRESSUM EINFÜGEN"
         },
         "cookieConsent": {
-            "accept": "Nur technisch notwendige Cookies akzeptieren",
-            "decline": "Alle Cookies Akzeptieren",
+            "decline": "Nur technisch notwendige Cookies akzeptieren",
+            "accept": "Alle Cookies Akzeptieren",
             "text": "Wir verwenden Cookies auf dieser Website, um Ihr Nutzererlebnis zu verbessern",
             "more": "Mehr Informationen"
         },
         "notFound": {
             "requested": {
-                "parttwo": "Datensätze such Seite",
+                "parttwo": "Datensuchseite",
                 "partone": "Die angeforderte Seite wurde nicht gefunden. Sie können wieder von hier aus versuchen:",
                 "page": "Die angeforderte Seite wurde nicht gefunden. Sie können es erneut von der Homepage aus versuchen."
             },
             "error": "Fehler",
             "contactUsAbout": "Kontaktieren Sie uns bezüglich dieser Fehlermeldung."
+        },
+        "notFound": {
+            "requested": {
+                "parttwo": "Daten entdecken",
+                "partone": "Die angeforderte Seite wurde nicht gefunden. Sie können es wieder von hier aus versuchen:",
+                "page": "Die angeforderte Seite wurde nicht gefunden. Sie können es erneut von der Homepage aus versuchen."
+            },
+            "error": "Fehler",
+            "contactUsAbout": "Kontaktieren Sie uns bezüglich dieser Fehlermeldung."
         }
+
     }
 }
