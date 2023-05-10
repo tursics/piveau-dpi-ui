@@ -2030,6 +2030,15 @@
             "decline": "Accept only essential cookies",
             "text": "We use cookies on this site to enhance your user experience",
             "more": "More"
+        },
+        "notFound": {
+            "contactUsAbout": "Contact us about this error message.",
+            "requested": {
+                "parttwo": "dataset search page",
+                "partone": "The requested resource has not been found. You can start again from the",
+                "page": "The requested page has not been found. You can start again from the homepage."
+            },
+            "error": "Error"
         }
     }
 }
