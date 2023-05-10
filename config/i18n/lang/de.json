@@ -2043,6 +2043,15 @@
             "decline": "Alle Cookies Akzeptieren",
             "text": "Wir verwenden Cookies auf dieser Website, um Ihr Nutzererlebnis zu verbessern",
             "more": "Mehr Informationen"
+        },
+        "notFound": {
+            "requested": {
+                "parttwo": "Datensätze such Seite",
+                "partone": "Die angeforderte Seite wurde nicht gefunden. Sie können wieder von hier aus versuchen:",
+                "page": "Die angeforderte Seite wurde nicht gefunden. Sie können es erneut von der Homepage aus versuchen."
+            },
+            "error": "Fehler",
+            "contactUsAbout": "Kontaktieren Sie uns bezüglich dieser Fehlermeldung."
         }
     }
 }
