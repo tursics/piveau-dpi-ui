@@ -330,6 +330,12 @@
                     "label": "Sprache",
                     "placeholder": "Sprache"
                 },
+                "descriptionLanguage": {
+                    "info": "Diese Eigenschaft bezieht sich auf die in der Distribution verwendete Sprache. Diese Eigenschaft kann wiederholt werden, sofern die Distribution in mehreren Sprachen vorliegt. ",
+                    "help": "Die in der Distribution verwendete Sprache.",
+                    "label": "Sprache",
+                    "placeholder": "Sprache"
+                },
                 "packageFormat": {
                     "label": "Paketformat",
                     "info": "Diese Eigenschaft bezieht sich auf das Dateiformat, in dem die Daten der Distribution zusammengeschnürt zum Download angeboten werden. Zum Beispiel, um den Download zu erleichtern.",
@@ -2060,7 +2066,7 @@
                 "page": "Die angeforderte Seite wurde nicht gefunden. Sie können es erneut von der Homepage aus versuchen."
             },
             "error": "Fehler",
-            "contactUsAbout": "Kontaktieren Sie uns bezüglich dieser Fehlermeldung."
+            "contactUsAbout": ""
         }
 
     }
