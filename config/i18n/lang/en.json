@@ -691,12 +691,14 @@
                 "spatialUrl": {
                     "label": "SpatialUrl",
                     "placeholder": "Spatial Url",
-                    "help": "Spatial Url help text"
+                    "help": "Spatial Url help text",
+                    "info": ""
                 },
                 "spatialVocabulary": {
                     "label": "Spatial",
                     "placeholder": "Choose a vocabulary",
-                    "help": "Either a continent, a country or a place."
+                    "help": "Either a continent, a country or a place.",
+                    "info": ""
                 },
                 "qualifiedRelationHadRole": {
                     "placeholder": "Had Role placeholder",
@@ -851,6 +853,22 @@
                     "info": "This property can be used to refer to reference datasets such as a High Value Dataset (HVD) or a sample dataset of the sample data catalogue.",
                     "label": "References",
                     "placeholder":"Add an URL"
+                },
+                "descriptionLanguage": {
+                    "info": "Select the language of the stated description",
+                    "placeholder": "Choose the language",
+                    "label": "Language",
+                    "help": "Select the language of the stated description"
+                },
+                "dctTitle": {
+                    "placeholder": "Select language",
+                    "help": "Please provide a title in your chosen language"
+                },
+                "pageTitlelang": {
+                    "placeholder": "Select language"
+                },
+                "page-desc": {
+                    "placeholder": "Select language"
                 }
             },
             "catalogues": {
@@ -1410,7 +1428,32 @@
             "defineDatasetProperties": "Define Dataset properties",
             "createDistributions": "Create Distributions",
             "generalInformation": "General Information",
-            "additionalInformation": "Additional Information"
+            "additionalInformation": "Additional Information",
+            "menu": {
+                "registerADoi": {
+                    "confirm": "Register DOI (irreversible)",
+                    "message": "Are you sure you want to register a DOI? This can not be reverted."
+                },
+                "markAsDraft": {
+                    "confirm": "Set to draft",
+                    "message": "Are you sure you want to mark this dataset as draft?"
+                },
+                "datasetDeletion": {
+                    "confirm": "Delete dataset (irreversible)",
+                    "message": "Are you sure you want to delete this dataset? This can not be reverted."
+                },
+                "draftDatasets": "Draft Datasets",
+                "dpi": "Data Provider Interface",
+                "registerDoi": "Register DOI",
+                "logout": "Logout",
+                "setToDraft": "Set to draft",
+                "editCatalogue": "Edit Catalogue",
+                "editDataset": "Edit Dataset",
+                "deleteDataset": "Delete Dataset",
+                "loggedInAs": "Logged in as"
+            },
+            "createNewCatalogue": "Create a new Catalogue",
+            "createNewDataset": "Create a new Dataset"
         },
         "datasetDetails": {
             "subnav": {

@@ -223,18 +223,18 @@
                 cookie_consent_drupal – Speichert, ob das Banner für die Cookie-Zustimmung
                 angezeigt werden soll. Speicherdauer: 3 Monate.
               </li>
-              <li>
+              <!-- <li>
                 mtm_consent,mtm_consent_removed – Speichert für das Analyticstool Matomo, ob der User getrackt
                 werden dürfen oder nicht, jederzeit widerrufbar. Speicherdauer: 30 Jahre.
-              </li>
-              <li>
+              </li> -->
+              <!-- <li>
                 _pk_id.1.e8e2 - Speichert bei Zustimmung zum Tracking eine besuchsübergreifende User-ID.
                 Speicherdauer: 13 Monate.
-              </li>
-              <li>
+              </li> -->
+              <!-- <li>
                 _pk_ses.1.e8e2 - Speichert bei Zustimmung zum Tracking Daten über den aktuellen Besuch.
                 Speicherdauer: 30 Minuten.
-              </li>
+              </li> -->
             </ul>
           </li>
         </ol>
@@ -245,7 +245,7 @@
           oder einen anderen Internetbrowser verwenden.
         </p>
         <p>
-          Derzeit wird Ihr Besuch <span v-if="!matomo"><b>nicht</b></span> von Matomo Analytics
+          Derzeit wird Ihr Besuch <span v-if="!matomo"><b>nicht</b></span> (nicht) von Matomo Analytics
           erfasst. <br>
 
           <span v-if="matomo">Durch Klick auf den Button „Ablehnen“ können Sie ihre Einwilligung mit Wirkung für die
@@ -255,7 +255,8 @@
             klicken Sie bitte auf den Button "Zustimmen".
             Sie können Ihre Einwilligung später jederzeit mit Wirkung für die Zukunft widerrufen.</span>
         </p>
-        <button class="btn btn-primary mamoBtnP" @click="matomoSwitch()">
+        <!-- TODO: add @click="matomoSwitch()" when Matomo is working again -->
+        <button class="btn btn-primary mamoBtnP" >
           <p class="mamoBtnP" v-if="matomo">Ablehnen</p>
           <p class="mamoBtnP" v-else>Zustimmen</p>
         </button>
