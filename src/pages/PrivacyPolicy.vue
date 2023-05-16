@@ -245,8 +245,8 @@
           oder einen anderen Internetbrowser verwenden.
         </p>
         <p>
-          Derzeit wird Ihr Besuch <span v-if="!matomo"><b>nicht</b></span> (nicht) von Matomo Analytics
-          erfasst. <br>
+          <!-- Derzeit wird Ihr Besuch <span v-if="!matomo"><b>nicht</b></span> (nicht) von Matomo Analytics
+          erfasst. <br> -->
 
           <span v-if="matomo">Durch Klick auf den Button „Ablehnen“ können Sie ihre Einwilligung mit Wirkung für die
             Zukunft widerrufen.</span>
@@ -255,8 +255,7 @@
             klicken Sie bitte auf den Button "Zustimmen".
             Sie können Ihre Einwilligung später jederzeit mit Wirkung für die Zukunft widerrufen.</span>
         </p>
-        <!-- TODO: add @click="matomoSwitch()" when Matomo is working again -->
-        <button class="btn btn-primary mamoBtnP" >
+        <button class="btn btn-primary mamoBtnP" @click="matomoSwitch()">
           <p class="mamoBtnP" v-if="matomo">Ablehnen</p>
           <p class="mamoBtnP" v-else>Zustimmen</p>
         </button>
