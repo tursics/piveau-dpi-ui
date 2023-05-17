@@ -393,7 +393,7 @@
                 </div>
               </td>
             </tr>
-            <tr v-if="showString(getResource)" class="dsd-properties-uriref">
+            <!-- <tr v-if="showString(getResource)" class="dsd-properties-uriref">
               <td class="w-25 font-weight-bold">
                 <tooltip :title="$t('message.tooltip.datasetDetails.uriRef')">
                   URIref
@@ -402,7 +402,7 @@
               <td>
                 <a :href="appendCurrentLocaleToURL(getResource)">{{ truncate(getResource, 75) }}</a>
               </td>
-            </tr>
+            </tr> -->
             <tr v-if="showArray(getDocumentations)">
               <td class="w-25 font-weight-bold">
                 <tooltip :title="$t('message.tooltip.datasetDetails.documentation')" >
