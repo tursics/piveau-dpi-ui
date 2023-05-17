@@ -2,31 +2,30 @@
   <div class=" position-relative d-inline-block ml-1 mb-1">
     <div class="distribution-download-btns-container d-flex">
         <!-- accessURL button -->
-        <button class="access-url-btn primary-button d-flex justify-content-between btn btn-sm btn-primary p-0 pl-2 w-100 rounded-lg btn-color dropdown-button"
+        <button class="access-url-btn primary-button d-flex justify-content-between btn btn-sm btn-primary p-0 pl-2 rounded-lg btn-color dropdown-button"
                 type="button"
-            v-if="showAccessUrls(distribution)">
+            v-if="showAccessUrls(distribution) && distribution.accessUrl[0] !== distribution.downloadUrls[0]">
           <app-link class="text-decoration-none d-flex justify-content-between w-100 text-white"
                     :to="replaceHttp(distribution.accessUrl[0])"
                     target="_blank"
                     rel="dcat:distribution noopener"
                     @after-click="$emit('trackGoto')">
-            {{  $t('message.datasetDetails.download') }}&nbsp;&nbsp;&nbsp;
+                    {{ "Zum Download" }}
           </app-link>
         </button>
         <!-- DownloadURLs button(s) -->
-        <button class="download-url-btn primary-button d-flex justify-content-between btn btn-sm btn-primary p-0 pl-2 w-100 rounded-lg btn-color dropdown-button"
-          v-for="(downloadURL, i) in distribution.downloadUrls"
+        <button class="download-url-btn primary-button d-flex justify-content-between btn btn-sm btn-primary p-0 pl-2 rounded-lg btn-color dropdown-button"            v-for="(downloadURL, i) in distribution.downloadUrls"
           :key="i"
           type="button">
-        <app-link class="text-decoration-none d-flex justify-content-between w-100 text-white"
-                  :to="replaceHttp(downloadURL)"
-                  target="_blank"
-                  @after-click="$emit('trackGoto')">
-          <span>
-            {{  $t('message.datasetDetails.download') }}&nbsp;&nbsp;&nbsp;
-          </span>
-        </app-link>
-    </button>
+          <app-link class="text-decoration-none d-flex justify-content-between w-100 text-white"
+                    :to="replaceHttp(downloadURL)"
+                    target="_blank"
+                    @after-click="$emit('trackGoto')">
+            <span>
+              {{ distribution.accessUrl[0] !== distribution.downloadUrls[0] ? $t('message.datasetDetails.download') : "Zum Download" }}&nbsp;&nbsp;&nbsp;
+            </span>
+          </app-link>
+        </button>
     </div>
   </div>
 </template>
@@ -60,6 +59,11 @@ export default {
     DistributionDownloadAs,
     AppLink
   },
+  data() {
+    return {
+      showDownloadUrlButton: !(this.downloadUrlRedundant),
+    }
+  },
   methods: {
     setClipboard(value) {
       const input = document.createElement('INPUT');
@@ -75,5 +79,7 @@ export default {
 </script>
 
 <style scoped lang="scss">
-
+  .access-url-btn {
+    padding-right: 8px !important;
+  }
 </style>
