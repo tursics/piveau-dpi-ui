@@ -22,7 +22,7 @@
                     target="_blank"
                     @after-click="$emit('trackGoto')">
             <span>
-              {{ distribution.accessUrl[0] !== distribution.downloadUrls[0] ? $t('message.datasetDetails.download') : "Zum Download" }}&nbsp;&nbsp;&nbsp;
+              {{ $t('message.datasetDetails.download') }}&nbsp;&nbsp;&nbsp;
             </span>
           </app-link>
         </button>
@@ -61,7 +61,7 @@ export default {
   },
   data() {
     return {
-      showDownloadUrlButton: !(this.downloadUrlRedundant),
+      
     }
   },
   methods: {
