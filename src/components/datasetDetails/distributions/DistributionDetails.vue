@@ -18,6 +18,7 @@
             :getDistributionDescription="getDistributionDescription"
             :toggleDistributionDescription="toggleDistributionDescription"
             :distributionDescriptionIsExpandable="distributionDescriptionIsExpandable"
+            :getDistributionFormat="getDistributionFormat"
           />
         </div>
         <div class="col-sm12 col-md-4">
@@ -52,7 +53,7 @@
 
     </div>
   </template>
-  
+
   <script>
 //   import DistributionDescription
 //     from "@/modules/datasetDetails/distributions/distributionDetails/DistributionDescription";
@@ -103,7 +104,7 @@
     ]
   }
   </script>
-  
+
   <style scoped>
 
   .dsd-distribution-details-header h3 {

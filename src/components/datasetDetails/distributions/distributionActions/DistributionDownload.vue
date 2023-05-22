@@ -4,7 +4,7 @@
         <!-- accessURL button -->
         <button class="access-url-btn primary-button d-flex justify-content-between btn btn-sm btn-primary p-0 pl-2 rounded-lg btn-color dropdown-button"
                 type="button"
-            v-if="showAccessUrls(distribution) && distribution.accessUrl[0] !== distribution.downloadUrls[0]">
+            v-if="showAccessUrls(distribution) && distribution.accessUrl[0] !== distribution.downloadUrls[0] && (getDistributionFormat(distribution) !== 'WMS' && getDistributionFormat(distribution) !== 'WFS')">
           <app-link class="text-decoration-none d-flex justify-content-between w-100 text-white"
                     :to="replaceHttp(distribution.accessUrl[0])"
                     target="_blank"
@@ -16,7 +16,8 @@
         <!-- DownloadURLs button(s) -->
         <button class="download-url-btn primary-button d-flex justify-content-between btn btn-sm btn-primary p-0 pl-2 rounded-lg btn-color dropdown-button"            v-for="(downloadURL, i) in distribution.downloadUrls"
           :key="i"
-          type="button">
+          type="button"
+          v-if="(getDistributionFormat(distribution) !== 'WMS' && getDistributionFormat(distribution) !== 'WFS')">
           <app-link class="text-decoration-none d-flex justify-content-between w-100 text-white"
                     :to="replaceHttp(downloadURL)"
                     target="_blank"
@@ -61,7 +62,7 @@ export default {
   },
   data() {
     return {
-      
+
     }
   },
   methods: {

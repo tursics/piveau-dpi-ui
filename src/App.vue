@@ -69,7 +69,7 @@ export default {
         return chunk ? `${chunk} - ${this.$env.metadata.title}` : this.$env.metadata.title;
       },
       meta: [
-        { name: 'description', vmid: 'description', content: 'Open Data Bayern' },
+        { name: 'description', vmid: 'description', content: 'Open Data Bayern - freie Datensätze aus Bayern und Unterstützung für die Verwaltung, um noch mehr Daten zu teilen.' },
         { name: 'keywords', vmid: 'keywords', content: this.$env.metadata.keywords },
       ],
       htmlAttrs: {
