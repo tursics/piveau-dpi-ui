@@ -1594,6 +1594,7 @@
                 "originator": "Diese Eigenschaft verweist auf die Personen, die Urheberrechte am Datensatz haben. Geschützt ist laut Urheberrecht ein Werk, das einer persönlichen geistigen Schöpfung seines Urhebers entspringt.",
                 "references": "Diese Eigenschaft kann verwendet werden, um auf Referenzdatensätze wie ein High Value Dataset (HVD) oder einen Musterdatensatz des Musterdatenkatalogs zu verweisen.",
                 "maintainer": "Diese Eigenschaft verweist auf die Stellen oder Personen, die Verantwortung und Rechenschaftspflicht für die Daten und ihre angemessene Pflege übernehmen.",
+                "type": "Diese Eigenschaft bezieht sich auf den Typ des Datensatzes.",
                 "frequency": "Häufigkeit der Aktualisierung des Datensatzes.",
                 "dataset": "Angaben zum Datensatz oder zum Dienst.",
                 "updated": "Das letzte Datum, an dem der Datensatz oder der Dienst geändert oder geändert wurde.",
