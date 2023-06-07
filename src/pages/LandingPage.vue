@@ -82,7 +82,7 @@
                 <div class="fol-card-text">
                   <span class="fol-card-header">Radwege</span><br>
                   <span class="fol-card-subheader">Geoportal Bayern</span><br><br>
-                  <span class="fol-card-subtitle">Radwege, die keinen Eigennamen besitzen und somit nicht zum Fernradwegenetz gehören.</span>
+                  <span class="fol-card-subtitle">Radwege in Bayern, die sich außerhalb des Fernradwegenetzes befinden und bisher keinen Namen haben.</span>
                 </div>
                 <div class="fol-card-icon" role="button">
                   <a href="/datasets/86e82390-1739-4d21-bf78-e8b189c1a35d?locale=de">
