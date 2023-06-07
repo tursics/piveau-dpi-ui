@@ -77,16 +77,16 @@
               </div>
               <div class="fol-card yellow d-flex flex-column justify-content-between">
                 <div class="fol-card-image">
-                  <img src="../assets/img/landing_page/icon-tap_64x64.png" alt="">
+                  <img src="../assets/img/landing_page/radwege_piktogramm.svg" alt="">
                 </div>
                 <div class="fol-card-text">
-                  <span class="fol-card-header">Brauereigasthöfe in Bayern</span><br>
-                  <span class="fol-card-subheader">Bayerischer Brauerbund</span><br><br>
-                  <span class="fol-card-subtitle">Standorte von über 400 Brauereigasthöfen und -wirtschaften mit bayerischem Bier.</span>
+                  <span class="fol-card-header">Radwege</span><br>
+                  <span class="fol-card-subheader">Geoportal Bayern</span><br><br>
+                  <span class="fol-card-subtitle">Radwege, die keinen Eigennamen besitzen und somit nicht zum Fernradwegenetz gehören.</span>
                 </div>
                 <div class="fol-card-icon" role="button">
-                  <a href="/datasets/7c5e2da2-e7fc-4380-a757-4fd22f6ecc6b?locale=de">
-                      <img src="../assets/icon/icon-nextcircled.svg" alt="Zum Datensatz: Brauereigasthöfe in Bayern">
+                  <a href="/datasets/86e82390-1739-4d21-bf78-e8b189c1a35d?locale=de">
+                      <img src="../assets/icon/icon-nextcircled.svg" alt="Zum Datensatz: Radwege">
                   </a>
                 </div>
               </div>
