@@ -84,23 +84,12 @@ register tag as release:
 
 deploy to openshift:
   stage: deploy
-  image: ebits/openshift-client
+  image: appropriate/curl
   only:
-    refs:
-      - develop
-    variables:
-      - $OPENSHIFT_SERVER
-      - $OPENSHIFT_TOKEN
-      - $OPENSHIFT_DOMAIN
-  tags:
-    - vst
-  environment:
-    name: Testing
+    - develop
   script:
-    - oc login "$OPENSHIFT_SERVER" --token="$OPENSHIFT_TOKEN" --insecure-skip-tls-verify
-    - oc import-image $CI_PROJECT_NAME --from=$CI_REGISTRY_IMAGE --confirm
-    - oc get services $CI_PROJECT_NAME 2> /dev/null || oc new-app --name=$CI_PROJECT_NAME --image-stream=$CI_PROJECT_NAME
-    - oc get routes $CI_PROJECT_NAME 2> /dev/null || oc create route edge --service=$CI_PROJECT_NAME --hostname=$CI_PROJECT_NAME-$OPENSHIFT_DOMAIN --insecure-policy=Redirect --port=8080
+    # odb trigger
+    - curl -X POST -F token=$PIVEAU_PUBLISH_TOKEN -F ref=develop -F "variables[OSC_DEPLOYMENT]=piveau-piveau-hub-ui"  https://gitlab.fokus.fraunhofer.de/api/v4/projects/9457/trigger/pipeline
 
 downstream triggers:
   stage: deploy
