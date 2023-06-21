@@ -81,7 +81,7 @@
                 </div>
                 <div class="fol-card-text">
                   <span class="fol-card-header">Radwege</span><br>
-                  <span class="fol-card-subheader">Geoportal Bayern</span><br><br>
+                  <span class="fol-card-subheader">Landesamt für Digitalisierung, Breitband und Vermessung</span><br><br>
                   <span class="fol-card-subtitle">Radwege in Bayern, die sich außerhalb des Fernradwegenetzes befinden und bisher keinen Namen haben.</span>
                 </div>
                 <div class="fol-card-icon" role="button">
@@ -96,7 +96,7 @@
                 </div>
                 <div class="fol-card-text">
                   <span class="fol-card-header">Bayerische Schlösser in 3D</span><br>
-                  <span class="fol-card-subheader">Bayerisches Landesamt für Digitalisierung, Breitband und Vermessung</span><br><br>
+                  <span class="fol-card-subheader">Landesamt für Digitalisierung, Breitband und Vermessung</span><br><br>
                   <span class="fol-card-subtitle">Hochauflösende und fotorealistische 3D-Modelle acht bayerischer Schlösser.</span>
                 </div>
                 <div class="fol-card-icon" role="button">
