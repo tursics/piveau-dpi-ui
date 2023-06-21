@@ -13,6 +13,7 @@ import {
   MapBoundsReceiver,
   Datasets,
   Catalogues,
+  CatalogPage,
   NotFound,
   SparqlSearch,
   // Imprint,
@@ -159,7 +160,7 @@ const router = new Router({
     {
       path: '/catalogues/:ctlg_id',
       name: 'CatalogueDetails',
-      component: Datasets,
+      component: CatalogPage,
       meta: {
         title,
 
