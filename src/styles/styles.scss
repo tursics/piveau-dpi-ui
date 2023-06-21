@@ -215,6 +215,13 @@ color: white !important;
 }
 
 // Catalogue page
+.catalog-header-icon {
+  height: 35px !important;
+}
+.catalog-details-table, .page-title.catalog-title {
+  display: none !important;
+}
+
 .catalog-flag {
   display: none !important;
 }
