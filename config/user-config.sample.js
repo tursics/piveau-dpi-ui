@@ -9,7 +9,7 @@ import i18n from './i18n';
 
 const glueConfig = {
   api: {
-    baseUrl: 'https://data.europa.eu/api/hub/search/',
+    baseUrl: 'https://opendata.bayern/api/hub/search/',
     // baseUrl: 'https://ppe.data.europa.eu/api/hub/search/',
     // baseUrl: 'https://piveau-hub-search-data-europa-eu.apps.osc.fokus.fraunhofer.de/',
 
@@ -21,7 +21,7 @@ const glueConfig = {
     // qualityBaseUrl: 'https://ppe.data.europa.eu/api/mqa/cache/',
     // qualityBaseUrl: 'https://piveau-metrics-cache-data-europa-eu.apps.osc.fokus.fraunhofer.de/',
 
-    similarityBaseUrl: 'https://data.europa.eu/api/similarities/',
+    similarityBaseUrl: 'https://opendata.bayern/api/metrics/similarity/similarity/',
     // similarityBaseUrl: 'https://ppe.data.europa.eu/api/similarities/',
     // similarityBaseUrl: 'https://piveau-metrics-dataset-similarities-data-europa-eu.apps.osc.fokus.fraunhofer.de/',
 
