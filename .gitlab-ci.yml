@@ -88,8 +88,9 @@ deploy to openshift:
   only:
     - develop
   script:
-    # odb trigger
+    # odb triggers (2x für 2 frontends)
     - curl -X POST -F token=$PIVEAU_PUBLISH_TOKEN -F ref=develop -F "variables[OSC_DEPLOYMENT]=piveau-piveau-hub-ui"  https://gitlab.fokus.fraunhofer.de/api/v4/projects/9457/trigger/pipeline
+    - curl -X POST -F token=$PIVEAU_PUBLISH_TOKEN -F ref=develop -F "variables[OSC_DEPLOYMENT]=piveau-piveau-hub-ui-internal"  https://gitlab.fokus.fraunhofer.de/api/v4/projects/9457/trigger/pipeline
 
 downstream triggers:
   stage: deploy
