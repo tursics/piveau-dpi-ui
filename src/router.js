@@ -34,6 +34,7 @@ import PrivacyPolicy from "./pages/PrivacyPolicy.vue"
 import LandingPage from "./pages/LandingPage.vue"
 import DataProvider from "./pages/DataProvider.vue"
 import DatasetDetails from "./components/DatasetDetails.vue"
+import BayernDatasetsPage from "./pages/BayernDatasetsPage.vue"
 // import DatasetDetails from "./components/DatasetDetails.vue"
 
 
@@ -77,7 +78,7 @@ const router = new Router({
     {
       path: '/datasets',
       name: 'Datasets',
-      component: Datasets,
+      component: BayernDatasetsPage,
       meta: {
         title,
       },
