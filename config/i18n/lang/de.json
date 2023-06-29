@@ -2025,8 +2025,8 @@
             "countMessage": "Kataloge gefunden"
         },
         "sparql": {
-            "subHeadlineText2": "Um die Nutzer bei der Erstellung nützlicher SPARQL-Anfragen zu unterstützen, stellen wir eine Seite mit Funktionselementen <a href='{sample_sparql_queries}'>sample SPARQL queries</a> zur Verfügung, die über unseren Endpunkt ausgeführt werden kann. Datensätze und Kataloge, die als RDF-Tripel auf dem Portal veröffentlicht werden, folgen der <a href='https://github.com/SEMICeu/DCAT-AP'>DCAT-AP specification</a>. Weitere Informationen zur Ontologie der Metadaten finden Sie auf der Website Data.europa.eu academy auf DCAT-AP unter: <a href=' https://data.europa.eu/en/academy/dcat-and-dcat-ap'> https://data.europa.eu/en/academy/dcat-and-dcat-ap</a>.",
-            "subHeadlineText1": "Alle Metadaten von data.europa.eu werden als RDF-Tripel (<a href='https://www.w3.org/RDF/'>RDF</a>) gespeichert und können an diesem Endpunkt mit der SPARQL-Abfragesprache abgefragt werden. Anfragen können über den Suchredakteur (unt) oder über den maschinenlesbaren Endpunkt (<a href='https://data.europa.eu/sparql'>https://data.europa.eu/sparql</a>) durchgeführt werden."
+            "subHeadlineText2": "",
+            "subHeadlineText1": "Alle Metadaten des Open-Data-Portals Bayern werden als RDF-Tripel (<a href='https://www.w3.org/RDF/'>RDF</a>) gespeichert und können an diesem Endpunkt mit der SPARQL-Abfragesprache abgefragt werden. Anfragen können über den Suchredakteur (unt) oder über den maschinenlesbaren Endpunkt (<a href='https://opendata.bayern/api/sparql'>https://opendata.bayern/api/sparql</a>) durchgeführt werden. Datensätze und Kataloge, die als RDF-Tripel auf dem Portal veröffentlicht werden, folgen der <a href='http://DCAT-AP.de'>DCAT-AP.de-Spezifikation</a>."
         },
         "distributions": {
             "footerLink": "Download",
@@ -2074,21 +2074,12 @@
         },
         "notFound": {
             "requested": {
-                "parttwo": "Datensuchseite",
+                "parttwo": "Daten entdecken",
                 "partone": "Die angeforderte Seite wurde nicht gefunden. Sie können wieder von hier aus versuchen:",
                 "page": "Die angeforderte Seite wurde nicht gefunden. Sie können es erneut von der Homepage aus versuchen."
             },
             "error": "Fehler",
             "contactUsAbout": "Kontaktieren Sie uns bezüglich dieser Fehlermeldung."
-        },
-        "notFound": {
-            "requested": {
-                "parttwo": "Daten entdecken",
-                "partone": "Die angeforderte Seite wurde nicht gefunden. Sie können es wieder von hier aus versuchen:",
-                "page": "Die angeforderte Seite wurde nicht gefunden. Sie können es erneut von der Homepage aus versuchen."
-            },
-            "error": "Fehler",
-            "contactUsAbout": ""
         }
 
     }
