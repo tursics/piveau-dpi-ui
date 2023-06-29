@@ -25,7 +25,45 @@
       </div>
       <div class="row">
         <DatasetsFacets class="col-12 col-md-3 mt-3 px-0" />
-        <DatasetList class="col-12 col-md-9" v-if="!loading" :datasets="datasets" :locale="locale || 'en'" />
+        <div class="col-12 col-md-9">
+          <DatasetList v-if="!loading" as="div" v-slot="{ dataset }" :datasets="datasets" :locale="locale || 'en'">
+            <PvDataInfoBox
+              :key="dataset.id"
+              :to="`/datasets/${dataset.id}`"
+              :src="dataset.src"
+              :dataset="dataset.dataset"
+              :description-max-length="1000"
+              :data-cy="`dataset@${dataset.id}`"
+              class="mt-3"
+            >
+              <template #right="{ formats }">
+                <small class="d-block font-weight-bold">{{ $t('message.catalogFacets.facets.formats') }}</small>
+                <PvDataInfoBoxFormats :formats="formats"></PvDataInfoBoxFormats>
+              </template>
+              <!-- <template #footer>
+                <div class="container px-0">
+                  <div class="row">
+                    <div class="col-12 col-md-9">
+                      <PvDataInfoBoxFooter
+                        class="dataset-info-box-footer"
+                        :src="dataset.dataset.src"
+                        :createdDate="dataset.dataset.createdDate"
+                        :updatedDate="dataset.dataset.updatedDate"
+                        :catalog="dataset.dataset.catalog"
+                      />
+                    </div>
+                    <small class="d-flex justify-content-between align-items-center dataset-info-box-footer col-12 col-md-3">
+                      <div class="dataset-info-box-footer-create-date d-flex flex-wrap">
+                          <span class="d-inline-block font-weight-bold mr-1">Lizenz: </span>
+                          {{ fullDatasetThatContainsLicenses }}
+                      </div>
+                    </small>
+                  </div>
+                </div>
+              </template> -->
+            </PvDataInfoBox>
+          </DatasetList>
+        </div>
       </div>
     </template>
   </Datasets>
@@ -33,7 +71,16 @@
 
 <script>
 import { defineComponent } from 'vue';
-import { Datasets, DatasetsFacets, DatasetList, DatasetsFilters } from '@piveau/piveau-hub-ui-modules'
+import { 
+  Datasets,
+  DatasetsFacets,
+  DatasetList,
+  DatasetsFilters,
+
+  PvDataInfoBox,
+  PvDataInfoBoxFooter,
+  PvDataInfoBoxFormats,
+} from '@piveau/piveau-hub-ui-modules'
 
 export default defineComponent({
   components: {
@@ -41,6 +88,9 @@ export default defineComponent({
     DatasetsFacets,
     DatasetList,
     DatasetsFilters,
+    PvDataInfoBox,
+    PvDataInfoBoxFooter,
+    PvDataInfoBoxFormats,
   }
 })
 </script>
