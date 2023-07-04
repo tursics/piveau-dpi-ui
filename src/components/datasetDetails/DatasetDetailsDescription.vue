@@ -1,55 +1,68 @@
 <template>
-  <div class="row mt-4 mb-4 dsd-description" data-cy="dataset-description">
-    <div v-if="getDatasetDescription !== 'No description available'" class="col-12 col-lg-11 dsd-description-content" property="dc:description">
-      <h2>Über diesen Datensatz</h2>
-      <app-markdown-content
-        v-if="$env.content.datasetDetails.description.enableMarkdownInterpretation"
-        :text="truncate(getDatasetDescription, datasetDescriptionLength)"
+  <div class="row dsd-description" data-cy="dataset-description">
+    <ol
+      v-if="similarDatasets.length > 0"
+      class="nav nav-tabs nav-justified col-12 p-0 dataset-details-tabs"
+      id="dataset-details-tabs"
+      role="tablist"
       >
-<!--        <template #after>-->
-<!--          <small v-if="!isDatasetDescriptionExpanded && datasetDescriptionLength < getDatasetDescriptionLength" class="cursor-pointer text-nowrap" @click="toggleDatasetDescription">-->
-<!--            {{ $t('message.metadata.showMore') }}-->
-<!--          </small>-->
-<!--          <small v-else-if="isDatasetDescriptionExpanded" class="cursor-pointer text-nowrap" @click="toggleDatasetDescription">-->
-<!--            {{ $t('message.metadata.showLess') }}-->
-<!--          </small>-->
-<!--        </template>-->
-      </app-markdown-content>
-      <p v-else style="word-wrap:break-word;">
-        <span class="mr-2">{{ truncate(getDatasetDescription, datasetDescriptionLength) | stripHtml }}</span>
-<!--        <small v-if="!isDatasetDescriptionExpanded && datasetDescriptionLength < getDatasetDescriptionLength" class="cursor-pointer text-nowrap" @click="toggleDatasetDescription">-->
-<!--          {{ $t('message.metadata.showMore') }}-->
-<!--        </small>-->
-<!--        <small v-else-if="isDatasetDescriptionExpanded" class="cursor-pointer text-nowrap" @click="toggleDatasetDescription">-->
-<!--          {{ $t('message.metadata.showLess') }}-->
-<!--        </small>-->
-      </p>
-      <pv-show-more
-        v-if="isDatasetDescriptionExpanded || (datasetDescriptionLength < getDatasetDescriptionLength)"
-        :label="isDatasetDescriptionExpanded? 'Weniger lesen' : 'Mehr lesen'"
-        :upArrow="isDatasetDescriptionExpanded"
-        :action="toggleDatasetDescription"
-        class="row text-primary dsd-description-show-more"
-      />
-    </div>
-    <div v-else class="col-10 offset-1 text-muted font-italic dsd-description-content">
-      <p style="word-wrap:break-word;">
-        {{ $t('message.catalogsAndDatasets.noDescriptionAvailable') }}
-      </p>
+      <li class="nav-item" role="presentation">
+        <button class="col-12 nav-link dataset-details-tab active py-3" id="about-tab" data-toggle="tab" data-target="#about-dataset" type="button" role="tab" aria-controls="about-dataset" aria-selected="true">
+          <span class="m-0 font-weight-bold h5" data-alt-text="Info"><span>Über diesen Datensatz</span></span>
+        </button>
+      </li>
+      <li v-if="similarDatasets.length > 0" class="nav-item" role="presentation">
+        <button class="col-12 nav-link dataset-details-tab py-3" id="similar-tab" data-toggle="tab" data-target="#similar-datasets" type="button" role="tab" aria-controls="similar-datasets" aria-selected="false">
+          <span class="m-0 font-weight-bold h5" data-alt-text="Ähnliche"><span>Ähnliche Datensätze</span></span>
+        </button>
+      </li>
+    </ol>
+
+    <div class="tab-content col-12 p-0 m-0" id="dataset-details-tab-content">
+      <div class="tab-pane fade show active" id="about-dataset" role="tabpanel" aria-labelledby="about-tab">
+        <div v-if="getDatasetDescription !== 'No description available'" class="col-12 col-lg-11 dsd-description-content" property="dc:description">
+          <h5 v-if="similarDatasets.length <= 0" class="m-0 font-weight-bold mb-4">Über diesen Datensatz</h5>
+          <app-markdown-content
+            v-if="$env.content.datasetDetails.description.enableMarkdownInterpretation"
+            :text="truncate(getDatasetDescription, datasetDescriptionLength)">
+          </app-markdown-content>
+          <p v-else style="word-wrap:break-word;">
+            <span class="mr-2">{{ truncate(getDatasetDescription, datasetDescriptionLength) | stripHtml }}</span>
+          </p>
+          <pv-show-more
+            v-if="isDatasetDescriptionExpanded || (datasetDescriptionLength < getDatasetDescriptionLength)"
+            :label="isDatasetDescriptionExpanded? 'Weniger lesen' : 'Mehr lesen'"
+            :upArrow="isDatasetDescriptionExpanded"
+            :action="toggleDatasetDescription"
+            class="row text-primary dsd-description-show-more"
+          />
+        </div>
+        <div v-else class="col-10 offset-1 text-muted font-italic dsd-description-content">
+          <p style="word-wrap:break-word;">
+            {{ $t('message.catalogsAndDatasets.noDescriptionAvailable') }}
+          </p>
+        </div>
+      </div>
+
+      <div v-if="similarDatasets.length > 0" class="tab-pane fade" id="similar-datasets" role="tabpanel" aria-labelledby="similar-tab">
+        <dataset-details-similar-datasets-carousel />
+      </div>
     </div>
   </div>
 </template>
 
 <script>
-//   import AppMarkdownContent from "@/modules/datasetDetails/AppMarkdownContent";
-//   import filtersMixin from "@/modules/mixins/filters";
-import {  AppMarkdownContent, getTranslationFor, truncate } from "@piveau/piveau-hub-ui-modules";
-import {mapGetters} from "vuex";
+import { AppMarkdownContent, getTranslationFor, truncate } from "@piveau/piveau-hub-ui-modules";
+import { mapGetters } from "vuex";
 import filtersMixin from '../../mixins/filters.ts'
+import DatasetDetailsSimilarDatasetsCarousel from './DatasetDetailsSimilarDatasetsCarousel'
 
 export default {
   name: "DatasetDetailsDescription",
-  components: {AppMarkdownContent},
+  components: {
+    AppMarkdownContent,
+    DatasetDetailsSimilarDatasetsCarousel
+  },
   mixins: [filtersMixin],
   data() {
     return {
@@ -62,13 +75,17 @@ export default {
   computed: {
     ...mapGetters('datasetDetails', [
       'getDescription',
-      'getLanguages'
+      'getLanguages',
+      'getSimilarDatasets'
     ]),
     getDatasetDescription() {
       return getTranslationFor(this.getDescription, this.$route.query.locale, this.getLanguages);
     },
     getDatasetDescriptionLength() {
       return this.getDatasetDescription ? this.getDatasetDescription.length : 0;
+    },
+    similarDatasets() {
+      return this.getSimilarDatasets;
     }
   },
   methods: {
@@ -87,12 +104,18 @@ export default {
   background-color: #F7F7F7;
   width: 90%;
   margin: 0 auto;
+  margin-top: 6rem;
+  margin-bottom: 6rem;
 }
 
 .dsd-description-content {
   padding: 50px 15px;
   margin-left: 2.5%;
-  }
+}
+
+.dsd-description-content h5 {
+  color: var(--bayern);
+}
 
 .dsd-description-content h2 {
   color: var(--bayern);
@@ -108,14 +131,55 @@ export default {
   margin-top: 20px;
 }
 
-  @media screen and (max-width: 991px){
-    .dsd-description-content {
-      margin-left: 0px;
-      padding: 50px 15px;
-    }
+.dataset-details-tab {
+  border: none !important;
+  color: var(--gray);
+  background-color: var(--white);
 
-    .dsd-description {
-      width: 100%;
-    }     
+  &:hover {
+    border: none !important;
+    color: #009fe3;
   }
+
+  &.active {
+    background-color: #F7F7F7;
+
+    &:hover {
+      color: var(--bayern);
+    }
+  }
+}
+
+.dataset-details-tab.active {
+  background-color: #F7F7F7 !important;
+  color: var(--bayern) !important;
+  border: none;
+}
+
+.dataset-details-tabs .button .active{
+  background-color: #F7F7F7;
+}
+
+.dataset-details-tabs-content {
+  background-color: #F7F7F7;
+}
+
+@media screen and (max-width: 991px) {
+  .dsd-description-content {
+    margin-left: 0px;
+    padding: 50px 15px;
+  }
+
+  .dsd-description {
+    width: 100%;
+  }
+
+  [data-alt-text] > span {
+    display: none;
+  }
+
+  [data-alt-text]::before {
+    content: attr(data-alt-text);
+  }
+}
 </style>
