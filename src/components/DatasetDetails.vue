@@ -28,7 +28,7 @@
     },
     metaInfo() {
       const datasetTitleTranslated = this.getTranslationFor(this.getTitle, this.$route.query.locale, this.getLanguages);
-      const title = datasetTitleTranslated ? `${datasetTitleTranslated} - ${this.$env.title}` : undefined;
+      const title = datasetTitleTranslated ? `${datasetTitleTranslated} - ${this.$env.metadata.title}` : undefined;
       return {
         titleTemplate(chunk) {
           return chunk ? `${chunk} - ${title}` : title;
