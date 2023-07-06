@@ -420,6 +420,13 @@ color: white !important;
   display: none !important;
 }
 
+// catalog Page
+.cp-dataset-card {
+  color: var(--bayern);
+}
+.cp-dataset-card-icon img {
+  filter: invert(15%) sepia(70%) saturate(2488%) hue-rotate(188deg) brightness(95%) contrast(102%);
+}
 
 // externals / bootstrap
 .tooltip-inner {
@@ -725,5 +732,4 @@ table.distribution-details-table > tr > th, table.distribution-details-table > t
       position: absolute;
     }
   }
-
 }
