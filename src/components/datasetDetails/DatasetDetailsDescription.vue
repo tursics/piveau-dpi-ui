@@ -135,8 +135,7 @@ export default {
 }
 
 .dsd-description-content {
-  padding: 50px 15px;
-  margin-left: 2.5%;
+  padding: 50px 2.5rem 1.5rem;
 }
 
 .dsd-description-content h5 {
@@ -194,11 +193,6 @@ export default {
 }
 
 @media screen and (max-width: 991px) {
-  .dsd-description-content {
-    margin-left: 0px;
-    padding: 50px 15px;
-  }
-
   .dsd-description {
     width: 100%;
   }
