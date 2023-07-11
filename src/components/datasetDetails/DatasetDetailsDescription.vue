@@ -196,7 +196,9 @@ export default {
   .dsd-description {
     width: 100%;
   }
+}
 
+@media screen and (max-width: 576px) {
   [data-alt-text] > span {
     display: none;
   }
