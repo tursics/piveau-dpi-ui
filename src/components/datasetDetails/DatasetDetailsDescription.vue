@@ -129,6 +129,9 @@ export default {
   width: 100%;
   color: black !important;
   margin-top: 20px;
+  flex-direction: column;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .dataset-details-tab {
