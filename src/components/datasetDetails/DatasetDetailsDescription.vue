@@ -1,7 +1,34 @@
 <template>
   <div class="row dsd-description" data-cy="dataset-description">
+
+    <div class="col-12 p-0 m-0" v-if="!similarDatasets || similarDatasets.length <= 0">
+        <div v-if="getDatasetDescription !== 'No description available'" class="col-12 dsd-description-content" property="dc:description">
+          <h5 class="m-0 font-weight-bold mb-4">Über diesen Datensatz</h5>
+          <app-markdown-content
+            v-if="$env.content.datasetDetails.description.enableMarkdownInterpretation"
+            :text="truncate(getDatasetDescription, datasetDescriptionLength)">
+          </app-markdown-content>
+          <p v-else style="word-wrap:break-word;">
+            <span class="mr-2">{{ truncate(getDatasetDescription, datasetDescriptionLength) | stripHtml }}</span>
+          </p>
+          <pv-show-more
+            v-if="isDatasetDescriptionExpanded || (datasetDescriptionLength < getDatasetDescriptionLength)"
+            :label="isDatasetDescriptionExpanded? 'Weniger lesen' : 'Mehr lesen'"
+            :upArrow="isDatasetDescriptionExpanded"
+            :action="toggleDatasetDescription"
+            class="row text-primary dsd-description-show-more"
+          />
+        </div>
+        <div v-else class="col-12 dsd-description-content">
+          <h5 class="m-0 font-weight-bold mb-4">Über diesen Datensatz</h5>
+          <p class="text-muted font-italic" style="word-wrap:break-word;">
+            {{ $t('message.catalogsAndDatasets.noDescriptionAvailable') }}
+          </p>
+        </div>
+    </div>
+
     <ol
-      v-if="similarDatasets.length > 0"
+      v-if="similarDatasets && similarDatasets.length > 0"
       class="nav nav-tabs nav-justified col-12 p-0 dataset-details-tabs"
       id="dataset-details-tabs"
       role="tablist"
@@ -18,10 +45,9 @@
       </li>
     </ol>
 
-    <div class="tab-content col-12 p-0 m-0" id="dataset-details-tab-content">
+    <div v-if="similarDatasets && similarDatasets.length > 0" class="tab-content col-12 p-0 m-0" id="dataset-details-tab-content">
       <div class="tab-pane fade show active" id="about-dataset" role="tabpanel" aria-labelledby="about-tab">
-        <div v-if="getDatasetDescription !== 'No description available'" class="col-12 col-lg-11 dsd-description-content" property="dc:description">
-          <h5 v-if="similarDatasets.length <= 0" class="m-0 font-weight-bold mb-4">Über diesen Datensatz</h5>
+        <div v-if="getDatasetDescription !== 'No description available'" class="col-12 dsd-description-content" property="dc:description">
           <app-markdown-content
             v-if="$env.content.datasetDetails.description.enableMarkdownInterpretation"
             :text="truncate(getDatasetDescription, datasetDescriptionLength)">
@@ -37,14 +63,14 @@
             class="row text-primary dsd-description-show-more"
           />
         </div>
-        <div v-else class="col-10 offset-1 text-muted font-italic dsd-description-content">
+        <div v-else class="col-12 text-muted font-italic dsd-description-content">
           <p style="word-wrap:break-word;">
             {{ $t('message.catalogsAndDatasets.noDescriptionAvailable') }}
           </p>
         </div>
       </div>
 
-      <div v-if="similarDatasets.length > 0" class="tab-pane fade" id="similar-datasets" role="tabpanel" aria-labelledby="similar-tab">
+      <div class="tab-pane fade" id="similar-datasets" role="tabpanel" aria-labelledby="similar-tab">
         <dataset-details-similar-datasets-carousel />
       </div>
     </div>
@@ -109,8 +135,7 @@ export default {
 }
 
 .dsd-description-content {
-  padding: 50px 15px;
-  margin-left: 2.5%;
+  padding: 50px 2.5rem 1.5rem;
 }
 
 .dsd-description-content h5 {
@@ -129,6 +154,9 @@ export default {
   width: 100%;
   color: black !important;
   margin-top: 20px;
+  flex-direction: column;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .dataset-details-tab {
@@ -165,15 +193,12 @@ export default {
 }
 
 @media screen and (max-width: 991px) {
-  .dsd-description-content {
-    margin-left: 0px;
-    padding: 50px 15px;
-  }
-
   .dsd-description {
     width: 100%;
   }
+}
 
+@media screen and (max-width: 576px) {
   [data-alt-text] > span {
     display: none;
   }
