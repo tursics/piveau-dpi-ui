@@ -54,7 +54,7 @@ export default defineComponent({
           updated: new Date(dataset?.modificationDate).toLocaleDateString('de', { year: 'numeric', month: '2-digit', day: '2-digit' }) || undefined,
           category: dataset?.categories?.[0]?.label?.de || undefined,
           creator: dataset?.publisher?.name || undefined,
-          license: dataset?.distributions?.[0].licence?.label || undefined,
+          license: dataset?.distributions?.[0]?.licence?.label || undefined,
         }
       })
     }
