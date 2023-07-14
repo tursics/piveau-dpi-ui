@@ -92,7 +92,7 @@ import vueKeycloak from "@/services/keycloakService"
 
 Vue.config.devtools = true;
 
-Vue.use(runtimeConfigurationService, runtimeConfig, { baseConfig: GLUE_CONFIG, debug: false });
+Vue.use(runtimeConfigurationService, runtimeConfig, { baseConfig: GLUE_CONFIG, debug: false, useExperimentalRuntimeParser: true });
 const env = Vue.prototype.$env;
 
 configureModules({
