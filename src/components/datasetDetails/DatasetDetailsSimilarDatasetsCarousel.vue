@@ -84,9 +84,18 @@
   font-size: 48px;
 }
 
+.carousel-inner {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
 @media screen and (max-width: 991px) {
   .similar-datasets-carousel .carousel-control-next, .carousel-control-prev {
     display: none;
+  }
+  .carousel-inner {
+    padding-left: 0;
+    padding-right: 0;
   }
 }
 
