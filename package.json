@@ -28,7 +28,7 @@
     "@fortawesome/vue-fontawesome": "^0.1.1",
     "@open-data-bayern/piveau-header-footer": "^3.13.30",
     "@piveau/dcatap-frontend": "^2.5.0",
-    "@piveau/piveau-hub-ui-modules": "^3.5.2",
+    "@piveau/piveau-hub-ui-modules": "^3.6.0",
     "@piveau/piveau-universal-piwik": "^2.5.0",
     "@rdfjs/dataset": "^2.0.1",
     "@triply/yasgui": "^4.2.25",
