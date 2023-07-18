@@ -358,9 +358,9 @@ color: white !important;
 }
 
 
-.nav-tabs {
-  border: none !important;
-}
+// .nav-tabs {
+//   border: none !important;
+// }
 
 .custom-button,
 .custom-middle-button,
@@ -426,6 +426,15 @@ color: white !important;
 }
 .cp-dataset-card-icon img {
   filter: invert(15%) sepia(70%) saturate(2488%) hue-rotate(188deg) brightness(95%) contrast(102%);
+}
+
+.nav-link:hover {
+  margin-bottom: 0 !important;
+  margin-left: 0.5px !important;
+}
+.nav-link.active {
+  margin-bottom: -1px !important;
+  margin-left: 0.5px !important;
 }
 
 // externals / bootstrap
