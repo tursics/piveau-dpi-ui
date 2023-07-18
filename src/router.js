@@ -35,7 +35,10 @@ import LandingPage from "./pages/LandingPage.vue"
 import DataProvider from "./pages/DataProvider.vue"
 import DatasetDetails from "./components/DatasetDetails.vue"
 import BayernDatasetsPage from "./pages/BayernDatasetsPage.vue"
-// import DatasetDetails from "./components/DatasetDetails.vue"
+import Definition from "./pages/Definition.vue"
+import Licenses from "./pages/Licenses.vue"
+import Metadata from "./pages/Metadata.vue"
+import Provisioning from "./pages/Provisioning.vue"
 
 
 Vue.use(Router);
@@ -201,6 +204,38 @@ const router = new Router({
       path: '/accessibility',
       name: 'Accessibility',
       component: Accessibility,
+      meta: {
+        title,
+      },
+    },
+    {
+      path: '/info/definition',
+      name: 'Definition',
+      component: Definition,
+      meta: {
+        title,
+      },
+    },
+    {
+      path: '/info/licenses',
+      name: 'Licenses',
+      component: Licenses,
+      meta: {
+        title,
+      },
+    },
+    {
+      path: '/info/metadata',
+      name: 'Metadata',
+      component: Metadata,
+      meta: {
+        title,
+      },
+    },
+    {
+      path: '/info/provisioning',
+      name: 'Provisioning',
+      component: Provisioning,
       meta: {
         title,
       },
