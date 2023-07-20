@@ -1,5 +1,5 @@
 <template>
-  <div class="app">
+  <div id="odp-bayern" class="app">
     <div class="app-snackbar position-fixed fixed-bottom m-3 m-md-5 py-5 d-flex justify-content-center w-100">
       <app-snackbar />
     </div>
@@ -155,7 +155,7 @@ export default {
 <style lang="scss" scoped>
 
 .app {
-  background-color: #fff;
+  background-color: transparent;
   max-width: 100%;
   overflow-x: hidden;
 }
@@ -170,7 +170,7 @@ export default {
     padding: 30px 30px 0 30px;
     margin-top: 15px;
     margin-bottom: 15px;
-    background-color: white;
+    background-color: transparent;
   }
 }
 
