@@ -24,6 +24,9 @@ import UniversalPiwik from '@piveau/piveau-universal-piwik';
 // ca, cs, da, nl, de, en, fr, hu, it, lt, nb, pl, pt, ru, sr, sk, es, tr, sv,
 // } from '@braid/vue-formulate-i18n';
 
+import '@fontsource-variable/inter';
+import '@fontsource-variable/space-grotesk';
+
 import { library } from '@fortawesome/fontawesome-svg-core';
 import {
   faGoogle,
@@ -77,14 +80,6 @@ import DistributionDetails from "@/components/datasetDetails/distributions/Distr
 import DatasetDetailsDescription from "@/components/datasetDetails/DatasetDetailsDescription.vue";
 import DatasetDetailsProperties from "@/components/datasetDetails/DatasetDetailsProperties.vue";
 import DatasetDetailsFeatureHeader from "@/components/datasetDetails/DatasetDetailsFeatureHeader.vue";
-
-// Import custom services
-import vueKeycloak from "@/services/keycloakService"
-
-
-// Import custom services
-import vueKeycloak from "@/services/keycloakService"
-
 
 // Import custom services
 import vueKeycloak from "@/services/keycloakService"
