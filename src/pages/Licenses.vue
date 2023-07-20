@@ -1,18 +1,36 @@
 <template>
   <article>
-    <h2>Welche Lizenzen sollen vergeben werden?</h2>
+    <h2>Welche Lizenz ist die richtige für meine offene Daten?</h2>
     <p>
-      Der Grundsatz offener Daten liegt im Wort „offen“.
-      Die Idee dahinter ist, dass solche Daten frei zur Verfügung gestellt werden und ebenso frei verarbeitet werden dürfen.
-      Doch woran genau kann man erkennen, dass solche Daten wirklich offen sind und auch weiterverarbeitet werden dürfen?
+      Staatliche Stellen, die Daten veröffentlichen kommen
+      <ol>
+        <li>ihrem gesetzlichen Auftrag nach</li>
+        <li>fördern Wirtschaft, Forschung und Zivilgesellschaft, weil dadurch Geschäftsmodelle,
+          Produkte und innovative Services entstehen können</li>
+        <li>werden sichtbar als transparente und moderne Einheiten.</li>
+      </ol>
+      Diese Unterlage soll dabei helfen, die richtige Lizenz für die
+      eigenen offenen Daten auszuwählen, damit der maximale Nutzen sowohl für
+      die Datennachnutzung als auch für den Datenbereitsteller selbst entsteht.
+    </p>
+
+    <h3>Warum eine Lizenz vergeben?</h3>
+    <p>
+      Eine Lizenz gibt sowohl dem Datenbereitsteller als auch den Datennutzenden Rechtssicherheit.
+      Sie legt fest, welche Bedingungen für die Nutzung der Daten gelten,
+      wie zum Beispiel die Nennung des Datenbereitstellers oder die Einschränkung
+      der kommerziellen Nutzung. Fehlt eine solche Lizenz,
+      ist eine rechtssichere Nachnutzung der Daten nicht möglich,
+      da Nutzende nicht prüfen können, welche Bedingungen gelten,
+      und welche Rechte der Datenbereitsteller hat.
     </p>
 
     <p>
-      Die Antwort auf diese Fragen geben Lizenzen.
-      Diese spielen eine entscheidende Rolle, um Rechtssicherheit im Zusammenhang mit offenen Daten zu gewährleisten.
-      Im Kontext von offenen Daten gilt die Devise: Je offener, desto besser.
-      Diese Offenheit schafft nicht nur für die Nutzer, sondern auch für die Bereitsteller selbst viele Vorteile.
-      Aus diesem Grund ist es wichtig zu entscheiden, welche Lizenz vergeben werden kann und unter welchen Bedingungen dies möglich ist.
+      Aus diesen Gründen ist es besonders für offene Daten wichtig,
+      eine geeignete Lizenz auszuwählen. Grundsätzlich gilt:
+      Je offener die Lizenz, desto besser ist sie auch für den Datenbereitsteller selbst.
+      Eine offene Lizenz ermöglicht eine freie Nachnutzung der Daten,
+      was zu einer höheren Sichtbarkeit und einem höheren Mehrwert für alle Beteiligten führt.
     </p>
 
     <div class="callout">
@@ -26,61 +44,123 @@
       </p>
     </div>
 
+    <h3>Welche Lizenzen kommen in Frage?</h3>
+    <h4>Creative Commons (CC)</h4>
+
     <p>
-      Sobald das geklärt ist, kann man sich für die Art der Lizenz entscheiden.
-      Hier gibt es verschiedene Möglichkeiten: Eine häufig verwendete Lizenzfamilie ist Creative Commons (CC).
-      Innerhalb der CC-Lizenzen gibt es verschiedene Optionen, darunter:
+      Die “Creative Commons” sind wohl die bekanntesten und am weitesten verbreiteten
+      Lizenzen für offene Daten. So populär sind sie vor allem, weil sie sowohl für Nutzende,
+      als auch für Bereitsteller durch ihren modularen, klaren Aufbau leicht verständlich sind.
+      Diese Möglichkeiten gibt es:
     </p>
 
     <ul>
       <li>
         <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.de"><b>CC 0 „Creative Commons Zero“: </b></a>
-        Diese Lizenz ermöglicht eine maximale Offenheit.
-        Die Daten können frei genutzt, verändert und verbreitet werden, ohne Beschränkungen.
+        Diese Lizenz erlaubt es Nutzenden, die Daten für beliebige Zwecke verwenden
+        (auch kommerziell), ohne Einschränkungen und ohne die Notwendigkeit,
+        den Datenbereitsteller zu nennen.
       </li>
       <li>
         <a href="https://creativecommons.org/licenses/by/4.0/deed.de"><b>CC BY „Creative Commons Namensnennung“: </b></a>
-        Mit dieser Lizenz können die Daten frei genutzt werden, solange der Urheber genannt wird.
+        Diese Lizenz erlaubt es Nutzenden, die Daten für beliebige Zwecke zu verwenden
+        (auch kommerziell), solange der Datenbereitsteller korrekt genannt wird.
+        Änderungen müssen dabei deutlich gemacht werden.
       </li>
       <li>
         <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de"><b>CC BY-SA „Creative Commons Namensnennung - Weitergabe unter gleichen Bedingungen“: </b></a>
-        Diese Lizenz erlaubt die Nutzung, Veränderung und Verbreitung der Daten,
-        jedoch müssen abgeleitete Werke unter denselben Bedingungen geteilt werden.
+        Diese Lizenz erlaubt es Nutzenden, die Daten für beliebige Zwecke zu verwenden
+        (auch kommerziell), solange der Datenbereitsteller korrekt genannt wird.
+        Änderungen müssen dabei deutlich gemacht werden.
+        Wenn aus dem veränderten Material neue Beiträge entstehen,
+        müssen diese außerdem unter der gleichen Lizenz verfügbar gemacht werden.
       </li>
     </ul>
 
     <p>
-      Eine Alternative ist die Datenlizenz Deutschland,
-      die explizit für die Verwendung in Deutschland entwickelt wurde,
-      allerdings die Möglichkeit der Nutzung von CC in Deutschland nicht einschränkt.
-      Auch hier gibt es verschiedene Optionen:
+      Es ist auch wichtig zu beachten, dass es verschiedene Versionen der Lizenzen gibt.
+      Gegebenenfalls können sich diese untereinander unterscheiden,
+      weswegen möglichst auf die aktuelle Version zurückgegriffen werden sollte.
+    </p>
+
+
+    <h4>Datenlizenzen Deutschland</h4>
+    <p>
+      Weitere Lizenzen, die für offene Daten in Deutschland relevant sind,
+      sind die Datenlizenzen Deutschland.
+      Auch diese bietet verschiedene Optionen für die Lizenzierung offener Daten:
     </p>
 
     <ul>
       <li>
         <a href="https://www.govdata.de/dl-de/zero-2-0"><b>dl-zero-de „Datenlizenz Deutschland Zero“: </b></a>
-        Diese Lizenz entspricht weitgehend der CC 0 und ermöglicht eine uneingeschränkte Nutzung der Daten.
+        Diese Lizenz erlaubt es Nutzenden, die Daten für beliebige Zwecke verwenden
+        (auch kommerziell), ohne Einschränkungen und ohne die Notwendigkeit,
+        den Datenbereitsteller zu nennen.
       </li>
       <li>
         <a href="https://www.govdata.de/dl-de/by-2-0"><b>dl-by-de „Datenlizenz Deutschland Namensnennung“: </b></a>
-        Ähnlich wie bei CC BY erfordert diese Lizenz die Namensnennung des Urhebers bei der Nutzung der Daten.
+        Diese Lizenz erlaubt es Nutzenden, die Daten für beliebige Zwecke zu verwenden
+        (auch kommerziell), solange der Datenbereitsteller korrekt genannt wird.
+        Änderungen müssen dabei deutlich gemacht werden.
       </li>
     </ul>
 
     <p>
-      Wichtig zu beachten ist auch, dass es verschiedene Versionen der Lizenzen gibt.
-      Gegebenenfalls können sich diese untereinander unterscheiden,
-      weswegen möglichst auf die aktuelle Version zurückgegriffen werden sollte.
+      Der Unterschied zwischen den Creative-Commons-Lizenzen
+      und der Datenlizenz Deutschland besteht darin,
+      dass die Datenlizenz Deutschland explizit für die Verwendung von Daten
+      in Deutschland entwickelt wurde.
+      In Deutschland anwendbar sind aber beide Lizenztypen.
+      Auch bei den Datenlizenzen Deutschland gibt es eine Versionierung,
+      auf die geachtet werden sollte.
+    </p>
+
+    <h4>Weitere Einschränkungen</h4>
+
+    <p>
+      Es gibt auch weitere Lizenzen, die zusätzliche Einschränkungen für die Nutzung
+      der Daten vorsehen. Ein Beispiel hierfür ist die Creative-Commons-Lizenz mit
+      der Option "BY-NC" (nicht-kommerziell) oder "BY-ND" (keine Bearbeitung).
+      Diese Einschränkungen bedeuten, dass die Daten nur für nicht-kommerzielle Zwecke
+      genutzt werden dürfen bzw. dass die Daten nicht verändert werden dürfen.
     </p>
 
     <p>
-      Zusammenfassend sind Lizenzen eine einfache Möglichkeit,
-      um die Nutzungsrechte von offenen Daten abzuklären und deswegen möglichst frei gewählt werden.
-      Je geschlossener die Lizenz gewählt wird, desto schwieriger kann es sein, die Daten zu verarbeiten,
-      insbesondere für Anwendungen wie maschinelles Lernen.
-      Wir empfehlen die Verwendung von entweder CC 0 oder CC BY, wo möglich,
-      da diese Lizenzen international etabliert sind
-      und eine größtmögliche Freiheit bei der Nachnutzung von Daten bieten.
+      Wichtig ist aber: die Daten werden dann nicht mehr als offen angesehen,
+      weil durch solche Bestimmungen die Nachnutzung der Daten massiv erschwert wird.
+      Das kann dazu führen, dass die veröffentlichten Daten gar nicht genutzt werden (können),
+      was auch für den Datenbereitsteller Nachteile hat.
+    </p>
+
+    <h3>Was empfiehlt Open Data Bayern?</h3>
+    <p>
+      Wir empfehlen die Verwendung von entweder CC 0 oder CC BY.
+      Der Grund dafür ist, dass diese Lizenzen international etabliert sind
+      und eine größtmögliche Freiheit bei der Nachnutzung von Daten bieten,
+      was wiederum den maximalen Nutzen für alle Beteiligten bedeutet.
+    </p>
+    <p>
+      Hier sollte allerdings beachtet werden, dass selbst bei der Verwendung
+      der CC BY-Lizenz die Nachnutzung manchmal schwierig sein kann.
+      Zum Beispiel müsste ein Chatbot, der Daten mit CC BY verarbeitet,
+      jedes Mal umfangreiche Quellenangaben machen, was in der Praxis kaum durchführbar ist.
+      Aus diesem Grund ist es wichtig, bei der Wahl der Lizenz nicht nur
+      die Grundsätze der Offenheit zu berücksichtigen,
+      sondern auch die praktischen Anforderungen im Hinblick auf die Nachnutzung der Daten.
+      Grundsätzlich gilt: Wer darauf setzt, dass aus eigenen Daten Mehrwert,
+      Geschäftsmodelle und neue Produkte entstehen,
+      sollte die Daten so frei wie möglich veröffentlichen.
+    </p>
+
+    <h3>Wie vergebe ich eine Lizenz?</h3>
+    <p>
+      Um eine Lizenz für offene Daten zu vergeben,
+      reicht es die Lizenzangabe entweder auf der Website oder innerhalb der Datei anzugeben.
+      Bei Open Data Bayern wird die Lizenz in der Beschreibung des Datensatzes erfasst.
+      Diese ist standardisiert und maschinenlesbar,
+      sodass den Nutzern bei der Auswahl und Nachnutzung
+      der Daten auf Open Data Bayern geholfen wird.
     </p>
 
     <h3>Weitere Ressourcen / Quellen</h3>
@@ -196,7 +276,7 @@ p {
 export default {
   name: "Licenses",
   metaInfo() {
-    const title = "Welche Lizenzen sollen vergeben werden?";
+    const title = "Welche Lizenz ist die richtige für meine offene Daten?";
     return {
       titleTemplate(chunk) {
         return title;
