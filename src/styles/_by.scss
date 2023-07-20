@@ -1,0 +1,65 @@
+@import "./custom_theme.scss";
+@import "~bootstrap/scss/functions";
+
+.by {
+    &-heading-1 {
+      font-size: $h1-font-size !important;
+      line-height: 6rem !important;
+    }
+  
+    &-heading-2 {
+      font-size: $h2-font-size !important;
+      line-height: 4.5rem !important;
+    }
+  
+    &-heading-3 {
+      font-size: $h3-font-size !important;
+      line-height: 3.5rem !important;
+    }
+  
+    &-heading-4 {
+      font-family: $font-family-base !important;
+      font-size: $h4-font-size !important;
+      line-height: 2.25rem !important;
+    }
+
+    &-heading-5 {
+      font-family: $font-family-base !important;
+      font-size: $h5-font-size !important;
+      line-height: 1.75rem !important;
+      font-weight: 600;
+    }
+
+    &-caption {
+      font-family: $font-family-base !important;
+      font-weight: bold !important;
+      font-size: .75rem !important;
+    }
+
+    &-copy {
+      font-family: $font-family-base !important;
+
+      &-large {
+        font-size: 1rem !important;
+        line-height: 1.625rem !important;
+        &-regular {
+          font-weight: normal !important;
+        }
+        &-bold {
+          font-weight: bold !important;
+        }
+      }
+
+      &-small {
+        font-size: .9375rem !important;
+        line-height: 1.5rem !important;
+
+        &-regular {
+          font-weight: normal !important;
+        }
+        &-bold {
+          font-weight: bold !important;
+        }
+      }
+    }
+}

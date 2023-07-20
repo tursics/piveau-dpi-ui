@@ -7,8 +7,38 @@
 // Import Piveau modules
 @import "node_modules/@piveau/piveau-hub-ui-modules/dist/scss/main.scss";
 
+@import "by";
 
 // Overwriting Modules styles
+
+#odp-bayern {
+  // search page
+  #bayern-datasets-page {
+    .datasets-container .datasets.content {
+      background: transparent
+    }
+    .page-title {
+      @extend .by-heading-2;
+      color: $secondary!important;
+    }
+  
+    .bayern-data-info-box__header {
+      @extend .by-heading-4;
+      color: $secondary!important;
+    }
+
+    .dataset-info-box-description,
+    .pv-badge,
+    .bayern-data-info-box__footer {
+      @extend .by-copy-small-regular;
+    }
+
+    .bayern-data-info-box__footer {
+      color: $by-neutral-100 !important;
+    }
+  }
+
+}
 
 // Details Page
 .dsd-header > div.flex-row {
