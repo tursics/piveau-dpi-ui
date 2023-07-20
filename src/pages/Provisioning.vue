@@ -1,6 +1,6 @@
 <template>
   <article>
-    <h2>Welche Daten können veröffentlicht werden?</h2>
+    <h2>Was zeichnet gute offene Daten aus?</h2>
     <p>
       Um offene Daten bereitzustellen, bedarf es oft nicht viel Aufwand.
       Dennoch gibt es einige Sachen, die davor geklärt werden müssen.
@@ -15,8 +15,8 @@
       die für die Allgemeinheit von Interesse sein können. Dabei ist es egal,
       ob es sich eher um generelle oder um spezifische Datensätze handelt.
       Gemäß der Richtlinie über offene Daten der EU, die unten verlinkt ist,
-      werden Kommunen bis Mitte 2024 sogar verpflichtet sein,
-      besonders hochwertige Datensätze standardisiert, in hoher Qualität und maschinenlesbar zu teilen.
+      sind die Mitgliedsstaaten außerdem gesetzlich verpflichtet,
+      auf nationaler Ebene besonders hochwertige Datensätze als offene Daten zu teilen.
       Dieser Schritt zielt darauf ab, den Zugang zu bedeutenden Informationen zu erleichtern und
       die Transparenz sowie die Innovationsmöglichkeiten in der Gesellschaft zu fördern.
     </p>
@@ -190,7 +190,7 @@ p {
 export default {
   name: "Provisioning",
   metaInfo() {
-    const title = "Welche Daten können veröffentlicht werden?";
+    const title = "Was zeichnet gute offene Daten aus?";
     return {
       titleTemplate(chunk) {
         return title;
