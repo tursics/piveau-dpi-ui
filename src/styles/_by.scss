@@ -45,7 +45,7 @@
     }
 
     &-caption {
-      @include font-style(.75rem, 1); // assuming line-height: 1 as it's not given
+      @include font-style(.75rem, 1.125rem); // assuming line-height: 1 as it's not given
       @extend %font-bold;
       text-transform: uppercase;
     }
