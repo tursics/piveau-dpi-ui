@@ -12,6 +12,12 @@
 // Overwriting Modules styles
 
 #odp-bayern {
+
+  // general page look
+  div.container-fluid.datasets.content {
+    background: transparent;
+  }
+
   // search page
   #bayern-datasets-page {
     .datasets-container .datasets.content {
@@ -21,23 +27,9 @@
       @extend .by-heading-2;
       color: $secondary!important;
     }
-  
-    .bayern-data-info-box__header {
-      @extend .by-heading-4;
-      color: $secondary!important;
-    }
 
-    .dataset-info-box-description,
-    .pv-badge,
-    .bayern-data-info-box__footer {
-      @extend .by-copy-small-regular;
-    }
-
-    .bayern-data-info-box__footer {
-      color: $by-neutral-100 !important;
-    }
+    @import './by/bayern-dataset-results';
   }
-
 }
 
 // Details Page
