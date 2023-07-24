@@ -33,7 +33,7 @@
             </template>
             <template #filters-tabs>
               <div class="d-flex mt-3 align-items-end justify-content-between">
-                <div class="text-neutral-content search-results-count-message mb-1 p-2">
+                <div class="by-copy-large-bold text-by-neutral-60 mb-1 p-2">
                   {{ loading ? $t('message.datasets.loadingMessage') : `${datasetsCount.toLocaleString('fi')}
                                 ${$t('message.datasets.countMessage')}` }}
                   </div>
