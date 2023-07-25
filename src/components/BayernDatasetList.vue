@@ -50,8 +50,8 @@ export default defineComponent({
   computed: {
     footerData() {
       return this.datasets.map(dataset => {
-        const categories = dataset?.categories?.map(category => category?.label?.de || category?.label?.en || '').join(', ')
-        const licenses = dataset?.distributions?.map(distribution => distribution?.licence?.label || '').join(', ')
+        const categories = [...new Set(dataset?.categories?.map(category => category?.label?.de || category?.label?.en || ''))].join(', ')
+        const licenses = [...new Set(dataset?.distributions?.map(distribution => distribution?.licence?.label || ''))].join(', ')
 
         return {
           updated: new Date(dataset?.modificationDate).toLocaleDateString('de', { year: 'numeric', month: '2-digit', day: '2-digit' }) || undefined,
