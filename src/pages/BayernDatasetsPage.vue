@@ -107,7 +107,7 @@ export default defineComponent({
       return {
         updated: this.$t('message.metadata.updated'),
         category: this.$t('message.dataupload.datasets.subject.label'),
-        creator: this.$t('message.metadata.creator'),
+        creator: 'Bereitsteller',
         license: this.$t('message.metadata.license'),
       };
     }
