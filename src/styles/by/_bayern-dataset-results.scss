@@ -21,6 +21,7 @@ $description-line-clamp: 6;
   .bayern-data-info-box {
     margin: 0;
     min-height: calc(408px - 2.5rem);
+    border-radius: 0;
     overflow-y: auto;
     padding-top: 2.5rem;
     padding-bottom: 2.5rem;
