@@ -1,5 +1,14 @@
 $description-line-clamp: 6;
 
+@mixin data-info-box-caption {
+  @extend .by-caption;
+  line-height: 1.5rem!important;
+}
+
+@mixin generate-bottom-border($thickness, $color) {
+  box-shadow: 0 $thickness 0 $color !important; 
+}
+
 #bayern-dataset-results {
   display: flex;
   flex-direction: column;
@@ -15,7 +24,8 @@ $description-line-clamp: 6;
     overflow-y: auto;
     padding-top: 2.5rem;
     padding-bottom: 2.5rem;
-    border-bottom: 1px solid #e6e7e9!important;
+    border: 0!important;
+    @include generate-bottom-border(1px, #e6e7e9);
 
     &__header {
       @extend .by-heading-4;
@@ -49,7 +59,7 @@ $description-line-clamp: 6;
       color: $by-neutral-100 !important;
 
       &-caption {
-        @extend .by-caption
+        @include data-info-box-caption;
       }
 
       &-data-value {
@@ -99,8 +109,7 @@ $description-line-clamp: 6;
     }
 
     &:hover {
-      box-shadow: none!important;
-      border-bottom: 3px solid $primary!important;
+      @include generate-bottom-border(3px, $primary);
 
       .bayern-data-info-box__header > h2 {
         color: $primary!important;
@@ -127,7 +136,7 @@ $description-line-clamp: 6;
 
     .dataset-info-box-badge-container {
       small {
-        @extend .by-caption;
+        @include data-info-box-caption;
         color: $by-neutral-100!important;
       }
       .pv-badge {
