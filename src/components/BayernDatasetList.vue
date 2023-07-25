@@ -16,7 +16,7 @@
       </template>
 
       <template #right="{ formats }">
-        <small class="d-block font-weight-bold">{{ $t('message.catalogFacets.facets.formats') }}</small>
+        <small class="d-block font-weight-bold"> Dateiformate </small>
         <PvDataInfoBoxFormats :formats="formats"></PvDataInfoBoxFormats>
       </template>
 
