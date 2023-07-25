@@ -373,16 +373,6 @@ color: white !important;
   box-shadow: none !important;
 }
 
-.search-button {
-  background-color: var(--bayern) !important;
-  border-color: var(--bayern) !important;
-}
-
-.search-button:hover {
-  background-color: var(--byte) !important;
-  border-color: var(--byte) !important;
-}
-
 .filters-group .router-link-active {
   display: none !important;
 }
@@ -392,11 +382,36 @@ color: white !important;
   border: none !important;
 }
 
+// higher specificity to override module styles
+.custom-button.active-styles,
+.custom-button.inactive-styles {
+  padding: 0.5rem 1rem 0.5rem 1.25rem !important;
+  margin-right: -1px;
+}
+.custom-middle-button.active-styles,
+.custom-middle-button.inactive-styles {
+  padding: 0.5rem 1rem !important;
+}
+.custom-dropdown-button.active-styles,
+.custom-dropdown-button.inactive-styles {
+  padding: 0.5rem 1.25rem 0.5rem 1rem !important;
+}
+
 .custom-button,
 .custom-middle-button,
 .custom-dropdown-button {
-  border-color: #00000029 !important;
-  padding: 5px 8px !important;
+  @extend .by-copy-small-bold;
+  color: $secondary !important;
+  border: 1px solid $by-neutral-30 !important;
+  // outline: 1px solid $by-neutral-30 !important;
+
+  &:hover,
+  &.active-styles {
+    border: 1px solid $primary !important;
+    // outline: 1px solid $primary !important;
+    background-color: $by-blue-20 !important;
+    z-index: 1;
+  }
 }
 
 

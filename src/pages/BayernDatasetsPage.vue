@@ -10,8 +10,8 @@
         <div class="col-12 col-md-3" aria-hidden="true">
           <!-- Intentionally empty -->
         </div>
-        <section class="col-12 col-md-9">
-          <h1 class="row col-12 mb-5 page-title text-primary">{{ $t('message.header.navigation.data.datasets') }}</h1>
+        <section class="col-12 col-md-9 mb-0">
+          <h3 class="row page-title col-12 by-heading-3 text-secondary">{{ $t('message.header.navigation.data.datasets') }}</h3>
           <DatasetsFilters>
             <template #search-bar="{ query, bind, on, searchFn }">
               <form class="input-group" @submit="searchFn(query)">
@@ -19,21 +19,21 @@
                 <input
                   v-bind="bind"
                   @input="on.input($event.target.value || '')"
-                  class="form-control border-left-0"
+                  class="search-field form-control border-left-0"
                   type="search"
                   :aria-label="($t('message.datasets.searchBar.placeholder'))"
                   :placeholder="($t('message.datasets.searchBar.placeholder'))"
                 >
                 <div class="input-group-append ml-2">
-                  <button type="submit" class="btn btn-sm rounded-lg btn-primary d-flex align-items-center ds-input" @click="searchFn(query)">
+                  <button type="submit" class="btn search-button btn-secondary by-copy-large-bold d-flex align-items-center ds-input" @click="searchFn(query)">
                     Suchen
                   </button>
                 </div>
               </form>
             </template>
             <template #filters-tabs>
-              <div class="d-flex mt-3 align-items-end justify-content-between">
-                <div class="text-neutral-content search-results-count-message mb-1 p-2">
+              <div class="sort-buttons d-flex align-items-end justify-content-between">
+                <div class="text-neutral-content by-copy-small-bold search-results-count-message mb-1 p-2">
                   {{ loading ? $t('message.datasets.loadingMessage') : `${datasetsCount.toLocaleString('fi')}
                                 ${$t('message.datasets.countMessage')}` }}
                   </div>
@@ -73,7 +73,7 @@
 
 <script lang="ts">
 import { defineComponent } from 'vue';
-import { 
+import {
   Datasets,
   DatasetsFacets,
   DatasetList,
@@ -115,7 +115,7 @@ export default defineComponent({
 })
 </script>
 
-<style lang="scss">
+<style lang="scss" scoped>
 
 #bayern-datasets-page {
   .text-neutral-content {
@@ -127,5 +127,63 @@ export default defineComponent({
   }
 }
 
+.page-title {
+  margin-top: 7rem;
+}
+
+.input-group {
+  margin-top: 5rem;
+}
+
+.sort-buttons {
+  flex-wrap: wrap-reverse;
+  align-items: center !important;
+}
+
+.sort-buttons #datasets-filters-tab {
+  margin-top: 1.5rem !important;
+  margin-bottom: 1.5rem !important;
+  margin-left: auto;
+}
+
+.search-field {
+  height: auto;
+}
+
+.search-field.border-left-0 {
+  border-top-left-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+}
+
+.search-button.by-copy-large-bold {
+  padding: 0.6875rem 1.5rem;
+  border-radius: 1.5rem !important;
+}
+
+@media screen and (min-width: 768px) {
+  .input-group {
+    margin-top: 3rem;
+  }
+
+  .sort-buttons {
+    margin-top: 7rem;
+    flex-wrap: nowrap;
+  }
+
+  .sort-buttons #datasets-filters-tab {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .page-title {
+    margin-bottom: 3rem;
+  }
+
+  .input-group {
+    padding-right: 33%;
+  }
+}
 
 </style>
