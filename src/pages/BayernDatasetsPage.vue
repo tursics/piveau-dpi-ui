@@ -33,11 +33,18 @@
             </template>
             <template #filters-tabs>
               <div class="sort-buttons d-flex align-items-end justify-content-between">
-                <div class="text-neutral-content by-copy-small-bold search-results-count-message mb-1 p-2">
+                <div class="d-flex align-items-center justify-content-between text-neutral-content by-copy-small-bold search-results-count-message mb-4 px-2 w-100 w-md-auto">
                   {{ loading ? $t('message.datasets.loadingMessage') : `${datasetsCount.toLocaleString('fi')}
                                 ${$t('message.datasets.countMessage')}` }}
-                  </div>
+                  <button
+                    class="btn search-button btn-by-blue-20 by-copy-large-bold d-flex align-items-center ds-input d-md-none"
+                    @click="isFacetsSidebarVisible = !isFacetsSidebarVisible"
+                    >
+                    Filter
+                  </button>
+                </div>
                 <DatasetsFiltersTabs :use-sort="true" :use-catalogs="false" :locale="$route.query.locale" />
+
               </div>
             </template>
 
@@ -57,7 +64,13 @@
       </div>
 
       <div class="row">
-        <DatasetsFacets class="col-12 col-md-3 mt-3 px-0" />
+        <DatasetsFacets
+          class="bayern-facets bayern-facets--desktop col-12 col-md-3 mt-3 px-0 d-none d-md-block"
+        />
+        <DatasetsFacets
+          class="bayern-facets bayern-facets--mobile col-12 col-md-3 mt-3 px-0 d-md-none"
+          v-show="isFacetsSidebarVisible"
+        />
         <div class="col-12 col-md-9">
           <BayernDatasetList
             :loading="loading"
@@ -101,6 +114,11 @@ export default defineComponent({
     SelectedFacetsOverview,
     DatasetsFiltersTabs,
     BayernDatasetList,
+  },
+  data() {
+    return {
+      isFacetsSidebarVisible: false,
+    };
   },
   computed: {
     datasetResultMessages() {
