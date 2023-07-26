@@ -1,0 +1,74 @@
+@import "./custom_theme.scss";
+@import "~bootstrap/scss/functions";
+
+@mixin font-style($size, $lineHeight) {
+  font-family: $font-family-base !important;
+  font-size: $size !important;
+  line-height: $lineHeight !important;
+}
+
+%font-regular {
+  font-weight: normal !important;
+}
+
+%font-bold {
+  font-weight: bold !important;
+}
+
+.by {
+    &-heading-1 {
+      font-size: $h1-font-size !important;
+      line-height: 6rem !important;
+    }
+  
+    &-heading-2 {
+      font-size: $h2-font-size !important;
+      line-height: 4.5rem !important;
+    }
+  
+    &-heading-3 {
+      font-size: $h3-font-size !important;
+      line-height: 3.5rem !important;
+    }
+  
+    &-heading-4 {
+      font-family: $font-family-base !important;
+      font-size: $h4-font-size !important;
+      line-height: 2.25rem !important;
+    }
+
+    &-heading-5 {
+      font-family: $font-family-base !important;
+      font-size: $h5-font-size !important;
+      line-height: 1.75rem !important;
+      font-weight: 600;
+    }
+
+    &-caption {
+      @include font-style(.75rem, 1.125rem); // assuming line-height: 1 as it's not given
+      @extend %font-bold;
+      text-transform: uppercase;
+    }
+    
+
+    &-copy-large-regular {
+      @include font-style(1rem, 1.625rem);
+      @extend %font-regular;
+    }
+    
+    &-copy-large-bold {
+      @include font-style(1rem, 1.625rem);
+      @extend %font-bold;
+    }
+    
+    &-copy-small-regular {
+      @include font-style(.9375rem, 1.5rem);
+      @extend %font-regular;
+    }
+    
+    &-copy-small-bold {
+      @include font-style(.9375rem, 1.5rem);
+      @extend %font-bold;
+    }
+    
+}

@@ -22,10 +22,10 @@
 
       <template #footer>
         <div class="w-100 dataset-info-box-footer bayern-data-info-box__footer">
-          <div class="px-2 w-100"><div class="font-weight-bold text-uppercase">{{ messages.updated }}</div><div class="bayern-data-info-box__footer-data-value">{{ footerData[index].updated || '—' }}</div></div>
-          <div class="px-2 w-100"><div class="font-weight-bold text-uppercase">{{ messages.category }}</div><div class="bayern-data-info-box__footer-data-value">{{ footerData[index].category || '—' }}</div></div>
-          <div class="px-2 w-100"><div class="font-weight-bold text-uppercase">{{ messages.creator }}</div><div class="bayern-data-info-box__footer-data-value">{{ footerData[index].creator || '—' }}</div></div>
-          <div class="px-2 w-100"><div class="font-weight-bold text-uppercase">{{ messages.license }}</div><div class="bayern-data-info-box__footer-data-value">{{ footerData[index].license || '—' }}</div></div>
+          <div class="px-2 w-100"><div class="bayern-data-info-box__footer-caption">{{ messages.updated }}</div><div class="bayern-data-info-box__footer-data-value">{{ footerData[index].updated || '—' }}</div></div>
+          <div class="px-2 w-100"><div class="bayern-data-info-box__footer-caption">{{ messages.category }}</div><div class="bayern-data-info-box__footer-data-value">{{ footerData[index].category || '—' }}</div></div>
+          <div class="px-2 w-100"><div class="bayern-data-info-box__footer-caption">{{ messages.creator }}</div><div class="bayern-data-info-box__footer-data-value">{{ footerData[index].creator || '—' }}</div></div>
+          <div class="px-2 w-100"><div class="bayern-data-info-box__footer-caption">{{ messages.license }}</div><div class="bayern-data-info-box__footer-data-value">{{ footerData[index].license || '—' }}</div></div>
         </div>
       </template>
     </PvDataInfoBox>
@@ -125,14 +125,14 @@ export default defineComponent({
     &:hover {
       box-shadow: none!important;
       .bayern-data-info-box__header h2 {
-        color: $byte;
+        color: $byte!important;
       }
     }
 
     .dataset-info-box-body {
       padding-top: 0;
       padding-bottom: 1rem;
-      color: $gray-600;
+      color: $by-neutral-60;
       line-height: 1.5rem;
       font-weight: 400;
       min-height: auto;

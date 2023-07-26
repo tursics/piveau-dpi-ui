@@ -56,6 +56,29 @@ $field-color: #F2F4F9 !default;
 $tag-color:   #8F8F8F !default;
 $light-blue: #A4C1FD !default;
 $cookie-consent-blue: #196FD2 !default;
+// bayern/byte colors from https://www.figma.com/file/rmHSVhfVBZ7eo16LUiowz6/3.-Open-Data-UX-(V2)?type=design&node-id=143-2014&mode=design&t=70dbOxX986siFujv-0
+// are prefixed with by- to avoid conflicts with existing colors
+$by-blue-110: #093150 !default;
+$by-blue-100: #003F6F !default;
+$by-blue-90: #015184 !default;
+$by-blue-80: #0172AD !default;
+$by-blue-70: #0196D8 !default;
+$by-blue-60: #009FE3 !default;
+$by-blue-50: #2BAFE9 !default;
+$by-blue-40: #67C5F0 !default;
+$by-blue-30: #AEDFF8 !default;
+$by-blue-20: #D4EDFC !default;
+$by-blue-10: #F3FBFF !default;
+
+$by-neutral-100: #0B1A25 !default;
+$by-neutral-90: #25333D !default;
+$by-neutral-80: #3D4952 !default;
+$by-neutral-60: #687178 !default;
+$by-neutral-30: #D5D7DA !default;
+$by-neutral-20: #E6E7E9 !default;
+$by-neutral-10: #F1F1F3 !default;
+$by-neutral-5: #FAFAFB !default;
+$by-neutral-10: #FFFFFF !default;
 
 // bayern/byte colors
 $bayern: #003f6f !default;
@@ -65,6 +88,29 @@ $bayern-secondary: #fedd03 !default;
 $byte: #009fe3 !default;
 $byte-medium: #A1DAF8 !default;
 $byte-light: #D4EDFC !default;
+
+
+$byte-colors: (
+  by-blue-110: $by-blue-110,
+  by-blue-100: $by-blue-100,
+  by-blue-90: $by-blue-90,
+  by-blue-80: $by-blue-80,
+  by-blue-70: $by-blue-70,
+  by-blue-60: $by-blue-60,
+  by-blue-50: $by-blue-50,
+  by-blue-40: $by-blue-40,
+  by-blue-30: $by-blue-30,
+  by-blue-20: $by-blue-20,
+  by-blue-10: $by-blue-10,
+
+  by-neutral-100: $by-neutral-100,
+  by-neutral-90: $by-neutral-90,
+  by-neutral-80: $by-neutral-80,
+  by-neutral-60: $by-neutral-60,
+  by-neutral-30: $by-neutral-30,
+  by-neutral-20: $by-neutral-20,
+  by-neutral-10: $by-neutral-10,
+);
 
 $colors: () !default;
 $colors: map-merge((
@@ -110,10 +156,10 @@ $deu-dark-orange-gradient:  $dark-orange, #E7554D, #F15950, #FC5D54, #FF6259;
 $deu-logo-yellow-gradient:  $yellow, #ffce06, #ffd00c, #ffd212, #ffd418;
 $deu-badge-black-gradient:  $badge-black, #565967, #5f6272, #676b7c, #707587;
 
-$primary:       $bayern !default;
+$primary:       $by-blue-60 !default;
 $primary-light: lighten($bayern, 20%);
 $primary-dark:  darken($bayern, 7.5%);
-$secondary:     $gray-600 !default;
+$secondary:     $by-blue-100 !default;
 $highlight:     $bayern-light;
 $success:       $green !default;
 $info:          $cyan !default;
@@ -137,8 +183,10 @@ $theme-colors: map-merge((
   "warning":    $warning,
   "danger":     $danger,
   "light":      $light,
-  "dark":       $dark
+  "dark":       $dark,
 ), $theme-colors);
+
+$theme-colors: map-merge($theme-colors, $byte-colors);
 // stylelint-enable
 
 // Set a specific jump point for requesting color jumps
@@ -193,7 +241,7 @@ $sizes: (
 //
 // Settings for the `<body>` element.
 
-$body-bg:                   $white !default;
+$body-bg:                   $by-neutral-5 !default;
 $body-color:                $gray-900 !default;
 
 // Links
@@ -279,10 +327,11 @@ $transition-collapse:         height .35s ease !default;
 // Font, line-height, and color for body text, headings, and more.
 
 // stylelint-disable value-keyword-case
-$font-family-sans-serif:      -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol" !default;
+$font-family-space-grotesk:   "Space Grotesk Variable", Arial, Helvetica, "Sans-Serif";
+$font-family-base:            "Inter Variable", Arial, Helvetica, "Sans-Serif";
+$font-family-sans-serif:      $font-family-base;
 $font-family-monospace:       SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace !default;
 $font-family-noto-sans:       -apple-system, BlinkMacSystemFont, "Noto Sans", sans-serif !default;
-$font-family-base:            $font-family-noto-sans !default;
 // stylelint-enable value-keyword-case
 
 $font-size-base:              1rem !default; // Assumes the browser default, typically `16px`
@@ -296,18 +345,18 @@ $font-weight-bold:            700 !default;
 $font-weight-base:            $font-weight-normal !default;
 $line-height-base:            1.5 !default;
 
-$h1-font-size:                $font-size-base * 2.5 !default;
-$h2-font-size:                $font-size-base * 2 !default;
-$h3-font-size:                $font-size-base * 1.75 !default;
+$h1-font-size:                $font-size-base * 6.375 !default;
+$h2-font-size:                $font-size-base * 4 !default;
+$h3-font-size:                $font-size-base * 3 !default;
 $h4-font-size:                $font-size-base * 1.5 !default;
 $h5-font-size:                $font-size-base * 1.25 !default;
 $h6-font-size:                $font-size-base !default;
 
 $headings-margin-bottom:      ($spacer / 2) !default;
-$headings-font-family:        inherit !default;
-$headings-font-weight:        500 !default;
+$headings-font-family:        $font-family-space-grotesk !default;
+$headings-font-weight:        bold !default;
 $headings-line-height:        1.2 !default;
-$headings-color:              inherit !default;
+$headings-color:              black !default;
 
 $display1-size:               6rem !default;
 $display2-size:               5.5rem !default;
@@ -425,9 +474,9 @@ $btn-link-disabled-color:     $gray-600 !default;
 $btn-block-spacing-y:         .5rem !default;
 
 // Allows for customizing button radius independently from global border radius
-$btn-border-radius:           $border-radius !default;
-$btn-border-radius-lg:        $border-radius-lg !default;
-$btn-border-radius-sm:        $border-radius-sm !default;
+$btn-border-radius:           50% !default;
+$btn-border-radius-lg:        $btn-border-radius !default;
+$btn-border-radius-sm:        $btn-border-radius !default;
 
 $btn-transition:              color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out !default;
 
