@@ -1,0 +1,32 @@
+.bayern-facets {
+
+  .facet {
+    background-color: transparent;
+  }
+
+  .facet-title {
+    display: flex;
+    justify-content: space-between;
+    background-color: transparent !important;
+
+    @media (min-width: map-get($grid-breakpoints, md)) {
+      display: flex!important;
+      justify-content: space-between!important;
+    }
+
+    h2 {
+      @extend .by-heading-5;
+    }
+  }
+
+  .list-group-item {
+    border: none !important;
+    border-top: 1px solid $by-neutral-20 !important;
+    border-bottom: 1px solid $by-neutral-20 !important;
+  }
+  
+
+  button.facet-expand-button {
+    border-radius: 0;
+  }
+}
