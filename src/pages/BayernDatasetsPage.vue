@@ -144,6 +144,7 @@ export default defineComponent({
   margin-top: 1.5rem !important;
   margin-bottom: 1.5rem !important;
   margin-left: auto;
+  border-bottom: 0;
 }
 
 .search-field {
