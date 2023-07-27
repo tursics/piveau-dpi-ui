@@ -32,18 +32,24 @@
               </form>
             </template>
             <template #filters-tabs>
-              <div class="sort-buttons d-flex align-items-end justify-content-between">
-                <div class="d-flex align-items-center justify-content-between text-neutral-content by-copy-small-bold search-results-count-message mb-4 px-2 w-100 w-md-auto">
-                  {{ loading ? $t('message.datasets.loadingMessage') : `${datasetsCount.toLocaleString('fi')}
-                                ${$t('message.datasets.countMessage')}` }}
-                  <button
-                    class="btn search-button btn-by-blue-20 by-copy-large-bold d-flex align-items-center ds-input d-md-none"
-                    @click="isFacetsSidebarVisible = !isFacetsSidebarVisible"
-                    >
-                    Filter
-                  </button>
+              <div class="container-fluid p-0 sort-buttons d-flex align-items-end justify-content-between">
+                <div class="row d-flex align-items-center w-100">
+                  <div class="col-md order-md-1 order-2 mb-4 mb-md-0">
+                    <div class="d-flex align-items-center justify-content-between text-neutral-content by-copy-small-bold search-results-count-message pt-0 pt-md-2 px-2">
+                      {{ loading ? $t('message.datasets.loadingMessage') : `${datasetsCount.toLocaleString('fi')}
+                                    ${$t('message.datasets.countMessage')}` }}
+                      <button
+                        class="btn search-button btn-by-blue-20 by-copy-large-bold d-flex align-items-center ds-input d-md-none"
+                        @click="isFacetsSidebarVisible = !isFacetsSidebarVisible"
+                        >
+                        Filter
+                      </button>
+                    </div>
+                  </div>
+                  <div class="col-md order-md-2 order-1">
+                    <DatasetsFiltersTabs :use-sort="true" :use-catalogs="false" :locale="$route.query.locale" />
+                  </div>
                 </div>
-                <DatasetsFiltersTabs :use-sort="true" :use-catalogs="false" :locale="$route.query.locale" />
 
               </div>
             </template>
