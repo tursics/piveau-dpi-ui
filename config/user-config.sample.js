@@ -104,7 +104,7 @@ const glueConfig = {
         showClearButton: false,
         showFacetsTitle: false,
         cutoff: 5 ,
-        MIN_FACET_LIMIT: 10,
+        MIN_FACET_LIMIT: 5,
         MAX_FACET_LIMIT: 50,
         FACET_OPERATORS: Object.freeze({ or: 'OR', and: 'AND' }),
         FACET_GROUP_OPERATORS: Object.freeze({ or: 'OR', and: 'AND' }),
