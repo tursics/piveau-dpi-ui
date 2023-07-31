@@ -207,7 +207,7 @@ export default defineComponent({
 
 @media screen and (min-width: 1200px) {
   .page-title {
-    margin-bottom: calc(3rem - 45px);
+    margin-bottom: 3rem;
   }
 
   .input-group {
