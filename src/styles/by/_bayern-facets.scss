@@ -7,18 +7,19 @@
   .facet-title {
     display: flex;
     justify-content: space-between;
-    background-color: transparent !important;
-
+    background-color: transparent;
+    
     @media (min-width: map-get($grid-breakpoints, md)) {
       display: flex!important;
-      justify-content: space-between!important;
+      justify-content: space-between;
     }
-
+    
     h2 {
       @extend .by-heading-5;
     }
-
+    
     &.list-group-item {
+      max-height: initial;
       padding-top: 1.5rem!important;
       padding-bottom: 1.5rem!important;
     }
@@ -32,6 +33,18 @@
     border: none !important;
     border-top: 1px solid $by-neutral-20 !important;
     border-bottom: 1px solid $by-neutral-20 !important;
+    max-height: 3rem;
+
+    &.active {
+      background-color: $by-blue-20;
+      color: $secondary;
+      font-weight: bold;
+      @include generate-bottom-border(1px, $primary);
+    }
+
+    .facet-count {
+      @extend .by-copy-small-regular;
+    }
   }
   
 
