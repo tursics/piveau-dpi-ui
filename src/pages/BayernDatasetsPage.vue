@@ -11,7 +11,7 @@
           <!-- Intentionally empty -->
         </div>
         <section class="col-12 col-md-9 mb-0">
-          <h3 class="row page-title col-12 by-heading-3 text-secondary">{{ $t('message.header.navigation.data.datasets') }}</h3>
+          <h2 class="row page-title col-12 by-heading-2 text-secondary">{{ $t('message.header.navigation.data.datasets') }}</h2>
           <DatasetsFilters>
             <template #search-bar="{ query, bind, on, searchFn }">
               <form class="input-group" @submit="searchFn(query)">
@@ -151,8 +151,12 @@ export default defineComponent({
   }
 }
 
+.datasets-container {
+  margin-top: 0 !important;
+}
+
 .page-title {
-  margin-top: 7rem;
+  margin-top: calc(7rem - 45px);
 }
 
 .input-group {
@@ -203,7 +207,7 @@ export default defineComponent({
 
 @media screen and (min-width: 1200px) {
   .page-title {
-    margin-bottom: 3rem;
+    margin-bottom: calc(3rem - 45px);
   }
 
   .input-group {
