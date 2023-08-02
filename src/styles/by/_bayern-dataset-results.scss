@@ -5,10 +5,6 @@ $description-line-clamp: 6;
   line-height: 1.5rem!important;
 }
 
-@mixin generate-bottom-border($thickness, $color) {
-  box-shadow: 0 $thickness 0 $color !important; 
-}
-
 #bayern-dataset-results {
   display: flex;
   flex-direction: column;

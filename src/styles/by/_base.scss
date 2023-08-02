@@ -4,6 +4,10 @@
   line-height: $lineHeight !important;
 }
 
+@mixin generate-bottom-border($thickness, $color) {
+  box-shadow: 0 $thickness 0 $color !important; 
+}
+
 %font-regular {
   font-weight: normal !important;
 }
