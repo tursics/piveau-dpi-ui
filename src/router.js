@@ -39,6 +39,7 @@ import Definition from "./pages/Definition.vue"
 import Licenses from "./pages/Licenses.vue"
 import Metadata from "./pages/Metadata.vue"
 import Provisioning from "./pages/Provisioning.vue"
+import API from "./pages/Api.vue"
 
 
 Vue.use(Router);
@@ -236,6 +237,14 @@ const router = new Router({
       path: '/info/provisioning',
       name: 'Provisioning',
       component: Provisioning,
+      meta: {
+        title,
+      },
+    },
+    {
+      path: '/usage',
+      name: 'API',
+      component: API,
       meta: {
         title,
       },
