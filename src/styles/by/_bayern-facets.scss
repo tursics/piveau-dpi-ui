@@ -2,6 +2,10 @@
 
   .facet {
     background-color: transparent;
+
+    &:hover {
+      background-color: $by-neutral-20;
+    }
   }
 
   .facet-title {
