@@ -82,8 +82,8 @@ const glueConfig = {
     },
   },
   metadata: {
-    title: 'Open Data Bayern',
-    description: 'A modern and customizable web application for data management of extensive data catalogs.',
+    title: 'open bydata',
+    description: 'Das Open-Data-Portal für Bayern: Offene Daten für innovative Projekte - und Unterstützung für die Verwaltung, um noch mehr Daten zu teilen.',
     keywords: 'Open Data',
   },
   datasetDetails: {
