@@ -71,7 +71,7 @@
 
       <div class="row">
         <DatasetsFacets
-          class="bayern-facets bayern-facets--desktop col-12 col-md-3 mt-3 px-0 d-none d-md-block"
+          class="bayern-facets bayern-facets--desktop col-12 col-md-3 mt-3 mt-md-0 px-0 d-none d-md-block"
         />
         <DatasetsFacets
           class="bayern-facets bayern-facets--mobile col-12 col-md-3 mt-3 px-0 d-md-none"
