@@ -45,10 +45,15 @@ $description-line-clamp: 6;
       }
 
       padding-top: 0;
-      padding-left: 2.5rem;
-      padding-right: 2.5rem;
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
       padding-bottom: 0;
       margin-bottom: 2.5rem;
+
+      @media (min-width: map-get($grid-breakpoints, md)) {
+        padding-right: 2.5rem;
+        padding-left: 2.5rem;
+      }
     }
 
     &__footer {
@@ -76,11 +81,16 @@ $description-line-clamp: 6;
       margin-top: 0;
       margin-bottom: 0;
       padding-top: 0;
-      padding-left: 2.5rem;
-      padding-right: 2.5rem;
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
       padding-bottom: 0;
       font-size: .75rem;
       line-height: 1rem;
+
+      @media (min-width: map-get($grid-breakpoints, md)) {
+        padding-right: 2.5rem;
+        padding-left: 2.5rem;
+      }
 
       @media (min-width: map-get($grid-breakpoints, sm)) {
         // three columns, two rows; 4th element spans all rows
@@ -116,14 +126,19 @@ $description-line-clamp: 6;
 
     .dataset-info-box-body {
       padding-top: 0;
-      padding-left: 2.5rem;
-      padding-left: 2.5rem;
+      padding-right: 1.5rem;
+      padding-left: 1.5rem;
       padding-bottom: 1rem;
       color: $by-neutral-60;
       line-height: 1.5rem;
       font-weight: 400;
       min-height: auto;
       font-size: 0.9375rem;
+
+      @media (min-width: map-get($grid-breakpoints, md)) {
+        padding-right: 2.5rem;
+        padding-left: 2.5rem;
+      }
     }
 
     .dataset-info-box-description {
@@ -149,5 +164,6 @@ $description-line-clamp: 6;
     .flex-even {
       flex: 1 1 0;
     }
+    
   }
 }
