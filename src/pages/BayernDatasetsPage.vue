@@ -11,7 +11,7 @@
           <!-- Intentionally empty -->
         </div>
         <section class="col-12 col-md-9 mb-0">
-          <h2 class="row page-title col-12 by-heading-2 text-secondary">{{ $t('message.header.navigation.data.datasets') }}</h2>
+          <h1 class="row page-title col-12 by-heading-2 text-secondary">{{ $t('message.header.navigation.data.datasets') }}</h1>
           <DatasetsFilters>
             <template #search-bar="{ query, bind, on, searchFn }">
               <form class="input-group" @submit="searchFn(query)">
