@@ -68,6 +68,8 @@ import {
   ConditionalInput,
   AutocompleteInput,
   UniqueIdentifierInput,
+  CustomNumber,
+  CustomURL,
   FileUpload,
   DatePicker,
   DateTimePicker,
@@ -119,6 +121,8 @@ Vue.component('InfoSlot', InfoSlot);
 Vue.component('ConditionalInput', ConditionalInput);
 Vue.component('AutocompleteInput', AutocompleteInput);
 Vue.component('UniqueIdentifierInput', UniqueIdentifierInput);
+Vue.component('CustomNumber', CustomNumber);
+Vue.component('CustomURL', CustomURL)
 Vue.component('FileUpload', FileUpload);
 Vue.component('DatePicker', DatePicker);
 Vue.component('DateTimePicker', DateTimePicker);
@@ -171,6 +175,20 @@ Vue.use(VueFormulate, {
     'unique-identifier-input': {
       classification: 'text',
       component: 'UniqueIdentifierInput',
+    },
+    'custom-url': {
+      classification: 'text',
+      component: 'CustomURL',
+      slotProps: {
+        component: ['context'],
+      },
+    },
+    'custom-number': {
+      classification: 'text',
+      component: 'CustomNumber',
+      slotProps: {
+        component: ['context'],
+      },
     },
     'date-picker': {
       classification: 'date',
