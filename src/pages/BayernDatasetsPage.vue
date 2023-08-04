@@ -32,10 +32,10 @@
               </form>
             </template>
             <template #filters-tabs>
-              <div class="container-fluid p-0 sort-buttons d-flex align-items-end justify-content-between">
-                <div class="row d-flex align-items-center w-100">
-                  <div class="col-md order-md-1 order-2 mb-4 mb-md-0">
-                    <div class="d-flex align-items-center justify-content-between text-neutral-content by-copy-small-bold search-results-count-message pt-0 pt-md-2 px-2">
+              <div class="container-fluid p-0 mx-0 mx-md-auto w-100 w-md-auto sort-buttons d-flex align-items-end justify-content-between">
+                <div class="row m-0 d-flex align-items-center w-100">
+                  <div class="col-12 col-md order-md-1 order-2 mb-4 mb-md-0 px-0 px-md-auto">
+                    <div class="d-flex align-items-center justify-content-between text-neutral-content by-copy-small-bold search-results-count-message pt-0 pt-md-2 px-0 px-md-2">
                       {{ loading ? $t('message.datasets.loadingMessage') : `${datasetsCount.toLocaleString('fi')}
                                     ${$t('message.datasets.countMessage')}` }}
                       <button
@@ -46,7 +46,7 @@
                       </button>
                     </div>
                   </div>
-                  <div class="col-md order-md-2 order-1">
+                  <div class="col-12 col-md order-md-2 order-1 px-0 px-md-auto">
                     <DatasetsFiltersTabs :use-sort="true" :use-catalogs="false" :locale="$route.query.locale" />
                   </div>
                 </div>
