@@ -64,7 +64,17 @@
             <div class="loading-spinner ml-3" v-if="loading"></div>
           </div> -->
           <div>
-            <SelectedFacetsOverview v-if="facets" :selected-facets="facets" :available-facets="getAvailableFacets"></SelectedFacetsOverview>
+            <SelectedFacetsOverview v-if="facets" :selected-facets="facets" :available-facets="getAvailableFacets">
+              <template #default="{ index, facet, facetId, findFacetTitle, removeSelectedFacet }">
+                <button
+                  :key="index"
+                  class="by-chip by-chip-interactive by-chip-interactive--cross mx-1"
+                  @click="removeSelectedFacet(facet.field, facetId)"
+                >
+                  {{ findFacetTitle(facet.field, facetId) }}
+                </button>
+              </template>
+            </SelectedFacetsOverview>
           </div>
         </section>
       </div>
