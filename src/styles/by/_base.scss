@@ -18,8 +18,8 @@
 
 .by {
     &-heading-1 {
-      font-size: 3.25rem !important;
-      line-height: 3.25rem !important;
+      font-size: 3.5rem !important;
+      line-height: 3.5rem !important;
       font-weight: bold;
       
       @media (min-width: map-get($grid-breakpoints, s)) {
@@ -138,5 +138,4 @@
         }
       }
     }
-    
 }
