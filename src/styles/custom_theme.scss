@@ -110,6 +110,7 @@ $byte-colors: (
   by-neutral-30: $by-neutral-30,
   by-neutral-20: $by-neutral-20,
   by-neutral-10: $by-neutral-10,
+  by-neutral-5: $by-neutral-5,
 );
 
 $colors: () !default;
@@ -474,7 +475,7 @@ $btn-link-disabled-color:     $gray-600 !default;
 $btn-block-spacing-y:         .5rem !default;
 
 // Allows for customizing button radius independently from global border radius
-$btn-border-radius:           50% !default;
+$btn-border-radius:           1.5rem !default;
 $btn-border-radius-lg:        $btn-border-radius !default;
 $btn-border-radius-sm:        $btn-border-radius !default;
 
@@ -978,31 +979,3 @@ $kbd-bg:                            $gray-900 !default;
 
 $pre-color:                         $gray-900 !default;
 $pre-scrollable-max-height:         340px !default;
-
-@font-face {
-  font-family: "Noto Sans";
-  src: url(../assets/font/Noto_Sans/NotoSans-Medium.ttf);
-  font-weight: normal;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Noto Sans Italic";
-  src: url(../assets/font/Noto_Sans/NotoSans-MediumItalic.ttf);
-  font-weight: normal;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Noto Sans Bold";
-  src: url(../assets/font/Noto_Sans/NotoSans-Bold.ttf);
-  font-weight: normal;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Noto Sans Bold Italic";
-  src: url(../assets/font/Noto_Sans/NotoSans-BoldItalic.ttf);
-  font-weight: normal;
-  font-style: normal;
-}
