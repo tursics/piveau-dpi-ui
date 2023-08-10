@@ -1,6 +1,6 @@
 <template>
   <article>
-    <h2>Was ist eigentlich Open Data?</h2>
+    <h1>Was ist eigentlich Open Data?</h1>
     <p>
       Daten sind das Fundament des digitalen Zeitalters:
       egal ob bei der Entwicklung neuer Technologien oder bei der Entwicklung innovativer Geschäftsmodelle.
@@ -115,7 +115,7 @@
       Weitere Beratungsmöglichkeiten finden Sie auch in unserem <a href="/info">Beratungsangebot</a>
     </p>
 
-    <h3>Weitere Ressourcen / Quellen</h3>
+    <h2>Weitere Ressourcen / Quellen</h2>
     <ul>
       <li>
         <a href="https://opendefinition.org/od/2.1/de/">Open Definition</a>

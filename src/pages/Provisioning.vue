@@ -1,6 +1,6 @@
 <template>
   <article>
-    <h2>Was zeichnet gute offene Daten aus?</h2>
+    <h1>Was zeichnet gute offene Daten aus?</h1>
     <p>
       Um offene Daten bereitzustellen, bedarf es oft nicht viel Aufwand.
       Dennoch gibt es einige Sachen, die davor geklärt werden müssen.
@@ -74,7 +74,7 @@
       Wenn Sie weitere Fragen zur Identifikation oder Qualität von Daten auf Open Data Bayern haben,
       schreiben Sie uns gerne an! Wir helfen Ihnen in allen Fällen gerne weiter.
     </p>
-    <h3>Weitere Ressourcen / Quellen</h3>
+    <h2>Weitere Ressourcen / Quellen</h2>
     <ul>
       <li>
         <a href="https://5stardata.info/de/">5 ★ OFFENE DATEN</a>
