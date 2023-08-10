@@ -22,7 +22,7 @@
       line-height: 3.5rem !important;
       font-weight: bold;
       
-      @media (min-width: map-get($grid-breakpoints, s)) {
+      @media (min-width: map-get($grid-breakpoints, md)) {
         font-size: $h1-font-size !important;
         line-height: 4.75rem !important;
       }
@@ -33,7 +33,7 @@
       line-height: 2.5rem !important;
       font-weight: bold;
 
-      @media (min-width: map-get($grid-breakpoints, s)) {
+      @media (min-width: map-get($grid-breakpoints, md)) {
         font-size: $h2-font-size !important;
         line-height: 3.5rem !important;
       }
@@ -51,7 +51,7 @@
       line-height: 2rem !important;
       font-weight: bold;
 
-      @media (min-width: map-get($grid-breakpoints, s)) {
+      @media (min-width: map-get($grid-breakpoints, md)) {
         font-size: $h4-font-size !important;
         line-height: 2.25rem !important;
       }
