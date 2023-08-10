@@ -1,12 +1,13 @@
 <template>
   <article>
-    <h2>Welche Lizenz ist die richtige für meine offene Daten?</h2>
+    <h1>Welche Lizenz ist die richtige für meine offene Daten?</h1>
     <p>
       Staatliche Stellen, die Daten veröffentlichen kommen
       <ol>
         <li>ihrem gesetzlichen Auftrag nach</li>
         <li>fördern Wirtschaft, Forschung und Zivilgesellschaft, weil dadurch Geschäftsmodelle,
-          Produkte und innovative Services entstehen können</li>
+          Produkte und innovative Services entstehen können
+        </li>
         <li>werden sichtbar als transparente und moderne Einheiten.</li>
       </ol>
       Diese Unterlage soll dabei helfen, die richtige Lizenz für die
@@ -14,7 +15,7 @@
       die Datennachnutzung als auch für den Datenbereitsteller selbst entsteht.
     </p>
 
-    <h3>Warum eine Lizenz vergeben?</h3>
+    <h2>Warum eine Lizenz vergeben?</h2>
     <p>
       Eine Lizenz gibt sowohl dem Datenbereitsteller als auch den Datennutzenden Rechtssicherheit.
       Sie legt fest, welche Bedingungen für die Nutzung der Daten gelten,
@@ -34,18 +35,20 @@
     </p>
 
     <div class="callout">
-      <h4>Wann habe ich Rechte an Daten?</h4>
+      <h3>Wann habe ich Rechte an Daten?</h3>
       <p>
-        Sobald es eine „Schöpfungshöhe“ gibt, also geistige Leistung in Daten oder ein Werk geflossen sind,
-        gilt Urheberrechtsschutz oder Leistungsschutzrecht. Bei einem Gemälde oder einem Song ist das eindeutig.
+        Sobald es eine „Schöpfungshöhe“ gibt, also geistige Leistung in Daten oder ein Werk
+        geflossen sind,
+        gilt Urheberrechtsschutz oder Leistungsschutzrecht. Bei einem Gemälde oder einem Song ist
+        das eindeutig.
         Bei Daten, gerade aus dem staatlichen Umfeld, ist das oft weniger klar, denn:
         Reine Fakteninformationen unterliegen meist nicht diesem Schutz
         und sollten daher möglichst frei veröffentlicht werden.
       </p>
     </div>
 
-    <h3>Welche Lizenzen kommen in Frage?</h3>
-    <h4>Creative Commons (CC)</h4>
+    <h2>Welche Lizenzen kommen in Frage?</h2>
+    <h3>Creative Commons (CC)</h3>
 
     <p>
       Die “Creative Commons” sind wohl die bekanntesten und am weitesten verbreiteten
@@ -84,7 +87,7 @@
     </p>
 
 
-    <h4>Datenlizenzen Deutschland</h4>
+    <h3>Datenlizenzen Deutschland</h3>
     <p>
       Weitere Lizenzen, die für offene Daten in Deutschland relevant sind,
       sind die Datenlizenzen Deutschland.
@@ -116,7 +119,7 @@
       auf die geachtet werden sollte.
     </p>
 
-    <h4>Weitere Einschränkungen</h4>
+    <h3>Weitere Einschränkungen</h3>
 
     <p>
       Es gibt auch weitere Lizenzen, die zusätzliche Einschränkungen für die Nutzung
@@ -133,7 +136,7 @@
       was auch für den Datenbereitsteller Nachteile hat.
     </p>
 
-    <h3>Was empfiehlt Open Data Bayern?</h3>
+    <h2>Was empfiehlt Open Data Bayern?</h2>
     <p>
       Wir empfehlen die Verwendung von entweder CC 0 oder CC BY.
       Der Grund dafür ist, dass diese Lizenzen international etabliert sind
@@ -153,7 +156,7 @@
       sollte die Daten so frei wie möglich veröffentlichen.
     </p>
 
-    <h3>Wie vergebe ich eine Lizenz?</h3>
+    <h2>Wie vergebe ich eine Lizenz?</h2>
     <p>
       Um eine Lizenz für offene Daten zu vergeben,
       reicht es die Lizenzangabe entweder auf der Website oder innerhalb der Datei anzugeben.
@@ -163,7 +166,7 @@
       der Daten auf Open Data Bayern geholfen wird.
     </p>
 
-    <h3>Weitere Ressourcen / Quellen</h3>
+    <h2>Weitere Ressourcen / Quellen</h2>
     <ul>
       <li>
         <a href="https://creativecommons.org/licenses/?lang=de">Creative Commons - Mehr über Lizenzen</a>

@@ -1,6 +1,6 @@
 <template>
   <article>
-    <h2>Wie können Datensätze und deren Beschreibung technisch veröffentlicht werden?</h2>
+    <h1>Wie können Datensätze und deren Beschreibung technisch veröffentlicht werden?</h1>
     <p>
       Um offene Daten bereitzustellen, ist es zunächst notwendig, geeignete Datensätze zu identifizieren,
       sowie diese lizenztechnisch abzuklären. Wie sehen nun die technischen Schritte aus,
@@ -54,7 +54,7 @@
       um einen reibungslosen Zugriff und eine optimale Nutzbarkeit zu gewährleisten.
       Kommen Sie gerne auf uns zu!
     </p>
-    <h3>Weitere Ressourcen / Quellen</h3>
+    <h2>Weitere Ressourcen / Quellen</h2>
     <ul>
       <li>
         <a href="https://www.dcat-ap.de/def/">Dokumentation von DCAT-AP.de</a>
