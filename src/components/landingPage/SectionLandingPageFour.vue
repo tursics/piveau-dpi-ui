@@ -11,13 +11,13 @@
       </div>
       <div class="d-flex flex-column align-items-center justify-content-center">
         <div class="avatar-container d-flex flex-wrap justify-content-center w-100">
-          <div class="avatar"></div>
-          <div class="avatar"></div>
-          <div class="avatar"></div>
-          <div class="avatar"></div>
-          <div class="avatar"></div>
+          <div class="avatar avatar--one"></div>
+          <div class="avatar avatar--two"></div>
+          <div class="avatar avatar--three"></div>
+          <div class="avatar avatar--four"></div>
+          <div class="avatar avatar--five"></div>
         </div>
-        <button class="btn btn-highlight btn-mail btn--landing-page by-copy-large-bold">Eine Nachricht schreiben</button>
+        <a class="btn btn-link btn-mail btn--landing-page by-copy-large-bold" href="mailto:open-data@byte.bayern">Eine Nachricht schreiben</a>
       </div>
     </div>
   </SectionLandingPageBase>
@@ -46,10 +46,28 @@ export default defineComponent({
   margin-bottom: 2.5rem;
 
   .avatar {
+    display: grid;
+    place-items: center;
     width: 6rem;
     height: 6rem;
     border-radius: 50%;
-    background-color: #C4C4C4;
+                background-color: #C4C4C4;
+
+    &--one {
+      background: url('../../assets/img/face1.jpg') no-repeat;
+    }
+    &--two {
+      background: url('../../assets/img/face2.jpg') no-repeat;
+    }
+    // &--three {
+    //   background: url('../../assets/img/face3.jpg') no-repeat;
+    // }
+    &--four {
+      background: url('../../assets/img/face4.jpg') no-repeat;
+    }
+    &--five {
+      background: url('../../assets/img/face5.jpg') no-repeat;
+    }
   }
 
 }

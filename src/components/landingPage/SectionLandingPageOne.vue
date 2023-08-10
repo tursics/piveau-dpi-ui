@@ -19,7 +19,7 @@
       </form>
       <div class="category-shortcuts by-copy-small-bold mb-5">
         <!-- todo -->
-        <router-link v-for="(category, index) in categories" :key="index" :to="{ name: 'Datasets' }"
+        <router-link v-for="(category, index) in categories" :key="index" :to="{ name: 'Datasets', query: { query: category.query, locale: 'de' } }"
           class="category-shortcuts__link link-primary">
           {{ category.label }}
         </router-link>
@@ -44,9 +44,9 @@ export default defineComponent({
   data() {
     return {
       categories: [
-        { label: 'Verkehr', query: 'query-for-verkehr' },
-        { label: 'Windenergie', query: 'query-for-windenergie' },
-        { label: 'Schlösser', query: 'query-for-schlosser' }
+        { label: 'Verkehr', query: 'verkehr' },
+        { label: 'Windenergie', query: 'windenergie' },
+        { label: 'Schlösser', query: 'schlösser' }
       ],
       query: '',
     }

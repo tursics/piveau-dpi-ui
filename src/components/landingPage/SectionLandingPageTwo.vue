@@ -54,15 +54,15 @@
 
     <div class="container-fluid api-container">
       <div class="row align-items-center">
-        <div class="col-12 col-md img-container"><img class="img-apis" src="static/apis-illu.svg" alt="APIs Illustration">
+        <div class="col-12 col-md img-container"><img class="img-apis" src="/static/apis-illu.svg" alt="APIs Illustration">
         </div>
         <div class="col-12 col-md api-documentation">
-          <img class="img-api" src="static/api-1.svg" alt="APIs Illustration">
+          <img class="img-api" src="/static/api-1.svg" alt="APIs Illustration">
           <p class="by-copy-large-regular text-by-neutral-10 m-0">Neben der Datensuche stellen wir drei Schnittstellen
             frei zur Verfügung – für Suchen und zur Datenverarbeitung sowie den direkten Zugriff über unsere
             SPARQL-Schnittstelle.
           </p>
-          <a href="#" class="btn btn-secondary btn--landing-page by-copy-large-bold text-by-neutral-0">Zur API Dokumentation</a>
+          <a href="/datausage" class="btn btn-secondary btn--landing-page by-copy-large-bold text-by-neutral-0">Zur API Dokumentation</a>
         </div>
       </div>
     </div>
@@ -90,21 +90,21 @@ export default defineComponent({
   setup() {
     const cardData = ref([
       {
-        icon: 'static/tree.svg',
+        icon: '/static/tree.svg',
         title: 'Bäume in der Stadt Würzburg',
         subtitle: 'Statistisches Amt für Datenerhebungen in Bayern',
         description: 'Infomationen zu über 40.000 Bäumen auf öffentlichen Flächen.',
         to: { name: 'DatasetDetailsDataset', params: { 'ds_id': 'baumkataster_stadt_wuerzburg-wuerzburg' } }
       },
       {
-        icon: 'static/solar-panel.svg',
+        icon: '/static/solar-panel.svg',
         title: 'Freiflächen für Photovoltaik',
         subtitle: 'Bayerisches Landesamt für Umwelt',
         description: 'Freiflächen, die die Eigentümer für die Errichtung von Photovoltaik-Anlagen für Dritte zur Verfügung stellen.',
         to: { name: 'DatasetDetailsDataset', params: { 'ds_id': 'c16717f4-a6fa-4632-bd68-87cb73ce992a' } }
       },
       {
-        icon: 'static/dublin-castle.svg',
+        icon: '/static/dublin-castle.svg',
         title: '3-D Gebäudemodelle',
         subtitle: 'Landesamt für Digitalisierung, Breitband und Vermessung',
         description: 'Blockmodell anhand 15 Attributen im Level of Detail 2 (LoD2) für bayerische Gebäude.',
