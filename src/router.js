@@ -40,6 +40,7 @@ import Licenses from "./pages/Licenses.vue"
 import Metadata from "./pages/Metadata.vue"
 import Provisioning from "./pages/Provisioning.vue"
 import API from "./pages/Api.vue"
+import BayernCatalogPage from "./pages/BayernCatalogPage.vue"
 
 
 Vue.use(Router);
@@ -165,10 +166,9 @@ const router = new Router({
     {
       path: '/catalogues/:ctlg_id',
       name: 'CatalogueDetails',
-      component: CatalogPage,
+      component: BayernCatalogPage,
       meta: {
         title,
-
       },
     },
 
