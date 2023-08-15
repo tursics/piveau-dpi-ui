@@ -53,7 +53,7 @@ import VuePositionSticky from 'vue-position-sticky';
 // Import main user configurations (glueConfig) and i18n configurations
 import { glueConfig as GLUE_CONFIG, i18n as I18N_CONFIG } from '../config/user-config';
 import runtimeConfig from '../config/runtime-config';
-import router from './router';
+import router from './routerC';
 import App from './App';
 import {
   dateFilters,

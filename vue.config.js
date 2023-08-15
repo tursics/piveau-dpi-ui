@@ -20,6 +20,13 @@ const buildConfig = {
 module.exports = defineConfig({
   transpileDependencies: true,
   css: { extract: false },
+  devServer: {
+    allowedHosts: [
+      'localhost',
+      'augsburg.myapp.local',
+      'open.myapp.local',
+    ],
+  },
   publicPath: buildConfig.BASE_PATH,
   configureWebpack: {
     devtool: process.env.NODE_ENV === 'production' ? 'source-map' : 'eval-source-map',
