@@ -138,4 +138,16 @@
         }
       }
     }
+
+    &-link {
+      color: $by-blue-80;
+
+      &:hover {
+        color: $by-blue-100;
+      }
+
+      &:active {
+        color: $by-blue-60;
+      }
+    }
 }
