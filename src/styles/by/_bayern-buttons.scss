@@ -38,6 +38,9 @@ $by-btn-paddings: (
 );
 
 @mixin by-btn($type, $size, $theme) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   border-radius: 24px;
   padding: map-get($map: $by-btn-paddings, $key: $size);
   color: map-get($map: $by-btn-text-colors, $key: "#{$type}-#{$theme}");
