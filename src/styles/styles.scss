@@ -201,10 +201,6 @@ color: white !important;
 //   color: var(--bayern);
 // }
 
-.dsd-properties .dsd-feature-title{
-  padding-left: 0px;
-}
-
 .keywords__item {
   padding: 0 80px !important;
 
@@ -214,11 +210,6 @@ color: white !important;
   }
 }
 
-.dsd-properties {
-  margin-left: -30px;
-}
-
-.dsd-properties .show-more,
 .dsd-feature.dsd-map {
   display: none !important;
 }
@@ -481,15 +472,15 @@ color: white !important;
 }
 
 .form-label {
-  font-family: -apple-system, BlinkMacSystemFont, "Noto Sans", sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter Variable", sans-serif;
 }
 
 button, .formulate-input-element--button--label {
-  font-family: -apple-system, BlinkMacSystemFont, "Noto Sans", sans-serif !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter Variable", sans-serif !important;
 }
 
 .submit-label {
-  font-family: -apple-system, BlinkMacSystemFont, "Noto Sans", sans-serif !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter Variable", sans-serif !important;
   background-color: var(--bayern) !important;
   border-color: var(--bayern) !important;
 }
