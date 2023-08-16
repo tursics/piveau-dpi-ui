@@ -138,4 +138,38 @@
         }
       }
     }
+
+    &-link-light {
+      color: $by-blue-80;
+
+      &:hover {
+        color: $by-blue-100;
+      }
+
+      &:active {
+        color: $by-blue-60;
+      }
+
+      &:visited {
+        color: $by-blue-90;
+      }
+    }
+
+    &-link-dark {
+      color: $by-blue-40;
+
+      &:hover {
+        color: $by-blue-30;
+      }
+
+      &:active {
+        color: $by-blue-60;
+      }
+
+      &:visited {
+        color: $by-blue-50;
+      }
+    }
 }
+
+@import './_bayern-buttons.scss';
