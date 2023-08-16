@@ -125,7 +125,7 @@ export default {
 }
 </script>
 
-<style scoped>
+<style lang="scss" scoped>
 .dsd-description {
   background-color: #F7F7F7;
   width: 90%;
