@@ -1,5 +1,5 @@
 <template>
-  <CatalogPage>
+  <CatalogPage class="bayern-catalog-page">
     <template #card-datasets>
       <div class="tab-content mt-3">
         <BayernDatasetsPage></BayernDatasetsPage>
