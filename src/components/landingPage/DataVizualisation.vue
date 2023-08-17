@@ -30,13 +30,20 @@ export default {
         "EDUC": 'M251.76,88.94l-120-64a8,8,0,0,0-7.52,0l-120,64a8,8,0,0,0,0,14.12L32,117.87v48.42a15.91,15.91,0,0,0,4.06,10.65C49.16,191.53,78.51,216,128,216a130,130,0,0,0,48-8.76V240a8,8,0,0,0,16,0V199.51a115.63,115.63,0,0,0,27.94-22.57A15.91,15.91,0,0,0,224,166.29V117.87l27.76-14.81a8,8,0,0,0,0-14.12ZM128,200c-43.27,0-68.72-21.14-80-33.71V126.4l76.24,40.66a8,8,0,0,0,7.52,0L176,143.47v46.34C163.4,195.69,147.52,200,128,200Zm80-33.75a97.83,97.83,0,0,1-16,14.25V134.93l16-8.53ZM188,118.94l-.22-.13-56-29.87a8,8,0,0,0-7.52,14.12L171,128l-43,22.93L25,96,128,41.07,231,96Z',
         "SOCI": 'M244.8,150.4a8,8,0,0,1-11.2-1.6A51.6,51.6,0,0,0,192,128a8,8,0,0,1-7.37-4.89,8,8,0,0,1,0-6.22A8,8,0,0,1,192,112a24,24,0,1,0-23.24-30,8,8,0,1,1-15.5-4A40,40,0,1,1,219,117.51a67.94,67.94,0,0,1,27.43,21.68A8,8,0,0,1,244.8,150.4ZM190.92,212a8,8,0,1,1-13.84,8,57,57,0,0,0-98.16,0,8,8,0,1,1-13.84-8,72.06,72.06,0,0,1,33.74-29.92,48,48,0,1,1,58.36,0A72.06,72.06,0,0,1,190.92,212ZM128,176a32,32,0,1,0-32-32A32,32,0,0,0,128,176ZM72,120a8,8,0,0,0-8-8A24,24,0,1,1,87.24,82a8,8,0,1,0,15.5-4A40,40,0,1,0,37,117.51,67.94,67.94,0,0,0,9.6,139.19a8,8,0,1,0,12.8,9.61A51.6,51.6,0,0,1,64,128,8,8,0,0,0,72,120Z',
         "INTR": 'M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24ZM101.63,168h52.74C149,186.34,140,202.87,128,215.89,116,202.87,107,186.34,101.63,168ZM98,152a145.72,145.72,0,0,1,0-48h60a145.72,145.72,0,0,1,0,48ZM40,128a87.61,87.61,0,0,1,3.33-24H81.79a161.79,161.79,0,0,0,0,48H43.33A87.61,87.61,0,0,1,40,128ZM154.37,88H101.63C107,69.66,116,53.13,128,40.11,140,53.13,149,69.66,154.37,88Zm19.84,16h38.46a88.15,88.15,0,0,1,0,48H174.21a161.79,161.79,0,0,0,0-48Zm32.16-16H170.94a142.39,142.39,0,0,0-20.26-45A88.37,88.37,0,0,1,206.37,88ZM105.32,43A142.39,142.39,0,0,0,85.06,88H49.63A88.37,88.37,0,0,1,105.32,43ZM49.63,168H85.06a142.39,142.39,0,0,0,20.26,45A88.37,88.37,0,0,1,49.63,168Zm101.05,45a142.39,142.39,0,0,0,20.26-45h35.43A88.37,88.37,0,0,1,150.68,213Z',
-        "JUST": 'M239.43,133l-32-80h0a8,8,0,0,0-9.16-4.84L136,62V40a8,8,0,0,0-16,0V65.58L54.26,80.19A8,8,0,0,0,48.57,85h0v.06L16.57,165a7.92,7.92,0,0,0-.57,3c0,23.31,24.54,32,40,32s40-8.69,40-32a7.92,7.92,0,0,0-.57-3L66.92,93.77,120,82V208H104a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16H136V78.42L187,67.1,160.57,133a7.92,7.92,0,0,0-.57,3c0,23.31,24.54,32,40,32s40-8.69,40-32A7.92,7.92,0,0,0,239.43,133ZM56,184c-7.53,0-22.76-3.61-23.93-14.64L56,109.54l23.93,59.82C78.76,180.39,63.53,184,56,184Zm144-32c-7.53,0-22.76-3.61-23.93-14.64L200,77.54l23.93,59.82C222.76,148.39,207.53,152,200,152Z'
-
-      } // Copy the dataSvgs object from the original code here
+        "JUST": 'M239.43,133l-32-80h0a8,8,0,0,0-9.16-4.84L136,62V40a8,8,0,0,0-16,0V65.58L54.26,80.19A8,8,0,0,0,48.57,85h0v.06L16.57,165a7.92,7.92,0,0,0-.57,3c0,23.31,24.54,32,40,32s40-8.69,40-32a7.92,7.92,0,0,0-.57-3L66.92,93.77,120,82V208H104a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16H136V78.42L187,67.1,160.57,133a7.92,7.92,0,0,0-.57,3c0,23.31,24.54,32,40,32s40-8.69,40-32A7.92,7.92,0,0,0,239.43,133ZM56,184c-7.53,0-22.76-3.61-23.93-14.64L56,109.54l23.93,59.82C78.76,180.39,63.53,184,56,184Zm144-32c-7.53,0-22.76-3.61-23.93-14.64L200,77.54l23.93,59.82C222.76,148.39,207.53,152,200,152Z',
+        // Default icon for grouped small categories
+        "": 'M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm12-88a12,12,0,1,1-12-12A12,12,0,0,1,140,128Zm44,0a12,12,0,1,1-12-12A12,12,0,0,1,184,128Zm-88,0a12,12,0,1,1-12-12A12,12,0,0,1,96,128Z'
+      }  // Copy the dataSvgs object from the original code here
     }
   },
   mounted() {
     this.renderChart()
+  },
+  created() {
+    window.addEventListener("resize", this.renderChart);
+  },
+  destroyed() {
+    window.removeEventListener("resize", this.renderChart);
   },
   watch: {
     data: {
@@ -56,7 +63,7 @@ export default {
       barHeight = 10,
       halfBarHeight = barHeight / 2,
       f = d3.format('.1f'),
-      margin = { top: 20, right: 10, bottom: 20, left: 10 },
+      margin = {top: 20, right: 10, bottom: 20, left: 10},
       w = width - margin.left - margin.right,
       h = height * 0.66
     } = {}) {
@@ -64,11 +71,18 @@ export default {
       // Generate the total of values once to be used for relative filtering
       let total = d3.sum(data, d => d.value);
 
-      // filter data regarding minimum value (2,5%)
-      data = data.map(d => { return d; }).filter(d => d.value > (total * 0.025));
+      // filter data regarding minimum value 2,5% and width of 30px
+      let graph_categories = data.map(d => {
+        return d;
+      }).filter(d => (d.value > (total * 0.025) && (d.value / total * w) > 30));
 
-      // Have a total of values after filtering for reference from the data:
-      total = d3.sum(data, d => d.value);
+      // Group all data that is smaller into a bigger "other" group
+      const remaining_other_data = data.filter(d => !graph_categories.includes(d));
+      const total_of_other_data = d3.sum(remaining_other_data, d => d.value);
+      const other_category = {
+        value: total_of_other_data, short: "", long: "Other"
+      }
+      graph_categories.push(other_category)
 
       // Format the data (instead of using d3.stack()):
       function groupDataFunc(data) {
@@ -80,7 +94,7 @@ export default {
         // also get mapping for next placement
         // (save having to format data for d3 stack)
         let cumulative = 0
-        const _data = data.map(d => {
+        return data.map(d => {
           cumulative += d.value
           return {
             value: d.value,
@@ -92,11 +106,11 @@ export default {
             long: d.long
           }
         })
-        return _data
       }
 
-      const groupData = groupDataFunc(data);
+      const groupData = groupDataFunc(graph_categories);
       const svg = document.getElementById("visualization_svg");
+      svg.innerHTML = "" // Clears for repainting on resize
       const sel = d3.select(svg);
 
       // set up scales for horizontal placement
@@ -154,18 +168,18 @@ svg#visualization_svg a.visualization_bar:hover rect.rect-stacked,
 svg#visualization_svg a.visualization_bar:focus rect.rect-stacked,
 svg#visualization_svg a.visualization_bar:hover path.visualization_icon,
 svg#visualization_svg a.visualization_bar:focus path.visualization_icon {
-    fill: #67C5F0;
-    cursor: pointer;
+  fill: #67C5F0;
+  cursor: pointer;
 }
 
 #visualization_container, #visualization_svg {
-    width: 100%;
+  width: 100%;
 }
 
 
 svg#visualization_svg rect.rect-stacked {
-    fill: #009FE3;
-    height: 8px;
+  fill: #009FE3;
+  height: 8px;
 }
 
 svg#visualization_svg rect.rect-anchor {
@@ -173,8 +187,9 @@ svg#visualization_svg rect.rect-anchor {
 }
 
 svg#visualization_svg path.visualization_icon {
-    fill: #009FE3;
+  fill: #009FE3;
 }
+
 /* VISUALISIERUNG CSS */
 
 </style>
