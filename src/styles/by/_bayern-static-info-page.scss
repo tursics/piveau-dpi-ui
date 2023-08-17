@@ -26,6 +26,10 @@
     margin-top: 24px;
   }
 
+  a {
+    @extend .by-link-light;
+  }
+
   img {
     margin: 96px auto;
     width: 100%;
@@ -80,7 +84,7 @@
   .callout > h3:first-child,
   .callout > h4:first-child,
   .callout > h5:first-child {
-    margin-top: 56px;
+    margin-top: 0;
   }
 
 
