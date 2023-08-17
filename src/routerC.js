@@ -52,7 +52,7 @@ const host = window.location.host;
 
 
 let routes = [];
-if (host.startsWith('open') || host.startsWith('localhost')) {
+if (host.startsWith('open') || host.startsWith('odb') || host.startsWith('localhost')) {
   routes = [{
     path: '/',
     redirect: {name: 'LandingPage'},
