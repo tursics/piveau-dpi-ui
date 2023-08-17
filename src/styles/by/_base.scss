@@ -146,6 +146,7 @@
     }
 
     &-link-light {
+      @extend .by-copy-small-bold;
       color: $by-blue-80;
 
       &:hover {
@@ -162,6 +163,7 @@
     }
 
     &-link-dark {
+      @extend .by-copy-small-bold;
       color: $by-blue-40;
 
       &:hover {
