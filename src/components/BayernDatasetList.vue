@@ -34,7 +34,7 @@
 
 <script>
 import { defineComponent } from 'vue';
-import { 
+import {
   DatasetList,
   PvDataInfoBox,
   PvDataInfoBoxFormats,
@@ -66,5 +66,5 @@ export default defineComponent({
 </script>
 
 <style lang="scss">
-
+  // specified in styles/by/_bayern-dataset-results.scss
 </style>

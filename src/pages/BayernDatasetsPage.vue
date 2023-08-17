@@ -7,10 +7,10 @@
     </template>
     <template #content="{ loading, locale, datasets, datasetsCount, facets, getAvailableFacets }">
       <div class="row">
-        <div class="col-12 col-md-3" aria-hidden="true">
+        <div class="col-12 col-md-4" aria-hidden="true">
           <!-- Intentionally empty -->
         </div>
-        <section class="col-12 col-md-9 mb-0">
+        <section class="col-12 col-md-8 mb-0">
           <h1 class="row page-title col-12 by-heading-2 text-secondary">{{ $t('message.header.navigation.data.datasets') }}</h1>
           <DatasetsFilters>
             <template #search-bar="{ query, bind, on, searchFn }">
@@ -51,7 +51,7 @@
                       </button>
                     </div>
                   </div>
-                  <div class="col-12 col-md order-md-2 order-1 px-0 px-md-auto">
+                  <div class="datasets-filters-tabs-container col-12 col-md order-md-2 order-1 px-0 px-md-auto">
                     <DatasetsFiltersTabs :use-sort="true" :use-catalogs="false" :locale="$route.query.locale" />
                   </div>
                 </div>
@@ -86,13 +86,13 @@
 
       <div class="row">
         <DatasetsFacets
-          class="bayern-facets bayern-facets--desktop col-12 col-md-3 mt-3 mt-md-0 px-0 d-none d-md-block"
+          class="bayern-facets bayern-facets--desktop col-4 mt-3 mt-md-0 px-0 d-none d-md-block"
         />
         <DatasetsFacets
           class="bayern-facets bayern-facets--mobile col-12 col-md-3 mt-3 px-0 d-md-none"
           v-show="isFacetsSidebarVisible"
         />
-        <div class="col-12 col-md-9">
+        <div class="col-12 col-md-8">
           <BayernDatasetList
             :loading="loading"
             :datasets="datasets"
@@ -155,83 +155,5 @@ export default defineComponent({
 </script>
 
 <style lang="scss" scoped>
-
-#bayern-datasets-page {
-  .text-neutral-content {
-    font-size: .9375rem;
-    color: #687178;
-    font-style: normal;
-    font-weight: 400;
-    line-height: 1.3125rem;
-  }
-}
-
-.datasets-container {
-  margin-top: 0 !important;
-}
-
-.page-title {
-  margin-top: calc(7rem - 45px);
-}
-
-.input-group {
-  margin-top: 5rem;
-}
-
-.sort-buttons {
-  flex-wrap: wrap-reverse;
-  align-items: center !important;
-}
-
-.sort-buttons #datasets-filters-tab {
-  margin-top: 1.5rem !important;
-  margin-bottom: 1.5rem !important;
-  margin-left: auto;
-  border-bottom: 0;
-}
-
-.search-field {
-  height: auto;
-}
-
-.search-field.border-left-0 {
-  border-top-left-radius: 0 !important;
-  border-bottom-left-radius: 0 !important;
-}
-
-.search-button.by-copy-large-bold {
-  padding: 0.6875rem 1.5rem;
-  border-radius: 1.5rem !important;
-}
-
-.search-button--mobile {
-  padding: .875rem;
-}
-
-@media screen and (min-width: 768px) {
-  .input-group {
-    margin-top: 3rem;
-  }
-
-  .sort-buttons {
-    margin-top: 7rem;
-    flex-wrap: nowrap;
-  }
-
-  .sort-buttons #datasets-filters-tab {
-    margin-top: 0;
-    margin-bottom: 0;
-  }
-}
-
-@media screen and (min-width: 1200px) {
-  .page-title {
-    margin-bottom: 3rem;
-  }
-
-  .input-group {
-    padding-right: 33%;
-  }
-}
-
+  // specified in styles/by/_bayern-datasets-page.scss
 </style>
