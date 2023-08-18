@@ -108,8 +108,8 @@
       border: 0;
 
       &-static {
-        background-color: $by-blue-20;
-        color: #0B1A25;
+        background-color: $by-blue-20 !important;
+        color: #0B1A25 !important;
       }
 
       &-interactive {

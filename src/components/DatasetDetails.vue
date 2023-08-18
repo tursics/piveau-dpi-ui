@@ -1,18 +1,18 @@
 <template>
     <div
-      class="d-flex flex-column p-0 bg-transparent"
+      class="by-dataset-details-container d-flex flex-column bg-transparent"
       :data-cy="getRepresentativeLocaleOf(getTitle, $route.query.locale, getLanguages)
       && `dataset@${getRepresentativeLocaleOf(getTitle, $route.query.locale, getLanguages)}`"
     >
     <!-- Navigation not wanted from bayern -->
     <!-- <dataset-details-navigation v-if="topTitle" :dataset-id="getID"/> -->
-    <div class="container-fluid mb-5 pt-1 content dsd-content">
+    <div class="by-dataset-details-content-container container-fluid mb-5 pt-1 content dsd-content">
         <dataset-details-header />
         <!-- <dataset-details-navigation v-if="!topTitle" :dataset-id="getID"/> -->
         <router-view name="datasetDetailsSubpages"></router-view>
     </div>
-</div>
-  </template>
+  </div>
+</template>
 
   <script>
   import { mapGetters } from 'vuex';
@@ -61,12 +61,3 @@
     },
   };
   </script>
-
-  <style lang="scss" scoped>
-    .content {
-      padding: 30px 30px 0 30px;
-      margin-top: 15px;
-      margin-bottom: 15px;
-      background-color: white;
-    }
-  </style>

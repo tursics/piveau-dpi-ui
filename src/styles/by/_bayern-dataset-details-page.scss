@@ -1,0 +1,170 @@
+
+.by-dataset-details-container {
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 32px !important;
+  padding-right: 32px !important;
+}
+
+.by-dataset-details-content-container {
+  max-width: 1040px !important;
+  background-color: transparent !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+
+  .dsd-description {
+    background-color: transparent;
+    margin: 2rem 0;
+    width: 100%;
+
+    .by-heading-4 {
+      margin-bottom: 2rem;
+    }
+
+    .dataset-info-box-header {
+      padding: 0 !important;
+      border: none !important;
+      background-color: transparent !important;
+
+      .card-title {
+        @extend .by-heading-4;
+        color: var(--secondary);
+      }
+    }
+
+    .dsd-description-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      align-self: stretch;
+      width: 100%;
+      padding: 2.5rem 1.5rem;
+      background-color: $by-neutral-0;
+      border-bottom: 1px solid $by-neutral-20;
+    }
+
+    .dsd-description-show-more {
+      width: 100%;
+      color: black !important;
+      margin-top: 20px;
+      flex-direction: column;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .tab-pane {
+      width: 100%;
+      height: 100%;
+    }
+
+    .dataset-details-tabs {
+      border: none !important;
+
+      .dataset-details-tab {
+        @extend .by-copy-large-bold;
+        width: 100%;
+        margin: 0 !important;
+        border: none !important;
+        padding: 0.5rem 1rem;
+        color: $by-neutral-60;
+        background-color: transparent;
+
+        &:hover {
+          color: $by-blue-80;
+        }
+
+        &:active {
+          color: $by-blue-60;
+        }
+
+        &.active {
+          color: $by-blue-100;
+          background-color: $by-neutral-0;
+
+          &:hover {
+            color: $by-blue-80;
+          }
+        }
+      }
+    }
+  }
+}
+
+.similar-datasets-carousel {
+
+  .carousel-item {
+    margin-bottom: 3rem;
+  }
+
+  .similar-datasets-carousel-indicators {
+    position: relative;
+    margin: 0;
+  }
+
+  .similar-datasets-carousel-indicators > li {
+    height: 0.5rem;
+    width: 0.5rem;
+    border-radius: 50%;
+    background-color: $by-neutral-30;
+
+    &.active {
+      background-color: $by-neutral-60;
+    }
+  }
+
+  .dataset-info-box {
+    padding: 0;
+    margin: 0;
+    border-bottom: none !important;
+    background-color: inherit !important;
+
+    &:hover {
+      box-shadow: none !important;
+    }
+
+    .dataset-info-box-body {
+      padding: 0 15px;
+
+      .dataset-info-box-description-container {
+        flex: 1 1 100%;
+        margin-bottom: 1.5rem;
+      }
+
+      .dataset-info-box-description {
+        @extend .by-copy-small-regular;
+        @extend .text-by-neutral-60;
+      }
+
+      .dataset-info-box-badge-container {
+        flex: 1 1 100%;
+        max-width: 100%;
+        margin-bottom: 1rem !important;
+
+        .badge {
+          @extend .by-chip;
+          @extend .by-chip-static;
+          margin-top: 0.5rem;
+        }
+
+      }
+    }
+  }
+
+  .similar-datasets-carousel-controls {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+  }
+
+  .carousel-control-next, .carousel-control-prev {
+    position: relative;
+  }
+
+  .carousel-control-next {
+    justify-content: flex-end !important;
+  }
+
+  .carousel-control-prev {
+    justify-content: flex-start !important;
+  }
+}
