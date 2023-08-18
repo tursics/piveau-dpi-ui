@@ -17,7 +17,7 @@
           </button>
         </div>
       </form>
-      <div class="category-shortcuts by-copy-small-bold mb-5">
+      <div class="category-shortcuts by-copy-small-bold mb-6">
         <!-- todo -->
         <router-link v-for="(category, index) in categories" :key="index" :to="{ name: 'Datasets', query: { query: category.query, locale: 'de' } }"
           class="category-shortcuts__link link-primary">
@@ -68,7 +68,7 @@ export default defineComponent({
 .bayern-landing-page__section--one {
   .bayern-landing-page-section-content {
     position: relative;
-    
+
     &> * {
       position: relative;
       z-index: 1;

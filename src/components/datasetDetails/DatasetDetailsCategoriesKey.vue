@@ -2,7 +2,7 @@
     <div class="flex-column dsd-feature">
       <div>
         <dataset-details-feature-header
-        class="mb-7"
+        class="mb-5"
         :title="`${$t('message.datasetDetails.subnav.categories')}`"
         tag="keywords-toggle"
         />
@@ -25,14 +25,14 @@
       </div>
     </div>
   </template>
-  
+
   <script>
   import DatasetDetailsFeatureHeader from "./DatasetDetailsFeatureHeader";
   import { AppLink, getTranslationFor, truncate, sortAlphabetically } from "@piveau/piveau-hub-ui-modules";
   import {mapGetters} from "vuex";
 //   import $ from "jquery";
-  
-  
+
+
   export default {
   name: "DatasetDetailsCategoriesKey",
   components: {
@@ -78,9 +78,9 @@
       return this.categories.displayCount + incrementStep <= this.getCategories.length;
     },
     categoryTruncated(category) {
-  
+
       return getTranslationFor(category.title, this.defaultLocale).length > this.maxCategoryLength;
-  
+
     },
     clamp(n, min, max) {
       return Math.min(Math.max(n, min), max);
@@ -104,10 +104,9 @@
   }
   }
   </script>
-  
+
   <style scoped lang="scss">
   .dsd-feature {
     padding: 47px 0 40px 0;
   }
   </style>
-  

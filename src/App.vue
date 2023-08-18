@@ -1,6 +1,6 @@
 <template>
   <div id="odp-bayern" class="app">
-    <div class="app-snackbar position-fixed fixed-bottom m-3 m-md-5 py-5 d-flex justify-content-center w-100">
+    <div class="app-snackbar position-fixed fixed-bottom m-3 m-md-5 py-6 d-flex justify-content-center w-100">
       <app-snackbar />
     </div>
     <cookie-consent :piwik-instance="$piwik" />

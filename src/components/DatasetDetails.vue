@@ -6,7 +6,7 @@
     >
     <!-- Navigation not wanted from bayern -->
     <!-- <dataset-details-navigation v-if="topTitle" :dataset-id="getID"/> -->
-    <div class="container-fluid mb-5 pt-1 content dsd-content">
+    <div class="container-fluid mb-6 pt-1 content dsd-content">
         <dataset-details-header />
         <!-- <dataset-details-navigation v-if="!topTitle" :dataset-id="getID"/> -->
         <router-view name="datasetDetailsSubpages"></router-view>
