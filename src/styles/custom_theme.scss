@@ -223,14 +223,16 @@ $enable-print-styles:       true !default;
 $spacer: 1rem !default;
 $spacers: (
   0: 0,
-  1: ($spacer * .25),
-  2: ($spacer * .5),
-  3: $spacer,
-  4: ($spacer * 1.5),
-  5: ($spacer * 2),
-  6: ($spacer * 3),
-  7: ($spacer * 4),
-  8: ($spacer * 5),
+  1: ($spacer * .25), // 4px
+  2: ($spacer * .5), // 8px
+  3: $spacer, // 16xp
+  4: ($spacer * 1.5), // 24px
+  5: ($spacer * 2), // 32px
+  6: ($spacer * 3), // 48px
+  7: ($spacer * 4), // 64px
+  8: ($spacer * 5), // 80px
+  9: ($spacer * 9), // 96px
+  10: ($spacer * 10), //112px
 ) !default;
 
 // This variable affects the `.h-*` and `.w-*` classes.
