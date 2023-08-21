@@ -168,21 +168,46 @@
     }
   }
 
-  .similar-datasets-carousel-controls {
+  .dsd-distributions {
+    margin: 0 !important;
+  }
+
+  .distributions-header-title {
+    margin: 3rem 0;
+  }
+
+  .distributions-header-title-title {
+    @extend .by-heading-3;
+    @extend .text-by-blue-100;
+    margin: 0;
+    margin-right: 0.5rem !important;
+
+      @media (min-width: map-get($grid-breakpoints, md)) {
+        margin-right: 1rem !important;
+      }
+  }
+
+  .distributions-header-title-count-container {
     display: flex;
-    justify-content: space-between;
-    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+    width: 3.5rem;
+    height: auto;
+    border-radius: 5rem;
+    background-color: $by-blue-100;
   }
 
-  .carousel-control-next, .carousel-control-prev {
-    position: relative;
-  }
+  .distributions-header-title-count {
+    @extend .by-heading-4;
+    color: $by-neutral-5;
+    margin: 0;
 
-  .carousel-control-next {
-    justify-content: flex-end !important;
-  }
+    &::before {
+      content: '' !important;
+    }
+    &::after {
+      content: '' !important;
+    }
 
-  .carousel-control-prev {
-    justify-content: flex-start !important;
   }
 }
