@@ -14,7 +14,7 @@
 
   .dsd-description {
     background-color: transparent;
-    margin: 2rem 0;
+    margin: 3rem 0;
     width: 100%;
 
     .by-heading-4 {
@@ -88,83 +88,145 @@
       }
     }
   }
-}
 
-.similar-datasets-carousel {
+  .similar-datasets-carousel {
 
-  .carousel-item {
-    margin-bottom: 3rem;
-  }
-
-  .similar-datasets-carousel-indicators {
-    position: relative;
-    margin: 0;
-  }
-
-  .similar-datasets-carousel-indicators > li {
-    height: 0.5rem;
-    width: 0.5rem;
-    border-radius: 50%;
-    background-color: $by-neutral-30;
-
-    &.active {
-      background-color: $by-neutral-60;
-    }
-  }
-
-  .dataset-info-box {
-    padding: 0;
-    margin: 0;
-    border-bottom: none !important;
-    background-color: inherit !important;
-
-    &:hover {
-      box-shadow: none !important;
+    .carousel-inner {
+      margin-bottom: 3rem;
     }
 
-    .dataset-info-box-body {
-      padding: 0 15px;
+    .similar-datasets-carousel-indicators {
+      position: relative;
+      margin: 0;
+    }
 
-      .dataset-info-box-description-container {
-        flex: 1 1 100%;
-        margin-bottom: 1.5rem;
+    .similar-datasets-carousel-indicators > li {
+      height: 0.5rem;
+      width: 0.5rem;
+      border-radius: 50%;
+      background-color: $by-neutral-30;
+
+      &.active {
+        background-color: $by-neutral-60;
+      }
+    }
+
+    .dataset-info-box {
+      padding: 0;
+      margin: 0;
+      border-bottom: none !important;
+      background-color: inherit !important;
+
+      &:hover {
+        box-shadow: none !important;
       }
 
-      .dataset-info-box-description {
-        @extend .by-copy-small-regular;
-        @extend .text-by-neutral-60;
-      }
+      .dataset-info-box-body {
+        padding: 0 15px;
 
-      .dataset-info-box-badge-container {
-        flex: 1 1 100%;
-        max-width: 100%;
-        margin-bottom: 1rem !important;
-
-        .badge {
-          @extend .by-chip;
-          @extend .by-chip-static;
-          margin-top: 0.5rem;
+        .dataset-info-box-description-container {
+          flex: 1 1 100%;
+          margin-bottom: 1.5rem;
         }
 
+        .dataset-info-box-description {
+          @extend .by-copy-small-regular;
+          @extend .text-by-neutral-60;
+        }
+
+        .dataset-info-box-badge-container {
+          flex: 1 1 100%;
+          max-width: 100%;
+          margin-bottom: 1rem !important;
+
+          .badge {
+            @extend .by-chip;
+            @extend .by-chip-static;
+            margin-top: 0.5rem;
+          }
+
+        }
       }
+    }
+
+    .similar-datasets-carousel-controls {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: nowrap;
+    }
+
+    .carousel-control-next, .carousel-control-prev {
+      position: relative;
+    }
+
+    .carousel-control-next {
+      justify-content: flex-end !important;
+    }
+
+    .carousel-control-prev {
+      justify-content: flex-start !important;
     }
   }
 
-  .similar-datasets-carousel-controls {
+  .dsd-distributions {
+    margin: 0 !important;
+  }
+
+  .distributions-header-bottom-hr {
+    display: none;
+  }
+
+  .distributions-header-title {
+    margin: 3rem 0;
+  }
+
+  .distributions-header-title-title {
+    @extend .by-heading-3;
+    @extend .text-by-blue-100;
+    margin: 0;
+    margin-right: 0.5rem !important;
+
+      @media (min-width: map-get($grid-breakpoints, md)) {
+        margin-right: 1rem !important;
+      }
+  }
+
+  .distributions-header-title-count-container {
     display: flex;
-    justify-content: space-between;
-    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+    width: 3.5rem;
+    height: auto;
+    border-radius: 5rem;
+    background-color: $by-blue-100;
   }
 
-  .carousel-control-next, .carousel-control-prev {
-    position: relative;
+  .distributions-header-title-count {
+    @extend .by-heading-4;
+    color: $by-neutral-5;
+    margin: 0;
+
+    &::before {
+      content: '' !important;
+    }
+    &::after {
+      content: '' !important;
+    }
   }
 
-  .carousel-control-next {
-    justify-content: flex-end !important;
-  }
+  .distributions {
+    div:first-child .dsd-distribution-container {
+        border-top: 1px solid $by-neutral-20;
+    }
 
-  .carousel-control-prev {
-    justify-content: flex-start !important;
+    .dsd-distribution-container {
+      padding: 3rem 0;
+      margin-bottom: 0 !important;
+      border-bottom: 1px solid $by-neutral-20;
+    }
+
+    .distribution-details-container {
+      padding: 0;
+    }
   }
 }

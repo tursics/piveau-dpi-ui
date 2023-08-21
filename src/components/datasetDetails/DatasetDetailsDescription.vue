@@ -38,7 +38,7 @@
             class="row text-primary dsd-description-show-more"
           />
         </div>
-        <div v-else class="col-12 text-muted font-italic">
+        <div v-else class="col-12 by-copy-small-regular text-muted font-italic">
           <p style="word-wrap:break-word;">
             {{ $t('message.catalogsAndDatasets.noDescriptionAvailable') }}
           </p>
