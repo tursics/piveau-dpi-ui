@@ -41,14 +41,13 @@ import Metadata from "./pages/Metadata.vue"
 import Provisioning from "./pages/Provisioning.vue"
 import API from "./pages/Api.vue"
 import BayernCatalogPage from "./pages/BayernCatalogPage.vue"
+import Partners from "@/pages/Partners.vue";
 
 
 Vue.use(Router);
 
 const title = GLUE_CONFIG.metadata.title;
 const host = window.location.host;
-
-
 
 
 let routes = [];
@@ -292,6 +291,13 @@ if (host.startsWith('open') || host.startsWith('odb') || host.startsWith('localh
       path: '/sparql',
       name: 'SparqlSearch',
       component: SparqlSearch,
+    },
+    {
+      path: '/partners',
+      component: Partners,
+      meta: {
+        title,
+      },
     },]
 } else {
   routes = [
