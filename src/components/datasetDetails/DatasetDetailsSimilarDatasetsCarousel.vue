@@ -23,7 +23,11 @@
             :description-max-length="1000"
             :data-cy="`dataset@${similarDataset.id}`"
             class="d-block w-100"
-          />
+          >
+            <template #footer>
+              <div class="d-none"></div>
+            </template>
+          </pv-data-info-box>
         </div>
       </div>
 
