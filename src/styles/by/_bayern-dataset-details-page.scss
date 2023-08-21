@@ -172,6 +172,10 @@
     margin: 0 !important;
   }
 
+  .distributions-header-bottom-hr {
+    display: none;
+  }
+
   .distributions-header-title {
     margin: 3rem 0;
   }
@@ -208,6 +212,21 @@
     &::after {
       content: '' !important;
     }
+  }
 
+  .distributions {
+    div:first-child .dsd-distribution-container {
+        border-top: 1px solid $by-neutral-20;
+    }
+
+    .dsd-distribution-container {
+      padding: 3rem 0;
+      margin-bottom: 0 !important;
+      border-bottom: 1px solid $by-neutral-20;
+    }
+
+    .distribution-details-container {
+      padding: 0;
+    }
   }
 }
