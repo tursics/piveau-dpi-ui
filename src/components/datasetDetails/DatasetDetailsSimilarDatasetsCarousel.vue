@@ -9,16 +9,6 @@
         data-ride="carousel"
         data-interval="false">
 
-      <ol class="carousel-indicators similar-datasets-carousel-indicators">
-        <li
-          v-for="(similarDataset, i) in similarDatasets"
-          :key="i"
-          data-target="#similar-datasets-carousel"
-          v-bind="{ 'data-slide-to': i }"
-          :class="{ active: i === 0}">
-        </li>
-      </ol>
-
       <div class="carousel-inner">
         <div class="carousel-item" v-for="(similarDataset, i) in similarDatasets" :key="i" :class="{ active: i === 0}">
           <pv-data-info-box
@@ -32,74 +22,43 @@
             }"
             :description-max-length="1000"
             :data-cy="`dataset@${similarDataset.id}`"
-            class="d-block w-100 dsd-description-content pt-4 px-4"
+            class="d-block w-100"
           />
         </div>
       </div>
 
-      <button class="carousel-control-prev" type="button" data-target="#similar-datasets-carousel" data-slide="prev">
-        <span class="material-icons" aria-hidden="true">chevron_left</span>
-        <span class="sr-only">Previous</span>
-      </button>
-      <button class="carousel-control-next" type="button" data-target="#similar-datasets-carousel" data-slide="next">
-        <span class="material-icons" aria-hidden="true">chevron_right</span>
-        <span class="sr-only">Next</span>
-      </button>
+      <div class="similar-datasets-carousel-controls">
+        <button class="by-btn-tertiary-medium-light carousel-control-prev"
+          type="button"
+          data-target="#similar-datasets-carousel"
+          data-slide="prev"
+          >
+          <img src="../../assets/icon/icon-caretleft.svg" />
+          <span class="sr-only">Previous</span>
+        </button>
+        <ol class="carousel-indicators similar-datasets-carousel-indicators">
+          <li
+            v-for="(similarDataset, i) in similarDatasets"
+            :key="i"
+            data-target="#similar-datasets-carousel"
+            v-bind="{ 'data-slide-to': i }"
+            :class="{ active: i === 0}">
+          </li>
+        </ol>
+        <button class="by-btn-tertiary-medium-light carousel-control-next"
+          type="button"
+          data-target="#similar-datasets-carousel"
+          data-slide="next"
+          >
+          <img src="../../assets/icon/icon-caretright.svg" />
+          <span class="sr-only">Next</span>
+        </button>
+    </div>
+
     </div>
 
   </div>
 </template>
-
-<style lang="scss" scoped>
-.similar-datasets-carousel-indicators > li {
-  height: 10px;
-  width: 10px;
-  border-radius: 50%;
-  background-color: var(--bayern);
-}
-
-.similar-datasets-carousel .dataset-info-box {
- border-bottom: none !important;
- background-color: inherit !important;
-
- &:hover {
-  box-shadow: none !important;
- }
-}
-
-.similar-datasets-carousel .carousel-inner {
-  background-color: #F7F7F7;
-}
-
-.similar-datasets-carousel .carousel-control-next, .carousel-control-prev {
-  width: 5%;
-  filter: brightness(0);
-}
-
-.carousel-control-next .material-icons {
-  font-size: 48px;
-}
-
-.carousel-control-prev .material-icons {
-  font-size: 48px;
-}
-
-.carousel-inner {
-  padding-left: 1.5rem;
-  padding-right: 1.5rem;
-}
-
-@media screen and (max-width: 991px) {
-  .similar-datasets-carousel .carousel-control-next, .carousel-control-prev {
-    display: none;
-  }
-  .carousel-inner {
-    padding-left: 0;
-    padding-right: 0;
-  }
-}
-
-</style>
 
 <script>
   import { mapActions, mapGetters } from 'vuex';
