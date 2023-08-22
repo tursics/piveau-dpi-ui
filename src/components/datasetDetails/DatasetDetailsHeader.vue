@@ -1,23 +1,26 @@
 <template>
     <!-- HEADER -->
     <div class="dsd-header">
-      <dataset-details-header-title />
-      <div class="d-flex offset-lg-1 col-lg-10 mt-1 px-0 flex-nowrap justify-content-between dsd-header-info">
-        <dataset-details-header-catalogue class="mr-2"/>
-        <property-value
-          v-if="!hidePublisher && showObject(getPublisher)"
-          :property="$t('message.metadata.publisher')"
-          :tooltip="$t('message.tooltip.datasetDetails.publisher')"
-          :value="getPublisherName"
-          class="mr-2"
-        />
-        <property-value
-          v-if="!hideDate"
-          :property="$t('message.metadata.updated')"
-          :tooltip="$t('message.tooltip.datasetDetails.updated')"
-          :value="getModificationDate"
-          :isDate="true"
-        />
+      <dataset-details-header-title/>
+      <div class="d-flex flex-column flex-nowrap justify-content-between">
+        <dataset-details-header-catalogue class="mb-5"/>
+        <div class="d-flex dsd-header-properties by-copy-small-regular mb-5">
+          <property-value
+            v-if="!hidePublisher && showObject(getPublisher)"
+            :property="$t('message.metadata.publisher')"
+            :tooltip="$t('message.tooltip.datasetDetails.publisher')"
+            :value="getPublisherName"
+            class="dsd-header-property mr-3 w-50"
+          />
+          <property-value
+            v-if="!hideDate"
+            :property="$t('message.metadata.updated')"
+            :tooltip="$t('message.tooltip.datasetDetails.updated')"
+            :value="getModificationDate"
+            :isDate="true"
+            class="dsd-header-property w-50"
+          />
+        </div>
       </div>
     </div>
   </template>
@@ -93,4 +96,25 @@
     };
   </script>
   
-  
+  <style lang="scss">
+    .dsd-header-property > span:first-child  {
+      // @extend .by-caption;
+      text-transform: uppercase;
+      font-weight: 700;
+      display: block;
+      font-family: "Inter Variable", Arial, Helvetica, "Sans-Serif";
+      font-size: 12px;
+      line-height: 150%;
+      margin-bottom: 4px;
+    }
+
+    @media screen and (max-width: 575px) {
+      .dsd-header-properties {
+        flex-direction: column;
+      }
+      .dsd-header-property:first-child {
+        margin-bottom: 16px;
+      }
+    }
+
+  </style>
