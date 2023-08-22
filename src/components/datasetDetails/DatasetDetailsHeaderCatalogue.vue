@@ -1,5 +1,5 @@
 <template>
-    <div class="d-flex align-items-center dsd-header-catalogue">
+    <div class="d-flex align-items-center dsd-header-catalogue by-copy-small-semibold">
       <div>
         <app-link
           :to="getCatalogLink(getCatalog)"

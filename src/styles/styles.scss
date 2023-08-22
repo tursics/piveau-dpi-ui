@@ -34,15 +34,6 @@
 }
 
 // Details Page
-.dsd-header > div.flex-row {
-  flex-direction: column !important;
-  align-items: flex-start !important;
-}
-
-.dsd-title-tag {
-  color: var(--bayern);
-  margin-bottom: 5px;
-}
 
 .dataset-details-title {
   color: var(--bayern) !important;
@@ -273,23 +264,11 @@ color: white !important;
 
   .dsd-features {
     .row {
-
       margin-left: 0;
       margin-right: 0;
     }
   }
 
-  .keywords__item {
-    padding: 0 20px !important;
-  }
-}
-
-.mt-4 {
-  margin-top: 30px !important;
-}
-
-.mb-4 {
-  margin-bottom: 30px !important;
 }
 
 #navbar-toggle {

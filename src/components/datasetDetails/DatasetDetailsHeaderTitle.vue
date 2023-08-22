@@ -1,11 +1,11 @@
 <template>
-    <div class="d-flex flex-row align-items-center col-12 col-lg-10 offset-lg-1 mb-3 px-0 dsd-header-title">
+    <div class="d-flex flex-column align-items-start px-0 dsd-header-title">
       <div class="d-none d-lg-block dsd-title-tag">
-        <span>
+        <span class="by-copy-small-regular text-by-blue-100">
           {{$t('message.metadata.dataset').toUpperCase()}}
         </span>
       </div>
-      <h1 class="d-none d-lg-block dataset-details-title" data-cy="dataset-title">{{ getTranslationFor(getTitle, $route.query.locale, getLanguages) }}</h1>
+      <h1 class="by-heading-2 text-by-blue-100 dataset-details-title" data-cy="dataset-title">{{ getTranslationFor(getTitle, $route.query.locale, getLanguages) }}</h1>
     </div>
   </template>
   
@@ -28,25 +28,6 @@
   </script>
   
   <style scoped lang="scss">
-  .dataset-details-title {
-    font-size: 28px;
-    margin-bottom: 0.5rem;
-    font-family: inherit;
-    font-weight: 600;
-    line-height: 120%;
-    color: inherit;
-  }
-  @media (min-width: 768px) {
-    .dataset-details-title {
-      // font-size: 1.5rem;
-    }
-  }
-  
-  @media (min-width: 992px) {
-    .dataset-details-title {
-      // font-size: 1.75rem;
-    }
-  }
   
   </style>
   
