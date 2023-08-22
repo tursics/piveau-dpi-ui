@@ -1,36 +1,33 @@
 <template>
-    <div class="text-left distribution-expand" v-if="distributionCanShowMore(distribution)" @click="toggleDistribution(distribution.id)">
-      <small class="arrow" v-if="distributionIsExpanded(distribution.id)">
-        {{ $t('message.metadata.showLess') }}
-        <i class="material-icons align-middle small-icon">keyboard_arrow_up</i>
-      </small>
-      <small class="arrow" v-else>
-        {{ $t('message.metadata.showMore') }}
-        <i class="material-icons align-middle small-icon">keyboard_arrow_down</i>
-      </small>
-    </div>
-  </template>
-  
-  <script>
+  <Accordion v-if="distributionCanShowMore(distribution)"
+    :theme="'light'"
+    :toggleAccordion="toggleAccordion"
+    :isAccordionToggled="isAccordionToggled"
+  />
+</template>
+
+<script>
+  import Accordion from '@/components/Accordion.vue';
   export default {
     name: "DistributionExpand",
+    components: { Accordion },
     props: [
-      'distribution',
-      'distributionCanShowMore',
-      'toggleDistribution',
-      'distributionIsExpanded'
-    ]
+        'distribution',
+        'distributionCanShowMore',
+        'toggleDistribution',
+        'distributionIsExpanded'
+    ],
+    methods: {
+      toggleAccordion() {
+        return this.toggleDistribution(this.distribution.id);
+      },
+      isAccordionToggled() {
+        return this.distributionIsExpanded(this.distribution.id);
+      }
+    }
   }
-  </script>
-  
-  <style scoped>
-    div, .arrow {
-      cursor: pointer;
-    }
+</script>
 
-    .distribution-expand {
-      padding-left: 12px;
-    }
-  </style>
-  
-  
+<style scoped>
+</style>
+
