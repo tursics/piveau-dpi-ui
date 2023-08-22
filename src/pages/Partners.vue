@@ -1,8 +1,8 @@
 <template>
-  <article class="px-0 my-0 text-center">
-    <div class="mx-10">
+  <article class="py-0 px-0 my-0 text-center bg-white">
+    <div class="py-11 mx-10">
       <h2 class="by-heading-2 text-by-blue-100">Unsere starken Partner</h2>
-      <div class="mt-10">
+      <div class="mt-11">
         <h4 class="by-heading-4 text-by-blue-70">open bydata wird ermöglicht durch</h4>
         <div class="partner-image-container row">
           <div class="col-12 col-xl-4">
@@ -41,9 +41,9 @@
         </div>
       </div>
     </div>
-    <div class="py-10 bg-by-neutral-5">
+    <div class="pt-11 pb-14 bg-by-neutral-5">
       <h4 class="by-heading-4 text-by-blue-80">Datenbereitsteller</h4>
-      <div class="continuous-scrolling-text mt-5">
+      <div class="continuous-scrolling-text mt-8">
         <div class="marquee">
           <p>
             <span>Bayerisches Landesamt für Umwelt</span>
