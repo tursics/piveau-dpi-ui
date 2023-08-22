@@ -42,6 +42,7 @@ import Provisioning from "./pages/Provisioning.vue"
 import API from "./pages/Api.vue"
 import BayernCatalogPage from "./pages/BayernCatalogPage.vue"
 import Partners from "@/pages/Partners.vue";
+import BayernDatasetDetailsDataset from './components/datasetDetails/BayernDatasetDetailsDataset.vue'
 
 
 Vue.use(Router);
@@ -91,7 +92,7 @@ if (host.startsWith('open') || host.startsWith('odb') || host.startsWith('localh
           path: '',
           name: 'DatasetDetailsDataset',
           components: {
-            datasetDetailsSubpages: DatasetDetailsDataset,
+            datasetDetailsSubpages: BayernDatasetDetailsDataset,
           },
           meta: {
             title,
