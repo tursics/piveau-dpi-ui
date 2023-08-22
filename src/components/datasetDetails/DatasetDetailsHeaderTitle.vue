@@ -1,6 +1,6 @@
 <template>
     <div class="d-flex flex-column align-items-start px-0 dsd-header-title">
-      <div class="d-none d-lg-block dsd-title-tag">
+      <div class="d-lg-block dsd-title-tag">
         <span class="by-copy-small-regular text-by-blue-100">
           {{$t('message.metadata.dataset').toUpperCase()}}
         </span>
