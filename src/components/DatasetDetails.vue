@@ -1,6 +1,6 @@
 <template>
     <div
-      class="by-dataset-details-container d-flex flex-column bg-transparent"
+      class="by-dataset-details-container d-flex flex-column bg-transparent site-wrapper"
       :data-cy="getRepresentativeLocaleOf(getTitle, $route.query.locale, getLanguages)
       && `dataset@${getRepresentativeLocaleOf(getTitle, $route.query.locale, getLanguages)}`"
     >
@@ -61,3 +61,16 @@
     },
   };
   </script>
+
+<style lang="scss">
+  .site-wrapper.by-dataset-details-container {
+    padding: 32px 32px 0 !important;
+    margin: 0 !important;
+  }
+
+  @media screen and (min-width: 1200px) {
+    .site-wrapper.by-dataset-details-container {
+      padding: 32px 80px 0 !important;
+    }
+  }
+</style>
