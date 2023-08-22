@@ -170,10 +170,19 @@
 
   .dsd-distributions {
     margin: 0 !important;
+
+    .row:first-child {
+      margin-left: 0 !important;
+      margin-right: 0 !important;
+    }
   }
 
   .distributions-header-bottom-hr {
     display: none;
+  }
+
+  .distributions-header-title-container {
+    padding-left: 0;
   }
 
   .distributions-header-title {
@@ -215,6 +224,7 @@
   }
 
   .distributions {
+
     div:first-child .dsd-distribution-container {
         border-top: 1px solid $by-neutral-20;
     }
@@ -227,6 +237,80 @@
 
     .distribution-details-container {
       padding: 0;
+    }
+
+    .dsd-distribution-details-header {
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+    }
+
+    .distribution-format-badge {
+      @extend .by-chip;
+      @extend .by-chip-static;
+      @extend .by-copy-small-regular;
+      margin-top: 1.5rem !important;
+      margin-left: 0;
+      margin-right: 0;
+
+      @media (min-width: map-get($grid-breakpoints, md)) {
+        margin-top: 0 !important;
+        margin: 0;
+      }
+    }
+
+    .dsd-distribution-details-content {
+      margin-top: 1rem;
+
+      @media (min-width: map-get($grid-breakpoints, xl)) {
+        margin-top: 3rem;
+        margin-bottom: 3rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        flex-direction: row;
+      }
+    }
+
+    .dsd-distribution-details-description {
+      span {
+        margin-top: 0 !important;
+      }
+      p {
+        margin-bottom: 0;
+      }
+    }
+
+    .dsd-distribution-details-expandable-content {
+      margin-top: 3rem;
+      margin-bottom: 3rem;
+
+      @media (min-width: map-get($grid-breakpoints, xl)) {
+        margin-top: 0;
+        margin-bottom: 0;
+      }
+
+      .distribution-details-table {
+        margin-top: 0 !important;
+        margin-bottom: 0 !important;
+      }
+
+      td {
+        padding: 0;
+        margin: 0;
+      }
+
+      .distribution-content-tr {
+        @extend .by-copy-small-regular;
+        @extend .text-by-neutral-100;
+        margin-bottom: 2rem
+      }
+
+      .distribution-content-tr td.w-25.font-weight-bold {
+        @extend .by-caption;
+        @extend .text-by-neutral-100;
+      }
+
     }
   }
 }

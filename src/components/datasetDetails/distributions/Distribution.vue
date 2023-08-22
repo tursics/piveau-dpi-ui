@@ -2,7 +2,7 @@
     <div class="position-relative">
       <div class="mb-3 d-flex flex-column flex-wrap flex-md-nowrap dsd-distribution-container">
         <div class="dsd-distribution-details">
-          
+
           <distribution-details
           :getDistributionTitle="getDistributionTitle"
           :distribution="distribution"
@@ -14,6 +14,8 @@
           :toggleDistributionDescription="toggleDistributionDescription"
           :distributionDescriptionIsExpandable="distributionDescriptionIsExpandable"
           :distributionIsExpanded="distributionIsExpanded"
+          :distributionVisibleContent="distributionVisibleContent"
+          :distributionExpandedContent="distributionExpandedContent"
           :showLicensingAssistant="showLicensingAssistant"
           :showLicence="showLicence"
           :filterDateFormatEU="filterDateFormatEU"
@@ -22,11 +24,7 @@
           :showObject="showObject"
           :showObjectArray="showObjectArray"
           :appendCurrentLocaleToURL="appendCurrentLocaleToURL"
-          :distributionCanShowMore="distributionCanShowMore"
           :toggleDistribution="toggleDistribution"
-        />
-        <distribution-added
-          :date="addedDate"
         />
         </div>
         <div class="dsd-distribution-actions">
@@ -57,7 +55,7 @@
       />
     </div>
   </template>
-  
+
   <script>
   import {
     has,
@@ -87,7 +85,7 @@
       DistributionVisibleContent,
       DistributionExpand
   } from "@piveau/piveau-hub-ui-modules"
-  
+
   export default {
     name: 'Distribution',
     components: {
@@ -113,9 +111,10 @@
       distributionDescriptionIsExpandable: Function,
       getDistributionDescription: Function,
       distributionIsExpanded: Function,
+      distributionVisibleContent: Array,
+      distributionExpandedContent: Array,
       showObject: Function,
       showNumber: Function,
-      distributionCanShowMore: Function,
       showDownloadDropdown: Function,
       showLicence: Function,
       showLicensingAssistant: Function,
@@ -153,14 +152,14 @@
     }
   };
   </script>
-  
-  
+
+
   <style lang="scss" scoped>
-  
+
   .text-break {
     word-break: break-word;
   }
-  
+
   td {
     padding-left: 0 !important;
     padding-top: 1% !important;
@@ -178,7 +177,7 @@
     // padding-left: 30px;
     }
   }
-  
+
   /*** BOOTSTRAP ***/
   button:focus {
     outline:0;
@@ -193,16 +192,15 @@
       }
     }
   }
-  
+
   .material-icons.small-icon {
     font-size: 20px;
   }
-  
+
   .dsd-distribution-container {
     //position: relative;
     border-bottom: 1px solid rgba(0, 0, 0, 0.1);
   }
-  
-  
+
+
   </style>
-  
