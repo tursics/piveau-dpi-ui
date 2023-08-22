@@ -81,7 +81,7 @@
         einfach eine Mail und wir schauen, wie wir helfen können.
       </p>
       <div class="d-flex">
-        <a href="/api/hub/search"
+        <a href="mailto:open-data@byte.bayern"
            class="by-btn-primary-medium-light mt-7">
           <img class="m-2" aria-hidden="true" src="../assets/icon/icon-envelope.svg"
                alt="Envelope Icon"/>
