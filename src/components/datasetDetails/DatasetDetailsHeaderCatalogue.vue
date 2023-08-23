@@ -2,6 +2,7 @@
     <div class="d-flex align-items-center dsd-header-catalogue by-copy-small-semibold">
       <div>
         <app-link
+          class="by-copy-small-semibold by-link-light"
           :to="getCatalogLink(getCatalog)"
           :title="$t('message.tooltip.datasetDetails.catalogue')"
           data-toggle="tooltip"
