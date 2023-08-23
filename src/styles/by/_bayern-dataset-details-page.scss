@@ -263,12 +263,13 @@
       margin-top: 1rem;
 
       @media (min-width: map-get($grid-breakpoints, xl)) {
-        margin-top: 3rem;
-        margin-bottom: 3rem;
         display: flex;
         justify-content: space-between;
         align-items: flex-start;
         flex-direction: row;
+        gap: 3rem;
+        margin-top: 3rem;
+        margin-bottom: 3rem;
       }
     }
 
@@ -276,6 +277,7 @@
       span {
         margin-top: 0 !important;
       }
+
       p {
         margin-bottom: 0;
       }
@@ -303,12 +305,18 @@
       .distribution-content-tr {
         @extend .by-copy-small-regular;
         @extend .text-by-neutral-100;
-        margin-bottom: 2rem
+        margin-bottom: 2rem;
+        word-wrap: break-word;
+      }
+
+      .distribution-content-tr a {
+        @extend .by-link-light;
       }
 
       .distribution-content-tr td.w-25.font-weight-bold {
         @extend .by-caption;
         @extend .text-by-neutral-100;
+        width: 100% !important;
       }
 
     }

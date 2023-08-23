@@ -11,7 +11,7 @@
     </div>
 
     <div class="dsd-distribution-details-content">
-      <div class="dsd-distribution-details-description">
+      <div class="dsd-distribution-details-description col-12 col-xl-8">
         <distribution-description
           :distribution="distribution"
           :distributions="distributions"
@@ -28,7 +28,7 @@
           :distributionFormatTruncated="distributionFormatTruncated"
         />
       </div>
-      <div class="dsd-distribution-details-expandable-content">
+      <div class="dsd-distribution-details-expandable-content col-12 col-xl-4">
         <distribution-expanded-content
           :contentList="distributionVisibleExpandedContent"
           :distribution="distribution"
