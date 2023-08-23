@@ -39,10 +39,11 @@ import Definition from "./pages/Definition.vue"
 import Licenses from "./pages/Licenses.vue"
 import Metadata from "./pages/Metadata.vue"
 import Provisioning from "./pages/Provisioning.vue"
-import API from "./pages/Api.vue"
 import BayernCatalogPage from "./pages/BayernCatalogPage.vue"
 import Partners from "@/pages/Partners.vue";
-import BayernDatasetDetailsDataset from './components/datasetDetails/BayernDatasetDetailsDataset.vue'
+import BayernDatasetDetailsDataset
+  from './components/datasetDetails/BayernDatasetDetailsDataset.vue'
+import Usage from "@/pages/Usage.vue";
 
 
 Vue.use(Router);
@@ -240,7 +241,8 @@ if (host.startsWith('open') || host.startsWith('odb') || host.startsWith('localh
     {
       path: '/usage',
       name: 'API',
-      component: API,
+      component: Usage
+      ,
       meta: {
         title,
       },
