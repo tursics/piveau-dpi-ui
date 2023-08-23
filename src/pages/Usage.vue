@@ -3,7 +3,7 @@
     <section class="px-7 px-xl-9 py-14 mb-0">
       <div style="max-width:1040px" class="mx-auto">
         <h1 class="by-heading-2 text-by-blue-100 mb-5">Daten nutzen</h1>
-        <p class="by-copy-large-semibold text-by-neutral-100">
+        <p class="by-copy-large-semibold text-by-neutral-100 mb-0 restrict-max-width">
           Um es Allen zu ermöglichen, auch automatisiert auf Bayerns offene Daten zuzugreifen,
           bieten
           wir frei verfügbare Schnittstellen (APIs) an.
@@ -13,13 +13,13 @@
     <section class="my-0 py-11 px-7 px-xl-9 bg-by-neutral-10">
       <div style="max-width: 1040px" class="mx-auto">
         <h2 class="by-heading-2 text-by-blue-100">Unsere Schnittstellen</h2>
-        <p class="text-by-neutral-100 by-copy-large-regular mb-9">
+        <p class="text-by-neutral-100 by-copy-large-regular mb-9 restrict-max-width">
           Aktuell bietet open bydata drei verschiedene APIs an – ohne Anmeldung oder Registrierung.
           <br>
           Lass uns gerne wissen, für welche Projekte du die Schnittstellen nutzt!
         </p>
-        <div class="row mb-8">
-          <div class="col-xs-12 col-xl-4 my-3 px-2">
+        <div class="row">
+          <div class="col-xs-12 col-xl-4">
             <div class="h-100 p-4 bg-white d-flex flex-column justify-content-between">
               <img width="48" class="mb-4" aria-hidden="true"
                    src="../assets/icon/icon-magnifying-glass.svg" alt="Shuffle Icon"/>
@@ -34,13 +34,13 @@
                 Überblick benötigt wird.
               </p>
               <div class="d-flex mt-auto">
-                <a href="/api/hub/search" class="by-btn-secondary-medium-light">
+                <a href="/api/hub/search" class="by-btn-secondary-large-light">
                   Zur Search-API
                 </a>
               </div>
             </div>
           </div>
-          <div class="col-xs-12 col-xl-4 my-3 px-2">
+          <div class="col-xs-12 col-xl-4">
             <div class="h-100 p-4 bg-white d-flex flex-column justify-content-between">
               <img width="48" class="mb-4" aria-hidden="true"
                    src="../assets/icon/icon-shuffle-simple.svg" alt="Shuffle Icon"/>
@@ -56,12 +56,12 @@
               </p>
               <div class="d-flex mt-auto">
                 <a href="/api/hub/repo"
-                   class="by-btn-secondary-medium-light mt-7">
+                   class="by-btn-secondary-large-light mt-7">
                   Zur Repo-API</a>
               </div>
             </div>
           </div>
-          <div class="col-xs-12 col-xl-4 my-3 px-2">
+          <div class="col-xs-12 col-xl-4">
             <div class="h-100 p-4 bg-white d-flex flex-column justify-content-between">
               <img width="48" class="mb-4" aria-hidden="true" src="../assets/icon/icon-sparkle.svg"
                    alt="Sparkle Icon"/>
@@ -74,7 +74,7 @@
                 angesprochen.</p>
               <div class="d-flex mt-auto">
                 <a href="/sparql"
-                   class="by-btn-secondary-medium-light mt-7">
+                   class="by-btn-secondary-large-light mt-7">
                   Zur SPARQL-API
                 </a>
               </div>
@@ -87,7 +87,7 @@
     <section class="px-7 px-xl-9 pt-11 pb-14 mb-0">
       <div style="max-width: 1040px" class="mx-auto">
         <h2 class="mb-0 by-heading-4 text-by-blue-100">Noch Fragen zu unseren Schnittstellen?</h2>
-        <p class="mt-4 text-by-neutral-100 by-copy-large-regular">
+        <p class="mt-4 text-by-neutral-100 by-copy-large-regular restrict-max-width">
           Über die bereitgestellten API-Dokumentationen hinaus bieten wir gerne unsere Hilfe an!
           <br><br>
           Du hast ein Projekt und möchtest dazu offene Daten aus Bayern nutzen? Dann schreib uns
@@ -105,7 +105,6 @@
     </section>
   </article>
 </template>
-
 <script>
 export default {
   name: "Daten nutzen",

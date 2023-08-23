@@ -8,6 +8,15 @@
   box-shadow: 0 $thickness 0 $color !important;
 }
 
+.restrict-max-width {
+  @media (min-width: map-get($grid-breakpoints, md)) {
+    max-width: 528px;
+  }
+  @media (min-width: map-get($grid-breakpoints, xl)) {
+    max-width: 704px;
+  }
+}
+
 %font-regular {
   font-weight: normal !important;
 }
@@ -123,10 +132,10 @@
     gap: .5rem;
     border: 0;
 
-      &-static {
-        background-color: $by-blue-20 !important;
-        color: #0B1A25 !important;
-      }
+    &-static {
+      background-color: $by-blue-20 !important;
+      color: #0B1A25 !important;
+    }
 
     &-interactive {
       background-color: $by-blue-80;
