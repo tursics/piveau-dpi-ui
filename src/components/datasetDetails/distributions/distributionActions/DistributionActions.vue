@@ -1,8 +1,7 @@
 <template>
-    <div class="d-flex flex-wrap flex-sm-row flex-md-row flex-lg-row justify-content-start
-       mt-2 mb-2 ml-md-2 text-md-right col text-left distribution-actions">
+    <div class="distribution-actions">
        <distribution-download
-        v-if="showDownloadDropdown(distribution)"
+        v-if="showDownloadDropdown(distribution) && showAccessUrls(distribution) && distribution.accessUrl[0] !== distribution.downloadUrls[0] && (getDistributionFormat(distribution) !== 'WMS' && getDistributionFormat(distribution) !== 'WFS')"
         :getDownloadUrl="getDownloadUrl"
         :showAccessUrls="showAccessUrls"
         :isOnlyOneUrl="isOnlyOneUrl"
@@ -10,7 +9,7 @@
         :getDistributionFormat="getDistributionFormat"
         :replaceHttp="replaceHttp"
         :distribution="distribution"
-        class="distribution-action-btn"
+        class="distribution-action-btn distribution-download-btn"
       />
       <distribution-options-dropdown
         :showTooltipVisualiseButton="showTooltipVisualiseButton"
@@ -19,14 +18,14 @@
         :distribution="distribution"
         :openIfValidUrl="openIfValidUrl"
         :previewLinkCallback="previewLinkCallback"
-        class="distribution-action-btn"
+        class="distribution-action-btn distribution-options-dropdown-btn"
       />
       <linked-data-buttons-dropdown
         :distributions="distributions"
         :distribution="distribution"
-        class="distribution-action-btn"
+        class="distribution-action-btn distribution-linked-data-buttons-dropdown"
       />
-      <div>
+      <div v-if="showValidateButton">
         <app-link v-if="showValidateButton" class="btn-sm pt-0" :to="{ name: 'DatasetDetailsQuality', query: { locale: $route.query.locale, validate: distribution.id }}">
             Validate
         </app-link>
@@ -72,5 +71,5 @@
   </script>
 
   <style lang="scss">
-    
+
   </style>

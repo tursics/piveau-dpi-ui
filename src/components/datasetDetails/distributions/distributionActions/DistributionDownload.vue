@@ -2,7 +2,7 @@
   <div class=" position-relative d-inline-block ml-1 mb-1">
     <div class="distribution-download-btns-container d-flex">
         <!-- accessURL button -->
-        <button class="access-url-btn primary-button d-flex justify-content-between btn btn-sm btn-primary p-0 pl-2 rounded-lg btn-color dropdown-button"
+        <button class="by-btn-primary-medium-light"
                 type="button"
             v-if="showAccessUrls(distribution) && distribution.accessUrl[0] !== distribution.downloadUrls[0] && (getDistributionFormat(distribution) !== 'WMS' && getDistributionFormat(distribution) !== 'WFS')">
           <app-link class="text-decoration-none d-flex justify-content-between w-100 text-white"
@@ -10,11 +10,13 @@
                     target="_blank"
                     rel="dcat:distribution noopener"
                     @after-click="$emit('trackGoto')">
-                    {{ "Zum Download" }}
+                    {{ "Download Link" }}
           </app-link>
+          <img src="../../../../assets/icon/icon-arrow-square-out.svg" alt="Download Icon" />
         </button>
         <!-- DownloadURLs button(s) -->
-        <button class="download-url-btn primary-button d-flex justify-content-between btn btn-sm btn-primary p-0 pl-2 rounded-lg btn-color dropdown-button"            v-for="(downloadURL, i) in distribution.downloadUrls"
+        <button class="by-btn-primary-medium-light download-url-btn primary-button d-flex justify-content-between btn btn-sm btn-primary p-0 pl-2 rounded-lg btn-color dropdown-button"
+          v-for="(downloadURL, i) in distribution.downloadUrls"
           :key="i"
           type="button"
           v-if="(getDistributionFormat(distribution) !== 'WMS' && getDistributionFormat(distribution) !== 'WFS')">
