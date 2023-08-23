@@ -23,9 +23,10 @@
     .datasets-container .datasets.content {
       background: transparent
     }
+
     .page-title {
       @extend .by-heading-2;
-      color: $secondary!important;
+      color: $secondary !important;
     }
 
     @import './by/bayern-dataset-results';
@@ -102,8 +103,8 @@
 }
 
 .distribution-action-btn > div > .dropdown-button {
-background-color: var(--bayern) !important;
-color: white !important;
+  background-color: var(--bayern) !important;
+  color: white !important;
 }
 
 .distributions-show-more-button.btn-secondary {
@@ -156,6 +157,7 @@ color: white !important;
 .catalog-header-icon {
   height: 35px !important;
 }
+
 .catalog-details-table, .page-title.catalog-title {
   display: none !important;
 }
@@ -271,10 +273,12 @@ color: white !important;
   padding: 0.5rem 1rem 0.5rem 1.25rem !important;
   margin-right: -1px;
 }
+
 .custom-middle-button.active-styles,
 .custom-middle-button.inactive-styles {
   padding: 0.5rem 1rem !important;
 }
+
 .custom-dropdown-button.active-styles,
 .custom-dropdown-button.inactive-styles {
   padding: 0.5rem 1.25rem 0.5rem 1rem !important;
@@ -352,6 +356,7 @@ color: white !important;
 .cp-dataset-card {
   color: var(--bayern);
 }
+
 .cp-dataset-card-icon img {
   filter: invert(15%) sepia(70%) saturate(2488%) hue-rotate(188deg) brightness(95%) contrast(102%);
 }
@@ -360,6 +365,7 @@ color: white !important;
   margin-bottom: 0 !important;
   margin-left: 1px !important;
 }
+
 .nav-link.active {
   margin-bottom: -1px !important;
   margin-left: 0.5px !important;
@@ -415,9 +421,11 @@ table.distribution-details-table > tr > th, table.distribution-details-table > t
 .formulate-input[data-classification="select"] select option[value="file"] {
   display: none;
 }
+
 //DPI
 
-.formulate-input-group-repeatable {}
+.formulate-input-group-repeatable {
+}
 
 .formulate-input-group-repeatable-remove {
   height: 100% !important;
@@ -544,6 +552,7 @@ table.distribution-details-table > tr > th, table.distribution-details-table > t
     div:before {
       display: none !important
     }
+
     .formulate-input-element--select {
       border-radius: 5px 5px 0 0 !important;
       border: 1px solid #cecece;
@@ -599,9 +608,11 @@ table.distribution-details-table > tr > th, table.distribution-details-table > t
       border-left: none !important;
       border-radius: 0 5px 5px 0 !important;
     }
-    input{
+
+    input {
       font-size: 1em !important;
     }
+
     span {
       display: none !important;
     }
@@ -676,3 +687,68 @@ table.distribution-details-table > tr > th, table.distribution-details-table > t
 @import './by/bayern-datasets-page';
 @import './by/bayern-static-info-page';
 @import './by/bayern-dataset-details-page';
+
+.event-card {
+  box-shadow: 0 1px 0 0 #E6E7E9;
+  border-radius: 0.5rem;
+  border-top: 8px solid #003F6F;
+  @extend .p-4;
+  @extend .h-100;
+  @extend .bg-white;
+
+  @media (min-width: map-get($grid-breakpoints, xl)) {
+    .by-heading-4 {
+      line-height: 2rem !important;
+      font-size: 1.375rem !important;
+      height: 4rem;
+    }
+    p.by-copy-small-regular {
+      height: 4.5rem;
+    }
+  }
+}
+
+.article-card-hover-effect {
+  & > div {
+    border-bottom: 3px solid #FFF;
+  }
+
+  & > div:hover {
+    border-bottom: 3px solid var(--blue-blue-60-primary, #009FE3);
+  }
+
+  & > div:active {
+    border-bottom: 3px solid var(--blue-blue-40, #67C5F0);
+  }
+
+  & a {
+    line-height: 1.5rem;
+  }
+
+  & a.text-by-blue-80:hover {
+    text-decoration: none;
+    color: var(--blue-blue-60-primary, #009FE3) !important;
+  }
+
+  & a.text-by-blue-80:hover::after {
+    content: '';
+    position: absolute;
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: var(--blue-blue-60-primary, #009FE3) ;
+    -webkit-mask-image: url("../assets/icon/icon-caret-circle-right.svg");
+    mask-image: url("../assets/icon/icon-caret-circle-right.svg");
+    text-decoration: none;
+  }
+
+  & a.text-by-blue-80:active::after {
+    content: '';
+    position: absolute;
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: var(--blue-blue-60-primary, #67C5F0) ;
+    -webkit-mask-image: url("../assets/icon/icon-caret-circle-right.svg");
+    mask-image: url("../assets/icon/icon-caret-circle-right.svg");
+    text-decoration: none;
+  }
+}
