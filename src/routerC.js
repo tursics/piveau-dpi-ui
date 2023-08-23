@@ -41,8 +41,8 @@ import Metadata from "./pages/Metadata.vue"
 import Provisioning from "./pages/Provisioning.vue"
 import BayernCatalogPage from "./pages/BayernCatalogPage.vue"
 import Partners from "@/pages/Partners.vue";
-import BayernDatasetDetailsDataset
-  from './components/datasetDetails/BayernDatasetDetailsDataset.vue'
+import BayernDatasetDetailsDataset from './components/datasetDetails/BayernDatasetDetailsDataset.vue'
+import Info from "@/pages/Info.vue";
 import Usage from "@/pages/Usage.vue";
 
 
@@ -243,6 +243,14 @@ if (host.startsWith('open') || host.startsWith('odb') || host.startsWith('localh
       name: 'API',
       component: Usage
       ,
+      meta: {
+        title,
+      },
+    },
+    {
+      path: '/info',
+      name: 'Info',
+      component: Info,
       meta: {
         title,
       },
