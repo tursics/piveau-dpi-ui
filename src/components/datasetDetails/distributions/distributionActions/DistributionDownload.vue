@@ -24,10 +24,9 @@
                     :to="replaceHttp(downloadURL)"
                     target="_blank"
                     @after-click="$emit('trackGoto')">
-            <span>
-              {{ $t('message.datasetDetails.download') }}&nbsp;&nbsp;&nbsp;
-            </span>
+              {{ "Download Link" }}
           </app-link>
+          <img src="../../../../assets/icon/icon-arrow-square-out-neutral.svg" alt="Download Icon" />
         </button>
     </div>
   </div>
