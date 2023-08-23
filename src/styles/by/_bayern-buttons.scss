@@ -53,10 +53,14 @@ $by-btn-paddings: (
 
   &:hover {
     background-color: map-get($map: $by-btn-background-colors, $key: "#{$type}-#{$theme}-hover") !important;
+    color: map-get($map: $by-btn-text-colors, $key: "#{$type}-#{$theme}") !important;
+    text-decoration: none !important;
   }
 
   &:active {
     background-color: map-get($map: $by-btn-background-colors, $key: "#{$type}-#{$theme}-pressed") !important;
+    color: map-get($map: $by-btn-text-colors, $key: "#{$type}-#{$theme}") !important;
+    text-decoration: none !important;
   }
 
   @if $size == "large" {
