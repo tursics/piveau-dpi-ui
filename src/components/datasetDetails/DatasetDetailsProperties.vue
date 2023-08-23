@@ -19,7 +19,7 @@
               </td>
               <td>
                 <div v-for="(landingPage, i) of getLandingPagesResource" :key="i">
-                  <app-link class="by-link-light" v-if="!isNil(landingPage)" :to="landingPage">
+                  <app-link class="text-by-blue-80" v-if="!isNil(landingPage)" :to="landingPage">
                     {{ truncate(landingPage, 75) }}
                     <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                   </app-link>
@@ -30,7 +30,7 @@
               <td class=" by-caption">{{ $t('message.metadata.sources') }}</td>
               <td>
                 <div v-for="(source, i) of getSources" :key="i">
-                  <app-link class="by-link-light" v-if="!isNil(source) && isString(source)" :to="source">
+                  <app-link class="text-by-blue-80" v-if="!isNil(source) && isString(source)" :to="source">
                     {{ source }}
                     <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                   </app-link>
@@ -45,7 +45,7 @@
               </td>
               <td>
                 <div v-for="(language, i) of getLanguages" :key="i">
-                  <app-link class="by-link-light" v-if="!isNil(language) && isString(language.label) && isString(language.resource)" :to="language.resource">{{ language.label }}</app-link>
+                  <app-link class="text-by-blue-80" v-if="!isNil(language) && isString(language.label) && isString(language.resource)" :to="language.resource">{{ language.label }}</app-link>
                 </div>
               </td>
             </tr>
@@ -64,10 +64,10 @@
                   {{ getPublisher.name }}
                 </div>
                 <div v-if="has(getPublisher, 'email') && !isNil(getPublisher.email)">
-                  <app-link class="by-link-light" :to="`mailto:${removeMailtoOrTel(getPublisher.email)}`">{{ removeMailtoOrTel(getPublisher.email) }}</app-link>
+                  <app-link class="text-by-blue-80" :to="`mailto:${removeMailtoOrTel(getPublisher.email)}`">{{ removeMailtoOrTel(getPublisher.email) }}</app-link>
                 </div>
                 <div v-if="has(getPublisher, 'homepage') && !isNil(getPublisher.homepage)">
-                  <app-link class="by-link-light" :to="getPublisher.homepage">
+                  <app-link class="text-by-blue-80" :to="getPublisher.homepage">
                     {{ truncate(getPublisher.homepage, 75) }}
                     <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                   </app-link>
@@ -86,10 +86,10 @@
                     {{contactPoint.name}}
                   </div>
                   <div v-if="has(contactPoint, 'email') && !isNil(contactPoint.email)">
-                    <app-link class="by-link-light" :to="`mailto:${removeMailtoOrTel(contactPoint.email)}`">{{ removeMailtoOrTel(contactPoint.email) }}</app-link>
+                    <app-link class="text-by-blue-80" :to="`mailto:${removeMailtoOrTel(contactPoint.email)}`">{{ removeMailtoOrTel(contactPoint.email) }}</app-link>
                   </div>
                   <div v-if="has(contactPoint, 'telephone') && !isNil(contactPoint.telephone)">
-                    <app-link class="by-link-light" :to="`tel:${removeMailtoOrTel(contactPoint.telephone)}`">{{ removeMailtoOrTel(contactPoint.telephone) }}</app-link>
+                    <app-link class="text-by-blue-80" :to="`tel:${removeMailtoOrTel(contactPoint.telephone)}`">{{ removeMailtoOrTel(contactPoint.telephone) }}</app-link>
                   </div>
                   <div v-if="has(contactPoint, 'address') && !isNil(contactPoint.address)">
                   {{contactPoint.address}}
@@ -98,7 +98,7 @@
                     <div>
                       <div v-for="(url, i) of contactPoint.url" :key="i">
                         <div v-if="showString(url)">
-                          <app-link class="by-link-light" :to="url">
+                          <app-link class="text-by-blue-80" :to="url">
                             {{ truncate(url, 75) }}
                             <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                           </app-link>
@@ -119,7 +119,7 @@
             <td v-for="(element, i) in getPoliticalGeocodingLevelURI" :key="`PoliticalGeocodingLevelURI-`+i">
               <div v-if="has(element, 'label') && !isNil(element.label)">{{ element.label }}</div>
               <div v-if="has(element, 'resource') && !isNil(element.resource)">
-                <a class="by-link-light" :href="element.resource">
+                <a class="text-by-blue-80" :href="element.resource">
                   {{ element.resource }}
                   <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                 </a></div>
@@ -134,7 +134,7 @@
             <td v-for="(element, i) in getPoliticalGeocodingURI" :key="`PoliticalGeocodingURI-`+i">
               <div v-if="has(element, 'label') && !isNil(element.label)">{{ element.label }}</div>
               <div v-if="has(element, 'resource') && !isNil(element.resource)">
-                <a class="by-link-light" :href="element.resource">
+                <a class="text-by-blue-80" :href="element.resource">
                   {{ element.resource }}
                   <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                 </a></div>
@@ -149,7 +149,7 @@
             <td>
               <div v-if="has(getAvailability, 'label') && !isNil(getAvailability.label)">{{ getAvailability.label }}</div>
               <div v-if="has(getAvailability, 'resource') && !isNil(getAvailability.resource)">
-                <a class="by-link-light" :href="getAvailability.resource">
+                <a class="text-by-blue-80" :href="getAvailability.resource">
                   {{ getAvailability.resource }}
                   <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                 </a></div>
@@ -164,7 +164,7 @@
             <td v-for="(element, i) in getContributorID" :key="`ContributorID-`+i">
               <div v-if="has(element, 'label') && !isNil(element.label)">{{ element.label }}</div>
               <div v-if="has(element, 'resource') && !isNil(element.resource)">
-                <a class="by-link-light" :href="element.resource">
+                <a class="text-by-blue-80" :href="element.resource">
                   {{ element.resource }}
                   <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                 </a></div>
@@ -197,7 +197,7 @@
               </tooltip>
             </td>
             <td>
-              <a class="by-link-light" :href="getQualityProcessURI">
+              <a class="text-by-blue-80" :href="getQualityProcessURI">
                 {{ getQualityProcessURI }}
                 <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
               </a>
@@ -220,7 +220,7 @@
               </tooltip>
             </td>
             <td>
-              <a class="by-link-light" :href="getReferences">
+              <a class="text-by-blue-80" :href="getReferences">
                 {{ getReferences }}
                 <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
               </a>
@@ -236,13 +236,13 @@
               <div v-if="has(element, 'name') && !isNil(element.name)">{{ element.name }}</div>
               <div v-if="has(element, 'type') && !isNil(element.type)">{{ element.type }}</div>
               <div v-if="has(element, 'homepage') && !isNil(element.homepage)">
-                <a class="by-link-light" :href="element.homepage">
+                <a class="text-by-blue-80" :href="element.homepage">
                   {{ element.homepage }}
                   <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                 </a></div>
-              <div v-if="has(element, 'email') && !isNil(element.email)"><a class="by-link-light" :href="'mailto:' + element.email">{{ element.email }}</a></div>
+              <div v-if="has(element, 'email') && !isNil(element.email)"><a class="text-by-blue-80" :href="'mailto:' + element.email">{{ element.email }}</a></div>
               <div v-if="has(element, 'resource') && !isNil(element.resource)">
-                <a class="by-link-light" :href="element.resource">
+                <a class="text-by-blue-80" :href="element.resource">
                   {{ element.resource }}
                   <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                 </a></div>
@@ -258,13 +258,13 @@
               <div v-if="has(element, 'name') && !isNil(element.name)">{{ element.name }}</div>
               <div v-if="has(element, 'type') && !isNil(element.type)">{{ element.type }}</div>
               <div v-if="has(element, 'homepage') && !isNil(element.homepage)">
-                <a class="by-link-light" :href="element.homepage">
+                <a class="text-by-blue-80" :href="element.homepage">
                   {{ element.homepage }}
                   <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                 </a></div>
-              <div v-if="has(element, 'email') && !isNil(element.email)"><a class="by-link-light" :href="'mailto:' + element.email">{{ element.email }}</a></div>
+              <div v-if="has(element, 'email') && !isNil(element.email)"><a class="text-by-blue-80" :href="'mailto:' + element.email">{{ element.email }}</a></div>
               <div v-if="has(element, 'resource') && !isNil(element.resource)">
-                <a class="by-link-light" :href="element.resource">
+                <a class="text-by-blue-80" :href="element.resource">
                   {{ element.resource }}
                   <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                 </a></div>
@@ -280,13 +280,13 @@
               <div v-if="has(element, 'name') && !isNil(element.name)">{{ element.name }}</div>
               <div v-if="has(element, 'type') && !isNil(element.type)">{{ element.type }}</div>
               <div v-if="has(element, 'homepage') && !isNil(element.homepage)">
-                <a class="by-link-light" :href="element.homepage">
+                <a class="text-by-blue-80" :href="element.homepage">
                   {{ element.homepage }}
                   <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                 </a></div>
-              <div v-if="has(element, 'email') && !isNil(element.email)"><a class="by-link-light" :href="'mailto:' + element.email">{{ element.email }}</a></div>
+              <div v-if="has(element, 'email') && !isNil(element.email)"><a class="text-by-blue-80" :href="'mailto:' + element.email">{{ element.email }}</a></div>
               <div v-if="has(element, 'resource') && !isNil(element.resource)">
-                <a class="by-link-light" :href="element.resource">
+                <a class="text-by-blue-80" :href="element.resource">
                   {{ element.resource }}
                   <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                 </a></div>
@@ -343,7 +343,7 @@
               <td class=" by-caption">{{ $t('message.metadata.spatialResource') }}</td>
               <td>
                 <div v-for="(spatialResource, i) of getSpatialResource.map(s => s.resource || '')" :key="i">
-                  <app-link class="by-link-light" v-if="!isNil(spatialResource)" :to="spatialResource">
+                  <app-link class="text-by-blue-80" v-if="!isNil(spatialResource)" :to="spatialResource">
                     {{ truncate(spatialResource, 75) }}
                     <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                   </app-link>
@@ -364,7 +364,7 @@
                   </div>
                   <div v-if="has(conformTo, 'resource') && !isNil(conformTo.resource)">
                     {{ $t('message.metadata.resource') }}:
-                    <app-link class="by-link-light" :to="conformTo.resource"
+                    <app-link class="text-by-blue-80" :to="conformTo.resource"
                               target="_blank"
                               @click="$emit('track-link', conformTo.resource, 'link')">
                       {{ truncate(conformTo.resource, 75) }}
@@ -388,7 +388,7 @@
                   </div>
                   <div v-if="has(provenance, 'resource') && !isNil(provenance.resource)">
                     {{ $t('message.metadata.resource') }}:
-                    <app-link class="by-link-light" :to="provenance.resource">
+                    <app-link class="text-by-blue-80" :to="provenance.resource">
                       {{ truncate(provenance.resource, 75) }}
                       <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                     </app-link>
@@ -404,7 +404,7 @@
               </td>
               <td>
                 <div v-for="(resource, i) of getRelatedResources" :key="i">
-                  <app-link class="by-link-light" v-if="!isNil(resource)" :to="resource">
+                  <app-link class="text-by-blue-80" v-if="!isNil(resource)" :to="resource">
                     {{ truncate(resource, 75) }}
                     <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                   </app-link>
@@ -419,7 +419,7 @@
               </td>
               <td>
                 <div v-for="(identifier, i) of getIdentifiers" :key="i">
-                  <app-link class="by-link-light" :to="appendCurrentLocaleToURL(identifier)" v-if="showString(identifier)">
+                  <app-link class="text-by-blue-80" :to="appendCurrentLocaleToURL(identifier)" v-if="showString(identifier)">
                     {{ truncate(identifier, 75) }}
                     <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                   </app-link>
@@ -436,7 +436,7 @@
                 <div v-for="(otherIdentifier, i) of getOtherIdentifiers" :key="i">
                   <div  v-if="has(otherIdentifier, 'identifier') && !isNil(otherIdentifier.identifier)">
                     {{ $t('message.metadata.identifier') }}:
-                    <app-link class="by-link-light" :to="otherIdentifier.resource || otherIdentifier.identifier">
+                    <app-link class="text-by-blue-80" :to="otherIdentifier.resource || otherIdentifier.identifier">
                       {{ otherIdentifier.identifier }}
 
                       <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
@@ -444,7 +444,7 @@
                   </div>
                   <div v-if="has(otherIdentifier, 'scheme') && !isNil(otherIdentifier.scheme)">
                     {{ $t('message.metadata.scheme') }}:
-                    <app-link class="by-link-light" :to="otherIdentifier.scheme">
+                    <app-link class="text-by-blue-80" :to="otherIdentifier.scheme">
                       {{ otherIdentifier.scheme }}
                       <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                     </app-link>
@@ -459,7 +459,7 @@
                 </tooltip>
               </td>
               <td>
-                <a class="by-link-light" :href="appendCurrentLocaleToURL(getResource)">{{ truncate(getResource, 75) }}</a>
+                <a class="text-by-blue-80" :href="appendCurrentLocaleToURL(getResource)">{{ truncate(getResource, 75) }}</a>
               </td>
             </tr> -->
             <tr v-if="showArray(getDocumentations)">
@@ -470,7 +470,7 @@
               </td>
               <td>
                 <div v-for="(documentation, i) of getDocumentations" :key="i">
-                  <app-link class="by-link-light" v-if="!isNil(documentation)" :to="documentation">
+                  <app-link class="text-by-blue-80" v-if="!isNil(documentation)" :to="documentation">
                     {{ truncate(documentation, 75) }}
                     <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                   </app-link>
@@ -488,7 +488,7 @@
                   {{ getFrequency.title }}
                 </div>
                 <div v-if="has(getFrequency, 'resource') && !isNil(getFrequency.resource)">
-                  <app-link class="by-link-light" :to="getFrequency.resource">
+                  <app-link class="text-by-blue-80" :to="getFrequency.resource">
                     {{ truncate(getFrequency.resource, 75) }}
                     <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                   </app-link>
@@ -524,13 +524,13 @@
                 </div>
                 <div v-if="has(getCreator, 'email') && !isNil(getCreator.email)">
                   {{ $t('message.metadata.email') }}:
-                  <app-link class="by-link-light" :to="`mailto:${removeMailtoOrTel(getCreator.email)}`">
+                  <app-link class="text-by-blue-80" :to="`mailto:${removeMailtoOrTel(getCreator.email)}`">
                     {{ truncate(removeMailtoOrTel(getCreator.email), 75) }}
                   </app-link>
                 </div>
                 <div v-if="has(getCreator, 'homepage') && !isNil(getCreator.homepage)">
                   {{ $t('message.metadata.homepage') }}:
-                  <app-link class="by-link-light" :to="getCreator.homepage">
+                  <app-link class="text-by-blue-80" :to="getCreator.homepage">
                     {{ truncate(getCreator.homepage, 75) }}
                     <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                   </app-link>
@@ -546,7 +546,7 @@
               <td>
                 <div v-for="(hasVersion, i) of getHasVersion" :key="i">
                   <div v-if="!isNil(hasVersion) && isString(hasVersion)">
-                    <app-link class="by-link-light" :to="hasVersion">
+                    <app-link class="text-by-blue-80" :to="hasVersion">
                       {{ truncate(hasVersion, 75) }}
                     </app-link>
                   </div>
@@ -562,7 +562,7 @@
               <td>
                 <div v-for="(isVersionOf, i) of getIsVersionOf" :key="i">
                   <div v-if="!isNil(isVersionOf) && isString(isVersionOf)">
-                    <app-link class="by-link-light" :to="isVersionOf">{{ truncate(isVersionOf, 75) }}</app-link>
+                    <app-link class="text-by-blue-80" :to="isVersionOf">{{ truncate(isVersionOf, 75) }}</app-link>
                   </div>
                 </div>
               </td>
@@ -600,7 +600,7 @@
               <td>
                 <div v-for="(attribute, i) of getAttributes" :key="i">
                   <div v-if="showString(attribute)">
-                    <app-link class="by-link-light" :to="attribute">
+                    <app-link class="text-by-blue-80" :to="attribute">
                       {{ truncate(attribute, 75) }}
                       <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                     </app-link>
@@ -613,7 +613,7 @@
               <td>
                 <div v-for="(dimension, i) of getDimensions" :key="i">
                   <div v-if="showString(dimension)">
-                    <app-link class="by-link-light" :to="dimension">
+                    <app-link class="text-by-blue-80" :to="dimension">
                       {{ truncate(dimension, 75) }}
                       <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                     </app-link>
@@ -636,7 +636,7 @@
               <td>
                 <div v-for="(hasQualityAnnotation, i) of getHasQualityAnnotations" :key="i">
                   <div v-if="showString(hasQualityAnnotation)">
-                    <app-link class="by-link-light" :to="hasQualityAnnotation">
+                    <app-link class="text-by-blue-80" :to="hasQualityAnnotation">
                       {{ truncate(hasQualityAnnotation, 75) }}
                       <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                     </app-link>
@@ -653,7 +653,7 @@
               <td>
                 <div v-for="(statUnitMeasure, i) of getStatUnitMeasures" :key="i">
                   <div v-if="showString(statUnitMeasure)">
-                    <app-link class="by-link-light" :to="statUnitMeasure">
+                    <app-link class="text-by-blue-80" :to="statUnitMeasure">
                       {{ truncate(statUnitMeasure, 75) }}
                       <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                     </app-link>
@@ -670,7 +670,7 @@
               <td>
                 <div v-for="(reference, i) of getIsReferencedBy" :key="i">
                   <div v-if="showString(reference)">
-                    <a class="by-link-light" :href="appendCurrentLocaleToURL(reference)">
+                    <a class="text-by-blue-80" :href="appendCurrentLocaleToURL(reference)">
                       {{ truncate(reference, 75) }}
                       <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                     </a>
@@ -687,7 +687,7 @@
               <td>
                 <div v-for="(qualifiedAttribution, i) of getQualifiedAttributions" :key="i">
                   <div v-if="showString(qualifiedAttribution)">
-                    <a class="by-link-light" :href="appendCurrentLocaleToURL(qualifiedAttribution)">
+                    <a class="text-by-blue-80" :href="appendCurrentLocaleToURL(qualifiedAttribution)">
                       {{ truncate(qualifiedAttribution, 75) }}
                       <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                     </a>
@@ -704,7 +704,7 @@
               <td>
                 <div v-for="(wasGeneratedBy, i) of getWasGeneratedBy" :key="i">
                   <div v-if="showString(wasGeneratedBy)">
-                    <a class="by-link-light" :href="appendCurrentLocaleToURL(wasGeneratedBy)">
+                    <a class="text-by-blue-80" :href="appendCurrentLocaleToURL(wasGeneratedBy)">
                       {{ truncate(wasGeneratedBy, 75) }}
                       <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                     </a>
@@ -724,7 +724,7 @@
                     {{ $t('message.metadata.relation') }}:
                     <div v-for="(relation, i) of qualifiedRelation.relation" :key="i" class="d-inline-table">
                       <div v-if="showString(relation)">
-                        <a class="by-link-light" :href="appendCurrentLocaleToURL(relation)">
+                        <a class="text-by-blue-80" :href="appendCurrentLocaleToURL(relation)">
                           {{ truncate(relation, 75) }}
                           <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                         </a>
@@ -735,7 +735,7 @@
                     {{ $t('message.metadata.role') }}:
                     <div v-for="(role, i) of qualifiedRelation.had_role" :key="i" class="d-inline-table">
                       <div v-if="showString(role)">
-                        <a class="by-link-light" :href="appendCurrentLocaleToURL(role)">
+                        <a class="text-by-blue-80" :href="appendCurrentLocaleToURL(role)">
                           {{ truncate(role, 75) }}
                           <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                         </a>
@@ -754,7 +754,7 @@
               <td>
                 <div v-for="(sample, i) of getSample" :key="i">
                   <div v-if="showString(sample)">
-                    <a class="by-link-light" :href="appendCurrentLocaleToURL(sample)">
+                    <a class="text-by-blue-80" :href="appendCurrentLocaleToURL(sample)">
                       {{ truncate(sample, 75) }}
                       <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                     </a>
@@ -785,7 +785,7 @@
                   {{ getType.label }}
                 </div>
                 <div v-if="has(getType, 'resource') && !isNil(getType.resource)">
-                  <a class="by-link-light" :href="appendCurrentLocaleToURL(getType.resource)">
+                  <a class="text-by-blue-80" :href="appendCurrentLocaleToURL(getType.resource)">
                     {{ truncate(getType.resource, 75) }}
                     <img class="ml-1 pb-1" src="../../assets/icon/icon-arrow-square-out.svg"/>
                   </a>
