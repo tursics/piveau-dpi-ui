@@ -1,5 +1,13 @@
 <template>
     <div class="d-flex flex-column align-items-start px-0 dsd-header-title">
+      <button class="by-btn-tertiary-small-light mb-5"
+          @click="$router.go(-1)"
+          type="button"
+          aria-label="Previous"
+          >
+          <img class="" src="../../assets/icon/icon-caretleft.svg"/>
+          <span>Zurück</span>
+        </button>
       <div class="d-lg-block dsd-title-tag">
         <span class="by-copy-small-regular text-by-blue-100">
           {{$t('message.metadata.dataset').toUpperCase()}}
