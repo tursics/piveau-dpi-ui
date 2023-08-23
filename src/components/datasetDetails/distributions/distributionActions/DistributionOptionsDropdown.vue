@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div v-if="showGeoLink(distribution)">
     <app-link class="text-decoration-none d-flex justify-content-between w-100 text-white"
       :to="getGeoLink"
       target="_blank"

@@ -171,7 +171,7 @@
   }
 
   &-link-light {
-    @extend .by-copy-small-regular;
+    @extend .by-copy-small-semibold;
     color: $by-blue-80;
 
     &:hover {
@@ -188,7 +188,7 @@
   }
 
   &-link-dark {
-    @extend .by-copy-small-bold;
+    @extend .by-copy-small-semibold;
     color: $by-blue-40;
 
     &:hover {

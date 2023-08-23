@@ -1,7 +1,8 @@
 
 .by-accordion {
-  padding: 0.25rem 0rem;
   @extend .by-copy-small-semibold;
+  padding: 0.25rem 0rem;
+  cursor: pointer;
 }
 
 .by-accordion-light {
