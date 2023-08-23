@@ -64,10 +64,10 @@ $by-btn-paddings: (
   }
 
   @if $size == "large" {
-    @extend .by-copy-large-bold;
+    @extend .by-copy-large-semibold;
   }
   @if $size == "medium" {
-    @extend .by-copy-large-bold;
+    @extend .by-copy-large-semibold;
   }
   @if $size == "small" {
     @extend .by-copy-small-bold;
