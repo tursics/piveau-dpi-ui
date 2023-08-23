@@ -224,7 +224,6 @@
   }
 
   .distributions {
-
     div:first-child .dsd-distribution-container {
         border-top: 1px solid $by-neutral-20;
     }
@@ -291,6 +290,36 @@
       p {
         margin-bottom: 0;
       }
+
+      .distribution-description-container {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+
+        .details-link {
+          cursor: pointer;
+          color: $primary;
+
+          &:hover {
+            color: $secondary;
+          }
+        }
+      }
+
+      .distribution-description-url-container {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.5rem;
+        padding: 1rem;
+        border-radius: 0.5rem;
+        background-color: $by-neutral-10;
+        word-break: break-all;
+      }
+
+      .distribution-description-url-copy-icon {
+        cursor: pointer;
+      }
+
     }
 
     .dsd-distribution-details-expandable-content {

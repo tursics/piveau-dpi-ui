@@ -1,28 +1,49 @@
 <template>
-    <span class="mt-2 d-block">
-      <small v-if="distributionDescriptionIsExpanded(distribution.id)">
-        <p class="">
+    <div>
+      <div v-if="distributionDescriptionIsExpanded(distribution.id)" class="distribution-description-container">
+        <p class="by-copy-small-regular text-by-neutral-60">
           {{ getDistributionDescription(distribution) }}
-          <span class="text-primary details-link pl-2" @click="toggleDistributionDescription(distribution.id)">
+          <span class="details-link" @click="toggleDistributionDescription(distribution.id)">
             {{ $t('message.metadata.readLess') }}
           </span>
         </p>
-        <p v-if="(getDistributionFormat(distribution) == 'WMS' || getDistributionFormat(distribution) == 'WFS')"><span class="font-weight-bold">URL:</span> <a :href="distribution.accessUrl[0]" target="_blank">{{ distribution.accessUrl[0] }}</a></p>
-      </small>
-      <small v-else-if="!distributionDescriptionIsExpandable(getDistributionDescription(distribution))">
-        <p class="">{{ getDistributionDescription(distribution) }}</p>
-        <p v-if="(getDistributionFormat(distribution) == 'WMS' || getDistributionFormat(distribution) == 'WFS')"><span class="font-weight-bold">URL:</span> <a :href="distribution.accessUrl[0]" target="_blank">{{ distribution.accessUrl[0] }}</a></p>
-      </small>
-      <small v-else>
-        <p class="">
+        <p v-if="(getDistributionFormat(distribution) == 'WMS' || getDistributionFormat(distribution) == 'WFS')"
+           class="by-copy-small-regular text-by-blue-80 distribution-description-url-container">
+           <img class="distribution-description-url-copy-icon"
+              src="../../../assets/icon/icon-copy-simple.svg"
+              alt="Copy icon"
+              @click="copyURL" />
+          <a :href="distribution.accessUrl[0]" target="_blank">{{ distribution.accessUrl[0] }}</a>
+        </p>
+      </div>
+      <div v-else-if="!distributionDescriptionIsExpandable(getDistributionDescription(distribution))" class="distribution-description-container">
+        <p class="by-copy-small-regular text-by-neutral-60">{{ getDistributionDescription(distribution) }}</p>
+        <p v-if="(getDistributionFormat(distribution) == 'WMS' || getDistributionFormat(distribution) == 'WFS')"
+           class="by-copy-small-regular text-by-blue-80 distribution-description-url-container">
+           <img class="distribution-description-url-copy-icon"
+              src="../../../assets/icon/icon-copy-simple.svg"
+              alt="Copy icon"
+              @click="copyURL" />
+          <a :href="distribution.accessUrl[0]" target="_blank">{{ distribution.accessUrl[0] }}</a>
+        </p>
+      </div>
+      <div v-else class="distribution-description-container">
+        <p class="by-copy-small-regular text-by-neutral-60">
           {{ truncate(getDistributionDescription(distribution), 150) }}
-          <span class="text-primary details-link pl-2" @click="toggleDistributionDescription(distribution.id)">
+          <span class="details-link" @click="toggleDistributionDescription(distribution.id)">
             {{ $t('message.metadata.readMore') }}
           </span>
         </p>
-        <p v-if="(getDistributionFormat(distribution) == 'WMS' || getDistributionFormat(distribution) == 'WFS')"><span class="font-weight-bold">URL:</span> <a :href="distribution.accessUrl[0]" target="_blank">{{ distribution.accessUrl[0] }}</a></p>
-      </small>
-    </span>
+        <p v-if="(getDistributionFormat(distribution) == 'WMS' || getDistributionFormat(distribution) == 'WFS')"
+           class="by-copy-small-regular text-by-blue-80 distribution-description-url-container">
+           <img class="distribution-description-url-copy-icon"
+              src="../../../assets/icon/icon-copy-simple.svg"
+              alt="Copy icon"
+              @click="copyURL" />
+          <a :href="distribution.accessUrl[0]" target="_blank">{{ distribution.accessUrl[0] }}</a>
+        </p>
+      </div>
+    </div>
   </template>
 
   <script>
@@ -40,21 +61,14 @@
       'getDistributionFormat'
     ],
     methods: {
-      truncate
+      truncate,
+      copyURL() {
+        navigator.clipboard.writeText(
+          this.distribution.accessUrl[0]);
+      }
     }
   }
   </script>
 
   <style lang="scss" scoped>
-    .details-link {
-      cursor: pointer;
-
-    &:hover {
-       text-decoration: underline;
-     }
-    }
-
-    small p {
-        font-size: 14px;
-    }
   </style>
