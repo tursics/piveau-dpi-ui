@@ -12,7 +12,7 @@
                     @after-click="$emit('trackGoto')">
                     {{ "Download Link" }}
           </app-link>
-          <img src="../../../../assets/icon/icon-arrow-square-out.svg" alt="Download Icon" />
+          <img src="../../../../assets/icon/icon-arrow-square-out-neutral.svg" alt="Download Icon" />
         </button>
         <!-- DownloadURLs button(s) -->
         <button class="by-btn-primary-medium-light download-url-btn primary-button d-flex justify-content-between btn btn-sm btn-primary p-0 pl-2 rounded-lg btn-color dropdown-button"
