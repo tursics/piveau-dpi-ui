@@ -276,6 +276,14 @@
     }
 
     .dsd-distribution-details-description {
+      flex: 1 1 100%;
+      max-width: 100%;
+
+      @media (min-width: map-get($grid-breakpoints, xl)) {
+        flex: 0 0 60%;
+        max-width: 60%;
+      }
+
       span {
         margin-top: 0 !important;
       }
@@ -286,10 +294,14 @@
     }
 
     .dsd-distribution-details-expandable-content {
+      flex: 1 1 100%;
+      max-width: 100%;
       margin-top: 3rem;
       margin-bottom: 3rem;
 
       @media (min-width: map-get($grid-breakpoints, xl)) {
+        flex: 0 0 30%;
+        max-width: 30%;
         margin-top: 0;
         margin-bottom: 0;
       }
@@ -309,6 +321,7 @@
         @extend .text-by-neutral-100;
         margin-bottom: 2rem;
         word-wrap: break-word;
+        word-break: normal;
       }
 
       .distribution-content-tr a {
