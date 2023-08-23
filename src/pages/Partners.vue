@@ -1,7 +1,7 @@
 <template>
   <article class="py-0 px-0 my-0 text-center bg-white">
     <div class="py-11 mx-10">
-      <h2 class="by-heading-2 text-by-blue-100">Unsere starken Partner</h2>
+      <h2 class="by-heading-2 text-by-blue-100 m-0">Unsere starken Partner</h2>
       <div class="mt-11">
         <h4 class="by-heading-4 text-by-blue-70">open bydata wird ermöglicht durch</h4>
         <div class="partner-image-container row">
@@ -18,7 +18,7 @@
       </div>
       <div class="row">
         <div class="col-12 col-lg-6 mt-10">
-          <h4 class="by-heading-4 text-by-blue-70">Von Beginn an unterstützt von</h4>
+          <h4 class="by-heading-4 text-by-blue-70 m-0 mb-9">Von Beginn an unterstützt von</h4>
           <div class="partner-image-container row">
             <div class="col-12 col-sm-6">
               <img src="../assets/img/partnerpage/Logo_col_StMFH@2x.png">
@@ -28,8 +28,8 @@
             </div>
           </div>
         </div>
-        <div class="col-12 col-lg-6 mt-10">
-          <h4 class="by-heading-4 text-by-blue-70">Entwickelt zusammen mit</h4>
+        <div class="col-12 col-lg-6 mt-9">
+          <h4 class="by-heading-4 text-by-blue-70 m-0 mb-9">Entwickelt zusammen mit</h4>
           <div class="partner-image-container row">
             <div class="col-12 col-sm-6">
               <img src="../assets/img/partnerpage/Logo_col_DKSR@2x.png">
@@ -41,9 +41,9 @@
         </div>
       </div>
     </div>
-    <div class="pt-11 pb-14 bg-by-neutral-5">
-      <h4 class="by-heading-4 text-by-blue-80">Datenbereitsteller</h4>
-      <div class="continuous-scrolling-text mt-8">
+    <div class="pt-10 pb-14 bg-by-neutral-5">
+      <h4 class="by-heading-4 text-by-blue-80 m-0">Datenbereitsteller</h4>
+      <div class="continuous-scrolling-text mt-5">
         <div class="marquee">
           <p>
             <span>Bayerisches Landesamt für Umwelt</span>
@@ -74,14 +74,14 @@
           </p>
         </div>
       </div>
-      <div class="text-by-neutral-100 by-copy-small-semibold mt-5">
+      <div class="text-by-neutral-100 by-copy-small-semibold mt-8">
         Mehr als 20 Datenbereitsteller aus ganz Bayern sind bereits dabei!
       </div>
       <div class="d-flex justify-content-center">
         <a
           href="/info"
           class="by-btn-secondary-medium-light mt-7">
-          <span class="by-copy-large-semibold">Selbst Daten bereitstellen</span>
+          <span class="by-copy-large-semibold text-by-neutral-100">Selbst Daten bereitstellen</span>
         </a>
       </div>
     </div>
