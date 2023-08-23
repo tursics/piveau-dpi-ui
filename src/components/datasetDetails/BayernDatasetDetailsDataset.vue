@@ -6,7 +6,6 @@
     ]"
     :distributionExpandedContent="[
       'license',
-      'modificationDate',
       'releaseDate',
       'language',
       'availability',
