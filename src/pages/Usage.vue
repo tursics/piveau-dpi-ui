@@ -19,12 +19,12 @@
           Lass uns gerne wissen, für welche Projekte du die Schnittstellen nutzt!
         </p>
         <div class="row">
-          <div class="col-xs-12 col-xl-4">
-            <div class="h-100 p-4 bg-white d-flex flex-column justify-content-between">
+          <div class="col-xs-12 col-xl-4 mb-7 mb-xl-0">
+            <div class="h-100 p-4 bg-white d-flex flex-column justify-content-between" style="box-shadow: 0px 1px 0px 0px #E6E7E9; ">
               <img width="48" class="mb-4" aria-hidden="true"
                    src="../assets/icon/icon-magnifying-glass.svg" alt="Shuffle Icon"/>
               <h4 class="mb-4 by-heading-4 text-by-blue-100">Suchen über unsere Search-API</h4>
-              <p class="mb-4 by-copy-small-regular text-by-neutral-60">
+              <p class="mb-5 by-copy-small-regular text-by-neutral-60">
                 Diese API ermöglicht es, gezielt nach Datensätzen, Katalogen und Vokabularien zu
                 suchen.
                 Das ist vergleichbar mit der Suchfunktion auf der Webseite – das bietet sich also
@@ -40,13 +40,13 @@
               </div>
             </div>
           </div>
-          <div class="col-xs-12 col-xl-4">
-            <div class="h-100 p-4 bg-white d-flex flex-column justify-content-between">
+          <div class="col-xs-12 col-xl-4 mb-7 mb-xl-0">
+            <div class="h-100 p-4 bg-white d-flex flex-column justify-content-between" style="box-shadow: 0px 1px 0px 0px #E6E7E9; ">
               <img width="48" class="mb-4" aria-hidden="true"
                    src="../assets/icon/icon-shuffle-simple.svg" alt="Shuffle Icon"/>
               <h4 class="mb-4 by-heading-4 text-by-blue-100">Komplexe Operationen über unsere
                 Repo-API</h4>
-              <p class="mb-4 by-copy-small-regular text-by-neutral-60">
+              <p class="mb-5 by-copy-small-regular text-by-neutral-60">
                 Diese API ermöglicht keine direkte Suche, aber deutlich umfassendere Abfragen. So
                 kann
                 man Datensätze, Kataloge und Vokabulare abfragen. Wer Daten an uns liefert, kann
@@ -56,25 +56,25 @@
               </p>
               <div class="d-flex mt-auto">
                 <a href="/api/hub/repo"
-                   class="by-btn-secondary-large-light mt-7">
+                   class="by-btn-secondary-large-light">
                   Zur Repo-API</a>
               </div>
             </div>
           </div>
           <div class="col-xs-12 col-xl-4">
-            <div class="h-100 p-4 bg-white d-flex flex-column justify-content-between">
+            <div class="h-100 p-4 bg-white d-flex flex-column justify-content-between" style="box-shadow: 0px 1px 0px 0px #E6E7E9; ">
               <img width="48" class="mb-4" aria-hidden="true" src="../assets/icon/icon-sparkle.svg"
                    alt="Sparkle Icon"/>
               <h4 class="mb-4 by-heading-4 text-by-blue-100">Direkte Abfragen mit unserer
                 SPARQL-API</h4>
-              <p class="mb-4 by-copy-small-regular text-by-neutral-60">Unsere Metadaten werden im
+              <p class="mb-5 by-copy-small-regular text-by-neutral-60">Unsere Metadaten werden im
                 Tripel-Format in einer Graphendatenbank abgespeichert. Wir haben eine Schnittstelle
                 eingerichtet, mit der man diese Datenbasis direkt abfragen kann. So wie relationale
                 Datenbanken mit SQL abgefragt werden, wird eine Graphendatenbank mit SPARQL
                 angesprochen.</p>
               <div class="d-flex mt-auto">
                 <a href="/sparql"
-                   class="by-btn-secondary-large-light mt-7">
+                   class="by-btn-secondary-large-light">
                   Zur SPARQL-API
                 </a>
               </div>
@@ -96,7 +96,7 @@
         </p>
         <div class="d-flex">
           <a href="mailto:open-data@byte.bayern"
-             class="by-btn-primary-medium-light mt-7">
+             class="by-btn-primary-large-light mt-7">
             <img class="m-2" aria-hidden="true" src="../assets/icon/icon-envelope.svg"
                  alt="Envelope Icon"/>
             Eine Nachricht Schreiben</a>
