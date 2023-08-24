@@ -84,7 +84,7 @@
         </section>
       </div>
 
-      <div class="row">
+      <div class="row datasets-facets-list-container">
         <DatasetsFacets
           class="bayern-facets bayern-facets--desktop col-4 mt-3 mt-md-0 px-0 d-none d-md-block"
         />
