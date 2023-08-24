@@ -54,7 +54,7 @@ export default defineComponent({
   &__section {
     position: relative;
     margin-bottom: 0;
-    z-index: 10;
+    // z-index: 10;
     padding-left: 2rem;
     padding-right: 2rem;
 
@@ -79,7 +79,7 @@ export default defineComponent({
       padding-top: 5rem;
     }
 
-    @include media-breakpoint-up(lg) {
+    @include media-breakpoint-up(xl) {
       padding-left: 5rem;
       padding-right: 5rem;
     }

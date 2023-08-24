@@ -79,6 +79,7 @@ export default defineComponent({
       width: 711px;
       height: 948px;
       z-index: 0;
+      opacity: 0.5;
       background-image: url('@/assets/img/top-illu--web.svg');
       background-repeat: no-repeat;
       background-position: center;
@@ -99,6 +100,7 @@ export default defineComponent({
         left: auto;
         right: -180px;
         top: -289px;
+        opacity: 1;
       }
 
       @include media-breakpoint-up(lg) {
