@@ -10,6 +10,10 @@
     color: #000 !important;
   }
 
+  .catalog-card {
+    border-radius: 0;
+  }
+
   .card-header-tabs .nav-link {
     @extend .by-copy-large-regular;
     margin-left: 0 !important;
