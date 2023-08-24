@@ -3,7 +3,7 @@
     <section class="px-7 px-xl-9 py-14 m-0">
       <div style="max-width:1040px" class="mx-auto">
         <h1 class="by-heading-2 text-by-blue-100 mb-5">Daten bereitstellen</h1>
-        <p class="by-copy-large-semibold text-by-neutral-100">Daten sind die Basis für Ideen,
+        <p class="mb-0 by-copy-large-semibold text-by-neutral-100">Daten sind die Basis für Ideen,
           Produkte
           und Services, die Mehrwert für uns alle schaffen. Wir unterstützen die bayerische
           Verwaltung
@@ -14,12 +14,13 @@
     <section class="m-0 py-11 px-7 px-xl-9 bg-by-neutral-10">
       <div style="max-width:1040px" class="mx-auto">
         <h2 class="by-heading-2 text-by-blue-100">Ein erster Einstieg</h2>
-        <p class="text-by-neutral-100 by-copy-large-semibold mb-8">
+        <p class="restrict-max-width text-by-neutral-100 by-copy-large-regular mb-9">
           Noch nicht mit Open Data beschäftigt? Diese Artikel sollten helfen, einen ersten Überblick
           zu den wichtigsten Themen zu bekommen.
         </p>
         <div class="row">
-          <div class="article-card-hover-effect col-xs-12 col-md-6 mb-3 mt-0">
+          <div class="article-card-hover-effect col-xs-12 col-md-6 mb-3 mt-0"><a href="">
+
             <div class="h-100 bg-white d-flex flex-column justify-content-between">
               <div>
                 <div
@@ -31,107 +32,118 @@
               </div>
 
               <div class="px-4 pb-4">
-                <p class="custom-article-truncate mb-3">
+                <p class="custom-article-truncate mb-3 ">
                   Tauchen Sie ein in die Welt der offenen Daten: Erfahren Sie, wie Open Data das
                   Fundament des digitalen Zeitalters bildet, Transparenz und Innovation fördert und
                   wie open bydata eine Plattform für frei zugängliche Informationen aus Bayern
                   bietet.
                 </p>
                 <p class="by-copy-small-regular text-by-neutral-60 mb-3">
-                  4 min read
+                  4 Min. Lesezeit
                 </p>
                 <a href="" class="by-copy-large-regular text-by-blue-80">
                   Artikel lesen (MISSING URL)
                 </a>
               </div>
             </div>
+          </a>
           </div>
           <div class="article-card-hover-effect col-xs-12 col-md-6 my-3 mt-md-0">
-            <div class="h-100 bg-white d-flex flex-column justify-content-between">
-              <div>
-                <div
-                  class="embed-responsive embed-responsive-16by9 bg-by-blue-30 d-flex justify-content-center align-items-center">
-                  <img style="width: 6rem" aria-hidden="true"
-                       src="../assets/icon/icon-license.svg" alt="License Icon"/>
+            <a href="">
+
+              <div class="h-100 bg-white d-flex flex-column justify-content-between">
+                <div>
+                  <div
+                    class="embed-responsive embed-responsive-16by9 bg-by-blue-30 d-flex justify-content-center align-items-center">
+                    <img style="width: 6rem" aria-hidden="true"
+                         src="../assets/icon/icon-license.svg" alt="License Icon"/>
+                  </div>
+                  <h4 class="px-4 pt-4 by-heading-4 text-by-blue-100 mb-3">Welche Lizenzen sollte
+                    ich
+                    vergeben?</h4>
                 </div>
-                <h4 class="px-4 pt-4 by-heading-4 text-by-blue-100 mb-3">Welche Lizenzen sollte ich
-                  vergeben?</h4>
+                <div class="px-4 mb-4">
+                  <p class="custom-article-truncate mb-3">
+                    Finden Sie die passende Lizenz für Ihre
+                    offenen Daten: Schaffen Sie Rechtssicherheit, fördern Sie Innovationen und
+                    maximieren Sie den Nutzen für alle Beteiligten durch die richtige
+                    Lizenzauswahl.
+                  </p>
+                  <p class="by-copy-small-regular text-by-neutral-60 mb-3">
+                    6 min read
+                  </p>
+                  <a href="" class="by-copy-large-regular text-by-blue-80">
+                    Artikel lesen (MISSING URL)
+                  </a>
+                </div>
               </div>
-              <div class="px-4 mb-4">
-                <p class="custom-article-truncate mb-3">
-                  Finden Sie die passende Lizenz für Ihre
-                  offenen Daten: Schaffen Sie Rechtssicherheit, fördern Sie Innovationen und
-                  maximieren Sie den Nutzen für alle Beteiligten durch die richtige
-                  Lizenzauswahl.
-                </p>
-                <p class="by-copy-small-regular text-by-neutral-60 mb-3">
-                  6 min read
-                </p>
-                <a href="" class="by-copy-large-regular text-by-blue-80">
-                  Artikel lesen (MISSING URL)
-                </a>
-              </div>
-            </div>
+            </a>
           </div>
           <div class="article-card-hover-effect col-xs-12 col-md-6 my-3 mb-md-0">
-            <div class="h-100 bg-white d-flex flex-column justify-content-between">
-              <div>
-                <div
-                  class="embed-responsive embed-responsive-16by9 bg-by-blue-30 d-flex justify-content-center align-items-center">
-                  <img style="width: 6rem" aria-hidden="true"
-                       src="../assets/icon/icon-data.svg" alt="Data Icon"/>
+            <a href="">
+
+              <div class="h-100 bg-white d-flex flex-column justify-content-between">
+                <div>
+                  <div
+                    class="embed-responsive embed-responsive-16by9 bg-by-blue-30 d-flex justify-content-center align-items-center">
+                    <img style="width: 6rem" aria-hidden="true"
+                         src="../assets/icon/icon-data.svg" alt="Data Icon"/>
+                  </div>
+                  <h4 class="px-4 pt-4 by-heading-4 text-by-blue-100 mb-3">Wie beschreibe ich
+                    Datensätze?</h4>
                 </div>
-                <h4 class="px-4 pt-4 by-heading-4 text-by-blue-100 mb-3">Wie beschreibe ich
-                  Datensätze?</h4>
+                <div class="px-4 pb-4">
+                  <p class="custom-article-truncate mb-3">
+                    Technische Veröffentlichung von Datensätzen leicht gemacht: Erfahren Sie, wie
+                    Sie
+                    Metadaten effektiv nutzen, den DCAT-AP.de-Standard anwenden und Datensätze
+                    automatisch oder manuell an open bydata anbinden können.
+                  </p>
+                  <p class="by-copy-small-regular text-by-neutral-60 mb-3">
+                    4 Min. Lesezeit
+                  </p>
+                  <a href="" class="by-copy-large-regular text-by-blue-80">
+                    Artikel lesen (MISSING URL)
+                  </a>
+                </div>
               </div>
-              <div class="px-4 pb-4">
-                <p class="custom-article-truncate mb-3">
-                  Technische Veröffentlichung von Datensätzen leicht gemacht: Erfahren Sie, wie Sie
-                  Metadaten effektiv nutzen, den DCAT-AP.de-Standard anwenden und Datensätze
-                  automatisch oder manuell an open bydata anbinden können.
-                </p>
-                <p class="by-copy-small-regular text-by-neutral-60 mb-3">
-                  4 min read
-                </p>
-                <a href="" class="by-copy-large-regular text-by-blue-80">
-                  Artikel lesen (MISSING URL)
-                </a>
-              </div>
-            </div>
+            </a>
           </div>
           <div class="article-card-hover-effect col-xs-12 col-md-6 my-3 mb-md-0">
-            <div class="h-100 bg-white d-flex flex-column justify-content-between">
-              <div>
-                <div
-                  class="embed-responsive embed-responsive-16by9 bg-by-blue-30 d-flex justify-content-center align-items-center">
-                  <img style="width: 6rem" aria-hidden="true"
-                       src="../assets/icon/icon-done.svg" alt="Done Icon"/>
+            <a href="">
+              <div class="h-100 bg-white d-flex flex-column justify-content-between">
+                <div>
+                  <div
+                    class="embed-responsive embed-responsive-16by9 bg-by-blue-30 d-flex justify-content-center align-items-center">
+                    <img style="width: 6rem" aria-hidden="true"
+                         src="../assets/icon/icon-done.svg" alt="Done Icon"/>
+                  </div>
+                  <h4 class="px-4 pt-4 by-heading-4 text-by-blue-100 mb-3">Was macht gute Daten
+                    aus?</h4>
                 </div>
-                <h4 class="px-4 pt-4 by-heading-4 text-by-blue-100 mb-3">Was macht gute Daten
-                  aus?</h4>
+                <div class="px-4 pb-4">
+                  <p class="custom-article-truncate mb-3">
+                    Erfahren Sie, wie Sie qualitativ hochwertige offene Daten identifizieren und
+                    veröffentlichen können. Entdecken Sie das 5-Sterne-Modell für Datenqualität und
+                    lernen Sie, wie Sie Ihre Daten optimal für open bydata aufbereiten.
+                  </p>
+                  <p class="by-copy-small-regular text-by-neutral-60 mb-3">
+                    4 Min. Lesezeit
+                  </p>
+                  <a href="" class="by-copy-large-regular text-by-blue-80">
+                    Artikel lesen (MISSING URL)
+                  </a>
+                </div>
               </div>
-              <div class="px-4 pb-4">
-                <p class="custom-article-truncate mb-3">
-                  Erfahren Sie, wie Sie qualitativ hochwertige offene Daten identifizieren und
-                  veröffentlichen können. Entdecken Sie das 5-Sterne-Modell für Datenqualität und
-                  lernen Sie, wie Sie Ihre Daten optimal für open bydata aufbereiten.
-                </p>
-                <p class="by-copy-small-regular text-by-neutral-60 mb-3">
-                  4 min read
-                </p>
-                <a href="" class="by-copy-large-regular text-by-blue-80">
-                  Artikel lesen (MISSING URL)
-                </a>
-              </div>
-            </div>
+            </a>
           </div>
         </div>
       </div>
     </section>
-    <section class="m-0 py-11 px-7 px-xl-9 pb-9">
+    <section class="m-0 pt-11 pb-9 px-7 px-xl-9 pb-9">
       <div style="max-width:1040px" class="mx-auto">
         <h2 class="by-heading-2 text-by-blue-100">Wir beraten gern!</h2>
-        <p class="mt-2 text-by-neutral-100 by-copy-large-regular mb-9">
+        <p class="restrict-max-width mt-2 text-by-neutral-100 by-copy-large-regular mb-9">
           Noch nicht mit Open Data beschäftigt? Diese Artikel sollten helfen, einen ersten Überblick
           zu den wichtigsten Themen zu bekommen.
         </p>
@@ -264,12 +276,20 @@
     <section class="m-0 pt-9 pb-11 px-7 px-xl-9 pb-9 bg-by-neutral-5">
       <div style="max-width:1040px" class="mx-auto text-center">
         <h4 class="by-heading-4 text-by-blue-100 mb-5">Individuelle Beratung</h4>
-        <p class="by-heading-4 text-by-neutral-60 mb-7">
+        <p class="by-heading-5 text-by-neutral-60 mb-7 d-none d-md-block">
           "Ich sorge dafür, dass Ihre Daten unkompliziert nutzbar sind. Arbeiten Sie mit uns an
           einem besseren Bayern durch Daten!"
         </p>
-        <img src="../assets/img/luis_mossburger.jpg" class="mb-2"
+        <p class="by-heading-4 text-by-neutral-60 mb-7 d-md-none">
+          "Ich sorge dafür, dass Ihre Daten unkompliziert nutzbar sind. Arbeiten Sie mit uns an
+          einem besseren Bayern durch Daten!"
+        </p>
+        <img src="../assets/img/luis_mossburger.jpg" class="mb-2 d-md-none"
              style="border-radius: 6rem; width: 6rem; height: 6rem;"/>
+        <img src="../assets/img/luis_mossburger.jpg" class="mb-2 d-none d-md-inline d-xl-none"
+             style="border-radius: 7.5rem; width: 7.5rem; height: 7.5rem;"/>
+        <img src="../assets/img/luis_mossburger.jpg" class="mb-2 d-none d-xl-inline"
+             style="border-radius: 10rem; width: 10rem; height: 10rem;"/>
         <p class="by-copy-small-semibold text-by-neutral-100 mb-0">
           Luis Moßburger
         </p>
@@ -278,7 +298,7 @@
         </p>
         <div class="d-inline-block">
           <a href="mailto:open-data@byte.bayern"
-             class="by-btn-primary-medium-light">
+             class="by-btn-primary-large-light">
             <img class="m-2" aria-hidden="true" src="../assets/icon/icon-envelope.svg"
                  alt="Envelope Icon"/>
             Eine Nachricht Schreiben</a>
@@ -286,35 +306,35 @@
       </div>
     </section>
     <section class="m-0 pt-11 pb-14 bg-by-neutral-10">
-      <div style="max-width:1040px" class="mx-auto mb-9">
-        <div class="px-7 px-xl-9 text-center">
-          <h2 class=" by-heading-2 text-by-blue-100 mb-9">Die eigene Open-Data-Präsenz:
+      <div class="mb-9">
+        <div class="px-7 px-xl-9 text-left">
+          <h2 class="by-heading-2 text-by-blue-100 mb-9">Die eigene Open-Data-Präsenz:
             Individualisiert und
             integriert auf open bydata.</h2>
         </div>
       </div>
       <div
-        class="embed-responsive embed-responsive-16by9">
+        class="embed-responsive embed-responsive-2by1 mb-9">
         <img class="embed-responsive-item" aria-hidden="true"
              src="../assets/img/preview.jpg" alt="License Icon"/>
       </div>
       <div class="px-7 px-xl-9">
         <div class="row mx-0">
-          <div class="col-xs-12 col-md-6 col-lg-3 px-4 mb-5">
+          <div class="col-xs-12 col-md-6 col-lg-3 mb-7">
             <p class="by-copy-large-semibold text-by-blue-100 mb-2">Sichtbarkeit</p>
             <p class="by-copy-small-regular text-by-neutral-60 m-0">
               Ein eigener Bereich mit Ihren Texten, Bildern, Logo & Co. - zeigen Sie, was Ihre
               Organisation für Open Data tut!
             </p>
           </div>
-          <div class="col-xs-12 col-md-6 col-lg-3 px-4 mb-5">
+          <div class="col-xs-12 col-md-6 col-lg-3 mb-7">
             <p class="by-copy-large-semibold text-by-blue-100 mb-2">Integration</p>
             <p class="by-copy-small-regular text-by-neutral-60 m-0">
               Ihre Daten sind direkt auf open bydata verfügbar, und damit automatisch auch im
               Bundesportal GovData und dem EU-Portal data.europa.eu.
             </p>
           </div>
-          <div class="col-xs-12 col-md-6 col-lg-3 px-4 mb-5">
+          <div class="col-xs-12 col-md-6 col-lg-3 mb-7">
             <p class="by-copy-large-semibold text-by-blue-100 mb-2">Kosten</p>
             <p class="by-copy-small-regular text-by-neutral-60 m-0">
               Statt ein eigenes Portal
@@ -322,7 +342,7 @@
               sind bei uns in guter Hand.
             </p>
           </div>
-          <div class="col-xs-12 col-md-6 col-lg-3 px-4 mb-5">
+          <div class="col-xs-12 col-md-6 col-lg-3 mb-4">
             <p class="by-copy-large-semibold text-by-blue-100 mb-2">State-of-the-Art-Technologie</p>
             <p class="by-copy-small-regular text-by-neutral-60 m-0">
               Wir nutzen piveau - Open Data, Open Source, Cloud-Native - und arbeiten laufend an der
@@ -333,7 +353,7 @@
         <div class="text-left text-md-center">
           <div class="d-inline-block ">
             <a href="mailto:open-data@byte.bayern"
-               class="by-btn-primary-medium-light">
+               class="by-btn-primary-large-light">
               <img class="m-2" aria-hidden="true" src="../assets/icon/icon-envelope.svg"
                    alt="Envelope Icon"/>
               Eine Nachricht Schreiben</a>
@@ -352,6 +372,11 @@
   -webkit-box-orient: vertical;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+.embed-responsive-2by1::before {
+  content: "";
+  padding-top: 50%
 }
 </style>
 <script>
