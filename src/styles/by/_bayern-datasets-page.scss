@@ -75,6 +75,11 @@
       flex-wrap: nowrap;
     }
 
+    .dataset-info-box-body > .row {
+      flex-wrap: nowrap;
+      gap: 40px;
+    }
+
     .bayern-facets--desktop {
       min-width: 232px;
       padding-right: 28px !important;
