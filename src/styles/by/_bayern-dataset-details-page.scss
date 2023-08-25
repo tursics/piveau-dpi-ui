@@ -326,6 +326,18 @@
         cursor: pointer;
       }
 
+      .distribution-description-url-container .distribution-description-url-url {
+        @extend .by-copy-small-regular;
+      }
+
+      .distribution-description-url-url {
+        @extend .by-link-light;
+
+        &:hover {
+          text-decoration: none !important;
+        }
+      }
+
     }
 
     .dsd-distribution-details-expandable-content {
