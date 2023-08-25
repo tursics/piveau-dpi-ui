@@ -205,19 +205,16 @@
   }
 
   .distributions-header-title-count-container {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 3.5rem;
-    height: auto;
-    border-radius: 5rem;
-    background-color: $by-blue-100;
+    @extend .by-badge;
   }
 
   .distributions-header-title-count {
-    @extend .by-heading-4;
-    color: $by-neutral-5;
     margin: 0;
+    font-family: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+    font-size: inherit;
+    color: inherit;
 
     &::before {
       content: '' !important;
