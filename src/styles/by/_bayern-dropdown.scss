@@ -1,0 +1,35 @@
+  .by-dropdown-button {
+    @extend .by-btn-secondary-medium-light;
+    gap: 0.5rem;
+
+    .by-dropdown-icon {
+      color: inherit;
+      widows: 1.5rem;
+      height: 1.5rem;
+    }
+    .dropdownMenu {
+      z-index: 1000;
+      max-width: 13rem;
+      padding: 0.5rem 0;
+      margin: 0.125rem 0;
+      font-size: 1rem;
+      color: #212529;
+      text-align: left;
+      list-style: none;
+      background-color: #fff;
+      background-clip: padding-box;
+      border: 1px solid rgba(0,0,0,.15);
+      border-radius: 0.25rem;
+      transform-origin: top right;
+      position: absolute;
+      right: 0;
+    }
+    button:hover {
+      background-color: #196fd2;
+      border-color: #196fd2;
+    }
+    .bglight {
+      background:#f8f9fa;
+    }
+  }
+
