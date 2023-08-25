@@ -359,7 +359,7 @@
         @extend .text-by-neutral-100;
         margin-bottom: 2rem;
         word-wrap: break-word;
-        word-break: normal;
+        word-break: break-word;
       }
 
       .distribution-content-tr a {
