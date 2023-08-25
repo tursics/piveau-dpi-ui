@@ -10,7 +10,7 @@
             :property="$t('message.metadata.publisher')"
             :tooltip="$t('message.tooltip.datasetDetails.publisher')"
             :value="getPublisherName"
-            class="dsd-header-property mr-3 w-50"
+            class="dsd-header-property mr-3 w-100"
           />
           <property-value
             v-if="!hideDate"
@@ -18,28 +18,28 @@
             :tooltip="$t('message.tooltip.datasetDetails.updated')"
             :value="getModificationDate"
             :isDate="true"
-            class="dsd-header-property w-50"
+            class="dsd-header-property w-100"
           />
         </div>
       </div>
     </div>
   </template>
-  
+
   <script>
     // import Actions and Getters from Store Module
     import { mapGetters } from 'vuex';
     // import helper functions
     import { has, isNil, isObject } from 'lodash-es';
     import {
-        PropertyValue,
         DatasetDate,
         AppLink,
         dateFilters,
         getTranslationFor, getCountryFlagImg, truncate,
     } from "@piveau/piveau-hub-ui-modules"
+    import PropertyValue from "@/components/widgets/PropertyValue.vue";
     import DatasetDetailsHeaderTitle from "./DatasetDetailsHeaderTitle.vue"
     import DatasetDetailsHeaderCatalogue from "./DatasetDetailsHeaderCatalogue.vue"
-  
+
     export default {
       name: 'datasetDetailsHeader',
       components: {
@@ -95,7 +95,7 @@
       },
     };
   </script>
-  
+
   <style lang="scss">
     .dsd-header-property > span:first-child  {
       // @extend .by-caption;

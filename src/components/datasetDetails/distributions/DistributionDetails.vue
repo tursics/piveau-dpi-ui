@@ -1,7 +1,7 @@
 <template>
   <div class="distribution-details">
     <div class="dsd-distribution-details-header d-flex">
-      <h3 class="by-heading-4 text-by-blue-100 m-0">{{ getDistributionTitle(distribution) }}</h3>
+      <h3 class="dsd-distribution-details-header-title m-0">{{ getDistributionTitle(distribution) }}</h3>
       <distribution-format
           class="d-none d-md-block"
           :distribution="distribution"
@@ -35,7 +35,7 @@
           :distributionIsExpanded="distributionIsExpanded"
           :showLicensingAssistant="showLicensingAssistant"
           :showLicence="showLicence"
-          :filterDateFormatEU="filterDateFormatEU"
+          :filterDateFormatEU="filterDateFormatDE"
           :showArray="showArray"
           :showNumber="showNumber"
           :showObject="showObject"
@@ -48,7 +48,7 @@
           :distributionIsExpanded="distributionIsExpanded"
           :showLicensingAssistant="showLicensingAssistant"
           :showLicence="showLicence"
-          :filterDateFormatEU="filterDateFormatEU"
+          :filterDateFormatEU="filterDateFormatDE"
           :showArray="showArray"
           :showNumber="showNumber"
           :showObject="showObject"
@@ -137,6 +137,14 @@
       },
     },
     methods: {
+      filterDateFormatDE(date) {
+        return new Date(date)
+          .toLocaleDateString('de',{
+            year: 'numeric',
+            month: '2-digit',
+            day: '2-digit'
+          }) || undefined;
+      },
       distributionCanShowMore(distribution) {
         return this.distributionExtraContent.reduce((accu, item) => {
           switch (item) {
@@ -167,12 +175,6 @@
 </script>
 
 <style scoped>
-
-  .dsd-distribution-details-header h3 {
-    font-size: 16px;
-    font-weight: 700;
-    line-height: 150%;
-  }
 
   @media screen and (min-width:992px) {
     .distribution-details-container {

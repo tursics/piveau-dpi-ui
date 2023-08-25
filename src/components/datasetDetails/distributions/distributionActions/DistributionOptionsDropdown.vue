@@ -7,6 +7,7 @@
       v-if="showGeoLink(distribution)">
         <button class="primary-button distribution-btn">
           <small class="px-2">{{ $t('message.datasetDetails.geoVisualisation') }}</small>
+          <img src="../../../../assets/icon/icon-arrow-square-out-neutral.svg" alt="Square out Icon" />
         </button>
     </app-link>
   </div>

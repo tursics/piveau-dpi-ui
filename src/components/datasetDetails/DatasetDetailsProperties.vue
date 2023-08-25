@@ -993,11 +993,12 @@
     // }
   }
   </script>
-  
+
   <style scoped lang="scss">
   .dsd-properties-list {
     border-top: 1px solid rgba(0, 0, 0, 0.1);
     padding: 47px 0 136px 0;
+    margin-bottom: 0 !important;
   }
   .dsd-item.additional-information {
     // padding: 0 15px;

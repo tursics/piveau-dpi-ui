@@ -13,7 +13,7 @@
               src="../../../assets/icon/icon-copy-simple.svg"
               alt="Copy icon"
               @click="copyURL" />
-          <a :href="distribution.accessUrl[0]" target="_blank">{{ distribution.accessUrl[0] }}</a>
+          <a class="distribution-description-url-url" :href="distribution.accessUrl[0]" target="_blank">{{ distribution.accessUrl[0] }}</a>
         </p>
       </div>
       <div v-else-if="!distributionDescriptionIsExpandable(getDistributionDescription(distribution))" class="distribution-description-container">
@@ -24,7 +24,7 @@
               src="../../../assets/icon/icon-copy-simple.svg"
               alt="Copy icon"
               @click="copyURL" />
-          <a :href="distribution.accessUrl[0]" target="_blank">{{ distribution.accessUrl[0] }}</a>
+          <a class="distribution-description-url-url" :href="distribution.accessUrl[0]" target="_blank">{{ distribution.accessUrl[0] }}</a>
         </p>
       </div>
       <div v-else class="distribution-description-container">
@@ -40,7 +40,7 @@
               src="../../../assets/icon/icon-copy-simple.svg"
               alt="Copy icon"
               @click="copyURL" />
-          <a :href="distribution.accessUrl[0]" target="_blank">{{ distribution.accessUrl[0] }}</a>
+          <a class="distribution-description-url-url" :href="distribution.accessUrl[0]" target="_blank">{{ distribution.accessUrl[0] }}</a>
         </p>
       </div>
     </div>

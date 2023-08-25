@@ -170,20 +170,46 @@
     }
   }
 
+  &-badge {
+    @extend .by-heading-5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 2.5rem;
+    padding: 0rem 0.375rem;
+    border-radius: 5rem;
+    color: $by-neutral-5;
+    background: $by-blue-100;
+
+    @media (min-width: map-get($grid-breakpoints, md)) {
+      width: 3.5rem;
+
+      // .by-heading-4, cannot extend here due to sass
+      font-family: $font-family-base !important;
+      font-size: $h4-font-size !important;
+      line-height: 2.25rem !important;
+      font-weight: bold;
+    }
+  }
+
   &-link-light {
     @extend .by-copy-small-semibold;
     color: $by-blue-80;
 
     &:hover {
       color: $by-blue-100;
+      text-decoration: none;
     }
 
     &:active {
       color: $by-blue-60;
+      text-decoration: none;
     }
 
     &:visited {
       color: $by-blue-90;
+      text-decoration: none;
     }
   }
 
@@ -193,14 +219,17 @@
 
     &:hover {
       color: $by-blue-30;
+      text-decoration: none;
     }
 
     &:active {
       color: $by-blue-60;
+      text-decoration: none;
     }
 
     &:visited {
       color: $by-blue-50;
+      text-decoration: none;
     }
   }
 }
@@ -210,4 +239,5 @@
 @import './_bayern-partner-logos.scss';
 @import './bayern-accordion';
 @import './bayern-content-list';
+@import './bayern-dropdown';
 
