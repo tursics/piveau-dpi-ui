@@ -24,22 +24,22 @@
       </div>
     </div>
   </template>
-  
+
   <script>
     // import Actions and Getters from Store Module
     import { mapGetters } from 'vuex';
     // import helper functions
     import { has, isNil, isObject } from 'lodash-es';
     import {
-        PropertyValue,
         DatasetDate,
         AppLink,
         dateFilters,
         getTranslationFor, getCountryFlagImg, truncate,
     } from "@piveau/piveau-hub-ui-modules"
+    import PropertyValue from "@/components/widgets/PropertyValue.vue";
     import DatasetDetailsHeaderTitle from "./DatasetDetailsHeaderTitle.vue"
     import DatasetDetailsHeaderCatalogue from "./DatasetDetailsHeaderCatalogue.vue"
-  
+
     export default {
       name: 'datasetDetailsHeader',
       components: {
@@ -95,7 +95,7 @@
       },
     };
   </script>
-  
+
   <style lang="scss">
     .dsd-header-property > span:first-child  {
       // @extend .by-caption;
