@@ -1,6 +1,6 @@
 <template>
     <div class="d-flex flex-column align-items-start px-0 dsd-header-title">
-      <button class="by-btn-tertiary-small-light mb-5"
+      <button class="dsd-back-button by-btn-tertiary-small-light mb-5"
           @click="$router.go(-1)"
           type="button"
           aria-label="Previous"
