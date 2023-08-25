@@ -104,11 +104,10 @@
   }
   }
   </script>
-  
+
   <style scoped lang="scss">
   .dsd-feature {
-    padding: 47px 0 40px 0;
+    padding: 47px 0 48px 0;
     margin-top: 0 !important;
   }
   </style>
-  
