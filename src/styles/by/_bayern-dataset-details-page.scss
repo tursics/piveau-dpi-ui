@@ -429,4 +429,12 @@
       }
     }
   }
+
+  .additional-information > table tr td a {
+    @extend .by-link-light;
+  }
+
+  .additional-information > table > tr > td a.text-by-blue-80 {
+    @extend .by-copy-small-regular;
+  }
 }
