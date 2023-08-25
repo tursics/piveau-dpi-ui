@@ -1,7 +1,7 @@
 <template>
   <div class="distribution-details">
     <div class="dsd-distribution-details-header d-flex">
-      <h3 class="by-heading-4 text-by-blue-100 m-0">{{ getDistributionTitle(distribution) }}</h3>
+      <h3 class="dsd-distribution-details-header-title m-0">{{ getDistributionTitle(distribution) }}</h3>
       <distribution-format
           class="d-none d-md-block"
           :distribution="distribution"
@@ -175,12 +175,6 @@
 </script>
 
 <style scoped>
-
-  .dsd-distribution-details-header h3 {
-    font-size: 16px;
-    font-weight: 700;
-    line-height: 150%;
-  }
 
   @media screen and (min-width:992px) {
     .distribution-details-container {

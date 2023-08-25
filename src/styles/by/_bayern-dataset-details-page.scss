@@ -250,6 +250,11 @@
       margin-bottom: 1rem;
     }
 
+    .dsd-distribution-details-header-title {
+      @extend .by-heading-4;
+      @extend .text-by-blue-100;
+    }
+
     .distribution-format-badge {
       @extend .by-chip;
       @extend .by-chip-static;
