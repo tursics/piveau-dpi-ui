@@ -35,7 +35,7 @@
           :distributionIsExpanded="distributionIsExpanded"
           :showLicensingAssistant="showLicensingAssistant"
           :showLicence="showLicence"
-          :filterDateFormatEU="filterDateFormatEU"
+          :filterDateFormatEU="filterDateFormatDE"
           :showArray="showArray"
           :showNumber="showNumber"
           :showObject="showObject"
@@ -48,7 +48,7 @@
           :distributionIsExpanded="distributionIsExpanded"
           :showLicensingAssistant="showLicensingAssistant"
           :showLicence="showLicence"
-          :filterDateFormatEU="filterDateFormatEU"
+          :filterDateFormatEU="filterDateFormatDE"
           :showArray="showArray"
           :showNumber="showNumber"
           :showObject="showObject"
@@ -137,6 +137,14 @@
       },
     },
     methods: {
+      filterDateFormatDE(date) {
+        return new Date(date)
+          .toLocaleDateString('de',{
+            year: 'numeric',
+            month: '2-digit',
+            day: '2-digit'
+          }) || undefined;
+      },
       distributionCanShowMore(distribution) {
         return this.distributionExtraContent.reduce((accu, item) => {
           switch (item) {
