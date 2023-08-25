@@ -10,7 +10,7 @@
             :property="$t('message.metadata.publisher')"
             :tooltip="$t('message.tooltip.datasetDetails.publisher')"
             :value="getPublisherName"
-            class="dsd-header-property mr-3 w-50"
+            class="dsd-header-property mr-3 w-100"
           />
           <property-value
             v-if="!hideDate"
@@ -18,7 +18,7 @@
             :tooltip="$t('message.tooltip.datasetDetails.updated')"
             :value="getModificationDate"
             :isDate="true"
-            class="dsd-header-property w-50"
+            class="dsd-header-property w-100"
           />
         </div>
       </div>
