@@ -199,14 +199,17 @@
 
     &:hover {
       color: $by-blue-100;
+      text-decoration: none;
     }
 
     &:active {
       color: $by-blue-60;
+      text-decoration: none;
     }
 
     &:visited {
       color: $by-blue-90;
+      text-decoration: none;
     }
   }
 
@@ -216,14 +219,17 @@
 
     &:hover {
       color: $by-blue-30;
+      text-decoration: none;
     }
 
     &:active {
       color: $by-blue-60;
+      text-decoration: none;
     }
 
     &:visited {
       color: $by-blue-50;
+      text-decoration: none;
     }
   }
 }
