@@ -2,7 +2,7 @@
     <div class="d-flex align-items-center dsd-header-catalogue by-copy-small-semibold">
       <div>
         <app-link
-          class="by-copy-small-semibold by-link-light"
+          class="by-copy-small-semibold by-link-light by-dataset-details-header-catalog"
           :to="getCatalogLink(getCatalog)"
           :title="$t('message.tooltip.datasetDetails.catalogue')"
           data-toggle="tooltip"
@@ -12,12 +12,12 @@
       </div>
     </div>
   </template>
-  
+
   <script>
   import {has, isNil} from "lodash";
   import {AppLink, getTranslationFor, getCountryFlagImg} from "@piveau/piveau-hub-ui-modules";
   import {mapGetters} from "vuex";
-  
+
   export default {
     name: "DatasetDetailsHeaderCatalogue",
     components: {AppLink},
@@ -40,4 +40,3 @@
     }
   }
   </script>
-  

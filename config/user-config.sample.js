@@ -185,7 +185,7 @@ const glueConfig = {
         displayCount: 7,
         incrementSteps: [10, 50],
         descriptionMaxLines: 3,
-        descriptionMaxChars: 250,
+        descriptionMaxChars: 1000,
         showValidationButton: false, // TODO: Make use of this property #2764
         geoLink: 'https://geoportal.bayern.de/bayernatlas/?layers={type}||{accessUrl}',
 

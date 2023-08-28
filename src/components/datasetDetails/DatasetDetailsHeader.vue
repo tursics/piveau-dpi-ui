@@ -99,6 +99,7 @@
   <style lang="scss">
     .dsd-header-property > span:first-child  {
       // @extend .by-caption;
+      width: fit-content;
       text-transform: uppercase;
       font-weight: 700;
       display: block;
