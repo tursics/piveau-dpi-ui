@@ -17,9 +17,13 @@
     gap: 8px;
   }
 
-  .by-dataset-details-header-catalog {
-    &:visited {
-      color: $by-blue-80;
+  .by-dataset-details-header-catalog, .by-dataset-details-header-catalog:visited {
+    color: $by-blue-80;
+    &:hover {
+      color: $by-blue-100;
+    }
+    &:active {
+      color: $by-blue-60;
     }
   }
 
