@@ -172,8 +172,11 @@
       flex-wrap: nowrap;
     }
 
-    .carousel-control-next, .carousel-control-prev {
+    .carousel-control-prev,
+    .carousel-control-next {
       position: relative;
+      height: 38px !important;
+      width: 64px !important;
     }
 
     .carousel-control-next {
