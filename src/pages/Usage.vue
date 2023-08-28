@@ -3,7 +3,7 @@
     <section class="px-7 px-xl-9 py-14 mb-0">
       <div style="max-width:1040px" class="mx-auto">
         <h1 class="by-heading-2 text-by-blue-100 mb-5">Daten nutzen</h1>
-        <p class="by-copy-large-semibold text-by-neutral-100 mb-0 restrict-max-width">
+        <p class="by-copy-large-semibold text-by-neutral-100 mb-0 restrict-max-width-xl">
           Um es Allen zu ermöglichen, auch automatisiert auf Bayerns offene Daten zuzugreifen,
           bieten
           wir frei verfügbare Schnittstellen (APIs) an.
@@ -96,15 +96,31 @@
         </p>
         <div class="d-flex">
           <a href="mailto:open-data@byte.bayern"
-             class="by-btn-primary-large-light mt-7">
-            <img class="m-2" aria-hidden="true" src="../assets/icon/icon-envelope.svg"
-                 alt="Envelope Icon"/>
+             class="by-btn-primary-large-light mt-7 btn-mail">
             Eine Nachricht Schreiben</a>
         </div>
       </div>
     </section>
   </article>
 </template>
+<style lang="scss" scoped>
+.btn-mail {
+  display: flex;
+  padding: 11px 1.5rem;
+  align-items: center;
+  background-color: var(--by-neutral-5);
+  color: var(--by-neutral-100);
+
+  &::before {
+    color: white;
+    content: '';
+    width: 24px;
+    height: 24px;
+    margin-right: .5rem;
+    background: url('../assets/icon/icon-envelope.svg') no-repeat;
+  }
+}
+</style>
 <script>
 export default {
   name: "Daten nutzen",
