@@ -13,10 +13,17 @@
             :key="i"
           >
             <app-link :to="getCategoryLink(category)" :rel="followCategoryLinks">
-              <span class="by-chip by-chip-interactive mr-2 mb-2"
+              <span class="d-none d-sm-inline-flex by-chip by-chip-interactive mr-2 mb-2"
                      :aria-label="getTranslationFor(category.title, $route.query.locale)"
                      :title="getTranslationFor(category.title, $route.query.locale)">
                 {{ getTranslationFor(category.title, $route.query.locale) }}
+              </span>
+            </app-link>
+            <app-link :to="getCategoryLink(category)" :rel="followCategoryLinks">
+              <span class="d-inline-flex d-sm-none by-chip by-chip-interactive mr-2 mb-2"
+                     :aria-label="getTranslationFor(category.title, $route.query.locale)"
+                     :title="getTranslationFor(category.title, $route.query.locale)">
+                {{ truncate(getTranslationFor(category.title, $route.query.locale), 28) }}
               </span>
             </app-link>
           </span>
@@ -25,14 +32,14 @@
       </div>
     </div>
   </template>
-  
+
   <script>
   import DatasetDetailsFeatureHeader from "./DatasetDetailsFeatureHeader";
   import { AppLink, getTranslationFor, truncate, sortAlphabetically } from "@piveau/piveau-hub-ui-modules";
   import {mapGetters} from "vuex";
 //   import $ from "jquery";
-  
-  
+
+
   export default {
   name: "DatasetDetailsCategoriesKey",
   components: {
@@ -78,9 +85,9 @@
       return this.categories.displayCount + incrementStep <= this.getCategories.length;
     },
     categoryTruncated(category) {
-  
+
       return getTranslationFor(category.title, this.defaultLocale).length > this.maxCategoryLength;
-  
+
     },
     clamp(n, min, max) {
       return Math.min(Math.max(n, min), max);
