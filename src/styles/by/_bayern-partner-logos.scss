@@ -3,8 +3,12 @@
   padding-top: 2.5rem;
 
   @media (max-width: map-get($grid-breakpoints, xl)) {
-    & > div:nth-child(3) img {
+    & > div.vertical-margin img {
       margin-top: 3rem;
+      margin-bottom: 3rem;
+    }
+
+    & > div.bottom-margin img {
       margin-bottom: 3rem;
     }
   }
