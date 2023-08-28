@@ -335,6 +335,15 @@
 
       .distribution-description-url-copy-icon {
         cursor: pointer;
+        color: $by-neutral-100;
+
+        &:hover {
+          color: $by-neutral-60;
+        }
+
+        &:active {
+          color: $by-blue-80;
+        }
       }
 
       .distribution-description-url-container .distribution-description-url-url {
@@ -390,10 +399,6 @@
         @extend .text-by-neutral-100;
         width: 100% !important;
         margin-bottom: 4px;
-      }
-
-      .distribution-license-tr .material-icons.small-icon {
-        display: none;
       }
     }
   }
