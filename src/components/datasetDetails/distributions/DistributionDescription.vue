@@ -43,7 +43,7 @@
       </div>
       <div v-else class="distribution-description-container">
         <p class="by-copy-small-regular text-by-neutral-60">
-          {{ truncate(getDistributionDescription(distribution), 150) }}
+          {{ truncate(getDistributionDescription(distribution), 350) }}
           <span class="details-link" @click="toggleDistributionDescription(distribution.id)">
             {{ $t('message.metadata.readMore') }}
           </span>
