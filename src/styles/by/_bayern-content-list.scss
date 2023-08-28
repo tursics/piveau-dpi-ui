@@ -20,6 +20,13 @@ ul.content-list {
     left: 0;
     background-repeat: no-repeat;
     background-image: url("../assets/icon/icon-covered.svg");
+
+    @media (min-width: map-get($grid-breakpoints, md)) {
+      left: 24px;
+    }
+    @media (min-width: map-get($grid-breakpoints, xl)) {
+      left: 0;
+    }
   }
 
   li:last-child {
