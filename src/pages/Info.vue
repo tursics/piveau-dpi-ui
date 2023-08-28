@@ -317,7 +317,7 @@
              src="../assets/img/preview.jpg" alt="License Icon"/>
       </div>
       <div class="px-7 px-xl-9">
-        <div class="row mx-0">
+        <div class="row mx-auto" style="max-width: 1040px;">
           <div class="px-0 pr-md-3 col-xs-12 col-md-6 col-lg-3 mb-7">
             <p class="by-copy-large-semibold text-by-blue-100 mb-2">Sichtbarkeit</p>
             <p class="by-copy-small-regular text-by-neutral-60 m-0">
