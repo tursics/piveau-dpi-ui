@@ -150,10 +150,16 @@
           max-width: 100%;
           margin-bottom: 1rem !important;
 
+          .dataset-formats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+          }
+
           .badge {
             @extend .by-chip;
             @extend .by-chip-static;
-            margin-top: 0.5rem;
+            margin: 0 !important;
           }
 
         }
