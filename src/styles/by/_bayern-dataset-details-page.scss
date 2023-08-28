@@ -16,6 +16,12 @@
     padding-left: 0 !important;
   }
 
+  .by-dataset-details-header-catalog {
+    &:visited {
+      color: $by-blue-80;
+    }
+  }
+
   .dsd-description {
     background-color: transparent;
     margin: 3rem 0;
