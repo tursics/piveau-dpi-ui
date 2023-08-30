@@ -17,31 +17,43 @@
   position: absolute;
   top: calc(50% - 31px);
   left: calc(50% - 31px);
-  -webkit-animation: sk-rotateplane 2s infinite ease-in-out;
-  animation: sk-rotateplane 2s infinite ease-in-out;
+  opacity: 1; /* Initial opacity */
+  animation: fadeAnimation 4000ms infinite; /* 4000ms total duration, infinite loop */
+  -webkit-animation: fadeAnimation 3000ms infinite; /* 4000ms total duration, infinite loop */
+  animation-delay: 1000ms; /* 1000ms delay before animation starts */
 }
-
-@-webkit-keyframes sk-rotateplane {
-  0% { -webkit-transform: perspective(120px) }
-  50% { -webkit-transform: perspective(120px) rotateY(180deg) }
-  100% { -webkit-transform: perspective(120px) rotateY(180deg)  rotateX(180deg) }
-}
-
-@keyframes sk-rotateplane {
+@keyframes fadeAnimation {
   0% {
-    transform: perspective(120px) rotateX(0deg) rotateY(0deg);
-    -webkit-transform: perspective(120px) rotateX(0deg) rotateY(0deg)
-  } 25% {
-      transform: perspective(120px) rotateX(-180deg) rotateY(0deg);
-      -webkit-transform: perspective(120px) rotateX(-180.1deg) rotateY(0deg)
-    } 50% {
-        transform: perspective(120px) rotateX(-180deg) rotateY(-180deg);
-        -webkit-transform: perspective(120px) rotateX(-180deg) rotateY(-180deg);
-      } 75% {
-          transform: perspective(120px) rotateX(0deg) rotateY(-180deg);
-          -webkit-transform: perspective(120px) rotateX(0deg) rotateY(-180deg);
-        } 100% {
-            transform: perspective(120px) rotateX(0deg) rotateY(0deg);
-            -webkit-transform: perspective(120px) rotateX(0deg) rotateY(0deg);
-          }
+    opacity: 1; /* Start state: 100% opacity */
+  }
+  25% {
+    opacity: 0.2; /* Fade state: 20% opacity */
+  }
+  50% {
+    opacity: 0.2; /* Stay at fade state */
+  }
+  75% {
+    opacity: 1; /* Back to start state */
+  }
+  100% {
+    opacity: 1; /* Stay at full state */
+  }
+}
+
+@-webkit-keyframes fadeAnimation {
+  0% {
+    opacity: 1; /* Start state: 100% opacity */
+  }
+  25% {
+    opacity: 0.2; /* Fade state: 20% opacity */
+  }
+  50% {
+    opacity: 0.2; /* Stay at fade state */
+  }
+  75% {
+    opacity: 1; /* Back to start state */
+  }
+  100% {
+    opacity: 1; /* Stay at full state */
+  }
 }
