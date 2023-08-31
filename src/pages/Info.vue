@@ -306,9 +306,11 @@
     <section class="m-0 pt-11 pb-14 bg-by-neutral-10">
       <div class="mb-9">
         <div class="px-7 px-xl-9 text-left">
-          <h2 class="by-heading-2 text-by-blue-100 mb-9">Die eigene Open-Data-Präsenz:
-            Individualisiert und
-            integriert auf open bydata.</h2>
+          <div class="mx-auto" style="max-width: 1040px;">
+            <h2 class="by-heading-2 text-by-blue-100 mb-9">Die eigene Open-Data-Präsenz:
+              Individualisiert und
+              integriert auf open bydata.</h2>
+          </div>
         </div>
       </div>
       <div
