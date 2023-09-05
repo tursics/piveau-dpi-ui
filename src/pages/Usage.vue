@@ -1,7 +1,7 @@
 <template>
   <article class="px-0 py-0 my-0">
     <section class="px-7 px-xl-9 py-14 mb-0">
-      <div style="max-width:1040px" class="mx-auto">
+      <div style="max-width:1280px" class="mx-auto">
         <h1 class="by-heading-2 text-by-blue-100 mb-5">Daten nutzen</h1>
         <p class="by-copy-large-semibold text-by-neutral-100 mb-0 restrict-max-width-xl">
           Um es Allen zu ermöglichen, auch automatisiert auf Bayerns offene Daten zuzugreifen,
@@ -11,7 +11,7 @@
       </div>
     </section>
     <section class="my-0 py-11 px-7 px-xl-9 bg-by-neutral-10">
-      <div style="max-width: 1040px" class="mx-auto">
+      <div style="max-width: 1280px" class="mx-auto">
         <h2 class="by-heading-2 text-by-blue-100">Unsere Schnittstellen</h2>
         <p class="text-by-neutral-100 by-copy-large-regular mb-9 restrict-max-width">
           Aktuell bietet open bydata drei verschiedene APIs an – ohne Anmeldung oder Registrierung.
@@ -85,7 +85,7 @@
 
     </section>
     <section class="px-7 px-xl-9 pt-11 pb-14 mb-0">
-      <div style="max-width: 1040px" class="mx-auto">
+      <div style="max-width: 1280px" class="mx-auto">
         <h2 class="mb-0 by-heading-4 text-by-blue-100">Noch Fragen zu unseren Schnittstellen?</h2>
         <p class="mt-4 text-by-neutral-100 by-copy-large-regular restrict-max-width">
           Über die bereitgestellten API-Dokumentationen hinaus bieten wir gerne unsere Hilfe an!
