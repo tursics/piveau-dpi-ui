@@ -1,7 +1,7 @@
 <template>
   <article class="px-0 py-0 my-0">
     <section class="px-7 px-xl-9 py-14 m-0">
-      <div style="max-width:1040px" class="mx-auto">
+      <div style="max-width:1280px" class="mx-auto">
         <h1 class="by-heading-2 text-by-blue-100 mb-5">Daten bereitstellen</h1>
         <p class="mb-0 by-copy-large-semibold text-by-neutral-100">Daten sind die Basis für Ideen,
           Produkte
@@ -12,7 +12,7 @@
       </div>
     </section>
     <section class="m-0 py-11 px-7 px-xl-9 bg-by-neutral-10">
-      <div style="max-width:1040px" class="mx-auto">
+      <div style="max-width:1280px" class="mx-auto">
         <h2 class="by-heading-2 text-by-blue-100">Ein erster Einstieg</h2>
         <p class="restrict-max-width text-by-neutral-100 by-copy-large-regular mb-9">
           Noch nicht mit Open Data beschäftigt? Diese Artikel sollten helfen, einen ersten Überblick
@@ -141,7 +141,7 @@
       </div>
     </section>
     <section class="m-0 pt-11 pb-9 px-7 px-xl-9 pb-9">
-      <div style="max-width:1040px" class="mx-auto">
+      <div style="max-width:1280px" class="mx-auto">
         <h2 class="by-heading-2 text-by-blue-100">Wir beraten gern!</h2>
         <p class="restrict-max-width mt-2 text-by-neutral-100 by-copy-large-regular mb-9">
           Noch nicht mit Open Data beschäftigt? Diese Artikel sollten helfen, einen ersten Überblick
@@ -274,7 +274,7 @@
       </div>
     </section>
     <section class="m-0 pt-9 pb-11 px-7 px-xl-9 pb-9 bg-by-neutral-5">
-      <div style="max-width:1040px" class="mx-auto text-center">
+      <div style="max-width:1280px" class="mx-auto text-center">
         <h4 class="by-heading-4 text-by-blue-100 mb-5">Individuelle Beratung</h4>
         <p class="by-heading-5 text-by-neutral-60 mb-7 d-none d-md-block">
           "Ich sorge dafür, dass Ihre Daten unkompliziert nutzbar sind. Arbeiten Sie mit uns an
@@ -306,7 +306,7 @@
     <section class="m-0 pt-11 pb-14 bg-by-neutral-10">
       <div class="mb-9">
         <div class="px-7 px-xl-9 text-left">
-          <div class="mx-auto" style="max-width: 1040px;">
+          <div class="mx-auto" style="max-width: 1280px;">
             <h2 class="by-heading-2 text-by-blue-100 mb-9">Die eigene Open-Data-Präsenz:
               Individualisiert und
               integriert auf open bydata.</h2>
@@ -319,7 +319,7 @@
              src="../assets/img/preview.jpg" alt="License Icon"/>
       </div>
       <div class="px-7 px-xl-9">
-        <div class="row mx-auto" style="max-width: 1040px;">
+        <div class="row mx-auto" style="max-width: 1280px;">
           <div class="px-0 pr-md-3 col-xs-12 col-md-6 col-lg-3 mb-7">
             <p class="by-copy-large-semibold text-by-blue-100 mb-2">Sichtbarkeit</p>
             <p class="by-copy-small-regular text-by-neutral-60 m-0">

@@ -51,7 +51,7 @@ export default defineComponent({
 <style lang="scss" scoped>
 .bayern-landing-page-section-content {
   display: flex;
-  max-width: 1040px;
+  max-width: 1280px;
   width: 100%;
   flex-direction: column;
   align-items: flex-start;
