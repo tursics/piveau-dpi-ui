@@ -22,7 +22,7 @@
         <div class="col px-0">
           <div class="d-flex align-items-center flex-wrap flex-md-nowrap">
             <p class="by-copy-large-regular text-by-neutral-5 mb-0 mr-3">Eine Vielzahl verschiedener Partner ist schon dabei:</p>
-            <a href="/partners" class="link-primary btn--landing-page px-0 link-partners by-copy-large-bold">Zu unseren Partnern</a>
+            <a href="/partners" class="by-link-dark by-copy-large-semibold">Zu unseren Partnern</a>
           </div>
         </div>
       </div>
