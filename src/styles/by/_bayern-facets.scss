@@ -38,6 +38,9 @@
     padding-top: 1.5rem;
     padding-bottom: 1.5rem;
     background-color: transparent;
+    &:not(.collapsed) {
+      border-bottom: 0 !important;
+    }
     & h2 {
       font-family: $font-family-base !important;
       line-height: 28px;
@@ -45,7 +48,7 @@
     }
   }
 
-  .list-group-item:not(.facet-title) {
+  .list-group-item:not(.facet-title, .facet-title-mobile) {
     border: none !important;
     border-top: 1px solid $by-neutral-20 !important;
     border-bottom: 1px solid $by-neutral-20 !important;
