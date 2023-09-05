@@ -41,8 +41,8 @@
                 <p class="by-copy-small-regular text-by-neutral-60 mb-3">
                   4 Min. Lesezeit
                 </p>
-                <a href="" class="by-copy-large-regular text-by-blue-80">
-                  Artikel lesen (MISSING URL)
+                <a href="/info/definition" class="by-copy-large-regular text-by-blue-80">
+                  Artikel lesen
                 </a>
               </div>
             </div>
@@ -72,8 +72,8 @@
                   <p class="by-copy-small-regular text-by-neutral-60 mb-3">
                     6 Min. Lesezeit
                   </p>
-                  <a href="" class="by-copy-large-regular text-by-blue-80">
-                    Artikel lesen (MISSING URL)
+                  <a href="/info/licenses" class="by-copy-large-regular text-by-blue-80">
+                    Artikel lesen
                   </a>
                 </div>
               </div>
@@ -102,8 +102,8 @@
                   <p class="by-copy-small-regular text-by-neutral-60 mb-3">
                     4 Min. Lesezeit
                   </p>
-                  <a href="" class="by-copy-large-regular text-by-blue-80">
-                    Artikel lesen (MISSING URL)
+                  <a href="/info/metadata" class="by-copy-large-regular text-by-blue-80">
+                    Artikel lesen
                   </a>
                 </div>
               </div>
@@ -130,8 +130,8 @@
                   <p class="by-copy-small-regular text-by-neutral-60 mb-3">
                     4 Min. Lesezeit
                   </p>
-                  <a href="" class="by-copy-large-regular text-by-blue-80">
-                    Artikel lesen (MISSING URL)
+                  <a href="/info/provisioning" class="by-copy-large-regular text-by-blue-80">
+                    Artikel lesen
                   </a>
                 </div>
               </div>
@@ -170,8 +170,7 @@
                     und zu Möglichkeiten, mitzumachen.
                   </p>
                   <div class="d-flex">
-                    <a href="" class="by-btn-primary-large-light by-copy-large-semibold">Buchen
-                      (MISSING)</a>
+                    <a href="https://outlook.office365.com/book/openbydataErstgesprch@byte.bayern/?ae=true" class="by-btn-primary-large-light by-copy-large-semibold">Buchen</a>
                   </div>
                 </div>
                 <div class="col-xs-12 px-0 pl-md-4 px-xl-0 col-md-6 col-xl-12">
@@ -208,8 +207,7 @@
                     Beratung zur Festlegung
                     einer Lizenz, um die eigenen Daten sicher nachnutzbar zu machen.</p>
                   <div class="d-flex">
-                    <a href="" class="by-btn-primary-large-light by-copy-large-semibold">Buchen
-                      (MISSING)</a>
+                    <a href="https://outlook.office365.com/book/openbydataLizenzberatung@byte.bayern/" class="by-btn-primary-large-light by-copy-large-semibold">Buchen</a>
                   </div>
                 </div>
                 <div class="col-xs-12 px-0 pl-md-4 px-xl-0 col-md-6 col-xl-12">
@@ -249,8 +247,7 @@
                     veröffentlichen.
                   </p>
                   <div class="d-flex">
-                    <a href="" class="by-btn-primary-large-light by-copy-large-semibold">Buchen
-                      (MISSING)</a>
+                    <a href="https://outlook.office365.com/book/openbydataMetadatenerfassung@byte.bayern/" class="by-btn-primary-large-light by-copy-large-semibold">Buchen</a>
                   </div>
                 </div>
                 <div class="col-xs-12 px-0 pl-md-4 px-xl-0 col-md-6 col-xl-12">
