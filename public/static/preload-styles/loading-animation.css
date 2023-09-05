@@ -18,8 +18,8 @@
   top: calc(45%);
   left: calc(50% - 44px);
   opacity: 1; /* Initial opacity */
-  animation: fadeAnimation 4000ms infinite; /* 4000ms total duration, infinite loop */
-  -webkit-animation: fadeAnimation 3000ms infinite; /* 4000ms total duration, infinite loop */
+  animation: fadeAnimation 3000ms infinite; /* 3000ms total duration, infinite loop */
+  -webkit-animation: fadeAnimation 3000ms infinite; /* 3000ms total duration, infinite loop */
   animation-delay: 1000ms; /* 1000ms delay before animation starts */
 }
 @keyframes fadeAnimation {
