@@ -26,7 +26,7 @@
         </p>
 
         <template #footer>
-          <router-link class="link-primary by-copy-small-bold link-to-dataset" :to="card.to">Zum Datensatz</router-link>
+          <router-link class="by-btn-tertiary-medium-dark by-copy-large-semibold link-to-dataset" :to="card.to">Zum Datensatz</router-link>
         </template>
       </FancyCard>
     </div>

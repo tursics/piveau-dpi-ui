@@ -1,5 +1,8 @@
 <template>
   <div id="visualization_container">
+    <div id="visualization_tooltip" style="opacity: 0; position: fixed;">
+      <div class="visualization_tooltip by-copy-small-regular"></div>
+    </div>
     <svg id="visualization_svg"></svg>
   </div>
 </template>
@@ -126,7 +129,35 @@ export default {
         .append('a')
         .attr('class', 'visualization_bar')
         .attr('href', d => ('/datasets?categories=' + d.short))
-        .attr('title', d => (d.long));
+        .attr('title', d => (d.long))
+        .on('mouseover', function (event, d) {
+          const tooltip = d3.select('#visualization_tooltip');
+          // Set the text content, thereby updating the width and height
+          tooltip.select("div").html(`${d.long}`)
+
+          // Calculate the boxes and center of the rect-anchor
+          const rectBoundingBox = this.getBoundingClientRect();
+          const tooltipBoundingBox = document.getElementById("visualization_tooltip").querySelector("div").getBoundingClientRect();
+          const rectCenterX = rectBoundingBox.left + rectBoundingBox.width / 2;
+          let tooltipLeft = rectCenterX - tooltipBoundingBox.width / 2;
+
+          //if ((tooltipLeft + tooltipBoundingBox.width) > window.innerWidth) // Out on the right
+          //  tooltipLeft = -tooltipBoundingBox.width;  // Simulate a "right: tipX" position
+          const tooltipTop = rectBoundingBox.bottom + 12;
+
+          // Show the tooltip
+          tooltip
+            .style('left', tooltipLeft + 'px')
+            .style('top', tooltipTop + 'px')
+            .style('width', tooltipBoundingBox.width + "px")
+            .style('opacity', 1);
+        })
+        .on('mouseout', function () {
+          // Hide the tooltip on mouseout
+          const tooltip = d3.select('#visualization_tooltip');
+          tooltip.style('opacity', 0);
+        });
+
 
       // add clickable area
       join.append('rect')
@@ -134,7 +165,7 @@ export default {
         .attr('width', d => xScale(d.value) - 5)
         .attr('height', 50)
         .attr('y', 50)
-        .attr('x', d => xScale(d.cumulative));
+        .attr('x', d => xScale(d.cumulative))
 
       // add bar and icon for each category
       join.append('rect')
@@ -143,6 +174,7 @@ export default {
         .attr('y', h / 2 - halfBarHeight)
         .attr('height', barHeight)
         .attr('width', d => xScale(d.value) - 5);
+
 
       join.append('path')
         .attr('d', d => this.dataSvgs[d.short])
@@ -188,6 +220,28 @@ svg#visualization_svg rect.rect-anchor {
 
 svg#visualization_svg path.visualization_icon {
   fill: #009FE3;
+}
+
+.visualization_tooltip {
+  margin-right: auto;
+  margin-left: auto;
+  width: fit-content;
+  color: white;
+  background-color: #003F6F;
+  text-align: center;
+  padding: 8px 16px 8px 16px;
+  border-radius: 6px;
+}
+
+.visualization_tooltip::after {
+  content: " ";
+  position: absolute;
+  top: -12px; /* At the bottom of the tooltip */
+  left: 50%;
+  margin-left: -6px;
+  border-width: 6px;
+  border-style: solid;
+  border-color: transparent transparent #003F6F transparent;
 }
 
 /* VISUALISIERUNG CSS */
