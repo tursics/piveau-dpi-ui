@@ -180,6 +180,13 @@ export default defineComponent({
         flex: 1 1 0;
       }
     }
+
+    @include media-breakpoint-up(lg) {
+      & {
+        justify-content: space-around;
+      }
+    }
+
   }
 
   .stats-container {
