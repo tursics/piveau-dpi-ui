@@ -36,7 +36,6 @@
 
 // Details Page
 
-
 .dsd-description-show-more .small-icon {
   float: none !important;
 }
@@ -352,8 +351,14 @@
 }
 
 // externals / bootstrap
+.tooltip {
+  // TODO: overwrite bootstrap tooltip classes here
+}
+
 .tooltip-inner {
-  text-align: left;
+  line-height: 24px !important;
+  text-align: left !important;
+  font-size: 15px !important;
 }
 
 .form-label {

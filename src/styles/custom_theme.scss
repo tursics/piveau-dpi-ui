@@ -787,14 +787,14 @@ $card-columns-margin:               $card-spacer-y !default;
 
 $tooltip-max-width:           200px !default;
 $tooltip-color:               $white !default;
-$tooltip-bg:                  $black !default;
-$tooltip-opacity:             .9 !default;
-$tooltip-padding-y:           .25rem !default;
-$tooltip-padding-x:           .5rem !default;
+$tooltip-bg:                  $by-blue-100 !default;
+$tooltip-opacity:             1 !default;
+$tooltip-padding-y:           .5rem !default;
+$tooltip-padding-x:           1rem !default;
 $tooltip-margin:              0 !default;
 
-$tooltip-arrow-width:         .8rem !default;
-$tooltip-arrow-height:        .4rem !default;
+$tooltip-arrow-width:         .75rem !default;
+$tooltip-arrow-height:        6px !default;
 $tooltip-arrow-color:         $tooltip-bg !default;
 
 
