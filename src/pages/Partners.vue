@@ -8,7 +8,7 @@
           <div class="partner-image-container row align-items-center">
             <div class="col-12 col-xl-4">
               <a href="https://www.bayern.de/">
-                <img src="../assets/img/partnerpage/Logo_col_Staatsregierung@2x.png">
+                <img style="max-width: 336px !important;" src="../assets/img/partnerpage/Logo_col_Staatsregierung@2x.png">
               </a>
             </div>
             <div class="col-12 col-xl-4 d-none d-xl-inline-block">
