@@ -19,8 +19,8 @@
           zu den wichtigsten Themen zu bekommen.
         </p>
         <div class="row">
-          <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 mb-3 mt-0"><a href="">
-
+          <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 mb-3 mt-0">
+            <a href="/info/definition">
             <div class="h-100 bg-white d-flex flex-column justify-content-between">
               <div>
                 <div
@@ -49,8 +49,7 @@
           </a>
           </div>
           <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 my-3 mt-md-0">
-            <a href="">
-
+            <a href="/info/licenses">
               <div class="h-100 bg-white d-flex flex-column justify-content-between">
                 <div>
                   <div
@@ -80,8 +79,7 @@
             </a>
           </div>
           <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 my-3 mb-md-0">
-            <a href="">
-
+            <a href="/info/metadata">
               <div class="h-100 bg-white d-flex flex-column justify-content-between">
                 <div>
                   <div
@@ -110,7 +108,7 @@
             </a>
           </div>
           <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 mt-3 mb-md-0">
-            <a href="">
+            <a href="/info/provisioning">
               <div class="h-100 bg-white d-flex flex-column justify-content-between">
                 <div>
                   <div
