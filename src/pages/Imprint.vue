@@ -27,33 +27,6 @@
           Namentlich gekennzeichnete Internetseiten geben die Auffassungen und Erkenntnisse der
           genannten Personen wieder.
         </p>
-        <h3 class="by-heading-3 text-by-blue-100 mb-4">Nutzungsbedingungen</h3>
-        <p class="text-by-neutral-100 by-copy-small-regular mb-9">
-          Texte, Bilder, Grafiken sowie die Gestaltung dieser Internetseiten unterliegen dem
-          Urheberrecht. Nicht urheberrechtlich geschützt sind nach § 5 des Urheberrechtsgesetz
-          (UrhG)<br><br>
-          <ul class="mb-0 pl-4">
-            <li>Gesetze, Verordnungen, amtliche Erlasse und Bekanntmachungen sowie Entscheidungen
-              und amtlich verfasste Leitsätze zu Entscheidungen und<br><br>
-            </li>
-            <li>andere amtliche Werke, die im amtlichen Interesse zur allgemeinen Kenntnisnahme
-              veröffentlicht worden sind, mit der Einschränkung, dass die Bestimmungen über
-              Änderungsverbot und Quellenangabe in § 62 Abs. 1 bis 3 und § 63 Abs. 1 und 2 UrhG
-              entsprechend anzuwenden sind.<br><br>
-            </li>
-          </ul>
-          Die dem Urheberrecht unterliegenden Internetseiten oder Teile davon dürfen von Ihnen nur
-          zum privaten und sonstigen eigenen Gebrauch im Rahmen des § 53 Urheberrechtsgesetz (UrhG)
-          oder zu sonstigen gesetzlich gestatteten Zwecken verwendet werden. Eine Vervielfältigung
-          oder Verwendung in anderen elektronischen oder gedruckten Publikationen und deren
-          Veröffentlichung ist nur mit unserer Einwilligung gestattet. Diese erteilen auf Anfrage
-          die für den Inhalt Verantwortlichen. Weiterhin können Texte, Bilder, Grafiken und sonstige
-          Dateien ganz oder teilweise dem Urheberrecht Dritter unterliegen. Auch über das Bestehen
-          möglicher Rechte Dritter geben Ihnen die für den Inhalt Verantwortlichen nähere Auskünfte.
-          <br><br>
-          Der Nachdruck und die Auswertung von Pressemitteilungen und Reden sind mit Quellenangabe
-          allgemein gestattet.
-        </p>
         <h3 class="by-heading-3 text-by-blue-100 mb-4">Bildnachweis</h3>
         <p class="text-by-neutral-100 by-copy-small-regular mb-9">
           Die Bildrechte für die auf dieser Webseite verwendeten Bilder sind geklärt. Quellenangaben
@@ -62,19 +35,8 @@
           GmbH” zu führen. Ihre Nutzung bedarf der Zustimmung der byte – Bayerische Agentur für
           Digitales GmbH. Sollten Sie sich, trotz aller Sorgfalt unserer Arbeit, in einem Bildrecht
           verletzt fühlen, wenden Sie sich bitte an <a href="mailto:kontakt@byte.bayern">kontakt@byte.bayern</a>.
-        </p>
-        <h3 class="by-heading-3 text-by-blue-100 mb-4">Haftungsausschluss</h3>
-        <p class="text-by-neutral-100 by-copy-small-regular mb-9">
-          Alle auf dieser Internetseite bereitgestellten Informationen haben wir nach bestem Wissen
-          und Gewissen erarbeitet und geprüft. Eine Gewähr für die jederzeitige Aktualität,
-          Richtigkeit, Vollständigkeit und Verfügbarkeit der bereit gestellten Informationen können
-          wir allerdings nicht übernehmen. Ein Vertragsverhältnis mit den Nutzern des
-          Internetangebots kommt nicht zustande.<br><br>
-          Wir haften nicht für Schäden, die durch die Nutzung dieses Internetangebots entstehen.
-          Dieser Haftungsausschluss gilt nicht, soweit die Vorschriften des § 839 BGB (Haftung bei
-          Amtspflichtverletzung) einschlägig sind. Für etwaige Schäden, die beim Aufrufen oder
-          Herunterladen von Daten durch Schadsoftware oder der Installation oder Nutzung von
-          Software verursacht werden, übernehmen wir keine Haftung.
+          <br><br>
+          Auf dieser Website wird das Icon-Paket "Phosphor" von <a href="https://helenazhang.com/" target="_blank">Helena Zhang</a> und <a href="https://tobiasfried.com/" target="_blank">Tobias Fried</a> genutzt, das unter der <a href="https://raw.githubusercontent.com/phosphor-icons/phosphor-home/master/LICENSE" target="_blank">MIT License</a> steht, sowie das "Carbon Design System" unter der <a href="https://github.com/carbon-design-system/carbon/blob/main/LICENSE" target="_blank">Apache 2.0 License</a>.
         </p>
         <h3 class="by-heading-3 text-by-blue-100 mb-4">Links</h3>
         <p class="text-by-neutral-100 by-copy-small-regular mb-9">
@@ -89,12 +51,6 @@
           der Nutzung oder Nichtnutzung von Informationen Dritter entstehen, haftet allein der
           jeweilige Anbieter der Seite.
         </p>
-        <h3 class="by-heading-3 text-by-blue-100 mb-4">Gender-Hinweis</h3>
-        <p class="text-by-neutral-100 by-copy-small-regular mb-9">
-          Aus Gründen der leichteren Lesbarkeit und der Nutzerfreundlichkeit wird auf die
-          gleichzeitige Verwendung der männlichen und weiblichen Personenbezeichnung verzichtet. Die
-          Verwendung der männlichen Form schließt die weibliche Form mit ein.
-        </p>
       </div>
     </section>
   </article>
@@ -104,7 +60,7 @@
 export default {
   name: "Imprint",
   metaInfo() {
-    const title = "Impressum - Open Data Bayern";
+    const title = "Impressum - open bydata";
     return {
       titleTemplate(chunk) {
         return title;
