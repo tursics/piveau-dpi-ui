@@ -5,7 +5,7 @@
       <div class="mx-auto" style="max-width: 1280px;">
         <div class="mt-11">
           <h4 class="by-heading-4 text-by-blue-70 mb-0">open bydata wird ermöglicht durch</h4>
-          <div class="partner-image-container row">
+          <div class="partner-image-container row align-items-center">
             <div class="col-12 col-xl-4">
               <a href="https://www.bayern.de/">
                 <img src="../assets/img/partnerpage/Logo_col_Staatsregierung@2x.png">
@@ -15,10 +15,7 @@
               <a href="https://www.byte.bayern/"> <span class="byte-logo"/></a>
             </div>
             <div class="col-12 col-xl-4 vertical-margin">
-              <a href="https://www.stmd.bayern.de/">
-                <img src="../assets/img/partnerpage/Logo_col_StMD@2x.png">
-
-              </a>
+              <a href="https://www.stmd.bayern.de"> <span class="stmd-logo"/></a>
             </div>
             <div class="col-12 col-xl-4 d-xl-none">
               <a href="https://www.byte.bayern/"> <span class="byte-logo"/></a>
@@ -28,7 +25,7 @@
         <div class="row">
           <div class="col-12 col-lg-6 mt-10">
             <h4 class="by-heading-4 text-by-blue-70 mb-0">Von Beginn an unterstützt von</h4>
-            <div class="partner-image-container row">
+            <div class="partner-image-container row align-items-center">
               <div class="col-12 col-sm-6 bottom-margin">
                 <a href="https://www.finanzministerium.bayern.de/">
                   <img src="../assets/img/partnerpage/Logo_col_StMFH@2x.png">
@@ -43,7 +40,7 @@
           </div>
           <div class="col-12 col-lg-6 mt-10">
             <h4 class="by-heading-4 text-by-blue-70 mb-0">Entwickelt zusammen mit</h4>
-            <div class="partner-image-container row">
+            <div class="partner-image-container row align-items-center">
               <div class="col-12 col-sm-6 bottom-margin">
                 <a href="https://www.dksr.city/en/home-en-2/">
                   <img src="../assets/img/partnerpage/Logo_col_DKSR@2x.png">
