@@ -6,7 +6,7 @@
     <div class="fancy-card-container">
       <FancyCard v-for="(card, idx) in cardData" :key="idx">
         <template #icon>
-          <img :src="card.icon" :alt="card.title" />
+          <img :src="card.icon" :alt="card.title"/>
         </template>
 
         <template #title>
@@ -26,7 +26,9 @@
         </p>
 
         <template #footer>
-          <router-link class="by-btn-tertiary-medium-dark by-copy-large-semibold link-to-dataset" :to="card.to">Zum Datensatz</router-link>
+          <router-link class="by-btn-tertiary-medium-dark by-copy-large-semibold link-to-dataset"
+                       :to="card.to">Zum Datensatz
+          </router-link>
         </template>
       </FancyCard>
     </div>
@@ -47,36 +49,43 @@
       </div>
     </div>
 
-    <DataVizualisation class="data-viz w-100" :data="vizData" />
+    <DataVizualisation class="data-viz w-100" :data="vizData"/>
     <div class="w-100">
-      <h3 class="by-heading-4 text-by-blue-20 text-center mb-2">Daten über unsere Schnittstellen nutzen</h3>
+      <h3 class="by-heading-4 text-by-blue-20 text-center mb-2">Daten über unsere Schnittstellen
+        nutzen</h3>
     </div>
 
     <div class="container-fluid api-container">
       <div class="row align-items-center">
-        <div class="col-12 col-md img-container"><img class="img-apis" src="/static/apis-illu.svg" alt="APIs Illustration">
+        <div class="col-12 col-md img-container"><img class="img-apis" src="/static/apis-illu.svg"
+                                                      alt="APIs Illustration">
         </div>
         <div class="col-12 col-md api-documentation">
           <img class="img-api" src="/static/api-1.svg" alt="APIs Illustration">
-          <p class="by-copy-large-regular text-by-neutral-10 m-0">Neben der Datensuche stellen wir drei Schnittstellen
-            frei zur Verfügung – für Suchen und zur Datenverarbeitung sowie den direkten Zugriff über unsere
+          <p class="by-copy-large-regular text-by-neutral-10 m-0">Neben der Datensuche stellen wir
+            drei Schnittstellen
+            frei zur Verfügung – für Suchen und zur Datenverarbeitung sowie den direkten Zugriff
+            über unsere
             SPARQL-Schnittstelle.
           </p>
-          <a href="/datausage" class="btn btn-secondary btn--landing-page by-copy-large-bold text-by-neutral-0">Zur API Dokumentation</a>
+          <a href="/datausage"
+             class="btn btn-secondary btn--landing-page by-copy-large-bold text-by-neutral-0">Zur
+            API Dokumentation</a>
         </div>
       </div>
     </div>
     <div class="video-container">
-      <!-- todo video here -->
-      <div class="fake-video" src="">
-        <div></div>
+      <div class="embed-responsive embed-responsive-16by9">
+        <video controls>
+          <source src="../../assets/OpenDataExplainer.mp4" type="video/mp4">
+        </video>
       </div>
     </div>
   </SectionLandingPageBase>
 </template>
 
 <script>
-import { defineComponent, ref } from 'vue';
+import {defineComponent, ref} from 'vue';
 import SectionLandingPageBase from './SectionLandingPageBase.vue';
 import DataVizualisation from './DataVizualisation.vue';
 import FancyCard from '../FancyCard.vue';
@@ -94,38 +103,51 @@ export default defineComponent({
         title: 'Bäume in der Stadt Würzburg',
         subtitle: 'Statistisches Amt für Datenerhebungen in Bayern',
         description: 'Infomationen zu über 40.000 Bäumen auf öffentlichen Flächen.',
-        to: { name: 'DatasetDetailsDataset', params: { 'ds_id': 'baumkataster_stadt_wuerzburg-wuerzburg' } }
+        to: {
+          name: 'DatasetDetailsDataset',
+          params: {'ds_id': 'baumkataster_stadt_wuerzburg-wuerzburg'}
+        }
       },
       {
         icon: '/static/solar-panel.svg',
         title: 'Freiflächen für Photovoltaik',
         subtitle: 'Bayerisches Landesamt für Umwelt',
         description: 'Freiflächen, die die Eigentümer für die Errichtung von Photovoltaik-Anlagen für Dritte zur Verfügung stellen.',
-        to: { name: 'DatasetDetailsDataset', params: { 'ds_id': 'c16717f4-a6fa-4632-bd68-87cb73ce992a' } }
+        to: {
+          name: 'DatasetDetailsDataset',
+          params: {'ds_id': 'c16717f4-a6fa-4632-bd68-87cb73ce992a'}
+        }
       },
       {
         icon: '/static/dublin-castle.svg',
         title: '3-D Gebäudemodelle',
         subtitle: 'Landesamt für Digitalisierung, Breitband und Vermessung',
         description: 'Blockmodell anhand 15 Attributen im Level of Detail 2 (LoD2) für bayerische Gebäude.',
-        to: { name: 'DatasetDetailsDataset', params: { 'ds_id': 'c6a7f0be-35b7-43a5-8dc2-458fe913821c' } }
+        to: {
+          name: 'DatasetDetailsDataset',
+          params: {'ds_id': 'c6a7f0be-35b7-43a5-8dc2-458fe913821c'}
+        }
       }
     ]);
 
     const vizData = ref([
-      { value: 475, short: 'ENVI', long: 'Umwelt' },
-      { value: 229, short: 'GOVE', long: 'Regierung und öffentlicher Sektor' },
-      { value: 172, short: 'REGI', long: 'Regionen und Städte' },
-      { value: 327, short: 'TECH', long: 'Wissenschaft und Technologie' },
-      { value: 120, short: 'ENER', long: 'Energie' },
-      { value: 119, short: 'TRAN', long: 'Verkehr' },
-      { value: 68, short: 'AGRI', long: 'Landwirtschaft, Fischerei, Forstwirtschaft und Nahrungsmittel' },
-      { value: 19, short: 'ECON', long: 'Wirtschaft und Finanzen' },
-      { value: 3, short: 'HEAL', long: 'Gesundheit' },
-      { value: 2, short: 'EDUC', long: 'Bildung, Kultur und Sport' },
-      { value: 2, short: 'SOCI', long: 'Bevölkerung und Gesellschaft' },
-      { value: 0, short: 'INTR', long: 'Internationale Themen' },
-      { value: 0, short: 'JUST', long: 'Justiz, Rechtssystem und öffentliche Sicherheit' }
+      {value: 475, short: 'ENVI', long: 'Umwelt'},
+      {value: 229, short: 'GOVE', long: 'Regierung und öffentlicher Sektor'},
+      {value: 172, short: 'REGI', long: 'Regionen und Städte'},
+      {value: 327, short: 'TECH', long: 'Wissenschaft und Technologie'},
+      {value: 120, short: 'ENER', long: 'Energie'},
+      {value: 119, short: 'TRAN', long: 'Verkehr'},
+      {
+        value: 68,
+        short: 'AGRI',
+        long: 'Landwirtschaft, Fischerei, Forstwirtschaft und Nahrungsmittel'
+      },
+      {value: 19, short: 'ECON', long: 'Wirtschaft und Finanzen'},
+      {value: 3, short: 'HEAL', long: 'Gesundheit'},
+      {value: 2, short: 'EDUC', long: 'Bildung, Kultur und Sport'},
+      {value: 2, short: 'SOCI', long: 'Bevölkerung und Gesellschaft'},
+      {value: 0, short: 'INTR', long: 'Internationale Themen'},
+      {value: 0, short: 'JUST', long: 'Justiz, Rechtssystem und öffentliche Sicherheit'}
     ])
 
     return {
@@ -234,7 +256,6 @@ export default defineComponent({
   }
 
 
-
   .stat {
     display: flex;
     padding: 0rem 1.5rem;
@@ -308,7 +329,7 @@ export default defineComponent({
       height: 169px;
       background: var(--by-blue-blue-80, #0172AD);
 
-      &>div {
+      & > div {
         // play button
         width: 48px;
         height: 48px;
