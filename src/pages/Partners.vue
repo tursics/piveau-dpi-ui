@@ -1,6 +1,6 @@
 <template>
   <article class="py-0 px-0 my-0 text-center bg-white">
-    <div class="py-11 mx-10">
+    <div class="py-11 mx-7">
       <h2 class="by-heading-2 text-by-blue-100">Unsere starken Partner</h2>
       <div class="mx-auto" style="max-width: 1280px;">
         <div class="mt-11">
