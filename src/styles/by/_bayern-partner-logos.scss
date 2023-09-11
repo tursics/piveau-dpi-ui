@@ -33,12 +33,15 @@
     display: block;
     margin-left: auto;
     margin-right: auto;
-    background: center url("../assets/img/partnerpage/Logo_bw_byte.svg") no-repeat;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: contain;
+    background-image: url("../assets/img/partnerpage/Logo_bw_byte.svg");
 
   }
 
   .byte-logo:hover {
-    background: center url("../assets/img/partnerpage/Logo_col_byte.svg") no-repeat;
+    background-image: url("../assets/img/partnerpage/Logo_col_byte.svg");
   }
 
   .stmd-logo {
@@ -48,12 +51,15 @@
     display: block;
     margin-left: auto;
     margin-right: auto;
-    background: center url("../assets/img/partnerpage/Logo_bw_StMD@2x.png") no-repeat;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: contain;
+    background-image: url("../assets/img/partnerpage/Logo_bw_StMD@2x.png");
 
   }
 
   .stmd-logo:hover {
-    background: center url("../assets/img/partnerpage/Logo_col_StMD@2x.png") no-repeat;
+    background-image: url("../assets/img/partnerpage/Logo_col_StMD@2x.png");
   }
 }
 
