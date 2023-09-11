@@ -36,6 +36,7 @@
           type="button"
           data-target="#similar-datasets-carousel"
           data-slide="prev"
+          v-if="similarDatasets.length > 1"
           >
           <img src="../../assets/icon/icon-caretleft.svg" />
           <span class="sr-only">Previous</span>
@@ -53,6 +54,7 @@
           type="button"
           data-target="#similar-datasets-carousel"
           data-slide="next"
+          v-if="similarDatasets.length > 1"
           >
           <img src="../../assets/icon/icon-caretright.svg" />
           <span class="sr-only">Next</span>
