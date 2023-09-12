@@ -104,7 +104,7 @@
 export default {
   name: "Accessibility",
   metaInfo() {
-    const title = "Barrierefreiheit - Open Data Bayern";
+    const title = "Barrierefreiheit - open bydata";
     return {
       titleTemplate(chunk) {
         return title;

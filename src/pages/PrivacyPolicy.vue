@@ -223,7 +223,7 @@ import * as tinyCookie from 'tiny-cookie'; // eslint-disable-line
 export default {
   name: "PrivacyPolicy",
   metaInfo() {
-    const title = "Datenschutzerklärung - Open Data Bayern";
+    const title = "Datenschutzerklärung - open bydata";
     return {
       titleTemplate(chunk) {
         return title;
