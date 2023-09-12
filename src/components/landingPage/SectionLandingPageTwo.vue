@@ -1,7 +1,7 @@
 <template>
   <SectionLandingPageBase class="bayern-landing-page__section bayern-landing-page__section--two">
     <template #title>
-      Datensätze zum loslegen
+      Datensätze zum Loslegen
     </template>
     <div class="fancy-card-container">
       <FancyCard v-for="(card, idx) in cardData" :key="idx">
@@ -101,7 +101,7 @@ export default defineComponent({
       {
         icon: '/static/tree.svg',
         title: 'Bäume in der Stadt Würzburg',
-        subtitle: 'Statistisches Amt für Datenerhebungen in Bayern',
+        subtitle: 'Stadt Würzburg',
         description: 'Infomationen zu über 40.000 Bäumen auf öffentlichen Flächen.',
         to: {
           name: 'DatasetDetailsDataset',
