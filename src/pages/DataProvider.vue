@@ -121,7 +121,7 @@
     export default {
       name: "DataProvider",
       metaInfo() {
-        const title = "Daten liefern - Open Data Bayern";
+        const title = "Daten liefern - open bydata";
         return {
           titleTemplate(chunk) {
             return  title;

@@ -107,7 +107,7 @@
 export default {
   name: "Partners",
   metaInfo() {
-    const title = "Partner - Open Data Bayern";
+    const title = "Partner - open bydata";
     return {
       titleTemplate(chunk) {
         return title;
