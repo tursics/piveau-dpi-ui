@@ -25,6 +25,9 @@
   <link rel="stylesheet" href="<%= BASE_URL %>static/fonts/material-icons.css">
   <!-- Preconnect to establish early connections -->
   <!--<link rel="preconnect" href="https://api.tiles.mapbox.com">-->
+
+  <!-- https://cookiebot.com production only-->
+  <%= process.env.NODE_ENV === 'production' ? '<script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="afc1a878-666a-418b-a7e1-806178945ee3" data-blockingmode="auto" type="text/javascript"></script>' : '' %> 
 </head>
 <body>
 <div id="app">

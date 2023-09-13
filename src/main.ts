@@ -352,7 +352,7 @@ const wait = ms => new Promise((resolve, reject) => waitTimeoutHandle = setTimeo
   reject(new Error(`Keycloak failed to load after a timeout of ${ms} ms`));
 }, ms));
 
-const useVueWithKeycloakPromise = new Promise((resolve, reject) => {
+const useVueWithKeycloakPromise = () => new Promise((resolve, reject) => {
   Vue.use(vueKeycloak, {
     config: {
       rtp: env.authentication.rtp,
@@ -378,7 +378,7 @@ const useVueWithKeycloakPromise = new Promise((resolve, reject) => {
 // See https://github.com/keycloak/keycloak/pull/8161
 // todo: refactor this when keycloak 15.x or higher backend is installed
 const useVueWithKeycloakWithTimeout = ms => Promise.race([
-  useVueWithKeycloakPromise,
+  useVueWithKeycloakPromise(),
   wait(ms),
 ]);
 
