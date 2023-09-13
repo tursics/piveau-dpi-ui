@@ -15,7 +15,11 @@
         :authenticated="isAuthenticated"
         @login="login"
         @logout="logout"
-      />
+      >
+        <template #logo>
+          <a href="https://open.bydata.de"><img src="/static/bydata_logo_wordmark_medium.svg" alt="Open Bydata" class="odb-logo img-fluid"></a>
+        </template>
+      </piveau-header>
 
       <router-view
           class="content"
