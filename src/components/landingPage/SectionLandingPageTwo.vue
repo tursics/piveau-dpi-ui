@@ -69,7 +69,7 @@
             SPARQL-Schnittstelle.
           </p>
           <a href="/datausage"
-             class="btn btn-secondary btn--landing-page by-copy-large-bold text-by-neutral-0">Zur
+             class="by-btn-secondary-large-dark">Zur
             API Dokumentation</a>
         </div>
       </div>
