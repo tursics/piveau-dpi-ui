@@ -2,7 +2,7 @@
   <div class="bayern-landing-page p-0 text-white">
     <!-- Hero banner -->
     <SectionLandingPageOne />
-    
+
     <!-- "Datensätze zum loslegen" -->
     <SectionLandingPageTwo />
 
@@ -84,8 +84,5 @@ export default defineComponent({
       padding-right: 5rem;
     }
   }
-
-  .btn--landing-page {
-    padding: 11px 1.5rem;
-  }
-}</style>
+}
+</style>
