@@ -1,6 +1,6 @@
 <template>
   <article class="by-static-info-page">
-    <h1>Welche Lizenz ist die richtige für meine offene Daten?</h1>
+    <h1>Welche Lizenzen sollte ich vergeben?</h1>
     <p>
       Staatliche Stellen, die Daten veröffentlichen kommen
       <ol>

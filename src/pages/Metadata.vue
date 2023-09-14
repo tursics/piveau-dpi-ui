@@ -1,6 +1,6 @@
 <template>
   <article class="by-static-info-page">
-    <h1>Wie können Datensätze und deren Beschreibung technisch veröffentlicht werden?</h1>
+    <h1>Wie beschreibe ich Datensätze?</h1>
     <p>
       Um offene Daten bereitzustellen, ist es zunächst notwendig, geeignete Datensätze zu identifizieren,
       sowie diese lizenztechnisch abzuklären. Wie sehen nun die technischen Schritte aus,
