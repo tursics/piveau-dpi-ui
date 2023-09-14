@@ -1,6 +1,6 @@
 <template>
   <article class="by-static-info-page">
-    <h1>Was zeichnet gute offene Daten aus?</h1>
+    <h1>Was macht gute Daten aus?</h1>
     <p>
       Um offene Daten bereitzustellen, bedarf es oft nicht viel Aufwand.
       Dennoch gibt es einige Sachen, die davor geklärt werden müssen.

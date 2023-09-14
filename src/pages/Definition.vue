@@ -1,6 +1,6 @@
 <template>
   <article class="by-static-info-page">
-    <h1>Was ist eigentlich Open Data?</h1>
+    <h1>Was ist Open Data?</h1>
     <p>
       Daten sind das Fundament des digitalen Zeitalters:
       egal ob bei der Entwicklung neuer Technologien oder bei der Entwicklung innovativer Geschäftsmodelle.

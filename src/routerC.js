@@ -44,6 +44,7 @@ import Partners from "@/pages/Partners.vue";
 import BayernDatasetDetailsDataset from './components/datasetDetails/BayernDatasetDetailsDataset.vue'
 import Info from "@/pages/Info.vue";
 import Usage from "@/pages/Usage.vue";
+import TermsOfUse from "@/pages/TermsOfUse.vue";
 
 
 Vue.use(Router);
@@ -251,6 +252,14 @@ if (host.startsWith('open') || host.startsWith('odb') || host.startsWith('localh
       path: '/info',
       name: 'Info',
       component: Info,
+      meta: {
+        title,
+      },
+    },
+    {
+      path: '/termsofuse',
+      name: 'TermsOfUse',
+      component: TermsOfUse,
       meta: {
         title,
       },
