@@ -26,7 +26,7 @@
       </div>
       <p class="by-copy-large-regular text-by-neutral-20">
         Hier finden Datenbegeisterte freie Datensätze und die Verwaltung Unterstützung, um mehr Daten zu teilen. Damit
-        schaffen wir gemeinsam – Verwaltung, Unternehmen, aber auch Wissenschaft und Zivilgesellschaft – Mehrwert für uns
+        schaffen wir gemeinsam – Verwaltung, Unternehmen, aber auch Wissenschaft und Zivixlesellschaft – Mehrwert für uns
         alle.
       </p>
     </div>
@@ -96,14 +96,14 @@ export default defineComponent({
         top: -284px;
       }
 
-      @include media-breakpoint-up(md) {
+      @include media-breakpoint-up(lg) {
         left: auto;
         right: -180px;
         top: -289px;
         opacity: 1;
       }
 
-      @include media-breakpoint-up(lg) {
+      @include media-breakpoint-up(xl) {
         left: auto;
         right: -228px;
         top: -302px;
@@ -114,7 +114,7 @@ export default defineComponent({
   .hero-content {
     max-width: auto;
 
-    @include media-breakpoint-up(md) {
+    @include media-breakpoint-up(lg) {
       max-width: 441px;
     }
   }

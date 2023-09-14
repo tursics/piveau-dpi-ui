@@ -5,22 +5,22 @@
     </template>
     <div class="container-fluid">
       <div class="row publish-data-container">
-        <div class="col-md px-0">
+        <div class="col-lg px-0">
           <div class="open-data-basis">
             <p class="text-by-neutral-5 by-copy-large-regular">
               Offene Daten schaffen die Basis für innovative Produkte und Services. Wir unterstützen die Verwaltung bei der Veröffentlichung von Daten mit individueller Beratung und Services.
             </p>
             <a href="/info" class="btn btn-secondary btn--landing-page by-copy-large-bold text-by-neutral-0">
-              <span class="d-md-none">Mehr Informationen</span>
-              <span class="d-none d-md-inline">Mehr Informationen zur Datenbereitstellung</span>
+              <span class="d-lg-none">Mehr Informationen</span>
+              <span class="d-none d-lg-inline">Mehr Informationen zur Datenbereitstellung</span>
             </a>
           </div>
         </div>
-        <div class="col-md hand-container px-0"><img src="/static/provide-illu.svg" alt="" class="img-hand"></div>
+        <div class="col-lg hand-container px-0"><img src="/static/provide-illu.svg" alt="" class="img-hand"></div>
       </div>
       <div class="row">
         <div class="col px-0">
-          <div class="d-flex align-items-center flex-wrap flex-md-nowrap">
+          <div class="d-flex align-items-center flex-wrap flex-lg-nowrap">
             <p class="by-copy-large-regular text-by-neutral-5 mb-0 mr-3">Eine Vielzahl verschiedener Partner ist schon dabei:</p>
             <a href="/partners" class="by-link-dark by-copy-large-semibold">Zu unseren Partnern</a>
           </div>
