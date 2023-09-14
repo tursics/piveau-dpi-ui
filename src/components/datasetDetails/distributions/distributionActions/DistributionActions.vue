@@ -1,7 +1,7 @@
 <template>
     <div class="distribution-actions">
        <distribution-download
-        v-if="showDownloadDropdown(distribution) && showAccessUrls(distribution) && distribution.accessUrl[0] !== distribution.downloadUrls[0] && (getDistributionFormat(distribution) !== 'WMS' && getDistributionFormat(distribution) !== 'WFS')"
+        v-if="showDownloadDropdown(distribution) && showAccessUrls(distribution)  && (getDistributionFormat(distribution) !== 'WMS' && getDistributionFormat(distribution) !== 'WFS')"
         :getDownloadUrl="getDownloadUrl"
         :showAccessUrls="showAccessUrls"
         :isOnlyOneUrl="isOnlyOneUrl"
