@@ -68,9 +68,9 @@
             über unsere
             SPARQL-Schnittstelle.
           </p>
-          <a href="/datausage"
+          <router-link :to="{ name: 'API' }"
              class="by-btn-secondary-large-dark">Zur
-            API Dokumentation</a>
+            API Dokumentation</router-link>
         </div>
       </div>
     </div>
