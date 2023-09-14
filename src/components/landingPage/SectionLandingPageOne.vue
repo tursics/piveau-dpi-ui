@@ -96,14 +96,14 @@ export default defineComponent({
         top: -284px;
       }
 
-      @include media-breakpoint-up(md) {
+      @include media-breakpoint-up(lg) {
         left: auto;
         right: -180px;
         top: -289px;
         opacity: 1;
       }
 
-      @include media-breakpoint-up(lg) {
+      @include media-breakpoint-up(xl) {
         left: auto;
         right: -228px;
         top: -302px;
@@ -112,10 +112,10 @@ export default defineComponent({
   }
 
   .hero-content {
-    max-width: auto;
+    max-width: initial;
 
-    @include media-breakpoint-up(md) {
-      max-width: 441px;
+    @include media-breakpoint-up(lg) {
+      max-width: 50%;
     }
   }
 

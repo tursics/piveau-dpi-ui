@@ -57,10 +57,10 @@
 
     <div class="container-fluid api-container">
       <div class="row align-items-center">
-        <div class="col-12 col-md img-container"><img class="img-apis" src="/static/apis-illu.svg"
+        <div class="col-12 col-lg img-container"><img class="img-apis" src="/static/apis-illu.svg"
                                                       alt="APIs Illustration">
         </div>
-        <div class="col-12 col-md api-documentation">
+        <div class="col-12 col-lg api-documentation">
           <img class="img-api" src="/static/api-1.svg" alt="APIs Illustration">
           <p class="by-copy-large-regular text-by-neutral-10 m-0">Neben der Datensuche stellen wir
             drei Schnittstellen
@@ -196,14 +196,14 @@ export default defineComponent({
       }
     }
 
-    // for md, set width of fancy-cards to 289px
-    @include media-breakpoint-up(md) {
+    // for lg, set width of fancy-cards to 289px
+    @include media-breakpoint-up(lg) {
       .fancy-card {
         flex: 1 1 0;
       }
     }
 
-    @include media-breakpoint-up(lg) {
+    @include media-breakpoint-up(xl) {
       & {
         justify-content: space-around;
       }
@@ -234,7 +234,7 @@ export default defineComponent({
       gap: 3rem 0;
     }
 
-    @include media-breakpoint-up(md) {
+    @include media-breakpoint-up(lg) {
       // grid with one row and three cols, all spaced evenly like justify-between
       // meaning the first element should be left, the middle ones centered, and the last ones right
       grid-template-columns: repeat(3, 1fr);
@@ -341,7 +341,7 @@ export default defineComponent({
         height: 293px;
       }
 
-      @include media-breakpoint-up(md) {
+      @include media-breakpoint-up(lg) {
         height: 524px;
       }
     }
