@@ -53,7 +53,7 @@ export default defineComponent({
     border-radius: 50%;
     background-color: #C4C4C4;
 
-    @each $num, $img in (one: "face1", two: "face2", four: "face4", five: "face5") {
+    @each $num, $img in (one: "face1", two: "face2", three: "face3", four: "face4", five: "face5") {
       &--#{$num} {
         background: url('../../assets/img/#{$img}.jpg') lightgray 50% / cover no-repeat;
       }
