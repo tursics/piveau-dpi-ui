@@ -17,7 +17,7 @@
           <div class="avatar avatar--four"></div>
           <div class="avatar avatar--five"></div>
         </div>
-        <a class="btn btn-link btn-mail btn--landing-page by-copy-large-bold" href="mailto:open-data@byte.bayern">Eine Nachricht schreiben</a>
+        <a class="btn btn-link btn-mail btn--landing-page by-copy-large-bold" href="mailto:openbydata@byte.bayern">Eine Nachricht schreiben</a>
       </div>
     </div>
   </SectionLandingPageBase>
@@ -51,25 +51,14 @@ export default defineComponent({
     width: 6rem;
     height: 6rem;
     border-radius: 50%;
-                background-color: #C4C4C4;
+    background-color: #C4C4C4;
 
-    &--one {
-      background: url('../../assets/img/face1.jpg') no-repeat;
-    }
-    &--two {
-      background: url('../../assets/img/face2.jpg') no-repeat;
-    }
-    // &--three {
-    //   background: url('../../assets/img/face3.jpg') no-repeat;
-    // }
-    &--four {
-      background: url('../../assets/img/face4.jpg') no-repeat;
-    }
-    &--five {
-      background: url('../../assets/img/face5.jpg') no-repeat;
+    @each $num, $img in (one: "face1", two: "face2", three: "face3", four: "face4", five: "face5") {
+      &--#{$num} {
+        background: url('../../assets/img/#{$img}.jpg') lightgray 50% / cover no-repeat;
+      }
     }
   }
-
 }
 
 .btn-mail {
