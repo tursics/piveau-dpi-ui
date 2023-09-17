@@ -7,7 +7,9 @@
       margin-top: 3rem;
       margin-bottom: 3rem;
     }
+  }
 
+  @media (max-width: map-get($grid-breakpoints, sm)) {
     & > div.bottom-margin img {
       margin-bottom: 3rem;
     }
