@@ -1,6 +1,17 @@
 <template>
-  <div class="bg-white">
+  <div class="bg-white my-0">
     <article class="by-static-info-page">
+      <div class="d-flex flex-column align-items-start back-button">
+        <a class="by-btn-tertiary-small-light by-link-light"
+           @click="$router.go(-1)"
+           type="button"
+           aria-label="Go back"
+        >
+          <img style="height: 24px; width: 24px !important; margin: 0;"
+               src="../assets/icon/icon-caretleft.svg"/>
+          <span class="by-copy-small-semibold">Zurück</span>
+        </a>
+      </div>
       <h1>Was macht gute Daten aus?</h1>
       <p>
         Um offene Daten bereitzustellen, bedarf es oft nicht viel Aufwand.
