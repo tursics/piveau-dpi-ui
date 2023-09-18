@@ -15,11 +15,10 @@
           <DatasetsFilters>
             <template #search-bar="{ query, bind, on, searchFn }">
               <form class="input-group" @submit="searchFn(query)">
-                <div class="input-group-prepend"><span class="input-group-text bg-transparent"><i class="material-icons align-bottom">search</i></span></div>
                 <input
                   v-bind="bind"
                   @input="on.input($event.target.value || '')"
-                  class="search-field form-control border-left-0"
+                  class="search-field form-control"
                   type="search"
                   :aria-label="($t('message.datasets.searchBar.placeholder'))"
                   :placeholder="($t('message.datasets.searchBar.placeholder'))"
