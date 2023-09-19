@@ -393,7 +393,7 @@
 export default {
   name: "Info",
   metaInfo() {
-    const title = "Daten Bereitstellen - open bydata";
+    const title = "Daten liefern - open bydata";
     return {
       titleTemplate(chunk) {
         return title;
