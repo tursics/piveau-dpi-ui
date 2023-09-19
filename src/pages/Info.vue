@@ -293,7 +293,7 @@
         <div class="d-inline-block">
           <a href="mailto:openbydata@byte.bayern "
              class="by-btn-primary-large-light mt-7 btn-mail">
-            Eine Nachricht Schreiben</a>
+            Eine Nachricht schreiben</a>
         </div>
       </div>
     </section>
@@ -348,7 +348,7 @@
           <div class="d-inline-block ">
             <a href="mailto:openbydata@byte.bayern "
                class="by-btn-primary-large-light mt-7 btn-mail">
-              Eine Nachricht Schreiben</a>
+              Eine Nachricht schreiben</a>
           </div>
         </div>
       </div>
