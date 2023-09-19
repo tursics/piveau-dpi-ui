@@ -177,48 +177,14 @@
           Typeform. Er verarbeitet Ihre personenbezogenen Daten in eigener Verantwortung.
         </p>
         <h4 class="by-heading-4 text-by-blue-100 mb-4">Cookies und ähnliche Technologien</h4>
-        <p class="text-by-neutral-100 by-copy-small-regular mb-4">
-          <ol class="mb-0 pl-4">
-            <li>Ein Teil unserer Online-Dienste erfordert es, dass wir sog. Cookies oder ähnliche
-              Technologien (zusammen: „Cookies") einsetzen. Cookies in diesem Sinne sind kleine
-              Dateien oder andere Technologien, die Informationen auf Ihrem Gerät speichern oder von
-              diesem erhalten, wenn Sie auf der Website surfen.<br><br>
-            </li>
-            <li>Rechtsgrundlage der Verarbeitung ist Art. 6 Abs. 1. S. 1 lit. a DSGVO.<br><br></li>
-            <li>Eine Liste der von uns genutzten Cookies, Beschreibungen der Zwecke der Cookies
-              sowie weitere Informationen zu den jeweiligen Cookies (z.B. die Speicherdauer) finden
-              Sie hier.<br><br>
-              <ul>
-                <li>cookie_consent_drupal – Speichert, ob das Banner für die Cookie-Zustimmung
-                  angezeigt werden soll. Speicherdauer: 3 Monate.
-                </li>
-              </ul>
-            </li>
-          </ol>
-          <br><br>
-          Sie können beim ersten Besuch unserer Website und dann jederzeit hier den Analyse-Cookie
-          akzeptieren oder ablehnen. Diese Einstellung wird auf Ihrem Computer oder mobilen Gerät
-          gespeichert. Sie müssen diese daher erneut vornehmen, wenn Sie Ihren Browserverlauf
-          löschen oder ein anderes Gerät oder einen anderen Internetbrowser verwenden.
-          <br><br>
-          <span v-if="matomo">Durch Klick auf den Button „Ablehnen“ können Sie ihre Einwilligung mit Wirkung für die
-            Zukunft widerrufen.</span>
-          <span v-else>Wenn Sie damit einverstanden sind, dass wir zu Analysezwecken Cookies setzen und die gewonnen Daten
-            verarbeiten,
-            klicken Sie bitte auf den Button "Zustimmen".
-            Sie können Ihre Einwilligung später jederzeit mit Wirkung für die Zukunft widerrufen.</span>
+        <p ref="cookieconsent" class="text-by-neutral-100 by-copy-small-regular mb-4">
         </p>
-          <button class="by-btn-primary-large-light " @click="matomoSwitch()">
-            <span class="mamoBtnP" v-if="matomo">Ablehnen</span>
-            <span class="mamoBtnP" v-else>Zustimmen</span>
-          </button>
       </div>
     </section>
   </article>
 </template>
 
 <script>
-import * as tinyCookie from 'tiny-cookie'; // eslint-disable-line
 
 export default {
   name: "PrivacyPolicy",
@@ -230,71 +196,19 @@ export default {
       },
     };
   },
-  data() {
-    return {
-      matomo: true,
-
-    };
-  },
-  methods: {
-    matomoSwitch() {
-      if (this.matomo) {
-        this.setCookie("cookie_consent_drupal", "0")
-        window._paq.push(['forgetConsentGiven'])
-        window._paq.push(['requireConsent']);
-      } else {
-        this.setCookie("cookie_consent_drupal", "2")
-        this.initMatomo();
-        window._paq.push(['rememberConsentGiven']);
-        //document.cookie = "noTracking=false; expires:" + new Date(+new Date + 864e5 * 256) + "";
-      }
-      this.matomo = !this.matomo;
-      //this.$router.go()
-    },
-    getCookie(cname) {
-      let name = cname + "=";
-      let decodedCookie = decodeURIComponent(document.cookie);
-      let ca = decodedCookie.split(';');
-      for (let i = 0; i < ca.length; i++) {
-        let c = ca[i];
-        while (c.charAt(0) === ' ') {
-          c = c.substring(1);
-        }
-        if (c.indexOf(name) === 0) {
-          return c.substring(name.length, c.length);
-        }
-      }
-      return "init";
-    },
-    setCookie(key, value) {
-
-      tinyCookie.set(`${key}`, `${value}`, {expires: "100D", secure: true});
-
-    },
-    initMatomo() {
-
-      console.log(this);
-      console.log(this.$parent);
-      console.log(this.$parent.matomoURL);
-      const u = this.$parent.matomoURL;
-      window._paq.push(['requireConsent']);
-      window._paq.push(['setTrackerUrl', `${u}matomo.php`]);
-      window._paq.push(['setSiteId', `${this.$parent.piwikId}`]);
-      const d = document;
-      const g = d.createElement('script');
-      const s = d.getElementsByTagName('script')[0];
-      g.type = 'text/javascript';
-      g.async = true;
-      g.defer = true;
-      g.src = `${u}matomo.js`;
-      s.parentNode.insertBefore(g, s);
-    }
-
-  },
   mounted() {
 
-    this.matomo = this.getCookie("cookie_consent_drupal") === "2";
-  }
+    // get cookieconsent ref as DOM element
+    const cookieconsent = this.$refs.cookieconsent;
 
+    if (cookieconsent) {
+      const script = document.createElement("script");
+      script.id = "CookieDeclaration";
+      script.src = "https://consent.cookiebot.com/afc1a878-666a-418b-a7e1-806178945ee3/cd.js";
+      script.type = "text/javascript";
+      script.async = true;
+      cookieconsent.appendChild(script);
+    }
+  }
 }
 </script>
