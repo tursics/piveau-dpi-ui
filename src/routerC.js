@@ -328,6 +328,73 @@ if (host.startsWith('open') || host.startsWith('odb') || host.startsWith('localh
       meta: {
         title,
       },
+    },
+    {
+      path: '/datasets/:ds_id',
+      component: DatasetDetails,
+      children: [
+        {
+          path: '',
+          name: 'DatasetDetailsDataset',
+          components: {
+            datasetDetailsSubpages: BayernDatasetDetailsDataset,
+          },
+          meta: {
+            title,
+          },
+        },
+        {
+          path: 'categories',
+          name: 'DatasetDetailsCategories',
+          components: {
+            datasetDetailsSubpages: DatasetDetailsCategories,
+          },
+          meta: {
+            title,
+          },
+        },
+        {
+          path: 'similarDatasets',
+          name: 'DatasetDetailsSimilarDatasets',
+          components: {
+            datasetDetailsSubpages: DatasetDetailsSimilarDatasets,
+          },
+          meta: {
+            title,
+          },
+        },
+        {
+          path: 'quality',
+          name: 'DatasetDetailsQuality',
+          components: {
+            datasetDetailsSubpages: DatasetDetailsQuality,
+          },
+          meta: {
+            title,
+          },
+        },
+        // {
+        //   path: 'activityStream',
+        //   name: 'DatasetDetailsActivityStream',
+        //   component: {
+        //     datasetDetailsSubpages: DatasetDetailsActivityStream,
+        //   },
+        //   meta: {
+        //     title,
+        //   },
+        // },
+        // {
+        //   path: 'distributions/:dist_id',
+        //   name: 'DistributionDetails',
+        //   component: DistributionDetails,
+        //   meta: {
+        //     title,
+        //   },
+        // },
+      ],
+      meta: {
+        title,
+      },
     }
   ]
 }
