@@ -10,9 +10,9 @@
                     target="_blank"
                     rel="dcat:distribution noopener"
                     @after-click="$emit('trackGoto')">
-                    {{ "Download Link" }}
-          </app-link>
-          <img src="../../../../assets/icon/icon-arrow-square-out-neutral.svg" alt="Download Icon" />
+                    {{ "Zum Download" }}
+                    <img class="ml-2" src="../../../../assets/icon/icon-arrow-square-out-neutral.svg" alt="Download Icon" />
+                  </app-link>
         </button>
         <!-- DownloadURLs button(s) -->
         <button class="by-btn-primary-medium-light"
@@ -24,9 +24,9 @@
                     :to="replaceHttp(downloadURL)"
                     target="_blank"
                     @after-click="$emit('trackGoto')">
-              {{ "Download Link" }}
-          </app-link>
-          <img src="../../../../assets/icon/icon-arrow-square-out-neutral.svg" alt="Download Icon" />
+              {{ "Zum Download" }}
+              <img class="ml-2" src="../../../../assets/icon/icon-arrow-square-out-neutral.svg" alt="Download Icon" />
+            </app-link>
         </button>
     </div>
   </div>
