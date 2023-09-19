@@ -1,7 +1,7 @@
 <template>
     <!-- HEADER -->
     <div class="dsd-header">
-      <dataset-details-header-title/>
+      <dataset-details-header-title :previous-route="previousRoute"/>
       <div class="d-flex flex-column flex-nowrap justify-content-between">
         <dataset-details-header-catalogue class="mb-5"/>
         <div class="d-flex dsd-header-properties by-copy-small-regular mb-5">
@@ -48,6 +48,12 @@
         DatasetDetailsHeaderTitle,
         DatasetDate,
         AppLink,
+      },
+      props: {
+        previousRoute: {
+          type: Object,
+          default: () => {}
+        }
       },
       dependencies: 'DatasetService',
       data() {
