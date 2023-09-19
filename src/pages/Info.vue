@@ -3,7 +3,7 @@
     <section class="px-7 px-xl-9 py-14 m-0">
       <div style="max-width:1280px" class="mx-auto">
         <h1 class="by-heading-2 text-by-blue-100 mb-5">Daten bereitstellen</h1>
-        <p class="mb-0 by-copy-large-semibold text-by-neutral-100">Daten sind die Basis für Ideen,
+        <p class="restrict-max-width mb-0 by-copy-large-semibold text-by-neutral-100">Daten sind die Basis für Ideen,
           Produkte
           und Services, die Mehrwert für uns alle schaffen. Wir unterstützen die bayerische
           Verwaltung
