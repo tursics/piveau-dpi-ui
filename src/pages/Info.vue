@@ -2,8 +2,8 @@
   <article class="px-0 py-0 my-0">
     <section class="px-7 px-xl-9 py-14 m-0">
       <div style="max-width:1280px" class="mx-auto">
-        <h1 class="by-heading-2 text-by-blue-100 mb-5">Daten bereitstellen</h1>
-        <p class="mb-0 by-copy-large-semibold text-by-neutral-100">Daten sind die Basis für Ideen,
+        <h1 class="by-heading-2 text-by-blue-100 mb-5">Daten liefern</h1>
+        <p class="restrict-max-width mb-0 by-copy-large-semibold text-by-neutral-100">Daten sind die Basis für Ideen,
           Produkte
           und Services, die Mehrwert für uns alle schaffen. Wir unterstützen die bayerische
           Verwaltung
@@ -15,8 +15,7 @@
       <div style="max-width:1280px" class="mx-auto">
         <h2 class="by-heading-2 text-by-blue-100">Ein erster Einstieg</h2>
         <p class="restrict-max-width text-by-neutral-100 by-copy-large-regular mb-9">
-          Noch nicht mit Open Data beschäftigt? Diese Artikel sollten helfen, einen ersten Überblick
-          zu den wichtigsten Themen zu bekommen.
+          Lieber ein persönliches Gespräch? Wir beraten gerne zu allen Themen rund um Open Data - auch individuell.
         </p>
         <div class="row">
           <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 mb-3 mt-0">
@@ -292,7 +291,7 @@
           Product Owner für Open Data
         </p>
         <div class="d-inline-block">
-          <a href="mailto:open-data@byte.bayern"
+          <a href="mailto:openbydata@byte.bayern "
              class="by-btn-primary-large-light mt-7 btn-mail">
             Eine Nachricht Schreiben</a>
         </div>
@@ -347,7 +346,7 @@
         </div>
         <div class="text-left text-md-center">
           <div class="d-inline-block ">
-            <a href="mailto:open-data@byte.bayern"
+            <a href="mailto:openbydata@byte.bayern "
                class="by-btn-primary-large-light mt-7 btn-mail">
               Eine Nachricht Schreiben</a>
           </div>
