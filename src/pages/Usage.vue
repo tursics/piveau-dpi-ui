@@ -4,7 +4,7 @@
       <div style="max-width:1280px" class="mx-auto">
         <h1 class="by-heading-2 text-by-blue-100 mb-5">Daten nutzen</h1>
         <p class="by-copy-large-semibold text-by-neutral-100 mb-0 restrict-max-width-xl">
-          Um es Allen zu ermöglichen, auch automatisiert auf Bayerns offene Daten zuzugreifen,
+          Um es allen zu ermöglichen, auch automatisiert auf Bayerns offene Daten zuzugreifen,
           bieten
           wir frei verfügbare Schnittstellen (APIs) an.
         </p>
