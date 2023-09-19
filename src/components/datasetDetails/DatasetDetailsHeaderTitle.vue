@@ -1,41 +1,46 @@
 <template>
-    <div class="d-flex flex-column align-items-start px-0 dsd-header-title">
-      <button class="dsd-back-button by-btn-tertiary-small-light mb-5"
-          @click="$router.go(-1)"
-          type="button"
-          aria-label="Previous"
-          >
-          <img class="" src="../../assets/icon/icon-caretleft.svg"/>
-          <span>Zurück</span>
-        </button>
-      <div class="d-lg-block dsd-title-tag">
-        <span class="by-copy-small-regular text-by-blue-100">
-          {{$t('message.metadata.dataset').toUpperCase()}}
-        </span>
-      </div>
-      <h1 class="by-heading-2 text-by-blue-100 dataset-details-title" data-cy="dataset-title">{{ getTranslationFor(getTitle, $route.query.locale, getLanguages) }}</h1>
+  <div class="d-flex flex-column align-items-start px-0 dsd-header-title">
+    <button v-if="previousRouteName" class="dsd-back-button by-btn-tertiary-small-light mb-5" @click="$router.go(-1)" type="button"
+      aria-label="Previous">
+      <img class="" src="../../assets/icon/icon-caretleft.svg" />
+      <span>Zurück</span>
+    </button>
+    <div class="d-lg-block dsd-title-tag">
+      <span class="by-copy-small-regular text-by-blue-100">
+        {{ $t('message.metadata.dataset').toUpperCase() }}
+      </span>
     </div>
-  </template>
+    <h1 class="by-heading-2 text-by-blue-100 dataset-details-title" data-cy="dataset-title">{{ getTranslationFor(getTitle,
+      $route.query.locale, getLanguages) }}</h1>
+  </div>
+</template>
   
-  <script>
-  import {getTranslationFor} from "@piveau/piveau-hub-ui-modules";
-  import {mapGetters} from "vuex";
-  
-  export default {
-    name: "DatasetDetailsHeaderTitle",
-    methods: {
-      getTranslationFor
-    },
-    computed: {
-      ...mapGetters('datasetDetails', [
-        'getLanguages',
-        'getTitle',
-      ]),
+<script>
+import { getTranslationFor } from "@piveau/piveau-hub-ui-modules";
+import { mapGetters } from "vuex";
+
+export default {
+  name: "DatasetDetailsHeaderTitle",
+  props: {
+    previousRoute: {
+      type: Object,
+      default: () => {}
     }
-  }
-  </script>
+  },
+  methods: {
+    getTranslationFor
+  },
+  computed: {
+    ...mapGetters('datasetDetails', [
+      'getLanguages',
+      'getTitle',
+    ]),
+    previousRouteName() {
+      return this.previousRoute ? this.previousRoute.name : null;
+    },
+  },
+};
+</script>
   
-  <style scoped lang="scss">
-  
-  </style>
+<style scoped lang="scss"></style>
   

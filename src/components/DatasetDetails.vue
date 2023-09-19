@@ -7,7 +7,7 @@
     <!-- Navigation not wanted from bayern -->
     <!-- <dataset-details-navigation v-if="topTitle" :dataset-id="getID"/> -->
     <div class="by-dataset-details-content-container container-fluid mb-5 pt-1 content dsd-content">
-        <dataset-details-header />
+        <dataset-details-header :previous-route="previousRoute"/>
         <!-- <dataset-details-navigation v-if="!topTitle" :dataset-id="getID"/> -->
         <router-view name="datasetDetailsSubpages"></router-view>
     </div>
@@ -37,7 +37,8 @@
     },
     data() {
       return {
-        topTitle: this.$env.content.datasetDetails.header.navigation === "top"
+        topTitle: this.$env.content.datasetDetails.header.navigation === "top",
+        previousRoute: null,
       };
     },
     props: {
@@ -59,6 +60,12 @@
       getRepresentativeLocaleOf,
       getTranslationFor,
     },
+    beforeRouteEnter(to, from, next) {
+      console.log('beforeRouteEnter', to, from);	
+      next(vm => {
+        vm.previousRoute = from;
+      })
+    }
   };
   </script>
 
