@@ -291,7 +291,7 @@
           Product Owner für Open Data
         </p>
         <div class="d-inline-block">
-          <a href="mailto:open-data@byte.bayern"
+          <a href="mailto:openbydata@byte.bayern "
              class="by-btn-primary-large-light mt-7 btn-mail">
             Eine Nachricht Schreiben</a>
         </div>
@@ -346,7 +346,7 @@
         </div>
         <div class="text-left text-md-center">
           <div class="d-inline-block ">
-            <a href="mailto:open-data@byte.bayern"
+            <a href="mailto:openbydata@byte.bayern "
                class="by-btn-primary-large-light mt-7 btn-mail">
               Eine Nachricht Schreiben</a>
           </div>
