@@ -17,6 +17,9 @@
           Aktuell bietet open bydata drei verschiedene APIs an – ohne Anmeldung oder Registrierung.
           <br>
           Lass uns gerne wissen, für welche Projekte du die Schnittstellen nutzt!
+          <br>
+          <br>
+          Um deinen Einstieg mit unseren APIs so einfach wie möglich zu machen, haben wir <a href="https://github.com/byte-bayern/API-Examples-OpenByData" target="_blank">Jupyter Notebooks für einen Quick Start</a> geschrieben.
         </p>
         <div class="row">
           <div class="col-xs-12 col-xl-4 mb-7 mb-xl-0">
