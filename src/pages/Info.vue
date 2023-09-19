@@ -15,7 +15,8 @@
       <div style="max-width:1280px" class="mx-auto">
         <h2 class="by-heading-2 text-by-blue-100">Ein erster Einstieg</h2>
         <p class="restrict-max-width text-by-neutral-100 by-copy-large-regular mb-9">
-          Lieber ein persönliches Gespräch? Wir beraten gerne zu allen Themen rund um Open Data - auch individuell.
+          Noch nicht mit Open Data beschäftigt? Diese Artikel sollten helfen, einen ersten Überblick
+          zu den wichtigsten Themen zu bekommen.
         </p>
         <div class="row">
           <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 mb-3 mt-0">
@@ -141,8 +142,7 @@
       <div style="max-width:1280px" class="mx-auto">
         <h2 class="by-heading-2 text-by-blue-100">Wir beraten gern!</h2>
         <p class="restrict-max-width mt-2 text-by-neutral-100 by-copy-large-regular mb-9">
-          Noch nicht mit Open Data beschäftigt? Diese Artikel sollten helfen, einen ersten Überblick
-          zu den wichtigsten Themen zu bekommen.
+          Lieber ein persönliches Gespräch? Wir beraten gerne zu allen Themen rund um Open Data - auch individuell.
         </p>
         <div class="row">
           <div class="col-xs-12 col-xl-4 px-3 mb-3 mt-0 my-xl-0">
@@ -293,7 +293,7 @@
         <div class="d-inline-block">
           <a href="mailto:openbydata@byte.bayern "
              class="by-btn-primary-large-light mt-7 btn-mail">
-            Eine Nachricht Schreiben</a>
+            Eine Nachricht schreiben</a>
         </div>
       </div>
     </section>
@@ -348,7 +348,7 @@
           <div class="d-inline-block ">
             <a href="mailto:openbydata@byte.bayern "
                class="by-btn-primary-large-light mt-7 btn-mail">
-              Eine Nachricht Schreiben</a>
+              Eine Nachricht schreiben</a>
           </div>
         </div>
       </div>
