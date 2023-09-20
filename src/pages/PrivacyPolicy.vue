@@ -196,12 +196,15 @@ export default {
       },
     };
   },
-  mounted() {
+mounted() {
+  // get cookieconsent ref as DOM element
+  const cookieconsent = this.$refs.cookieconsent;
 
-    // get cookieconsent ref as DOM element
-    const cookieconsent = this.$refs.cookieconsent;
-
-    if (cookieconsent) {
+  if (cookieconsent) {
+    const existingScript = document.getElementById("CookieDeclaration");
+    
+    // If you just want to skip appending if it exists:
+    if (!existingScript) {
       const script = document.createElement("script");
       script.id = "CookieDeclaration";
       script.src = "https://consent.cookiebot.com/afc1a878-666a-418b-a7e1-806178945ee3/cd.js";
@@ -210,5 +213,7 @@ export default {
       cookieconsent.appendChild(script);
     }
   }
+}
+
 }
 </script>
