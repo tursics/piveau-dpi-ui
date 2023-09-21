@@ -167,7 +167,7 @@
                     und zu Möglichkeiten, mitzumachen.
                   </p>
                   <div class="d-flex">
-                    <a href="https://outlook.office365.com/book/openbydataErstgesprch@byte.bayern/?ae=true" class="by-btn-primary-large-light by-copy-large-semibold">Buchen</a>
+                    <a href="mailto:openbydata@byte.bayern?subject=Quick%20Start%20Open%20Data&body=Guten%20Tag%2C%0D%0A%0D%0Aich%20bzw.%20wir%20sind%20daran%20interessiert%2C%20einen%20ersten%20%C3%9Cberblick%20zu%20Open%20Data%20und%20weiteren%20hiermit%20verbundenen%20M%C3%B6glichkeiten%20zu%20bekommen.%0D%0A%0D%0AEin%20m%C3%B6glicher%20Terminvorschlag%20w%C3%A4re%3A%0D%0A%5Bbitte%20hier%20einf%C3%BCgen%5D%0D%0A%0D%0AGesch%C3%A4ftszeiten%20der%20openbydata%20Gesch%C3%A4ftsstelle%20f%C3%BCr%20Beratungen%3A%0D%0ADi%2C%209%3A30-11%3A00%0D%0ADi%2C%2011%3A00-12%3A30%0D%0ADo%2C%2013%3A00-15%3A00%0D%0A%0D%0AFreundliche%20Gr%C3%BC%C3%9Fe%0D%0A" class="by-btn-primary-large-light by-copy-large-semibold">Buchen</a>
                   </div>
                 </div>
                 <div class="col-xs-12 px-0 pl-md-4 px-xl-0 col-md-6 col-xl-12">
@@ -204,7 +204,7 @@
                     Beratung zur Festlegung
                     einer Lizenz, um die eigenen Daten sicher nachnutzbar zu machen.</p>
                   <div class="d-flex">
-                    <a href="https://outlook.office365.com/book/openbydataLizenzberatung@byte.bayern/" class="by-btn-primary-large-light by-copy-large-semibold">Buchen</a>
+                    <a href="mailto:openbydata@byte.bayern?subject=Lizenzen%20%26%20Daten&body=Guten%20Tag%2C%0D%0A%0D%0Aich%20bzw.%20wir%20sind%20an%20einer%20Beratung%20zur%20Festlegung%20einer%20Lizenz%2C%20um%20die%20eigenen%20Daten%20sicher%20nachnutzbar%20zu%20machen%2C%20interessiert.%0D%0A%0D%0AEin%20m%C3%B6glicher%20Terminvorschlag%20w%C3%A4re%3A%0D%0A%5Bbitte%20hier%20einf%C3%BCgen%5D%0D%0A%0D%0AGesch%C3%A4ftszeiten%20der%20openbydata%20Gesch%C3%A4ftsstelle%20f%C3%BCr%20Beratungen%3A%0D%0ADi%2C%209%3A30-11%3A00%0D%0ADi%2C%2011%3A00-12%3A30%0D%0ADo%2C%2013%3A00-15%3A00%0D%0A%0D%0AFreundliche%20Gr%C3%BC%C3%9Fe%0D%0A" class="by-btn-primary-large-light by-copy-large-semibold">Buchen</a>
                   </div>
                 </div>
                 <div class="col-xs-12 px-0 pl-md-4 px-xl-0 col-md-6 col-xl-12">
@@ -244,7 +244,7 @@
                     veröffentlichen.
                   </p>
                   <div class="d-flex">
-                    <a href="https://outlook.office365.com/book/openbydataMetadatenerfassung@byte.bayern/" class="by-btn-primary-large-light by-copy-large-semibold">Buchen</a>
+                    <a href="mailto:openbydata@byte.bayern?subject=Datenbereitstellung%20%26%20-qualit%C3%A4t&body=Guten%20Tag%2C%0D%0A%0D%0Aich%20bzw.%20wir%20sind%20daran%20interessiert%2C%20einen%20Einblick%20zu%20bekommen%2C%20wie%20gute%20Daten%20automatisiert%20oder%20manuell%20ver%C3%B6ffentlicht%20werden%20k%C3%B6nnen.%0D%0A%0D%0AEin%20m%C3%B6glicher%20Terminvorschlag%20w%C3%A4re%3A%0D%0A%5Bbitte%20hier%20einf%C3%BCgen%5D%0D%0A%0D%0AGesch%C3%A4ftszeiten%20der%20openbydata%20Gesch%C3%A4ftsstelle%20f%C3%BCr%20Beratungen%3A%0D%0ADi%2C%209%3A30-11%3A00%0D%0ADi%2C%2011%3A00-12%3A30%0D%0ADo%2C%2013%3A00-15%3A00%0D%0A%0D%0AFreundliche%20Gr%C3%BC%C3%9Fe%0D%0A" class="by-btn-primary-large-light by-copy-large-semibold">Buchen</a>
                   </div>
                 </div>
                 <div class="col-xs-12 px-0 pl-md-4 px-xl-0 col-md-6 col-xl-12">
