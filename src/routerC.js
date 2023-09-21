@@ -47,6 +47,7 @@ import Usage from "@/pages/Usage.vue";
 import TermsOfUse from "@/pages/TermsOfUse.vue";
 
 
+
 Vue.use(Router);
 
 const title = GLUE_CONFIG.metadata.title;
