@@ -35,15 +35,15 @@
     <div class="stats-container">
       <div class="stats-stack">
         <div class="stat">
-          <span class="stat-value by-heading-1">750+</span>
+          <span class="stat-value by-heading-1">1100+</span>
           <span class="stat-desc by-copy-large-bold">Verfügbare Datensätze</span>
         </div>
         <div class="stat">
-          <span class="stat-value by-heading-1">1500+</span>
+          <span class="stat-value by-heading-1">2000+</span>
           <span class="stat-desc by-copy-large-bold">Distributionen</span>
         </div>
         <div class="stat">
-          <span class="stat-value by-heading-1">20+</span>
+          <span class="stat-value by-heading-1">40+</span>
           <span class="stat-desc by-copy-large-bold">Datenbereitsteller</span>
         </div>
       </div>
@@ -70,7 +70,7 @@
           </p>
           <router-link :to="{ name: 'API' }"
              class="by-btn-secondary-large-dark">Zur
-            API Dokumentation</router-link>
+            API-Dokumentation</router-link>
         </div>
       </div>
     </div>
@@ -79,6 +79,9 @@
         <video controls>
           <source src="../../assets/OpenDataExplainer.mp4" type="video/mp4">
         </video>
+      </div>
+      <div class="mt-4 w-100 text-center">
+        <a href="https://www.youtube.com/watch?v=2CAHrrSKo9M" target="_blank">Video auf Youtube sehen</a>
       </div>
     </div>
   </SectionLandingPageBase>
@@ -115,7 +118,7 @@ export default defineComponent({
         description: 'Freiflächen, die die Eigentümer für die Errichtung von Photovoltaik-Anlagen für Dritte zur Verfügung stellen.',
         to: {
           name: 'DatasetDetailsDataset',
-          params: {'ds_id': 'c16717f4-a6fa-4632-bd68-87cb73ce992a'}
+          params: {'ds_id': 'c16717f4-a6fa-4632-bd68-87cb73ce992a~~1'}
         }
       },
       {
@@ -125,18 +128,18 @@ export default defineComponent({
         description: 'Blockmodell anhand 15 Attributen im Level of Detail 2 (LoD2) für bayerische Gebäude.',
         to: {
           name: 'DatasetDetailsDataset',
-          params: {'ds_id': 'c6a7f0be-35b7-43a5-8dc2-458fe913821c'}
+          params: {'ds_id': 'c6a7f0be-35b7-43a5-8dc2-458fe913821c~~1'}
         }
       }
     ]);
 
     const vizData = ref([
-      {value: 475, short: 'ENVI', long: 'Umwelt'},
-      {value: 229, short: 'GOVE', long: 'Regierung und öffentlicher Sektor'},
+      {value: 476, short: 'ENVI', long: 'Umwelt'},
+      {value: 553, short: 'GOVE', long: 'Regierung und öffentlicher Sektor'},
       {value: 172, short: 'REGI', long: 'Regionen und Städte'},
       {value: 327, short: 'TECH', long: 'Wissenschaft und Technologie'},
       {value: 120, short: 'ENER', long: 'Energie'},
-      {value: 119, short: 'TRAN', long: 'Verkehr'},
+      {value: 121, short: 'TRAN', long: 'Verkehr'},
       {
         value: 68,
         short: 'AGRI',
