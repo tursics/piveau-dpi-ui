@@ -37,7 +37,7 @@
                 Überblick benötigt wird.
               </p>
               <div class="d-flex mt-auto">
-                <a href="/api/hub/search" class="by-btn-secondary-large-light">
+                <a href="/api/hub/search/" class="by-btn-secondary-large-light">
                   Zur Search-API
                 </a>
               </div>
@@ -58,7 +58,7 @@
                 löschen.
               </p>
               <div class="d-flex mt-auto">
-                <a href="/api/hub/repo"
+                <a href="/api/hub/repo/"
                    class="by-btn-secondary-large-light">
                   Zur Repo-API</a>
               </div>
@@ -100,7 +100,7 @@
         <div class="d-flex">
           <a href="mailto:open-data@byte.bayern"
              class="by-btn-primary-large-light mt-7 btn-mail">
-            Eine Nachricht Schreiben</a>
+            Eine Nachricht schreiben</a>
         </div>
       </div>
     </section>
