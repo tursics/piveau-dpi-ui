@@ -1,6 +1,6 @@
 .back-button {
   margin-top: 10px;
-
+  margin-left: -24px;
   @media (min-width: map-get($grid-breakpoints, md)) {
     margin-top: 50px;
   }
