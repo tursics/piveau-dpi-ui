@@ -20,7 +20,7 @@
         </p>
         <div class="row">
           <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 mb-3 mt-0">
-            <a href="/info/definition">
+            <router-link :to="`/info/definition`">
             <div class="h-100 bg-white d-flex flex-column justify-content-between">
               <div>
                 <div
@@ -41,15 +41,15 @@
                 <p class="by-copy-small-regular text-by-neutral-60 mb-3">
                   4 Min. Lesezeit
                 </p>
-                <a href="/info/definition" class="by-copy-large-regular text-by-blue-80">
+                <router-link :to="`/info/definition`" class="by-copy-large-regular text-by-blue-80">
                   Artikel lesen
-                </a>
+                </router-link>
               </div>
             </div>
-          </a>
+          </router-link>
           </div>
           <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 my-3 mt-md-0">
-            <a href="/info/licenses">
+            <router-link :to="`/info/licenses`">
               <div class="h-100 bg-white d-flex flex-column justify-content-between">
                 <div>
                   <div
@@ -71,15 +71,15 @@
                   <p class="by-copy-small-regular text-by-neutral-60 mb-3">
                     6 Min. Lesezeit
                   </p>
-                  <a href="/info/licenses" class="by-copy-large-regular text-by-blue-80">
+                  <router-link :to="`/info/licenses`" class="by-copy-large-regular text-by-blue-80">
                     Artikel lesen
-                  </a>
+                  </router-link>
                 </div>
               </div>
-            </a>
+            </router-link>
           </div>
           <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 my-3 mb-md-0">
-            <a href="/info/metadata">
+            <router-link :to="`/info/metadata`">
               <div class="h-100 bg-white d-flex flex-column justify-content-between">
                 <div>
                   <div
@@ -100,15 +100,15 @@
                   <p class="by-copy-small-regular text-by-neutral-60 mb-3">
                     4 Min. Lesezeit
                   </p>
-                  <a href="/info/metadata" class="by-copy-large-regular text-by-blue-80">
+                  <router-link :to="`/info/metadata`" class="by-copy-large-regular text-by-blue-80">
                     Artikel lesen
-                  </a>
+                  </router-link>
                 </div>
               </div>
-            </a>
+            </router-link>
           </div>
           <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 mt-3 mb-md-0">
-            <a href="/info/provisioning">
+            <router-link :to="`/info/provisioning`">
               <div class="h-100 bg-white d-flex flex-column justify-content-between">
                 <div>
                   <div
@@ -128,12 +128,12 @@
                   <p class="by-copy-small-regular text-by-neutral-60 mb-3">
                     4 Min. Lesezeit
                   </p>
-                  <a href="/info/provisioning" class="by-copy-large-regular text-by-blue-80">
+                  <router-link :to="`/info/provisioning`" class="by-copy-large-regular text-by-blue-80">
                     Artikel lesen
-                  </a>
+                  </router-link>
                 </div>
               </div>
-            </a>
+            </router-link>
           </div>
         </div>
       </div>
