@@ -80,9 +80,6 @@
           <source src="../../assets/OpenDataExplainer.mp4" type="video/mp4">
         </video>
       </div>
-      <div class="mt-4 w-100 text-center">
-        <a href="https://www.youtube.com/watch?v=2CAHrrSKo9M" target="_blank">Video auf Youtube sehen</a>
-      </div>
     </div>
   </SectionLandingPageBase>
 </template>
