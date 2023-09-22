@@ -176,7 +176,7 @@
                     Inhalt</p>
                   <ul class="content-list">
                     <li>Überblick zu Open Data</li>
-                    <li>Vorteile der Dateveröffentlichung</li>
+                    <li>Vorteile der Datenveröffentlichung</li>
                     <li>Vorstellung unserer Beratungsangebote</li>
                     <li>Präsentation der eigenen Open-Data-Präsenz</li>
                     <li>Individuelle Beratung und Fragen</li>
