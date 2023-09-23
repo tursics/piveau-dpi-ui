@@ -48,7 +48,7 @@
         <p class="text-by-neutral-100 by-copy-small-regular mb-9">
           Der technische Betrieb unserer Datenverarbeitungssysteme erfolgt durch:<br><br>
 
-          Daten-Kompetenzzentrum Städte und Regionen DKSR GmbHAm Karlsbad 16, D10785 Berlin als
+          Daten-Kompetenzzentrum Städte und Regionen DKSR GmbH, Am Karlsbad 16, D10785 Berlin als
           Auftragsverarbeiter<br><br>
 
           mit Nutzung der Google Cloud Platform, Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland<br><br>
