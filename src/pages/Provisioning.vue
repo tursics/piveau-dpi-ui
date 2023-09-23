@@ -44,7 +44,7 @@
         <li>
           <b>1 Stern:</b> Der wichtigste Punkt ist, dass die Daten unter einer offenen Lizenz vorliegen,
           die es anderen erlaubt, sie frei zu nutzen, zu verändern und weiterzuverbreiten.
-          Mehr Dazu finden Sie in unserem <a href="/info/licences">Beitrag über Lizenzen</a>.
+          Mehr Dazu finden Sie in unserem <a href="/info/licenses">Beitrag über Lizenzen</a>.
         </li>
         <li>
           <b>2 Sterne:</b> Die Daten liegen in einem strukturierten Format vor.
