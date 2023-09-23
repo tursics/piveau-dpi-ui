@@ -51,8 +51,7 @@
           Daten-Kompetenzzentrum Städte und Regionen DKSR GmbHAm Karlsbad 16, D10785 Berlin als
           Auftragsverarbeiter<br><br>
 
-          mit Nutzung der Open Telekom CloudT-Systems International GmbHHahnstraße 43dD-60528
-          Frankfurt am Main<br><br>
+          mit Nutzung der Google Cloud Platform, Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland<br><br>
 
           Gegebenenfalls werden Ihre Daten an die zuständigen Aufsichts- und
           Rechnungsprüfungsbehörden zur Wahrnehmung der jeweiligen Kontrollrechte
