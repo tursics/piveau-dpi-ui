@@ -98,7 +98,7 @@
           einfach eine Mail und wir schauen, wie wir helfen können.
         </p>
         <div class="d-flex">
-          <a href="mailto:open-data@byte.bayern"
+          <a href="mailto:openbydata@byte.bayern"
              class="by-btn-primary-large-light mt-7 btn-mail">
             Eine Nachricht schreiben</a>
         </div>
