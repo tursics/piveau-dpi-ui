@@ -109,7 +109,7 @@
         Bevor man offene Daten bereitstellt, gibt es noch ein paar Punkte, die man beachten sollte.
         Am wichtigsten ist, dass die Daten frei nutzbar sind und weiterverarbeitet werden können,
         was durch offene Lizenzen geregelt wird. Dies wird durch in unserem
-        <a href="/info/licences">gesonderten Beitrag</a> genauer erklärt.
+        <a href="/info/licenses">gesonderten Beitrag</a> genauer erklärt.
         Ein weiterer Faktor ist die technische Umsetzung. Wichtig ist zum Beispiel,
         dass die Daten maschinenlesbar sind und so automatisiert verarbeitet werden können.
         Auch für dieses Thema haben wir <a href="/info/provisioning">einen Beitrag</a> vorbereitet.
