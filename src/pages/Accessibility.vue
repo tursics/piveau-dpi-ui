@@ -14,7 +14,7 @@
           E-Government-Verordnung
           (BayEGovV).
           Diese Erklärung zur Barrierefreiheit gilt für den Internetauftritt unter <a
-          href="https://opendata.bayern/">https://opendata.bayern</a>.
+          href="https://open.bydata.de/">https://open.bydata.de</a>.
         </p>
       </div>
     </section>
