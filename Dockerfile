@@ -2,7 +2,9 @@ FROM nginx:alpine
 
 EXPOSE 8080
 ADD dist /usr/share/nginx/html/
+COPY default.nginx.conf /etc/nginx/nginx.conf
 COPY nginx.vh.default.conf /etc/nginx/conf.d/default.conf
+
 
 # The following steps are needed because of the OpenShift security constraints
 # Create some temp folders for later permission granting and
