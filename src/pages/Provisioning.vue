@@ -44,7 +44,7 @@
         <li>
           <b>1 Stern:</b> Der wichtigste Punkt ist, dass die Daten unter einer offenen Lizenz vorliegen,
           die es anderen erlaubt, sie frei zu nutzen, zu verändern und weiterzuverbreiten.
-          Mehr Dazu finden Sie in unserem <a href="/info/licenses">Beitrag über Lizenzen</a>.
+          Mehr Dazu finden Sie in unserem <router-link :to="`/info/licenses`">Beitrag über Lizenzen</router-link>.
         </li>
         <li>
           <b>2 Sterne:</b> Die Daten liegen in einem strukturierten Format vor.
@@ -52,7 +52,7 @@
           und somit leichter verarbeitet werden können.
           Ein Beispiel dafür ist das Anlegen einer Tabelle anstelle eines eingescannten Bildes.
           Am besten dafür geeignet sind maschinenlesbare Formate.
-          Mehr Informationen dazu finden sie auch in unserem <a href="/info/metadata">gesonderten Beitrag</a>.
+          Mehr Informationen dazu finden sie auch in unserem <router-link :to="`/info/metadata`">gesonderten Beitrag</router-link>.
         </li>
         <li>
           <b>3 Sterne:</b> Die Daten werden in einem offenen Format zur Verfügung gestellt.

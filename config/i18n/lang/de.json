@@ -1901,7 +1901,7 @@
             "catalog": "Ein Katalog oder ein Repository, in dem Datensätze und Dienste gespeichert sind. Ein Katalog stellt in erster Linie ein Portal dar, auf dem die Datensätze erfasst werden.",
             "settings": "Entscheiden Sie, ob Ihre Filterauswahl exklusiv ist oder nicht. Wenn Sie wählen, müssen alle Suchergebnisse mit allen Filtern übereinstimmen. Oder bedeutet, dass mindestens ein Filter übereinstimmen muss.",
             "categories": "Eine Kategorie von Datensätzen, die ein gemeinsames Thema haben.",
-            "publisher": "Ein Verlag ist eine Einrichtung (z. B. Organisation), die für die Bereitstellung des Datensatzes verantwortlich ist.",
+            "publisher": "Ein Datenbereitsteller ist eine Einrichtung (z. B. Organisation), die für die Bereitstellung des Datensatzes verantwortlich ist.",
             "keywords": "Stichwörter sind Ideen und Themen, die den Inhalt definieren."
         },
         "userQueries": {

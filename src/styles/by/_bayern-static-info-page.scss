@@ -21,6 +21,7 @@
     @extend .by-heading-2;
     margin-top: 24px;
     margin-bottom: 80px;
+    color: $by-blue-100;
   }
 
   h2 {
@@ -73,7 +74,7 @@
   }
 
   p {
-    @extend .by-copy-large-regular;
+    @extend .by-copy-small-regular;
     margin-top: 16px;
   }
 
@@ -94,6 +95,9 @@
   .callout > h4:first-child,
   .callout > h5:first-child {
     margin-top: 0;
+  }
+  .callout >p:last-child{
+    margin-bottom: 0;
   }
 
 
