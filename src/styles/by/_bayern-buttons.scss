@@ -46,6 +46,7 @@ $by-btn-paddings: (
   padding: map-get($map: $by-btn-paddings, $key: $size) !important;
   color: map-get($map: $by-btn-text-colors, $key: "#{$type}-#{$theme}") !important;
   background-color: map-get($map: $by-btn-background-colors, $key: "#{$type}-#{$theme}") !important;
+  z-index: 1;
 
   &:disabled {
     opacity: 60% !important;
