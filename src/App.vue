@@ -67,7 +67,10 @@ export default {
   metaInfo() {
     return {
       titleTemplate: (chunk) => {
-        return chunk ? `${chunk} - ${this.baseTitle}` : this.baseTitle;
+        const hasCatalogId = Boolean(getSubdomainCatalogIdFromUrl(window.location.href));
+        const titleChunk = chunk ? `${chunk} - ${this.baseTitle}` : this.baseTitle;
+
+        return hasCatalogId ? this.baseTitle : titleChunk;
       },
       meta: [
         { name: 'description', vmid: 'description', content: 'Open Data Bayern - freie Datensätze aus Bayern und Unterstützung für die Verwaltung, um noch mehr Daten zu teilen.' },
@@ -106,8 +109,10 @@ export default {
     },
 
     baseTitle() {
-      return getSubdomainCatalogIdFromUrl(window.location.href)
-        ? `${getSubdomainCatalogIdFromUrl(window.location.href)} by data`
+      const maybeCatalogId = getSubdomainCatalogIdFromUrl(window.location.href);
+      const capitalizedCatalogId = maybeCatalogId?.charAt(0).toUpperCase() + maybeCatalogId?.slice(1);
+      return maybeCatalogId
+        ? `${capitalizedCatalogId} by data`
         : this.$env.metadata.title;
     },
 
