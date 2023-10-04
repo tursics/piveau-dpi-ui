@@ -46,7 +46,8 @@
 /* eslint-disable no-underscore-dangle */
 import { mapGetters, mapActions } from 'vuex';
 import { isNumber } from 'lodash';
-import { useMeta } from 'vue-meta'
+import { getSubdomainCatalogIdFromUrl } from './utils/utils';
+
 // import CookieConsent from '@deu/deu-cookie-consent';
 import '@deu/deu-cookie-consent/dist/deu-cookie-consent.css';
 import {
@@ -65,8 +66,8 @@ export default {
   ],
   metaInfo() {
     return {
-      titleTemplate(chunk) {
-        return chunk ? `${chunk} - ${this.$env.metadata.title}` : this.$env.metadata.title;
+      titleTemplate: (chunk) => {
+        return chunk ? `${chunk} - ${this.baseTitle}` : this.baseTitle;
       },
       meta: [
         { name: 'description', vmid: 'description', content: 'Open Data Bayern - freie Datensätze aus Bayern und Unterstützung für die Verwaltung, um noch mehr Daten zu teilen.' },
@@ -77,9 +78,6 @@ export default {
       htmlAttrs: {
         lang: this.$route.query.locale,
       },
-      changed: (newInfo) => {
-        this.title = newInfo.title;
-      }
     };
   },
   data() {
@@ -91,6 +89,7 @@ export default {
       keycloak: this.$keycloak,
       showSparql: this.$env.routing.navigation.showSparql,
       title: '',
+      metaDescriptionContent: '',
     };
   },
   computed: {
@@ -106,15 +105,17 @@ export default {
       return this.authEnabled && this.keycloak?.authenticated;
     },
 
-    // Some computed properties to generate social media meta tags.
-
-    metaInfoNormalized() {
-      return this.$metaInfo.meta.reduce((acc, meta) => {
-        const key = meta.vmid || meta.name || meta.property;
-        acc[key] = meta;
-        return acc;
-      }, {});
+    baseTitle() {
+      return getSubdomainCatalogIdFromUrl(window.location.href)
+        ? `${getSubdomainCatalogIdFromUrl(window.location.href)} by data`
+        : this.$env.metadata.title;
     },
+
+    // Some computed properties to generate social media meta tags.
+    metaDescription() {
+      return this.$metaInfo.meta.find(meta => meta.vmid === 'description')?.content;
+    },
+
     metaPropertiesOg() {
       return [
         { property: 'og:title', vmid: 'og:title', content: this.title },
@@ -126,11 +127,24 @@ export default {
     metaPropertiesTwitter() {
       return [
         { name: 'twitter:title', vmid: 'twitter:title', content: this.title },
-        { name: 'twitter:description', vmid: 'twitter:description', content: this.metaInfoNormalized.description.content },
+        { name: 'twitter:description', vmid: 'twitter:description', content: this.metaDescriptionContent },
         { name: 'twitter:image', vmid: 'twitter:image', content: '/static/preview_image.jpg' },
         { name: 'twitter:card', vmid: 'twitter:card', content: 'summary_large_image' },
       ]
     },
+  },
+  watch: {
+    // Basically makes this.metaDescriptionContent a computed property of the
+    // current meta description but prevents infinite recursion by only doing
+    // things when the actual content has changed
+    metaDescription: {
+      immediate: true,
+      handler(newVal, oldVal) {
+        if (newVal !== oldVal) {
+          this.metaDescriptionContent = newVal;
+        }
+      }
+    }
   },
   methods: {
     ...mapActions('auth', [
