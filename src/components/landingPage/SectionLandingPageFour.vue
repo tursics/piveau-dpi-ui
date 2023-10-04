@@ -17,7 +17,7 @@
           <div class="avatar avatar--four"></div>
           <div class="avatar avatar--five"></div>
         </div>
-        <a class="btn btn-link btn-mail btn--landing-page by-copy-large-bold" href="mailto:openbydata@byte.bayern">Eine Nachricht schreiben</a>
+        <a class="by-btn-primary-large-dark btn-mail" href="mailto:openbydata@byte.bayern">Eine Nachricht schreiben</a>
       </div>
     </div>
   </SectionLandingPageBase>
