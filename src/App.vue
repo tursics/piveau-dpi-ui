@@ -124,17 +124,14 @@ export default {
     metaPropertiesOg() {
       return [
         { property: 'og:title', vmid: 'og:title', content: this.title },
-        { property: 'og:type', vmid: 'og:type', content: 'website' },
+        { property: 'og:description', vmid: 'og:description', content: this.metaDescriptionContent },
         { property: 'og:url', vmid: 'og:url', content: window.location.href },
-        { property: 'og:image', vmid: 'og:image', content: '/static/preview_image.jpg' },
       ]
     },
     metaPropertiesTwitter() {
       return [
         { name: 'twitter:title', vmid: 'twitter:title', content: this.title },
         { name: 'twitter:description', vmid: 'twitter:description', content: this.metaDescriptionContent },
-        { name: 'twitter:image', vmid: 'twitter:image', content: '/static/preview_image.jpg' },
-        { name: 'twitter:card', vmid: 'twitter:card', content: 'summary_large_image' },
       ]
     },
   },
