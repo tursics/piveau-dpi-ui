@@ -5,7 +5,7 @@
         <!-- Intentionally empty -->
       </span>
     </template>
-    <template #content="{ loading, locale, datasets, datasetsCount, facets, getAvailableFacets }">
+    <template #content="{ loading, locale, datasets, datasetsCount, facets, availableFacets: getAvailableFacets }">
       <div class="row">
         <div class="col-12 col-md-4" aria-hidden="true">
           <!-- Intentionally empty -->
