@@ -66,7 +66,11 @@ export default {
   ],
   metaInfo() {
     return {
-      titleTemplate: (chunk) => {
+      titleTemplate: (chunk) => {        
+        if (this.$route.name === 'LandingPage') {
+          return 'open bydata - Das Open-Data-Portal für Bayern';
+        }
+
         const hasCatalogId = Boolean(getSubdomainCatalogIdFromUrl(window.location.href));
         const titleChunk = chunk ? `${chunk} - ${this.baseTitle}` : this.baseTitle;
 
