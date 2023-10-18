@@ -87,10 +87,12 @@
       <div class="row datasets-facets-list-container">
         <DatasetsFacets
           class="bayern-facets bayern-facets--desktop col-4 mt-3 mt-md-0 px-0 d-none d-md-block"
+          :available-facets="getAvailableFacets"
         />
         <DatasetsFacets
           class="bayern-facets bayern-facets--mobile col-12 col-md-3 mt-3 px-0 d-md-none"
           v-show="isFacetsSidebarVisible"
+          :available-facets="getAvailableFacets"
         />
         <div class="col-12 col-md-8">
           <BayernDatasetList
