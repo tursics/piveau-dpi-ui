@@ -1,5 +1,5 @@
 <template>
-  <Datasets id="bayern-datasets-page">
+  <Datasets id="bayern-datasets-page" :fixed-catalog-filter="fixedCatalogFilter">
     <template #title>
       <span aria-hidden="true">
         <!-- Intentionally empty -->
@@ -104,7 +104,7 @@
   </Datasets>
 </template>
 
-<script lang="ts">
+<script>
 import { defineComponent } from 'vue';
 import {
   Datasets,
@@ -123,6 +123,12 @@ import {
 import BayernDatasetList from '@/components/BayernDatasetList.vue';
 
 export default defineComponent({
+  props: {
+    fixedCatalogFilter: {
+      type: String,
+      default: '',
+    },
+  },
   components: {
     Datasets,
     DatasetsFacets,
