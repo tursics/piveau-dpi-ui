@@ -74,8 +74,9 @@
                   :key="index"
                   class="by-chip by-chip-interactive by-chip-interactive--cross mx-1"
                   @click="removeSelectedFacet(facet.field, facetId)"
+                  :title="findFacetTitle(facet.field, facetId)"
                 >
-                  {{ findFacetTitle(facet.field, facetId) }}
+                  {{ truncate(findFacetTitle(facet.field, facetId), 20) }}
                 </button>
               </template>
             </SelectedFacetsOverview>
@@ -155,6 +156,14 @@ export default defineComponent({
         license: this.$t('message.metadata.license'),
       };
     }
+  },
+  methods: {
+    truncate(str, n) {
+      if (!str || typeof str !== 'string') {
+        return '';
+      }
+      return (str.length > n) ? str.slice(0, n) + '…' : str;
+    },
   }
 })
 </script>
