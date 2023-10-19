@@ -26,7 +26,7 @@ export default {
   },
   data() {
     return {
-      catalogId: getSubdomainCatalogIdFromUrl(window.location.href)
+      catalogId: getSubdomainCatalogIdFromUrl(window.location.href) || this.$route.params?.ctlg_id || '',
     };
   },
 }

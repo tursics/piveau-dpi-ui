@@ -53,353 +53,230 @@ Vue.use(Router);
 const title = GLUE_CONFIG.metadata.title;
 const host = window.location.host;
 
+function generateRoutes({
+  isOdp = true,
+}) {
+  let routes = [];
+  const defaultMeta = {
+    title,
+  };
 
-let routes = [];
-if (host.startsWith('open') || host.startsWith('odb') || host.startsWith('localhost')) {
-  routes = [{
-    path: '/',
-    redirect: {name: 'LandingPage'},
-    meta: {
-      title,
-    },
-  },
+  const datasetDetailsChildren = [
     {
-      path: '/home',
-      name: 'LandingPage',
-      component: LandingPage,
-      meta: {
-        title,
+      path: '',
+      name: 'DatasetDetailsDataset',
+      components: {
+        datasetDetailsSubpages: BayernDatasetDetailsDataset,
       },
+      meta: defaultMeta,
     },
     {
-      path: '/dataprovider',
-      name: 'DataProvider',
-      component: DataProvider,
-      meta: {
-        title,
+      path: 'categories',
+      name: 'DatasetDetailsCategories',
+      components: {
+        datasetDetailsSubpages: DatasetDetailsCategories,
       },
+      meta: defaultMeta,
     },
     {
-      path: '/datasets',
-      name: 'Datasets',
-      component: BayernDatasetsPage,
-      meta: {
-        title,
+      path: 'similarDatasets',
+      name: 'DatasetDetailsSimilarDatasets',
+      components: {
+        datasetDetailsSubpages: DatasetDetailsSimilarDatasets,
       },
+      meta: defaultMeta,
     },
+    {
+      path: 'quality',
+      name: 'DatasetDetailsQuality',
+      components: {
+        datasetDetailsSubpages: DatasetDetailsQuality,
+      },
+      meta: defaultMeta,
+    },
+    // Uncomment if needed
+    // {
+    //   path: 'activityStream',
+    //   name: 'DatasetDetailsActivityStream',
+    //   component: {
+    //     datasetDetailsSubpages: DatasetDetailsActivityStream,
+    //   },
+    //   meta: defaultMeta,
+    // },
+    // {
+    //   path: 'distributions/:dist_id',
+    //   name: 'DistributionDetails',
+    //   component: DistributionDetails,
+    //   meta: defaultMeta,
+    // },
+  ];
+
+  const defaultRoutes = [
     {
       path: '/datasets/:ds_id',
       component: DatasetDetails,
-      children: [
-        {
-          path: '',
-          name: 'DatasetDetailsDataset',
-          components: {
-            datasetDetailsSubpages: BayernDatasetDetailsDataset,
-          },
-          meta: {
-            title,
-          },
-        },
-        {
-          path: 'categories',
-          name: 'DatasetDetailsCategories',
-          components: {
-            datasetDetailsSubpages: DatasetDetailsCategories,
-          },
-          meta: {
-            title,
-          },
-        },
-        {
-          path: 'similarDatasets',
-          name: 'DatasetDetailsSimilarDatasets',
-          components: {
-            datasetDetailsSubpages: DatasetDetailsSimilarDatasets,
-          },
-          meta: {
-            title,
-          },
-        },
-        {
-          path: 'quality',
-          name: 'DatasetDetailsQuality',
-          components: {
-            datasetDetailsSubpages: DatasetDetailsQuality,
-          },
-          meta: {
-            title,
-          },
-        },
-        // {
-        //   path: 'activityStream',
-        //   name: 'DatasetDetailsActivityStream',
-        //   component: {
-        //     datasetDetailsSubpages: DatasetDetailsActivityStream,
-        //   },
-        //   meta: {
-        //     title,
-        //   },
-        // },
-        // {
-        //   path: 'distributions/:dist_id',
-        //   name: 'DistributionDetails',
-        //   component: DistributionDetails,
-        //   meta: {
-        //     title,
-        //   },
-        // },
-      ],
-      meta: {
-        title,
-      },
+      children: datasetDetailsChildren,
+      meta: defaultMeta,
     },
-    {
-      path: '/catalogues',
-      name: 'Catalogues',
-      component: Catalogues,
-      meta: {
-        title,
-      },
-    },
-    {
-      path: '/catalogues/:ctlg_id',
-      name: 'CatalogueDetails',
-      component: BayernCatalogPage,
-      meta: {
-        title,
-      },
-    },
+  ];
 
-    // {
-    //   path: '/home',
-    //   name: 'Home',
-    //   component: Home,
-    //   meta: {
-    //     title,
-    //   },
-    // },
-    {
-      path: '/imprint',
-      name: 'Imprint',
-      component: Imprint,
-      title,
-    },
-    {
-      path: '/privacypolicy',
-      name: 'PrivacyPolicy',
-      component: PrivacyPolicy,
-      meta: {
-        title,
+  if (!isOdp) {
+    routes = [
+      {
+        path: '/',
+        redirect: { name: 'LandingPage' },
+        meta: defaultMeta,
       },
-    },
-    {
-      path: '/de/legal-notice',
-      redirect: {name: 'PrivacyPolicy'},
-      meta: {
-        title,
+      {
+        path: '/home',
+        name: 'LandingPage',
+        component: LandingPage,
+        meta: defaultMeta,
       },
-    },
-    {
-      path: '/accessibility',
-      name: 'Accessibility',
-      component: Accessibility,
-      meta: {
-        title,
+      {
+        path: '/dataprovider',
+        name: 'DataProvider',
+        component: DataProvider,
+        meta: defaultMeta,
       },
-    },
-    {
-      path: '/info/definition',
-      name: 'Definition',
-      component: Definition,
-      meta: {
-        title,
+      {
+        path: '/datasets',
+        name: 'Datasets',
+        component: BayernDatasetsPage,
+        meta: defaultMeta,
       },
-    },
-    {
-      path: '/info/licenses',
-      name: 'Licenses',
-      component: Licenses,
-      meta: {
-        title,
+      {
+        path: '/catalogues',
+        name: 'Catalogues',
+        component: Catalogues,
+        meta: defaultMeta,
       },
-    },
-    {
-      path: '/info/metadata',
-      name: 'Metadata',
-      component: Metadata,
-      meta: {
-        title,
+      {
+        path: '/catalogues/:ctlg_id',
+        name: 'CatalogueDetails',
+        component: BayernCatalogPage,
+        meta: defaultMeta,
       },
-    },
-    {
-      path: '/info/provisioning',
-      name: 'Provisioning',
-      component: Provisioning,
-      meta: {
-        title,
+      {
+        path: '/imprint',
+        name: 'Imprint',
+        component: Imprint,
+        meta: defaultMeta,
       },
-    },
-    {
-      path: '/usage',
-      name: 'API',
-      component: Usage
-      ,
-      meta: {
-        title,
+      {
+        path: '/privacypolicy',
+        name: 'PrivacyPolicy',
+        component: PrivacyPolicy,
+        meta: defaultMeta,
       },
-    },
-    {
-      path: '/info',
-      name: 'Info',
-      component: Info,
-      meta: {
-        title,
+      {
+        path: '/de/legal-notice',
+        redirect: { name: 'PrivacyPolicy' },
+        meta: defaultMeta,
       },
-    },
-    {
-      path: '/termsofuse',
-      name: 'TermsOfUse',
-      component: TermsOfUse,
-      meta: {
-        title,
+      {
+        path: '/accessibility',
+        name: 'Accessibility',
+        component: Accessibility,
+        meta: defaultMeta,
       },
-    },
-    {
-      path: '/maps',
-      name: 'MapBasic',
-      component: MapBasic,
-      meta: {
-        title,
+      {
+        path: '/info/definition',
+        name: 'Definition',
+        component: Definition,
+        meta: defaultMeta,
       },
-    },
-    {
-      path: '/mapsBoundsReceiver',
-      name: 'MapBoundsReceiver',
-      component: MapBoundsReceiver,
-      meta: {
-        title,
+      {
+        path: '/info/licenses',
+        name: 'Licenses',
+        component: Licenses,
+        meta: defaultMeta,
       },
-    },
-    {
-      path: '/logout',
-      name: 'Logout',
-      component: Auth,
-      meta: {
-        title,
+      {
+        path: '/info/metadata',
+        name: 'Metadata',
+        component: Metadata,
+        meta: defaultMeta,
       },
-    },
+      {
+        path: '/info/provisioning',
+        name: 'Provisioning',
+        component: Provisioning,
+        meta: defaultMeta,
+      },
+      {
+        path: '/usage',
+        name: 'API',
+        component: Usage,
+        meta: defaultMeta,
+      },
+      {
+        path: '/info',
+        name: 'Info',
+        component: Info,
+        meta: defaultMeta,
+      },
+      {
+        path: '/termsofuse',
+        name: 'TermsOfUse',
+        component: TermsOfUse,
+        meta: defaultMeta,
+      },
+      {
+        path: '/maps',
+        name: 'MapBasic',
+        component: MapBasic,
+        meta: defaultMeta,
+      },
+      {
+        path: '/mapsBoundsReceiver',
+        name: 'MapBoundsReceiver',
+        component: MapBoundsReceiver,
+        meta: defaultMeta,
+      },
+      {
+        path: '/logout',
+        name: 'Logout',
+        component: Auth,
+        meta: defaultMeta,
+      },
+      {
+        path: '/404',
+        alias: '*',
+        name: 'NotFound',
+        component: NotFound,
+        meta: defaultMeta,
+      },
+      {
+        path: '/sparql',
+        name: 'SparqlSearch',
+        component: SparqlSearch,
+      },
+      {
+        path: '/partners',
+        component: Partners,
+        meta: defaultMeta,
+      },
+      ...defaultRoutes
+    ];
+  } else {
+    routes = [
+      {
+        path: '/',
+        name: 'CatalogueDetails',
+        component: BayernCatalogPage,
+        meta: defaultMeta,
+      },
+      ...defaultRoutes
+    ];
+  }
 
-    // {
-    //   path: '/login',
-    //   name: 'login',
-    //   component: Auth,
-    //   meta: {
-    //     title,
-    //     requiresAuth: true,
-    //   },
-    // },
-    {
-      path: '/404',
-      alias: '*',
-      name: 'NotFound',
-      component: NotFound,
-      meta: {
-        title,
-      },
-    },
-    {
-      path: '/sparql',
-      name: 'SparqlSearch',
-      component: SparqlSearch,
-    },
-    {
-      path: '/partners',
-      component: Partners,
-      meta: {
-        title,
-      },
-    },]
-} else {
-  routes = [
-    {
-      path: '/',
-      name: 'CatalogueDetails',
-      component: BayernCatalogPage,
-      meta: {
-        title,
-      },
-    },
-    {
-      path: '/datasets/:ds_id',
-      component: DatasetDetails,
-      children: [
-        {
-          path: '',
-          name: 'DatasetDetailsDataset',
-          components: {
-            datasetDetailsSubpages: BayernDatasetDetailsDataset,
-          },
-          meta: {
-            title,
-          },
-        },
-        {
-          path: 'categories',
-          name: 'DatasetDetailsCategories',
-          components: {
-            datasetDetailsSubpages: DatasetDetailsCategories,
-          },
-          meta: {
-            title,
-          },
-        },
-        {
-          path: 'similarDatasets',
-          name: 'DatasetDetailsSimilarDatasets',
-          components: {
-            datasetDetailsSubpages: DatasetDetailsSimilarDatasets,
-          },
-          meta: {
-            title,
-          },
-        },
-        {
-          path: 'quality',
-          name: 'DatasetDetailsQuality',
-          components: {
-            datasetDetailsSubpages: DatasetDetailsQuality,
-          },
-          meta: {
-            title,
-          },
-        },
-        // {
-        //   path: 'activityStream',
-        //   name: 'DatasetDetailsActivityStream',
-        //   component: {
-        //     datasetDetailsSubpages: DatasetDetailsActivityStream,
-        //   },
-        //   meta: {
-        //     title,
-        //   },
-        // },
-        // {
-        //   path: 'distributions/:dist_id',
-        //   name: 'DistributionDetails',
-        //   component: DistributionDetails,
-        //   meta: {
-        //     title,
-        //   },
-        // },
-      ],
-      meta: {
-        title,
-      },
-    }
-  ]
+  return routes;
 }
 
+const isOdp = !(host.startsWith('open') || host.startsWith('odb') || host.startsWith('localhost'))
+
+export const routes = generateRoutes({ isOdp, });
 
 const router = new Router({
   base: '/',
@@ -410,7 +287,7 @@ const router = new Router({
     else if (savedPosition) return savedPosition;
     else return {x: 0, y: 0};
   },
-  routes: routes
+  routes,
 });
 
 
