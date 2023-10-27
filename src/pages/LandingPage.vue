@@ -4,7 +4,9 @@
     <SectionLandingPageOne />
 
     <!-- "Datensätze zum loslegen" -->
-    <SectionLandingPageTwo />
+    <KeepAlive>
+      <SectionLandingPageTwo />
+    </KeepAlive>
 
     <!-- "Daten bereitstellen" -->
     <SectionLandingPageThree />

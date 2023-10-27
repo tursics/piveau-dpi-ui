@@ -34,17 +34,9 @@
     </div>
     <div class="stats-container">
       <div class="stats-stack">
-        <div class="stat">
-          <span class="stat-value by-heading-1">1100+</span>
-          <span class="stat-desc by-copy-large-bold">Verfügbare Datensätze</span>
-        </div>
-        <div class="stat">
-          <span class="stat-value by-heading-1">2000+</span>
-          <span class="stat-desc by-copy-large-bold">Distributionen</span>
-        </div>
-        <div class="stat">
-          <span class="stat-value by-heading-1">40+</span>
-          <span class="stat-desc by-copy-large-bold">Datenbereitsteller</span>
+        <div v-for="(stat, key) of statsModel" :key="key"  class="stat">
+          <span class="stat-value by-heading-1">{{ stat.count }}</span>
+          <span class="stat-desc by-copy-large-bold">{{ stat.description }}</span>
         </div>
       </div>
     </div>
@@ -84,11 +76,13 @@
   </SectionLandingPageBase>
 </template>
 
-<script>
-import {defineComponent, ref} from 'vue';
+<script lang="ts">
+import { defineComponent, getCurrentInstance, ref } from 'vue';
 import SectionLandingPageBase from './SectionLandingPageBase.vue';
 import DataVizualisation from './DataVizualisation.vue';
 import FancyCard from '../FancyCard.vue';
+
+import { useStatsQuery } from '@/composables/landingPageQueries';
 
 export default defineComponent({
   components: {
@@ -97,6 +91,22 @@ export default defineComponent({
     DataVizualisation,
   },
   setup() {
+
+    const vm = getCurrentInstance()?.proxy;
+    if (!vm) {
+      throw new Error('Could not get Vue instance'); 
+    }
+    const baseUrl = vm.$env.api.baseUrl;
+
+    // Use relative path for SPARQL queries to prevent CORS issues,
+    // just make sure the proxy is configured correctly
+    const sparqlUrl = '/api/sparql';
+
+    const { statsModel, vizData } = useStatsQuery({
+      hubSearchUrl: `${baseUrl}search?q=&filter=dataset&limit=0`,
+      sparqlUrl: `${sparqlUrl}?default-graph-uri=&query=prefix+dcat%3A++%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fdcat%23%3E+%0D%0Aselect+count%28%3Fd%29+where+%7B%0D%0A++%3Fd+a+dcat%3ADistribution+.%0D%0A%7D+&format=application%2Fsparql-results%2Bjson&timeout=0&signal_void=on`,
+    });
+
     const cardData = ref([
       {
         icon: '/static/tree.svg',
@@ -130,27 +140,8 @@ export default defineComponent({
       }
     ]);
 
-    const vizData = ref([
-      {value: 475, short: 'ENVI', long: 'Umwelt'},
-      {value: 228, short: 'GOVE', long: 'Regierung und öffentlicher Sektor'},
-      {value: 172, short: 'REGI', long: 'Regionen und Städte'},
-      {value: 561, short: 'TECH', long: 'Wissenschaft und Technologie'},
-      {value: 119, short: 'ENER', long: 'Energie'},
-      {value: 121, short: 'TRAN', long: 'Verkehr'},
-      {
-        value: 68,
-        short: 'AGRI',
-        long: 'Landwirtschaft, Fischerei, Forstwirtschaft und Nahrungsmittel'
-      },
-      {value: 19, short: 'ECON', long: 'Wirtschaft und Finanzen'},
-      {value: 3, short: 'HEAL', long: 'Gesundheit'},
-      {value: 4, short: 'EDUC', long: 'Bildung, Kultur und Sport'},
-      {value: 3, short: 'SOCI', long: 'Bevölkerung und Gesellschaft'},
-      {value: 0, short: 'INTR', long: 'Internationale Themen'},
-      {value: 0, short: 'JUST', long: 'Justiz, Rechtssystem und öffentliche Sicherheit'}
-    ])
-
     return {
+      statsModel,
       cardData,
       vizData,
     }

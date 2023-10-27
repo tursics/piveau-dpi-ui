@@ -26,6 +26,17 @@ module.exports = defineConfig({
       'augsburg.myapp.local',
       'open.myapp.local',
     ],
+    // proxy all requests to /api to https://piveau-auth-middleware-evaluation.apps.osc.fokus.fraunhofer.de/
+    proxy: {
+      // proxy all requests to /sparql to 'https:/open.bydata.de/api/sparql'
+      'api/sparql': {
+        target: 'https://open.bydata.de/api/sparql',
+        changeOrigin: true,
+        pathRewrite: {
+          '^/api/sparql': ''  // This will remove the /api from the beginning of the request URL
+        }
+      }
+    }
   },
   publicPath: buildConfig.BASE_PATH,
   configureWebpack: {
@@ -65,5 +76,5 @@ module.exports = defineConfig({
             }
           }
         );
-  }
+  },
 });
