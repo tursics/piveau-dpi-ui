@@ -1,4 +1,4 @@
-import { ref, shallowRef, computed } from 'vue';
+import { ref, shallowRef, computed, ComputedRef } from 'vue';
 import axios from 'axios';
 import * as z from 'zod';
 
@@ -36,7 +36,17 @@ export function useSafeAxiosFetch<T extends z.ZodTypeAny>(schema: T, url: string
 /**
  * Returns a reactive object containing live statistics for the landing page
  */
-export function useStatsQuery({ hubSearchUrl, sparqlUrl }: { hubSearchUrl: string, sparqlUrl: string }) {
+export function useStatsQuery({
+  hubSearchUrl,
+  sparqlUrl,
+  defaultStats,
+  defaultVisualizationStats,
+}: { 
+  hubSearchUrl: string, 
+  sparqlUrl: string,
+  defaultStats: Readonly<{ numOfDatasets: number, numOfDistributions: number, numOfPublishers: number }>,
+  defaultVisualizationStats: Readonly<{ value: number, short: string, long: string }[]>
+}) {
   const simpleSparqlResponseSchema = z.object({
     results: z.object({
       bindings: z.array(
@@ -94,42 +104,22 @@ export function useStatsQuery({ hubSearchUrl, sparqlUrl }: { hubSearchUrl: strin
     datasets: {
       count: numDatasets.value
         ? `${Math.floor(numDatasets.value / 100) * 100}+`
-        : '1100+',
+        : `${defaultStats.numOfDatasets}+`,
       description: 'Verfügbare Datensätze'
     },
     distributions: {
       count: numDistributions.value
         ? `${Math.floor(numDistributions.value / 100) * 100}+`
-        : '2000+',
+        : `${defaultStats.numOfDistributions}+`,
       description: 'Distributionen'
     },
     publishers: {
       count: numPublishers.value
         ? `${Math.floor(numPublishers.value / 10) * 10}+`
-        : '40+',
+        : `${defaultStats.numOfPublishers}+`,
       description: 'Datenbereitsteller'
     }
   }))
-
-  const defaultVizData = [
-    {value: 475, short: 'ENVI', long: 'Umwelt'},
-    {value: 228, short: 'GOVE', long: 'Regierung und öffentlicher Sektor'},
-    {value: 172, short: 'REGI', long: 'Regionen und Städte'},
-    {value: 561, short: 'TECH', long: 'Wissenschaft und Technologie'},
-    {value: 119, short: 'ENER', long: 'Energie'},
-    {value: 121, short: 'TRAN', long: 'Verkehr'},
-    {
-      value: 68,
-      short: 'AGRI',
-      long: 'Landwirtschaft, Fischerei, Forstwirtschaft und Nahrungsmittel'
-    },
-    {value: 19, short: 'ECON', long: 'Wirtschaft und Finanzen'},
-    {value: 3, short: 'HEAL', long: 'Gesundheit'},
-    {value: 4, short: 'EDUC', long: 'Bildung, Kultur und Sport'},
-    {value: 3, short: 'SOCI', long: 'Bevölkerung und Gesellschaft'},
-    {value: 0, short: 'INTR', long: 'Internationale Themen'},
-    {value: 0, short: 'JUST', long: 'Justiz, Rechtssystem und öffentliche Sicherheit'}
-  ];
 
   const vizData = computed(() => {
     if (searchQuery.data.value) {
@@ -142,8 +132,12 @@ export function useStatsQuery({ hubSearchUrl, sparqlUrl }: { hubSearchUrl: strin
         }));
       }
     }
-    return defaultVizData;
-  });
+    return [ ...defaultVisualizationStats ];
+  }) as ComputedRef<{
+    value: number;
+    short: string;
+    long: string;
+  }[]>;
 
 
   return {
