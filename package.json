@@ -2,18 +2,18 @@
   "name": "piveau-hub-ui",
   "version": "1.0.0",
   "private": true,
-  "files": [
-    "dist"
-  ],
   "scripts": {
     "serve": "vue-cli-service serve",
-    "dev": "npm run serve",
     "build": "vue-cli-service build",
     "test:unit": "vue-cli-service test:unit",
     "test:e2e": "vue-cli-service test:e2e",
     "lint": "vue-cli-service lint",
+    "dev": "npm run serve",
     "validate": "piveau-ui --help"
   },
+  "files": [
+    "dist"
+  ],
   "dependencies": {
     "@braid/vue-formulate": "^2.5.3",
     "@citation-js/core": "^0.5.7",
@@ -66,7 +66,7 @@
     "qs": "^6.10.3",
     "skeleton-loader-vue": "^1.0.10",
     "vee-validate": "^2.2.6",
-    "vue": ">=2.x",
+    "vue": "2.7",
     "vue-clickaway": "^2.2.2",
     "vue-cookie": "^1.1.4",
     "vue-head": "^2.1.2",
@@ -80,7 +80,8 @@
     "vue-select": "^3.18.3",
     "vue-step-progress": "^0.3.7",
     "vue2-datepicker": "^3.11.0",
-    "vuex": "^3.0.1"
+    "vuex": "^3.0.1",
+    "zod": "^3.22.4"
   },
   "devDependencies": {
     "@babel/core": "^7.12.16",
@@ -94,6 +95,7 @@
     "@cypress/webpack-dev-server": "^1.8.4",
     "@cypress/webpack-preprocessor": "^5.11.1",
     "@fortawesome/fontawesome-free": "^5.5.0",
+    "@types/d3": "^7.4.2",
     "@types/jest": "^27.0.1",
     "@types/jquery": "^3.5.14",
     "@types/node": "^17.0.36",
@@ -131,6 +133,6 @@
     "webpack-merge": "^4.2.2"
   },
   "volta": {
-    "node": "16.18.1"
+    "node": "18.18.2"
   }
 }
