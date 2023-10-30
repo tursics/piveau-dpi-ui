@@ -83,6 +83,7 @@ import DataVizualisation from './DataVizualisation.vue';
 import FancyCard from '../FancyCard.vue';
 
 import { useStatsQuery } from '@/composables/landingPageQueries';
+import { DEFAULT_STATS, DEFAULT_VISUALIZATION_STATS } from '@/utils/constants';
 
 export default defineComponent({
   components: {
@@ -105,6 +106,8 @@ export default defineComponent({
     const { statsModel, vizData } = useStatsQuery({
       hubSearchUrl: `${baseUrl}search?q=&filter=dataset&limit=0`,
       sparqlUrl: `${sparqlUrl}?default-graph-uri=&query=prefix+dcat%3A++%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fdcat%23%3E+%0D%0Aselect+count%28%3Fd%29+where+%7B%0D%0A++%3Fd+a+dcat%3ADistribution+.%0D%0A%7D+&format=application%2Fsparql-results%2Bjson&timeout=0&signal_void=on`,
+      defaultStats: DEFAULT_STATS,
+      defaultVisualizationStats: DEFAULT_VISUALIZATION_STATS,
     });
 
     const cardData = ref([
