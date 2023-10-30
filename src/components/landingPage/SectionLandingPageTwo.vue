@@ -100,7 +100,7 @@ export default defineComponent({
 
     // Use relative path for SPARQL queries to prevent CORS issues,
     // just make sure the proxy is configured correctly
-    const sparqlUrl = '/api/sparql';
+    const sparqlUrl = '/api/sparql/';
 
     const { statsModel, vizData } = useStatsQuery({
       hubSearchUrl: `${baseUrl}search?q=&filter=dataset&limit=0`,
