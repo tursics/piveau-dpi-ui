@@ -23,3 +23,14 @@ export const DEFAULT_VISUALIZATION_STATS = [
   {value: 0, short: 'INTR', long: 'Internationale Themen'},
   {value: 0, short: 'JUST', long: 'Justiz, Rechtssystem und öffentliche Sicherheit'}
 ] as const;
+
+export const KNOWN_ODP_CATALOG_IDS = [
+  'augsburg',
+]
+
+export const KNOWN_DISALLOWED_CATALOG_IDS = [
+  'open',
+  'odb',
+  'localhost',
+  'www',
+]
