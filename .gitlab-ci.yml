@@ -1,6 +1,6 @@
 cache:
   paths:
-   - node_modules/
+    - node_modules/
 
 stages:
   - build
@@ -42,6 +42,10 @@ register develop as latest:
     - docker login -u "gitlab-ci-token" -p "$CI_JOB_TOKEN" $CI_REGISTRY
     - docker build --pull -t "$CI_REGISTRY_IMAGE":latest .
     - docker push "$CI_REGISTRY_IMAGE":latest
+    - echo PIVEAU_HUB_UI_DIGEST=$(docker inspect --format="{{index .RepoDigests 0}}" "$CI_REGISTRY_IMAGE":latest | rev | cut -d":" -f1 | rev) >> digest.env
+  artifacts:
+    reports:
+      dotenv: digest.env
 
 register master as prerelease:
   stage: register
@@ -102,3 +106,21 @@ downstream triggers:
   allow_failure: true
   script:
     - export FINAL_REF=$( [[ -z $CI_COMMIT_TAG ]] && echo $CI_COMMIT_REF_NAME || echo "master" )
+
+update image digest:
+  stage: publish
+  dependencies:
+    - register develop as latest
+  image: alpine/git-tag
+  rules:
+    - if: $CI_COMMIT_BRANCH == "develop" && $PIVEAU_HUB_UI_DIGEST != ""
+  before_script:
+    - git config --global user.email "ci@gitlab.com"
+    - git config --global user.name "GitLab CI"
+    - git remote set-url origin "https://ci:$TERRAFORM_PUBLISH_TOKEN@gitlab.fokus.fraunhofer.de/open-data-bayern/misc/terraform.git"
+    - git fetch origin main && git reset --hard FETCH_HEAD
+  script:
+    - sed -i -e "s/^piveau_hub_ui_digest = .*/piveau_hub_ui_digest = \"$PIVEAU_HUB_UI_DIGEST\"/g" vars/prod.tfvars
+    - git add vars/prod.tfvars
+    - git commit -m "CI Update UI image to sha256:$PIVEAU_HUB_UI_DIGEST"
+    - git push origin HEAD:main
