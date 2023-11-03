@@ -15,7 +15,7 @@ import Meta from 'vue-meta';
 import injector from 'vue-inject';
 import VeeValidate from 'vee-validate';
 import PiveauHeaderFooter from '@open-data-bayern/piveau-header-footer';
-// import UniversalPiwik from '@piveau/piveau-universal-piwik';
+import UniversalPiwik from '@piveau/piveau-universal-piwik';
 // import AppToast from '@/components/AppToast';
 // Import v-select
 // Import i18n validation messages for vueformulate
@@ -206,53 +206,6 @@ Vue.use(corsProxyService, env.api.vueAppCorsproxyApiUrl);
 
 Vue.use(bulkDownloadCorsProxyService, GLUE_CONFIG, env.api.vueAppCorsproxyApiUrl);
 
-// const { isPiwikPro, siteId, trackerUrl } = env.tracker;
-// Vue.use(UniversalPiwik, {
-//   router,
-//   isPiwikPro,
-//   trackerUrl,
-//   siteId,
-//   debug: process.env.NODE_ENV === 'development',
-//   useSuspendFeature: true,
-//   pageViewOptions: {
-//     // Set this to true as long as navigating to the /datasets/ route
-//     // adds a 'minScore' query to prevent duplicated tracking
-//     useDatasetsMinScoreFix: false,
-//     // Send empty dataset metadata for every page view
-//     // See https://gitlab.fokus.fraunhofer.de/piveau/organisation/piveau-scrum-board/-/issues/2098
-//     beforeTrackPageView: (to, from, tracker) => {
-//       if (to.name !== 'DatasetDetailsDataset') {
-//         tracker.trackDatasetDetailsPageView(null, null, {
-//           dataset_AccessRights: '',
-//           dataset_AccrualPeriodicity: '',
-//           dataset_Catalog: '',
-//           dataset_ID: '',
-//           dataset_Publisher: '',
-//           dataset_Title: '',
-//         });
-//       }
-//       if (getCookie('noTracking') == "true") {
-//         _paq.push(['requireCookieConsent'])
-//       }
-//     },
-//   },
-// });
-// function getCookie(cname) {
-//   const name = cname + "=";
-//   const decodedCookie = decodeURIComponent(document.cookie);
-//   const ca = decodedCookie.split(';');
-//   for (let i = 0; i < ca.length; i++) {
-//     let c = ca[i];
-//     while (c.charAt(0) == ' ') {
-//       c = c.substring(1);
-//     }
-//     if (c.indexOf(name) == 0) {
-//       return c.substring(name.length, c.length);
-//     }
-//   }
-//   return "";
-// }
-
 // Configured language
 const LOCALE = env.languages.locale;
 const FALLBACKLOCALE = env.languages.fallbackLocale;
@@ -337,6 +290,55 @@ Vue.config.productionTip = false;
 const createVueApp = async () => {
   const hubSearchApiBaseUrl = env.api.baseUrl;
   const router = await createRouter(hubSearchApiBaseUrl);
+
+  const { isPiwikPro, siteId, trackerUrl } = env.tracker;
+  Vue.use(UniversalPiwik, {
+    router,
+    enabled: false,
+    isPiwikPro,
+    trackerUrl,
+    siteId,
+    debug: process.env.NODE_ENV === 'development',
+    useSuspendFeature: true,
+    pageViewOptions: {
+      // Set this to true as long as navigating to the /datasets/ route
+      // adds a 'minScore' query to prevent duplicated tracking
+      useDatasetsMinScoreFix: false,
+      // Send empty dataset metadata for every page view
+      // See https://gitlab.fokus.fraunhofer.de/piveau/organisation/piveau-scrum-board/-/issues/2098
+      beforeTrackPageView: (to, from, tracker) => {
+        if (to.name !== 'DatasetDetailsDataset') {
+          tracker.trackDatasetDetailsPageView(null, null, {
+            dataset_AccessRights: '',
+            dataset_AccrualPeriodicity: '',
+            dataset_Catalog: '',
+            dataset_ID: '',
+            dataset_Publisher: '',
+            dataset_Title: '',
+          });
+        }
+        if (getCookie('noTracking') == "true") {
+          _paq.push(['requireCookieConsent'])
+        }
+      },
+    },
+  });
+  function getCookie(cname) {
+    const name = cname + "=";
+    const decodedCookie = decodeURIComponent(document.cookie);
+    const ca = decodedCookie.split(';');
+    for (let i = 0; i < ca.length; i++) {
+      let c = ca[i];
+      while (c.charAt(0) == ' ') {
+        c = c.substring(1);
+      }
+      if (c.indexOf(name) == 0) {
+        return c.substring(name.length, c.length);
+      }
+    }
+    return "";
+  }
+
   const app = new Vue({
     router,
     store,
