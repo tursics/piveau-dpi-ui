@@ -66,7 +66,7 @@
         </div>
       </div>
     </div>
-    <div class="video-container">
+    <div v-if="showVideo" class="video-container">
       <div class="embed-responsive embed-responsive-16by9">
         <video controls>
           <source src="../../assets/OpenDataExplainer.mp4" type="video/mp4">
@@ -143,10 +143,13 @@ export default defineComponent({
       }
     ]);
 
+    const showVideo = ref(false);
+
     return {
       statsModel,
       cardData,
       vizData,
+      showVideo,
     }
   }
 });
