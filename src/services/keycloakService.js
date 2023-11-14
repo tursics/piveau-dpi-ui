@@ -3,7 +3,9 @@
 import Keycloak from 'keycloak-js';
 import qs from 'qs';
 import axios from 'axios';
-import { store } from '@piveau/piveau-hub-ui-modules';
+import {
+  store
+} from '@piveau/piveau-hub-ui-modules';
 
 let installed = false;
 let rtpToken = null;
@@ -75,7 +77,7 @@ export default {
 
 function init(config, watch, options) {
   const ctor = sanitizeConfig(config);
-  const keycloak = Keycloak(ctor);
+  const keycloak = new Keycloak(ctor);
 
   watch.$once('ready', (cb) => {
     cb && cb();
@@ -136,7 +138,7 @@ function init(config, watch, options) {
         resolve(rtpToken)
         return;
       }
-
+      console.log(`Token: ${token}`)
       axios.post(endpoint, qs.stringify(requestBody), {
         headers: {
           Authorization: `Bearer ${token}`,
