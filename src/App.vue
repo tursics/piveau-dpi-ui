@@ -123,7 +123,6 @@ export default {
           if(i >0){ capitalizedCatalogId += " "; }
           capitalizedCatalogId += parts[i].charAt(0).toUpperCase() + parts[i].slice(1);
         }
-
       }else{
         capitalizedCatalogId = maybeCatalogId?.charAt(0).toUpperCase() + maybeCatalogId?.slice(1);
       }
