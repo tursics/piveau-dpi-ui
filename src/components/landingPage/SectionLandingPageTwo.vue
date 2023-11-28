@@ -69,7 +69,7 @@
     <div v-if="showVideo" class="video-container">
       <div class="embed-responsive embed-responsive-16by9">
         <video controls>
-          <source src="../../assets/OpenDataExplainer.mp4" type="video/mp4">
+          <source src="/static/231127_Open Data Portal_6_UT.mp4" type="video/mp4">
         </video>
       </div>
     </div>
@@ -143,7 +143,7 @@ export default defineComponent({
       }
     ]);
 
-    const showVideo = ref(false);
+    const showVideo = ref(true);
 
     return {
       statsModel,
