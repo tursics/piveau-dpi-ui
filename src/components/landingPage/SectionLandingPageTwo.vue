@@ -68,8 +68,10 @@
     </div>
     <div v-if="showVideo" class="video-container">
       <div class="embed-responsive embed-responsive-16by9">
-        <video controls>
-          <source src="/static/231127_Open Data Portal_6_UT.mp4" type="video/mp4">
+        <video controls poster="/static/preview_open_bydata.png">
+          <source src="/static/231127_Open Data Portal.mp4" type="video/mp4">
+          <!-- add vtt subtitles -->
+          <track kind="subtitles" src="/static/231127_Open Data Portal.vtt" srclang="de" label="Deutsch">
         </video>
       </div>
     </div>
