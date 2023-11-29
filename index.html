@@ -16,28 +16,28 @@
   <meta data-vue-meta="1" data-vmid="twitter:card" name="twitter:card" content="summary_large_image">
   
   <!-- Import Favicon -->
-  <link rel="shortcut icon" type="image/ico" href="<%= BASE_URL %>static/favicon.ico">
+  <link rel="shortcut icon" type="image/ico" href="/static/favicon.ico">
 
-  <link rel="icon" type="image/png" sizes="32x32" href="<%= BASE_URL %>static/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="<%= BASE_URL %>static/favicon-16x16.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="<%= BASE_URL %>static/favicon-96x96.png">
-   <!-- <link rel="manifest" href="<%= BASE_URL %>/static/site.webmanifest">-->
-
-
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/static/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/static/favicon-96x96.png">
+   <!-- <link rel="manifest" href="//static/site.webmanifest">-->
 
 
-    <link rel="mask-icon" href="<%= BASE_URL %>static/favicon.svg" color="#5bbad5">
-  <link rel="apple-touch-icon" href="<%= BASE_URL %>static/apple-icon.png">
+
+
+  <link rel="mask-icon" href="/static/favicon.svg" color="#5bbad5">
+  <link rel="apple-touch-icon" href="/static/apple-icon.png">
   <!-- Import Loading Animation -->
-  <link rel="preload" type="text/css" href="<%= BASE_URL %>static/preload-styles/loading-animation.css" as="style">
-  <link rel="preload" type="text/css" href="<%= BASE_URL %>static/fonts/material-icons.css" as="style">
-  <link rel="stylesheet" href="<%= BASE_URL %>static/preload-styles/loading-animation.css">
-  <link rel="stylesheet" href="<%= BASE_URL %>static/fonts/material-icons.css">
+  <link rel="preload" type="text/css" href="/static/preload-styles/loading-animation.css" as="style">
+  <link rel="preload" type="text/css" href="/static/fonts/material-icons.css" as="style">
+  <link rel="stylesheet" href="/static/preload-styles/loading-animation.css">
+  <link rel="stylesheet" href="/static/fonts/material-icons.css">
   <!-- Preconnect to establish early connections -->
   <!--<link rel="preconnect" href="https://api.tiles.mapbox.com">-->
 
-  <!-- https://cookiebot.com production only-->
-  <%= process.env.NODE_ENV === 'production' ? '<script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="afc1a878-666a-418b-a7e1-806178945ee3" data-blockingmode="auto" type="text/javascript"></script>' : '' %> 
+  <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="afc1a878-666a-418b-a7e1-806178945ee3" data-blockingmode="auto" type="text/javascript"></script>
+  <script type="module" src="/src/main.ts"></script>
 </head>
 <body>
 <div id="app">

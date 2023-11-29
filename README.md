@@ -1,9 +1,8 @@
-# piveau-hub-ui-modules
+# piveau hub-UI for open.bydata.de
 
-> Please use node version >= 16. Recommended is version 17.x.
+> Please use node version >= 18.
 
-Vanilla Piveau hub-ui using the piveau-hub-ui-modules as a dependency.
-Intended as a template to set up a new project UI.
+Piveau hub-UI integration for open.bydata.de using the piveau-hub-ui-modules as a dependency.
 
 ## Project setup
 

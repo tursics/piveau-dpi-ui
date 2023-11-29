@@ -1,9 +1,5 @@
 // @ts-nocheck
 
-// Import IE Promise polyfill
-// eslint-disable-next-line @typescript-eslint/ban-ts-comment
-import '@babel/polyfill';
-import 'es6-promise/auto';
 import $ from 'jquery';
 import { sync } from 'vuex-router-sync';
 import VueProgressBar from 'vue-progressbar';
@@ -137,7 +133,8 @@ Vue.component('AppConfirmationDialog', AppConfirmationDialog);
 Vue.component('SelectedFacetsOverview', SelectedFacetsOverview);
 
 // eslint-disable-next-line @typescript-eslint/no-var-requires
-const VueCookie = require('vue-cookie');
+
+import VueCookie from 'vue-cookie';
 
 Vue.use(VueCookie);
 
@@ -280,28 +277,23 @@ Vue.use(Meta, {
 });
 
 // Bootstrap requirements to use js-features of bs-components
-require('popper.js');
+import('popper.js');
 
-require('bootstrap');
+import('bootstrap');
 
-require('./styles/styles.scss');
-require('./styles/dpi_styles.scss');
+import('@open-data-bayern/piveau-header-footer/dist/piveau-header-footer.css');
+import('./styles/styles.scss');
+import('./styles/dpi_styles.scss');
 
-require('../node_modules/@piveau/piveau-hub-ui-modules/dist/piveau-hub-ui-modules.css')
+import('../node_modules/@piveau/piveau-hub-ui-modules/dist/piveau-hub-ui-modules.css')
 
-$(() => {
-  $('[data-toggle="popover"]').popover({ container: 'body' });
-  $('[data-toggle="tooltip"]').tooltip({ container: 'body' });
-});
+import('@fortawesome/fontawesome-free/css/all.css');
 
-require('@fortawesome/fontawesome-free/css/all.css');
-
-require('@open-data-bayern/piveau-header-footer/dist/piveau-header-footer.css');
 
 // OpenStreetMaps popup styles
-require('leaflet/dist/leaflet.css');
+import('leaflet/dist/leaflet.css');
 
-require('@piveau/dcatap-frontend/dist/dcatap-frontend.css');
+import('@piveau/dcatap-frontend/dist/dcatap-frontend.css');
 
 // Vue-progressbar setup
 const progressBarOptions = {

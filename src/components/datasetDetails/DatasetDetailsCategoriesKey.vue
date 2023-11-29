@@ -35,10 +35,11 @@
 
   <script>
   import DatasetDetailsFeatureHeader from "./DatasetDetailsFeatureHeader";
-  import { AppLink, getTranslationFor, truncate, sortAlphabetically } from "@piveau/piveau-hub-ui-modules";
+  import { AppLink, helpers } from "@piveau/piveau-hub-ui-modules";
   import {mapGetters} from "vuex";
-//   import $ from "jquery";
-
+  //   import $ from "jquery";
+  
+  const { getTranslationFor, truncate, sortAlphabetically } = helpers;
 
   export default {
   name: "DatasetDetailsCategoriesKey",
