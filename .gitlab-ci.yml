@@ -109,7 +109,7 @@ downstream triggers:
 
 update image digest:
   variables:
-    TF_IMAGES: "vars/staging.tfvars"
+    TF_IMAGES: "vars/images.tfvars"
   stage: publish
   dependencies:
     - register develop as latest
