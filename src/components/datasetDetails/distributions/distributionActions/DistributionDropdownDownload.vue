@@ -23,7 +23,7 @@
 /* eslint-disable */
 import $ from 'jquery';
 import { mixin as clickaway } from 'vue-clickaway';
-import { replaceHttp, AppLink } from '@piveau/piveau-hub-ui-modules';
+import { helpers, AppLink } from '@piveau/piveau-hub-ui-modules';
 // import AppLink from "../../../widgets/AppLink";
 
 export default {
@@ -45,7 +45,7 @@ export default {
     away() {
       this.open = false;
     },
-    replaceHttp,
+    replaceHttp: helpers.replaceHttp,
     setClipboard(value) {
       const input = document.createElement('INPUT');
       // input.style = "position: absolute; left: -1000px; top: -1000px";

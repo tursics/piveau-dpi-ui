@@ -1,4 +1,5 @@
-import { ref, shallowRef, computed, ComputedRef } from 'vue';
+import { ref, shallowRef, computed } from 'vue';
+import { type ComputedRef } from 'vue';
 import axios from 'axios';
 import * as z from 'zod';
 

@@ -25,11 +25,12 @@ import { mapGetters } from "vuex";
 import {
   AppLink,
   Tooltip,
-  truncate,
-  formatDatetime,
-  getTranslationFor,
+  helpers,
 } from '@piveau/piveau-hub-ui-modules';
 import DistributionContent from './DistributionContent.vue';
+
+const { formatDatetime, getTranslationFor, truncate } = helpers;
+
 export default {
   name: "DistributionExpandedContent",
   components: { Tooltip, AppLink, DistributionContent },

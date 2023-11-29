@@ -328,10 +328,9 @@ import { mapGetters } from "vuex";
 import {
   AppLink,
   Tooltip,
-  truncate,
-  formatDatetime,
-  getTranslationFor,
+  helpers
 } from '@piveau/piveau-hub-ui-modules';
+const { formatDatetime, getTranslationFor, truncate } = helpers;
 
 export default {
   name: "DistributionContent",
