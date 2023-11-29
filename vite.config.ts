@@ -27,7 +27,6 @@ export default defineConfig({
     }
   },
 
-
   plugins: [
     vue({ 
       template: { 
@@ -64,7 +63,14 @@ export default defineConfig({
   },
 
   server: {
-    port: 8080
+    port: 8080,
+    proxy: {
+      '/api/sparql': {
+        target: 'https://open.bydata.de/api/sparql',
+        changeOrigin: true,
+        rewrite: (path) => path.replace(/^\/api\/sparql/, ''),
+      }
+    },
   },
 
   build: {
