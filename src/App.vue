@@ -113,18 +113,19 @@ export default {
     },
 
     baseTitle() {
-      const maybeCatalogId = getSubdomainCatalogIdFromUrl(window.location.href);
+
+      let maybeCatalogId = getSubdomainCatalogIdFromUrl(window.location.href);
       let capitalizedCatalogId ="";
       // if the catalogue is a Landkreis the id starts with lk-, e.g. lk-regensburg
       // we do not want Lk-regensburg in the title, but Lk Regensburg
       if(maybeCatalogId?.startsWith("lk-")){
-        const parts = maybeCatalogId?.split("-")
-        for (let i = 0; i < parts.length; i++) {
-          if(i >0){ capitalizedCatalogId += " "; }
-          capitalizedCatalogId += parts[i].charAt(0).toUpperCase() + parts[i].slice(1);
-        }
-      }else{
-        capitalizedCatalogId = maybeCatalogId?.charAt(0).toUpperCase() + maybeCatalogId?.slice(1);
+        maybeCatalogId = maybeCatalogId?.slice(3);
+        capitalizedCatalogId = "Lk ";
+      }
+      const parts = maybeCatalogId?.split("-")
+      for (let i = 0; i < parts.length; i++) {
+        if(i >0){ capitalizedCatalogId += "-"; }
+        capitalizedCatalogId += parts[i].charAt(0).toUpperCase() + parts[i].slice(1);
       }
       return maybeCatalogId
         ? `${capitalizedCatalogId} by data`
