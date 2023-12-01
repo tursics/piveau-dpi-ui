@@ -1,5 +1,5 @@
 
-export const DISALLOWED_CATALOG_IDS = ['open', 'odb', 'localhost', 'data'];
+export const DISALLOWED_CATALOG_IDS = ['open', 'odb', 'localhost', 'data', 'staging'];
 
 export function getSubdomainCatalogIdFromUrl(url: string, disallowedCatalogIds : string[] = DISALLOWED_CATALOG_IDS): string {
   const host = new URL(url).host;
