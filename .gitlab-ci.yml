@@ -126,5 +126,5 @@ deploy to gcp-staging:
   script:
     - sed -i -e "s/^$TF_VAR_NAME = .*/$TF_VAR_NAME = \"$IMAGE_DIGEST\"/g" $TF_IMAGES
     - git add $TF_IMAGES
-    - git commit -m 'CI Update "$CI_PROJECT_NAME" image to sha256:${IMAGE_DIGEST:0:6}'
+    - git commit -m "CI Update \"$CI_PROJECT_NAME\" image to sha256:${IMAGE_DIGEST:0:6}"
     - git push origin HEAD:main
