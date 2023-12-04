@@ -274,7 +274,7 @@ function generateRoutes({
   return routes;
 }
 
-const isOdp = !(host.startsWith('open') || host.startsWith('odb') || host.startsWith('localhost'))
+const isOdp = !(host.startsWith('open') || host.startsWith('odb') || host.startsWith('localhost')|| host.startsWith('staging'))
 
 export const routes = generateRoutes({ isOdp, });
 
