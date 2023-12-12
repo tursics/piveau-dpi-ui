@@ -1,13 +1,12 @@
 // import custom theme
 @import 'bootstrap_theme';
 
+@import "by/base";
+// Import Piveau modules
+@import "node_modules/@piveau/piveau-hub-ui-modules/dist/scss/main.scss";
 // import full bootstrap framework
 @import "../../node_modules/bootstrap/scss/bootstrap.scss";
 
-// Import Piveau modules
-@import "node_modules/@piveau/piveau-hub-ui-modules/dist/scss/main.scss";
-
-@import "by/base";
 
 // Overwriting Modules styles
 
@@ -666,11 +665,14 @@ table.distribution-details-table > tr > th, table.distribution-details-table > t
   }
 }
 
-@import './by/bayern-header';
-@import './by/bayern-catalog-page';
-@import './by/bayern-datasets-page';
-@import './by/bayern-static-info-page';
-@import './by/bayern-dataset-details-page';
+#odp-bayern {
+  @import './by/bayern-header';
+  @import './by/bayern-catalog-page';
+  @import './by/bayern-datasets-page';
+  @import './by/bayern-static-info-page';
+  @import './by/bayern-dataset-details-page';
+}
+
 
 .event-card {
   box-shadow: 0 1px 0 0 #E6E7E9;
