@@ -1,6 +1,6 @@
 <template>
   <article class="px-0 py-0 my-0">
-    <section class="px-7 px-xl-9 py-14 m-0">
+    <section class="section-daten-liefern px-7 px-xl-9 m-0">
       <div style="max-width:1280px" class="mx-auto">
         <h1 class="by-heading-2 text-by-blue-100 mb-5">Daten liefern</h1>
         <div class="introduction-container">
@@ -396,6 +396,11 @@
   display: flex;
   flex-direction: column;
   gap: 1rem;
+}
+
+.section-daten-liefern {
+  padding-top: 8.5rem;
+  padding-bottom: 8.5rem;
 }
 </style>
 <style>
