@@ -3,12 +3,20 @@
     <section class="px-7 px-xl-9 py-14 m-0">
       <div style="max-width:1280px" class="mx-auto">
         <h1 class="by-heading-2 text-by-blue-100 mb-5">Daten liefern</h1>
-        <p class="restrict-max-width mb-0 by-copy-large-semibold text-by-neutral-100">Daten sind die Basis für Ideen,
-          Produkte
-          und Services, die Mehrwert für uns alle schaffen. Wir unterstützen die bayerische
-          Verwaltung
-          bei allen Fragen zum Thema Open Data.
-        </p>
+        <div class="introduction-container">
+          <p class="restrict-max-width mb-0 by-copy-large-semibold text-by-neutral-100">Daten sind die Basis für Ideen,
+            Produkte
+            und Services, die Mehrwert für uns alle schaffen. Wir unterstützen die bayerische
+            Verwaltung
+            bei allen Fragen zum Thema Open Data.
+          </p>
+          <p class="d-flex flex-row align-items-center restrict-max-width mb-0 by-copy-small-regular text-by-neutral-100">
+            Sie haben bereits einen Zugang zum Datenupload?
+            <button class="btn-login by-btn-tertiary-small-light ml-3" @click="login">
+                Zum Login
+            </button>
+          </p>
+        </div>
       </div>
     </section>
     <section class="m-0 py-11 px-7 px-xl-9 bg-by-neutral-10">
@@ -373,6 +381,22 @@
     background: url('../assets/icon/icon-envelope.svg') no-repeat;
   }
 }
+
+.btn-login {
+  &::after {
+    content: '';
+    width: 24px;
+    height: 24px;
+    margin-left: .5rem;
+    background: url('../assets/icon/icon-caretright.svg') no-repeat;
+  }
+}
+
+.introduction-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
 </style>
 <style>
 .custom-article-truncate {
@@ -399,6 +423,16 @@ export default {
         return title;
       },
     };
+  },
+  methods: {
+    login() {
+      if (!this.$keycloak) {
+        console.error("Keycloak not initialized!");
+        return;
+      }
+      
+      this.$keycloak.loginFn();
+    },
   }
 }
 </script>
