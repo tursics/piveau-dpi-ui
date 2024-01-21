@@ -86,7 +86,7 @@
               </div>
             </router-link>
           </div>
-          <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 my-3 mb-md-0">
+          <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 my-3 mb-3 md-0">
             <router-link :to="`/info/metadata`">
               <div class="h-100 bg-white d-flex flex-column justify-content-between">
                 <div>
@@ -138,6 +138,33 @@
                   </p>
                   <router-link :to="`/info/provisioning`" class="by-copy-large-regular text-by-blue-80">
                     Artikel lesen
+                  </router-link>
+                </div>
+              </div>
+            </router-link>
+          </div>
+          <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 my-3 mt-md-0">
+            <router-link :to="`/info/hvd`">
+              <div class="h-100 bg-white d-flex flex-column justify-content-between">
+                <div>
+                  <div
+                    class="embed-responsive embed-responsive-16by9 bg-by-blue-30 d-flex justify-content-center align-items-center">
+                    <img style="width: 6rem" aria-hidden="true"
+                         src="../assets/icon/icon-license.svg" alt="Document Icon"/>
+                  </div>
+                  <h4 class="px-4 pt-4 by-heading-4 text-by-blue-100 mb-3">Was ist die "High Value Datasets"-Verordnung?</h4>
+                </div>
+                <div class="px-4 mb-4">
+                  <p class="custom-article-truncate mb-3 by-copy-large-regular text-by-neutral-90">
+                    Die öffentliche Verwaltung muss hochwertige Daten 
+                    ab 9. Juni 2024 auf eine bestimmte Weise bereistellen. 
+                    Wir unterstützen Sie bei der Umsetzung der EU-Verordnung.
+                  </p>
+                  <p class="by-copy-small-regular text-by-neutral-60 mb-3">
+                    5 Min. Lesezeit
+                  </p>
+                  <router-link :to="`/info/hvd`" class="by-copy-large-regular text-by-blue-80">
+                    Mehr Informationen
                   </router-link>
                 </div>
               </div>
