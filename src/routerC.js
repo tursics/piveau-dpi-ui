@@ -45,6 +45,7 @@ import BayernDatasetDetailsDataset from './components/datasetDetails/BayernDatas
 import Info from "@/pages/Info.vue";
 import Usage from "@/pages/Usage.vue";
 import TermsOfUse from "@/pages/TermsOfUse.vue";
+import Hvd from '@/pages/Hvd.vue';
 
 
 
@@ -256,6 +257,10 @@ function generateRoutes({
         path: '/partners',
         component: Partners,
         meta: defaultMeta,
+      },
+      {
+        path: '/info/hvd',
+        component: Hvd,
       },
       ...defaultRoutes
     ];
