@@ -53,8 +53,11 @@ export default defineComponent({
         const categories = [...new Set(dataset?.categories?.map(category => category?.label?.de || category?.label?.en || ''))].join(', ')
         const licenses = [...new Set(dataset?.distributions?.map(distribution => distribution?.licence?.label || (distribution?.licence?.homepage ? distribution?.licence?.homepage : distribution?.licence?.resource) || ''))].join(', ')
 
+        const maybeModificationDate = new Date(dataset?.modificationDate)
+        const isValidDate = maybeModificationDate && maybeModificationDate.getTime() && !isNaN(maybeModificationDate.getTime())
+
         return {
-          updated: new Date(dataset?.modificationDate).toLocaleDateString('de', { year: 'numeric', month: '2-digit', day: '2-digit' }) || undefined,
+          updated: (isValidDate && maybeModificationDate.toLocaleDateString('de', { year: 'numeric', month: '2-digit', day: '2-digit' })) || undefined,
           category: categories.length > 0 ? categories : undefined,
           creator: dataset?.publisher?.name || undefined,
           license: licenses.length > 0 ? licenses : undefined,
