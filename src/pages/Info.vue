@@ -1,14 +1,22 @@
 <template>
   <article class="px-0 py-0 my-0">
-    <section class="px-7 px-xl-9 py-14 m-0">
+    <section class="section-daten-liefern px-7 px-xl-9 m-0">
       <div style="max-width:1280px" class="mx-auto">
         <h1 class="by-heading-2 text-by-blue-100 mb-5">Daten liefern</h1>
-        <p class="restrict-max-width mb-0 by-copy-large-semibold text-by-neutral-100">Daten sind die Basis für Ideen,
-          Produkte
-          und Services, die Mehrwert für uns alle schaffen. Wir unterstützen die bayerische
-          Verwaltung
-          bei allen Fragen zum Thema Open Data.
-        </p>
+        <div class="introduction-container">
+          <p class="restrict-max-width mb-0 by-copy-large-semibold text-by-neutral-100">Daten sind die Basis für Ideen,
+            Produkte
+            und Services, die Mehrwert für uns alle schaffen. Wir unterstützen die bayerische
+            Verwaltung
+            bei allen Fragen zum Thema Open Data.
+          </p>
+          <p class="d-flex flex-row align-items-center restrict-max-width mb-0 by-copy-small-regular text-by-neutral-100">
+            Sie haben bereits einen Zugang zum Datenupload?
+            <button class="btn-login by-btn-tertiary-small-light ml-3" @click="login">
+                Zum Login
+            </button>
+          </p>
+        </div>
       </div>
     </section>
     <section class="m-0 py-11 px-7 px-xl-9 bg-by-neutral-10">
@@ -78,7 +86,7 @@
               </div>
             </router-link>
           </div>
-          <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 my-3 mb-md-0">
+          <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 my-3 mb-3 md-0">
             <router-link :to="`/info/metadata`">
               <div class="h-100 bg-white d-flex flex-column justify-content-between">
                 <div>
@@ -135,6 +143,33 @@
               </div>
             </router-link>
           </div>
+          <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 my-3 mt-md-0">
+            <router-link :to="`/info/hvd`">
+              <div class="h-100 bg-white d-flex flex-column justify-content-between">
+                <div>
+                  <div
+                    class="embed-responsive embed-responsive-16by9 bg-by-blue-30 d-flex justify-content-center align-items-center">
+                    <img style="width: 6rem" aria-hidden="true"
+                         src="../assets/icon/icon-license.svg" alt="Document Icon"/>
+                  </div>
+                  <h4 class="px-4 pt-4 by-heading-4 text-by-blue-100 mb-3">Was ist die "High Value Datasets"-Verordnung?</h4>
+                </div>
+                <div class="px-4 mb-4">
+                  <p class="custom-article-truncate mb-3 by-copy-large-regular text-by-neutral-90">
+                    Die öffentliche Verwaltung muss hochwertige Daten 
+                    ab 9. Juni 2024 auf eine bestimmte Weise bereistellen. 
+                    Wir unterstützen Sie bei der Umsetzung der EU-Verordnung.
+                  </p>
+                  <p class="by-copy-small-regular text-by-neutral-60 mb-3">
+                    5 Min. Lesezeit
+                  </p>
+                  <router-link :to="`/info/hvd`" class="by-copy-large-regular text-by-blue-80">
+                    Mehr Informationen
+                  </router-link>
+                </div>
+              </div>
+            </router-link>
+          </div>
         </div>
       </div>
     </section>
@@ -167,7 +202,7 @@
                     und zu Möglichkeiten, mitzumachen.
                   </p>
                   <div class="d-flex">
-                    <a href="mailto:openbydata@byte.bayern?subject=Quick%20Start%20Open%20Data&body=Guten%20Tag%2C%0D%0A%0D%0Aich%20bzw.%20wir%20sind%20daran%20interessiert%2C%20einen%20ersten%20%C3%9Cberblick%20zu%20Open%20Data%20und%20weiteren%20hiermit%20verbundenen%20M%C3%B6glichkeiten%20zu%20bekommen.%0D%0A%0D%0AEin%20m%C3%B6glicher%20Terminvorschlag%20w%C3%A4re%3A%0D%0A%5Bbitte%20hier%20einf%C3%BCgen%5D%0D%0A%0D%0AGesch%C3%A4ftszeiten%20der%20openbydata%20Gesch%C3%A4ftsstelle%20f%C3%BCr%20Beratungen%3A%0D%0ADi%2C%209%3A30-11%3A00%0D%0ADi%2C%2011%3A00-12%3A30%0D%0ADo%2C%2013%3A00-15%3A00%0D%0A%0D%0AFreundliche%20Gr%C3%BC%C3%9Fe%0D%0A" class="by-btn-primary-large-light by-copy-large-semibold">Buchen</a>
+                    <a href="mailto:openbydata@byte.bayern?subject=Quick%20Start%20Open%20Data&body=Guten%20Tag%2C%0D%0A%0D%0Aich%20bzw.%20wir%20sind%20daran%20interessiert%2C%20einen%20ersten%20%C3%9Cberblick%20zu%20Open%20Data%20und%20weiteren%20hiermit%20verbundenen%20M%C3%B6glichkeiten%20zu%20bekommen.%0D%0A%0D%0AEin%20m%C3%B6glicher%20Terminvorschlag%20w%C3%A4re%3A%0D%0A%5Bbitte%20hier%20einf%C3%BCgen%5D%0D%0A%0D%0AGesch%C3%A4ftszeiten%20der%20openbydata%20Gesch%C3%A4ftsstelle%20f%C3%BCr%20Beratungen%3A%0D%0ADi%2C%209%3A30-11%3A00%0D%0ADi%2C%2011%3A00-12%3A30%0D%0ADo%2C%2013%3A00-15%3A00%0D%0A%0D%0AFreundliche%20Gr%C3%BC%C3%9Fe%0D%0A" class="by-btn-primary-large-light by-copy-large-semibold">Kostenfreie Terminanfrage</a>
                   </div>
                 </div>
                 <div class="col-xs-12 px-0 pl-md-4 px-xl-0 col-md-6 col-xl-12">
@@ -204,7 +239,7 @@
                     Beratung zur Festlegung
                     einer Lizenz, um die eigenen Daten sicher nachnutzbar zu machen.</p>
                   <div class="d-flex">
-                    <a href="mailto:openbydata@byte.bayern?subject=Lizenzen%20%26%20Daten&body=Guten%20Tag%2C%0D%0A%0D%0Aich%20bzw.%20wir%20sind%20an%20einer%20Beratung%20zur%20Festlegung%20einer%20Lizenz%2C%20um%20die%20eigenen%20Daten%20sicher%20nachnutzbar%20zu%20machen%2C%20interessiert.%0D%0A%0D%0AEin%20m%C3%B6glicher%20Terminvorschlag%20w%C3%A4re%3A%0D%0A%5Bbitte%20hier%20einf%C3%BCgen%5D%0D%0A%0D%0AGesch%C3%A4ftszeiten%20der%20openbydata%20Gesch%C3%A4ftsstelle%20f%C3%BCr%20Beratungen%3A%0D%0ADi%2C%209%3A30-11%3A00%0D%0ADi%2C%2011%3A00-12%3A30%0D%0ADo%2C%2013%3A00-15%3A00%0D%0A%0D%0AFreundliche%20Gr%C3%BC%C3%9Fe%0D%0A" class="by-btn-primary-large-light by-copy-large-semibold">Buchen</a>
+                    <a href="mailto:openbydata@byte.bayern?subject=Lizenzen%20%26%20Daten&body=Guten%20Tag%2C%0D%0A%0D%0Aich%20bzw.%20wir%20sind%20an%20einer%20Beratung%20zur%20Festlegung%20einer%20Lizenz%2C%20um%20die%20eigenen%20Daten%20sicher%20nachnutzbar%20zu%20machen%2C%20interessiert.%0D%0A%0D%0AEin%20m%C3%B6glicher%20Terminvorschlag%20w%C3%A4re%3A%0D%0A%5Bbitte%20hier%20einf%C3%BCgen%5D%0D%0A%0D%0AGesch%C3%A4ftszeiten%20der%20openbydata%20Gesch%C3%A4ftsstelle%20f%C3%BCr%20Beratungen%3A%0D%0ADi%2C%209%3A30-11%3A00%0D%0ADi%2C%2011%3A00-12%3A30%0D%0ADo%2C%2013%3A00-15%3A00%0D%0A%0D%0AFreundliche%20Gr%C3%BC%C3%9Fe%0D%0A" class="by-btn-primary-large-light by-copy-large-semibold">Kostenfreie Terminanfrage</a>
                   </div>
                 </div>
                 <div class="col-xs-12 px-0 pl-md-4 px-xl-0 col-md-6 col-xl-12">
@@ -244,7 +279,7 @@
                     veröffentlichen.
                   </p>
                   <div class="d-flex">
-                    <a href="mailto:openbydata@byte.bayern?subject=Datenbereitstellung%20%26%20-qualit%C3%A4t&body=Guten%20Tag%2C%0D%0A%0D%0Aich%20bzw.%20wir%20sind%20daran%20interessiert%2C%20einen%20Einblick%20zu%20bekommen%2C%20wie%20gute%20Daten%20automatisiert%20oder%20manuell%20ver%C3%B6ffentlicht%20werden%20k%C3%B6nnen.%0D%0A%0D%0AEin%20m%C3%B6glicher%20Terminvorschlag%20w%C3%A4re%3A%0D%0A%5Bbitte%20hier%20einf%C3%BCgen%5D%0D%0A%0D%0AGesch%C3%A4ftszeiten%20der%20openbydata%20Gesch%C3%A4ftsstelle%20f%C3%BCr%20Beratungen%3A%0D%0ADi%2C%209%3A30-11%3A00%0D%0ADi%2C%2011%3A00-12%3A30%0D%0ADo%2C%2013%3A00-15%3A00%0D%0A%0D%0AFreundliche%20Gr%C3%BC%C3%9Fe%0D%0A" class="by-btn-primary-large-light by-copy-large-semibold">Buchen</a>
+                    <a href="mailto:openbydata@byte.bayern?subject=Datenbereitstellung%20%26%20-qualit%C3%A4t&body=Guten%20Tag%2C%0D%0A%0D%0Aich%20bzw.%20wir%20sind%20daran%20interessiert%2C%20einen%20Einblick%20zu%20bekommen%2C%20wie%20gute%20Daten%20automatisiert%20oder%20manuell%20ver%C3%B6ffentlicht%20werden%20k%C3%B6nnen.%0D%0A%0D%0AEin%20m%C3%B6glicher%20Terminvorschlag%20w%C3%A4re%3A%0D%0A%5Bbitte%20hier%20einf%C3%BCgen%5D%0D%0A%0D%0AGesch%C3%A4ftszeiten%20der%20openbydata%20Gesch%C3%A4ftsstelle%20f%C3%BCr%20Beratungen%3A%0D%0ADi%2C%209%3A30-11%3A00%0D%0ADi%2C%2011%3A00-12%3A30%0D%0ADo%2C%2013%3A00-15%3A00%0D%0A%0D%0AFreundliche%20Gr%C3%BC%C3%9Fe%0D%0A" class="by-btn-primary-large-light by-copy-large-semibold">Kostenfreie Terminanfrage</a>
                   </div>
                 </div>
                 <div class="col-xs-12 px-0 pl-md-4 px-xl-0 col-md-6 col-xl-12">
@@ -373,6 +408,27 @@
     background: url('../assets/icon/icon-envelope.svg') no-repeat;
   }
 }
+
+.btn-login {
+  &::after {
+    content: '';
+    width: 24px;
+    height: 24px;
+    margin-left: .5rem;
+    background: url('../assets/icon/icon-caretright.svg') no-repeat;
+  }
+}
+
+.introduction-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.section-daten-liefern {
+  padding-top: 8.5rem;
+  padding-bottom: 8.5rem;
+}
 </style>
 <style>
 .custom-article-truncate {
@@ -399,6 +455,16 @@ export default {
         return title;
       },
     };
+  },
+  methods: {
+    login() {
+      if (!this.$keycloak) {
+        console.error("Keycloak not initialized!");
+        return;
+      }
+      
+      this.$keycloak.loginFn();
+    },
   }
 }
 </script>
