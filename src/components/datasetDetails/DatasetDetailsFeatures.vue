@@ -88,10 +88,6 @@
           </table>
         </template>
       </dataset-details-data-services>
-
-      <BayernDatasetDetailsDataServices
-        class="dsd-data-services-feature"
-      />
   
       <dataset-details-is-used-by
         class="dsd-is-used-by"
