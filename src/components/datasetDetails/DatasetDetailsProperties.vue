@@ -952,6 +952,35 @@
                             </div>
                           </td>
                         </tr>
+
+                        <tr>
+                          <td class="by-caption">
+                            Anwendbare Gesetzgebung
+                          </td>
+                          <td>
+                            <ul>
+                              <li v-for="(legislation, i) of getApplicableLegislation" :key="i">
+                                <a class="text-by-blue-80" :href="legislation">
+                                  {{ truncate(legislation, 75) }}
+                                </a>
+                              </li>
+                            </ul>
+                          </td>
+                        </tr>
+                        <tr>
+                          <td class="by-caption">
+                            HVD Kategorien
+                          </td>
+                          <td>
+                            <ul>
+                              <li v-for="(category, i) of getHvdCategory" :key="i">
+                                <a class="text-by-blue-80" :href="category.resource">
+                                  {{ getTranslationFor(category.label) }}
+                                </a>
+                              </li>
+                            </ul>
+                          </td>
+                        </tr>
                       </table>
                     </div>
                   </div>
@@ -982,11 +1011,26 @@
                   components: { DatasetDetailsFeatureHeader, Tooltip, AppLink },
                   props: {
                     filterDateFormatEU: Function,
-                    showObjectArray: Function,
-                    showArray: Function,
-                    showObject: Function,
-                    showNumber: Function,
-                    showString: Function
+                    showObjectArray: {
+                      type: Function,
+                      default: (data) => Array.isArray(data) && data.length > 0 && typeof data[0] === 'object' && data[0] !== null && Object.keys(data[0]).length > 0
+                    },
+                    showArray: {
+                      type: Function,
+                      default: (data) => Array.isArray(data) && data.length > 0
+                    },
+                    showObject: {
+                      type: Function,
+                      default: (data) => typeof data === 'object' && data !== null && Object.keys(data).length > 0
+                    },
+                    showNumber: {
+                      type: Function,
+                      default: (data) => typeof data === 'number' && !isNaN(data)
+                    },
+                    showString: {
+                      type: Function,
+                      default: (data) => typeof data === 'string' && data.length > 0
+                    }
                   },
                   data() {
                     return {
@@ -1051,7 +1095,11 @@
                     'getVersionNotes',
                     'getQualifiedAttributions',
                     'getQualifiedRelations',
-                    'getWasGeneratedBy'
+                    'getWasGeneratedBy',
+
+                    // hvd
+                    'getApplicableLegislation',
+                    'getHvdCategory',
                     ]),
                     // Provides resource data only of landing pages
                     // Example: [{ format: 'bar', resource: 'foo' }, ...] -> ['foo']
