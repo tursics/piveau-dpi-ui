@@ -33,7 +33,7 @@
                     Unsere umfangreiche Handreichung mit allem, was Sie zur Verordnung wissen müssen.
                   </p>
                   <div class="d-flex">
-                    <a href="/static/openbydata_HVD_Handreichung.pdf" class="by-btn-primary-large-light by-copy-large-semibold">Download</a>
+                    <a href="/static/openbydata_HVD_Handreichung.pdf" class="by-btn-primary-large-light by-copy-large-semibold" download>Download</a>
                   </div>
                 </div>
                 <div class="col-xs-12 px-0 pl-md-4 px-xl-0 col-md-6 col-xl-12">
@@ -57,7 +57,7 @@
                   <h4 class="by-heading-4 text-by-blue-100 mb-1 mb-md-0">Unsere Tabelle</h4>
                 </div>
                 <div class="col-12 col-md-6 text-md-right text-xl-left">
-              <span class="by-copy-small-regular text-by-neutral-80">XSLX</span>
+              <span class="by-copy-small-regular text-by-neutral-80">XLSX</span>
                 </div>
               </div>
               <div class="mt-4 mt-md-5 mx-0 row">

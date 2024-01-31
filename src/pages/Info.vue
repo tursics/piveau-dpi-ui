@@ -143,7 +143,7 @@
               </div>
             </router-link>
           </div>
-          <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 my-3 mt-md-0">
+          <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 my-3 mt-3 md-0">
             <router-link :to="`/info/hvd`">
               <div class="h-100 bg-white d-flex flex-column justify-content-between">
                 <div>
