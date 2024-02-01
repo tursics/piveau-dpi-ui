@@ -953,7 +953,9 @@
                           </td>
                         </tr>
 
-                        <tr>
+                        <tr
+                          v-if="showArray(getApplicableLegislation)"
+                        >
                           <td class="by-caption">
                             Anwendbare Gesetzgebung
                           </td>
@@ -967,7 +969,9 @@
                             </ul>
                           </td>
                         </tr>
-                        <tr>
+                        <tr
+                          v-if="showArray(getHvdCategory)"
+                        >
                           <td class="by-caption">
                             HVD Kategorien
                           </td>
@@ -1003,6 +1007,7 @@
                   getTranslationFor,
                   Tooltip,
                   AppLink,
+                  dateFilters
                 } from "@piveau/piveau-hub-ui-modules";
                 // import { ArrowSquareOut } from "phosphor-vue";
 
@@ -1010,7 +1015,10 @@
                   name: "DatasetDetailsProperties",
                   components: { DatasetDetailsFeatureHeader, Tooltip, AppLink },
                   props: {
-                    filterDateFormatEU: Function,
+                    filterDateFormatEU: {
+                      type: Function,
+                      default: dateFilters.formatEU
+                    },
                     showObjectArray: {
                       type: Function,
                       default: (data) => Array.isArray(data) && data.length > 0 && typeof data[0] === 'object' && data[0] !== null && Object.keys(data[0]).length > 0
@@ -1043,7 +1051,6 @@
                   computed: {
                     ...mapGetters('datasetDetails', [
                     // DCAT-AP.de
-                    'getDataset',
                     'getAvailability',
                     'getPoliticalGeocodingLevelURI',
                     'getPoliticalGeocodingURI',
