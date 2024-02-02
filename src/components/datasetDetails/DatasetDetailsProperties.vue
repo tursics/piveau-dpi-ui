@@ -999,7 +999,7 @@
                 </template>
 
                 <script>
-                import {isArray, isNil, isString, has} from "lodash";
+                import {isArray, isNil, isString, has, isNumber, isObject} from "lodash";
                 import {mapGetters} from "vuex";
                 import DatasetDetailsFeatureHeader from "./DatasetDetailsFeatureHeader.vue";
                 import {
@@ -1014,32 +1014,6 @@
                 export default {
                   name: "DatasetDetailsProperties",
                   components: { DatasetDetailsFeatureHeader, Tooltip, AppLink },
-                  props: {
-                    filterDateFormatEU: {
-                      type: Function,
-                      default: dateFilters.formatEU
-                    },
-                    showObjectArray: {
-                      type: Function,
-                      default: (data) => Array.isArray(data) && data.length > 0 && typeof data[0] === 'object' && data[0] !== null && Object.keys(data[0]).length > 0
-                    },
-                    showArray: {
-                      type: Function,
-                      default: (data) => Array.isArray(data) && data.length > 0
-                    },
-                    showObject: {
-                      type: Function,
-                      default: (data) => typeof data === 'object' && data !== null && Object.keys(data).length > 0
-                    },
-                    showNumber: {
-                      type: Function,
-                      default: (data) => typeof data === 'number' && !isNaN(data)
-                    },
-                    showString: {
-                      type: Function,
-                      default: (data) => typeof data === 'string' && data.length > 0
-                    }
-                  },
                   data() {
                     return {
                       infoVisible: true,
@@ -1178,6 +1152,25 @@
                     },
                     showContactPoint(contactPoints) {
                       return Object.keys(contactPoints[0]).filter(contactPoint => contactPoint !== 'resource' && contactPoint !== 'type').length > 0;
+                    },
+                    filterDateFormatEU(date) {
+                      return dateFilters.formatEU(date)
+                    },
+                    /* ABSTRACT SHOW FUNCTIONS */
+                    showString(string) {
+                      return !isNil(string) && isString(string);
+                    },
+                    showNumber(number) {
+                      return !isNil(number) && isNumber(number);
+                    },
+                    showObject(object) {
+                      return !isNil(object) && isObject(object) && !Object.values(object).reduce((keyUndefined, currentValue) => keyUndefined && currentValue === undefined, true);
+                    },
+                    showArray(array) {
+                      return !isNil(array) && isArray(array) && array.length > 0;
+                    },
+                    showObjectArray(objectArray) {
+                      return this.showArray(objectArray) && !objectArray.reduce((objectUndefined, currentObject) => objectUndefined && Object.values(currentObject).reduce((keyUndefined, currentValue) => keyUndefined && currentValue === undefined, true), true);
                     },
                     // toggleExpanded() {
                       //   this.expanded = ! this.expanded;
