@@ -1547,7 +1547,7 @@
             "cite": "Datensatz zitieren",
             "relatedResources": "Damit zusammenhängende Ressourcen",
             "share": "Teilen",
-            "geoVisualisation": "Im BayernAtlas sehen",
+            "geoVisualisation": "Im BayernAtlas ansehen", 
             "download": "Download",
             "intro": {
                 "distribution": "Im Folgenden sind die Qualitätsmessungen aller Distributionen des Datensatzes aufgeführt. Informationen zu den Parametern, die wir für Indikatormessungen verwenden, finden Sie auf unserer <a href='/mqa/methodology?locale={locale}'>Methodikseite</a>.",
@@ -1716,7 +1716,7 @@
             "connectedLineChartExplain": "Es handelt sich um eine angeschlossene Streufläche, die im Wesentlichen ein Hybridgerät zwischen einer Streukarte und einem Leinenplot ist. Sie müssen Xaxis wählen, um es zu machen."
         },
         "sort": {
-            "lastCreated": "Zuletzt Erstellt",
+            "lastCreated": "Zuletzt erstellt",
             "lastUpdated": "Zuletzt aktualisiert",
             "nameZA": "Name Z-A",
             "relevance": "Relevanz",
