@@ -9,6 +9,9 @@
       <span class="by-copy-small-regular text-by-blue-100">
         {{ $t('message.metadata.dataset').toUpperCase() }}
       </span>
+      <div v-if="isHvdDataset" class="ml-2 by-chip by-chip-static">
+        Hochwertiger Datensatz (HVD)
+      </div>
     </div>
     <h1 class="by-heading-2 text-by-blue-100 dataset-details-title" data-cy="dataset-title">{{ getTranslationFor(getTitle,
       $route.query.locale, getLanguages) }}</h1>
@@ -34,10 +37,14 @@ export default {
     ...mapGetters('datasetDetails', [
       'getLanguages',
       'getTitle',
+      'getIsHvd',
     ]),
     previousRouteName() {
       return this.previousRoute ? this.previousRoute.name : null;
     },
+    isHvdDataset() {
+      return this.getIsHvd || false;
+    }
   },
 };
 </script>
