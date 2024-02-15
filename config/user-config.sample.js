@@ -110,7 +110,7 @@ const glueConfig = {
         MAX_FACET_LIMIT: 50,
         FACET_OPERATORS: Object.freeze({ or: 'OR', and: 'AND' }),
         FACET_GROUP_OPERATORS: Object.freeze({ or: 'OR', and: 'AND' }),
-        defaultFacetOrder: ['license', 'format', 'categories', 'publisher', 'catalog', 'country'],
+        defaultFacetOrder: ['categories', 'publisher', 'format', 'license', 'catalog', 'country'],
         scoringFacets: {
           useScoringFacets: false, // TODO: Make use of this property #2764
           defaultScoringFacets: {
