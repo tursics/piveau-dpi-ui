@@ -91,7 +91,7 @@
         </div>
       </div>
       <div class="text-by-neutral-100 by-copy-small-semibold mt-5">
-        Mehr als 20 Datenbereitsteller aus ganz Bayern sind bereits dabei!
+        Schließen Sie sich verschiedensten Datenbereitstellern aus ganz Bayern an!
       </div>
       <div class="d-flex justify-content-center">
         <a
