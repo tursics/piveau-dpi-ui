@@ -129,9 +129,9 @@
 </style>
 <script>
 export default {
-  name: "Info",
+  name: "Odd24",
   metaInfo() {
-    const title = "Daten liefern - open bydata";
+    const title = "Open Data Day München 2024 - open bydata";
     return {
       titleTemplate(chunk) {
         return title;
