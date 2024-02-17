@@ -104,6 +104,32 @@
         </div>
       </div>
     </section>
+     <section class="my-0 py-11 px-7 px-xl-9 bg-by-neutral-10">
+      <div style="max-width: 1280px" class="mx-auto">
+        <h2 class="by-heading-2 text-by-blue-100">Events</h2>
+        <p class="text-by-neutral-100 by-copy-large-regular mb-9 restrict-max-width">
+          Trefft uns und Open Data Communities aus ganz Bayern, bringt dich ein in die Welt der offenen Daten. Wir freuen uns auf den Austausch!
+        </p>
+        <div class="row">
+          <div class="col-xs-12 col-xl-4 mb-7 mb-xl-0">
+            <div class="h-100 p-4 bg-white d-flex flex-column justify-content-between" style="box-shadow: 0px 1px 0px 0px #E6E7E9; ">
+              <img width="48" class="mb-4" aria-hidden="true" src="../assets/icon/icon-sparkle.svg"
+                   alt="Sparkle Icon"/>
+              <h4 class="mb-4 by-heading-4 text-by-blue-100">Open Data Day München 2024</h4>
+              <p class="mb-5 by-copy-small-regular text-by-neutral-60">Einen Tag lang eintauchen in die Welt der offenen Daten. Ein Treffen von Open Data
+              Communities aus Zivilgesellschaft, Wissenschaft, Wirtschaft und Verwaltung.</p>
+              <div class="d-flex mt-auto">
+                <a href="/events/odd24"
+                   class="by-btn-secondary-large-light">
+                  Mehr Info
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
   </article>
 </template>
 <style lang="scss" scoped>
