@@ -9,7 +9,7 @@
             {{ $t('message.metadata.readLess') }}
           </span>
         </p>
-        <p v-if="(getDistributionFormat(distribution) == 'WMS' || getDistributionFormat(distribution) == 'WFS')"
+        <p v-if="(getDistributionFormat(distribution) == 'WMS' || getDistributionFormat(distribution) == 'WFS' || getDistributionFormat(distribution) == 'Atom Feed')"
            class="by-copy-small-regular distribution-description-url-container">
           <svg class="distribution-description-url-copy-icon"
               width="24"
@@ -31,7 +31,7 @@
             :text="getDistributionDescription(distribution) == 'No description available' ? 'Keine Beschreibung' : getDistributionDescription(distribution)">
           </app-markdown-content>
         </p>
-        <p v-if="(getDistributionFormat(distribution) == 'WMS' || getDistributionFormat(distribution) == 'WFS')"
+        <p v-if="(getDistributionFormat(distribution) == 'WMS' || getDistributionFormat(distribution) == 'WFS' || getDistributionFormat(distribution) == 'Atom Feed')"
            class="by-copy-small-regular distribution-description-url-container">
           <svg class="distribution-description-url-copy-icon"
               width="24"
@@ -56,7 +56,7 @@
             {{ $t('message.metadata.readMore') }}
           </span>
         </p>
-        <p v-if="(getDistributionFormat(distribution) == 'WMS' || getDistributionFormat(distribution) == 'WFS')"
+        <p v-if="(getDistributionFormat(distribution) == 'WMS' || getDistributionFormat(distribution) == 'WFS' || getDistributionFormat(distribution) == 'Atom Feed')"
            class="by-copy-small-regular distribution-description-url-container">
           <svg class="distribution-description-url-copy-icon"
               width="24"
