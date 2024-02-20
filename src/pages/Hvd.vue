@@ -212,7 +212,7 @@
 export default {
   name: "Info",
   metaInfo() {
-    const title = "Daten liefern - open bydata";
+    const title = "High Value Datasets EU-Verordnung - open bydata";
     return {
       titleTemplate(chunk) {
         return title;

@@ -32,7 +32,6 @@ import Imprint from "./pages/Imprint.vue"
 import Accessibility from "./pages/Accessibility.vue"
 import PrivacyPolicy from "./pages/PrivacyPolicy.vue"
 import LandingPage from "./pages/LandingPage.vue"
-import DataProvider from "./pages/DataProvider.vue"
 import DatasetDetails from "./components/DatasetDetails.vue"
 import BayernDatasetsPage from "./pages/BayernDatasetsPage.vue"
 import Definition from "./pages/Definition.vue"
@@ -46,6 +45,7 @@ import Info from "@/pages/Info.vue";
 import Usage from "@/pages/Usage.vue";
 import TermsOfUse from "@/pages/TermsOfUse.vue";
 import Hvd from '@/pages/Hvd.vue';
+import Odd24 from '@/pages/Odd24.vue';
 import Hvd from '@/pages/Inventory.vue';
 
 
@@ -135,9 +135,8 @@ function generateRoutes({
         meta: defaultMeta,
       },
       {
-        path: '/dataprovider',
-        name: 'DataProvider',
-        component: DataProvider,
+        path: '/dataprovider', // Relic from MVP, therefore redirect
+        redirect: { name: 'Info' },
         meta: defaultMeta,
       },
       {
@@ -261,6 +260,10 @@ function generateRoutes({
       {
         path: '/info/hvd',
         component: Hvd,
+      },
+      {
+        path: '/events/odd24',
+        component: Odd24,
       },
       {
         path: '/info/inventory',
