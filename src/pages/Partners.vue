@@ -66,24 +66,18 @@
             <span>Universitätsbibliothek der Technischen Universität München</span>
             <span>Landkreis Cham</span>
             <span>Bayerische Staatsregierung</span>
-            <span>Bayerisches Staatsministerium für Wohnen, Bau und Verkehr</span>
             <span>Landesamt für Digitalisierung, Breitband und Vermessung</span>
             <span>Stadt Würzburg</span>
-            <span>Bayerisches Staatsministerium für Wirtschaft, Landesentwicklung und Energie</span>
             <span>Bayerisches Staatsministerium für Unterricht und Kultus</span>
             <span>Bayerische Landesanstalt für Wald und Forstwirtschaft (LWF)</span>
-            <span>Bayerisches Staatsministerium für Gesundheit und Pflege</span>
+            <span>Bayerisches Staatsministerium für Gesundheit, Pflege und Prävention</span>
             <span>Oberste Baubehörde im Bayerischen Staatsministerium des Innern, für Bau und Verkehr</span>
             <span>Bayerisches Breitbandzentrum Amberg</span>
-            <span>Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen</span>
-            <span>Amt für Digitalisierung, Breitband und Vermessung Augsburg</span>
-            <span>Amt für Digitalisierung, Breitband und Vermessung Bamberg - Fachbereich Informations- und Kommunikationstechnik</span>
-            <span>Bayerische Verwaltung für Ländliche Entwicklung - Bereich Zentrale Aufgaben</span>
-            <span>Bayerisches Staatsministerium des Innern, für Sport und Integration</span>
-            <span>Bayerisches Staatsministerium für Ernährung, Landwirtschaft und Forsten</span>
+            <span>Bayerisches Staatsministerium der Finanzen und für Heimat</span>
+            <span>Stadt München</span>
             <span>Bayern Innovativ</span>
-            <span>Landratsamt Amberg-Sulzbach</span>
-            <span>ZSHH am Landesamt für Digitalisierung, Breitband und Vermessung</span>
+            <span>Landkreis Regensburg</span>
+            <span>Bayerisches Landesamt für Statistik</span>
           </p>
           <p>
             <span>Bayerisches Landesamt für Umwelt</span>
