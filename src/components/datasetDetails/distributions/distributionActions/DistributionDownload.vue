@@ -4,7 +4,7 @@
         <!-- accessURL button -->
         <button class="by-btn-primary-medium-light"
                 type="button"
-            v-if="showAccessUrls(distribution) && distribution.accessUrl[0] !== distribution.downloadUrls[0] && (getDistributionFormat(distribution) !== 'WMS' && getDistributionFormat(distribution) !== 'WFS')">
+            v-if="showAccessUrls(distribution) && distribution.accessUrl[0] !== distribution.downloadUrls[0] && (getDistributionFormat(distribution) !== 'WMS' && getDistributionFormat(distribution) !== 'WFS' && getDistributionFormat(distribution) !== 'Atom Feed')">
           <app-link class="text-decoration-none d-flex justify-content-between w-100 text-white"
                     :to="replaceHttp(distribution.accessUrl[0])"
                     target="_blank"
@@ -19,7 +19,7 @@
           v-for="(downloadURL, i) in distribution.downloadUrls"
           :key="i"
           type="button"
-          v-if="(getDistributionFormat(distribution) !== 'WMS' && getDistributionFormat(distribution) !== 'WFS')">
+          v-if="(getDistributionFormat(distribution) !== 'WMS' && getDistributionFormat(distribution) !== 'WFS' && getDistributionFormat(distribution) !== 'Atom Feed')">
           <app-link class="text-decoration-none d-flex justify-content-between w-100 text-white"
                     :to="replaceHttp(downloadURL)"
                     target="_blank"
