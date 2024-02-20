@@ -46,6 +46,7 @@ import Info from "@/pages/Info.vue";
 import Usage from "@/pages/Usage.vue";
 import TermsOfUse from "@/pages/TermsOfUse.vue";
 import Hvd from '@/pages/Hvd.vue';
+import Hvd from '@/pages/Inventory.vue';
 
 
 Vue.use(Router);
@@ -260,6 +261,10 @@ function generateRoutes({
       {
         path: '/info/hvd',
         component: Hvd,
+      },
+      {
+        path: '/info/inventory',
+        component: Inventory,
       },
 
       ...defaultRoutes
