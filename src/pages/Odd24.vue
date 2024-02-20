@@ -44,6 +44,7 @@
               uns auf einen Austausch unter <a href="mailto:openbydata@byte.bayern">openbydata@byte.bayern</a>.
             </p>
           </div>
+        </div>
       </div>
     </section>
     <section class="m-0 pt-9 pb-11 px-7 px-xl-9 pb-9 bg-by-neutral-5">
