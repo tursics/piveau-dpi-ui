@@ -27,7 +27,7 @@
             <p class="by-copy-large-semibold text-by-blue-100 mb-2">Wer ist dabei?</p>
             <p class="by-copy-small-regular text-by-neutral-60 m-0">
               Veranstaltet wird das Event von der Landeshauptstadt München und der Bayerischen Digitalagentur byte zusammen mit dem 
-              Open Knowledge Lab München. Communities aus Zivilgesellschaft und Wissenschaft, aber auch der Wirtschaft und der Verwaltung selbst sind eingeladen.
+              OK Lab München. Communities aus Zivilgesellschaft und Wissenschaft, aber auch der Wirtschaft und der Verwaltung selbst sind eingeladen.
             </p>
           </div>
           <div class="px-0 pl-md-3 px-xl-3 col-xs-12 col-md-4 col-lg-4 mb-7">
@@ -53,17 +53,17 @@
         <p class="by-heading-4 text-by-neutral-60 mb-7 d-md-none">
           "Kommt auf uns zu, wir freuen uns auf jeden Austausch rund um Open Data!"
         </p>
-        <img src="../assets/img/luis_mossburger.jpg" class="mb-2 d-md-none"
+        <img src="../assets/img/bianca_sammer.jpg" class="mb-2 d-md-none"
              style="border-radius: 6rem; width: 6rem; height: 6rem;"/>
-        <img src="../assets/img/luis_mossburger.jpg" class="mb-2 d-none d-md-inline d-xl-none"
+        <img src="../assets/img/bianca_sammer.jpg" class="mb-2 d-none d-md-inline d-xl-none"
              style="border-radius: 7.5rem; width: 7.5rem; height: 7.5rem;"/>
-        <img src="../assets/img/luis_mossburger.jpg" class="mb-2 d-none d-xl-inline"
+        <img src="../assets/img/bianca_sammer.jpg" class="mb-2 d-none d-xl-inline"
              style="border-radius: 10rem; width: 10rem; height: 10rem;"/>
         <p class="by-copy-small-semibold text-by-neutral-100 mb-0">
-          Luis Moßburger
+          Bianca Sammer
         </p>
         <p class="by-copy-small-regular text-by-neutral-100 mb-4">
-          Product Owner für Open Data
+          Data Community Managerin für Open Data
         </p>
         <div class="d-inline-block">
           <a href="mailto:openbydata@byte.bayern "
