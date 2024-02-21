@@ -10,6 +10,8 @@
           <p class="d-flex flex-row align-items-center restrict-max-width mb-0 by-copy-small-regular text-by-neutral-100">
             Wann? 04.05.2024 09:00-17:00
             <br>
+            Einlass? Ab 08:30 Uhr
+            <br>
             Wo? Munich Urban Colab, Freddie-Mercury-Straße 5, 80797 München
           </p>
         </div>
@@ -27,7 +29,7 @@
             <p class="by-copy-large-semibold text-by-blue-100 mb-2">Wer ist dabei?</p>
             <p class="by-copy-small-regular text-by-neutral-60 m-0">
               Veranstaltet wird das Event von der Landeshauptstadt München und der Bayerischen Digitalagentur byte zusammen mit dem 
-              OK Lab München. Communities aus Zivilgesellschaft und Wissenschaft, aber auch der Wirtschaft und der Verwaltung selbst sind eingeladen.
+              OK Lab München. Datenbegeisterte aus Zivilgesellschaft und Wissenschaft, aber auch der Wirtschaft und der Verwaltung selbst sind eingeladen.
             </p>
           </div>
           <div class="px-0 pl-md-3 px-xl-3 col-xs-12 col-md-4 col-lg-4 mb-7">
