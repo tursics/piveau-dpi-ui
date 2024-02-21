@@ -170,6 +170,33 @@
               </div>
             </router-link>
           </div>
+          <div class="article-card-hover-effect px-3 col-xs-12 col-md-6 my-3 mt-3 md-0">
+            <router-link :to="`/info/inventory`">
+              <div class="h-100 bg-white d-flex flex-column justify-content-between">
+                <div>
+                  <div
+                    class="embed-responsive embed-responsive-16by9 bg-by-blue-30 d-flex justify-content-center align-items-center">
+                    <img style="width: 6rem" aria-hidden="true"
+                         src="../assets/icon/icon-open.svg" alt="Four Arrows Icon"/>
+                  </div>
+                  <h4 class="px-4 pt-4 by-heading-4 text-by-blue-100 mb-3">Wie mache ich eine Dateninventur?</h4>
+                </div>
+                <div class="px-4 mb-4">
+                  <p class="custom-article-truncate mb-3 by-copy-large-regular text-by-neutral-90">
+                    Verschaffen Sie sich ganz pragmatisch einen Überblick 
+                    über Ihre Verwaltungsdaten mit einer Dateinventur und 
+                    machen Sie so den ersten Schritt zum Thema Open Data.
+                  </p>
+                  <p class="by-copy-small-regular text-by-neutral-60 mb-3">
+                    5 Min. Lesezeit
+                  </p>
+                  <router-link :to="`/info/inventory`" class="by-copy-large-regular text-by-blue-80">
+                    Mehr Informationen
+                  </router-link>
+                </div>
+              </div>
+            </router-link>
+          </div>
         </div>
       </div>
     </section>

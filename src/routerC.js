@@ -46,6 +46,7 @@ import Usage from "@/pages/Usage.vue";
 import TermsOfUse from "@/pages/TermsOfUse.vue";
 import Hvd from '@/pages/Hvd.vue';
 import Odd24 from '@/pages/Odd24.vue';
+import Inventory from '@/pages/Inventory.vue';
 
 
 Vue.use(Router);
@@ -263,6 +264,10 @@ function generateRoutes({
       {
         path: '/events/odd24',
         component: Odd24,
+      },
+      {
+        path: '/info/inventory',
+        component: Inventory,
       },
 
       ...defaultRoutes

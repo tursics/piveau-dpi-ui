@@ -207,6 +207,10 @@
   content: "";
   padding-top: 50%
 }
+
+h1.by-heading-2 {
+  hyphens: auto;
+}
 </style>
 <script>
 export default {
