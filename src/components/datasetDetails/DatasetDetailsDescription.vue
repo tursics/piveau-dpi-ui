@@ -1,7 +1,7 @@
 <template>
   <div class="row dsd-description" data-cy="dataset-description">
 
-    <ol v-if="!getLoading && similarDatasets && similarDatasets.length > 0"
+    <ol v-if="!getLoading && similarDatasets && similarDatasets.length > 0 && similarDatasets[0].hasOwnProperty('id')"
       class="nav nav-tabs nav-justified col-12 p-0 dataset-details-tabs"
       id="dataset-details-tabs"
       role="tablist"
@@ -45,7 +45,7 @@
         </div>
       </div>
 
-      <div v-if="similarDatasets && similarDatasets.length > 0"
+      <div v-if="similarDatasets && similarDatasets.length > 0 && similarDatasets[0].hasOwnProperty('id')"
         class="tab-pane fade"
         id="similar-datasets"
         role="tabpanel"
