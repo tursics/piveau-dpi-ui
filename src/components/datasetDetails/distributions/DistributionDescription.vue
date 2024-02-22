@@ -3,7 +3,7 @@
       <div v-if="distributionDescriptionIsExpanded(distribution.id)" class="distribution-description-container">
         <p class="by-copy-small-regular text-by-neutral-60">
           <app-markdown-content
-            :text="getDistributionDescription(distribution) == 'No description available' ? 'Keine Beschreibung' : getDistributionDescription(distribution)">
+            :text="resolvedDistributionDescription">
           </app-markdown-content>
           <span class="details-link" @click="toggleDistributionDescription(distribution.id)">
             {{ $t('message.metadata.readLess') }}
@@ -25,10 +25,10 @@
           <span>{{ distribution.accessUrl[0] }}</span>
         </p>
       </div>
-      <div v-else-if="!distributionDescriptionIsExpandable(getDistributionDescription(distribution))" class="distribution-description-container">
+      <div v-else-if="!distributionDescriptionIsExpandable(resolvedDistributionDescription)" class="distribution-description-container">
         <p class="by-copy-small-regular text-by-neutral-60">
           <app-markdown-content
-            :text="getDistributionDescription(distribution) == 'No description available' ? 'Keine Beschreibung' : getDistributionDescription(distribution)">
+            :text="resolvedDistributionDescription">
           </app-markdown-content>
         </p>
         <p v-if="(getDistributionFormat(distribution) == 'WMS' || getDistributionFormat(distribution) == 'WFS' || getDistributionFormat(distribution) == 'Atom Feed')"
@@ -50,7 +50,7 @@
       <div v-else class="distribution-description-container">
         <p class="by-copy-small-regular text-by-neutral-60">
           <app-markdown-content
-            :text="truncate(getDistributionDescription(distribution), 350)">
+            :text="truncate(resolvedDistributionDescription, 350)">
           </app-markdown-content>
           <span class="details-link" @click="toggleDistributionDescription(distribution.id)">
             {{ $t('message.metadata.readMore') }}
@@ -91,6 +91,13 @@ import { truncate, AppMarkdownContent} from "@piveau/piveau-hub-ui-modules";
     ],
     components: {
       AppMarkdownContent,
+    },
+    computed: {
+      resolvedDistributionDescription() {
+        const noDescriptionAvailable = `*${this.$t('message.catalogsAndDatasets.noDescriptionAvailable')}*`
+        if (!this.distribution || !this.distribution.id) return noDescriptionAvailable
+        return this.getDistributionDescription(this.distribution, '') || noDescriptionAvailable
+      }
     },
     methods: {
       truncate,

@@ -13,8 +13,9 @@
         Hochwertiger Datensatz (HVD)
       </div>
     </div>
-    <h1 class="by-heading-2 text-by-blue-100 dataset-details-title" data-cy="dataset-title">{{ getTranslationFor(getTitle,
+    <h1 v-if="getTitle" class="by-heading-2 text-by-blue-100 dataset-details-title" data-cy="dataset-title">{{ getTranslationFor(getTitle,
       $route.query.locale, getLanguages) }}</h1>
+    <h1 v-else class="by-heading-2 text-by-blue-100 dataset-details-title" data-cy="dataset-title">{{ getID }}</h1>
   </div>
 </template>
   
@@ -37,6 +38,7 @@ export default {
     ...mapGetters('datasetDetails', [
       'getLanguages',
       'getTitle',
+      'getID',
       'getIsHvd',
     ]),
     previousRouteName() {
