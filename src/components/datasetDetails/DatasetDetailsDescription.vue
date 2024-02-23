@@ -21,7 +21,7 @@
     <div  class="dsd-description-content tab-content" id="dataset-details-tab-content">
       <div class="tab-pane fade show active" id="about-dataset" role="tabpanel" aria-labelledby="about-tab">
         <h5 class="by-heading-4 text-secondary">Über diesen Datensatz</h5>
-        <div v-if="getDatasetDescription !== 'No description available'" property="dc:description">
+        <div v-if="getDatasetDescription" property="dc:description">
           <app-markdown-content
             v-if="$env.content.datasetDetails.description.enableMarkdownInterpretation"
             class="by-copy-small-regular text-by-neutral-60"

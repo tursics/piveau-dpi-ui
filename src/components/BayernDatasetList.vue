@@ -17,7 +17,7 @@
 
       <template #right="{ formats }">
         <small class="d-block font-weight-bold"> Dateiformate </small>
-        <PvDataInfoBoxFormats :formats="formats"></PvDataInfoBoxFormats>
+        <PvDataInfoBoxFormats :formats="formats.map(({ id, label, resource }) => ({ id, label: id ? label : 'Unbekannt', resource }))"></PvDataInfoBoxFormats>
       </template>
 
       <template #footer>
