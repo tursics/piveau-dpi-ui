@@ -45,7 +45,7 @@
         </div>
       </div>
 
-      <div v-if="similarDatasets && similarDatasets.length > 0 && similarDatasets[0].hasOwnProperty('id')"
+      <div v-if="similarDatasets && similarDatasets.length > 0"
         class="tab-pane fade"
         id="similar-datasets"
         role="tabpanel"
