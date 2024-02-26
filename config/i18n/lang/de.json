@@ -862,6 +862,13 @@
                     "label": "Zeitliche Abdeckung",
                     "placeholder": "Zeitliche Abdeckung Platzhaltertext"
                 },
+                "temporalRange": {
+                    "help": "Diese Eigenschaft bezieht sich auf einen Zeitraum, den der Datensatz abdeckt.",
+                    "info": "Diese Eigenschaft bezieht sich auf einen Zeitraum, den der Datensatz abdeckt.",
+                    "add-label": "Zeitliche Abdeckung hinzufügen",
+                    "label": "Zeitliche Abdeckung",
+                    "placeholder": "Zeitliche Abdeckung Platzhaltertext"
+                },
                 "temporalResolution": {
                     "label": "Zeitliche Auflösung",
                     "help": "Der kürzeste im Datensatz auflösbare Zeitraum.",
