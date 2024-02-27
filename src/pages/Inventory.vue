@@ -4,7 +4,7 @@
       <div style="max-width:1280px" class="mx-auto">
         <h1 class="by-heading-2 text-by-blue-100 mb-5">Von der Dateninventur zu Open Data</h1>
         <div class="introduction-container">
-          <p class="restrict-max-width mb-0 text-by-neutral-100">Wenn sich eine Behörde mit den eigenen Daten beschäftigt, kann sich eine Dateninventur, also eine Erfassung der vorhandenen Daten lohnen. Unsere Handreichzung zu Dateninventur, Datenkatalog und Open Data hilft Ihnen dabei.
+          <p class="restrict-max-width mb-0 text-by-neutral-100">Wenn sich eine Behörde mit den eigenen Daten beschäftigt, kann sich eine Dateninventur, also eine Erfassung der vorhandenen Daten lohnen. Unsere Handreichung zu Dateninventur, Datenkatalog und Open Data hilft Ihnen dabei.
           </p>
         </div>
       </div>
@@ -223,7 +223,7 @@ export default {
         console.error("Keycloak not initialized!");
         return;
       }
-      
+
       this.$keycloak.loginFn();
     },
   }
