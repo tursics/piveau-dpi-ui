@@ -175,6 +175,12 @@
                     "info": "Diese Eigenschaft verweist auf den Datenservice, der Zugang zur Distribution ermöglicht.",
                     "help": "Datenservice, der Zugang zur Distribution ermöglicht."
                 },
+                "accessServiceEndpointDescription": {
+                    "label": "Beschreibung",
+                    "add-label": "Beschreibung in weiterer Sprache hinzufügen",
+                    "help": "Eine Beschreibung des Endpunktes des Datenservices",
+                    "info": "Eine Beschreibung des Endpunktes des Datenservices."
+                },
                 "accessServiceDescription": {
                     "label": "Beschreibung",
                     "add-label": "Beschreibung in weiterer Sprache hinzufügen",
