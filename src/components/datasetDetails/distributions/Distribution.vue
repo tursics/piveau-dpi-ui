@@ -61,6 +61,7 @@
     has,
     isNil
   } from 'lodash';
+  import { formatDatetime } from '../../../utils/utils';
   // import { truncate } from '../../utils/helpers';
   // import DistributionExpand from "@/modules/datasetDetails/distributions/distributionDetails/DistributionExpand";
   // import DistributionVisibleContent
@@ -118,7 +119,7 @@
       showDownloadDropdown: Function,
       showLicence: Function,
       showLicensingAssistant: Function,
-      filterDateFormatEU: Function,
+      // filterDateFormatEU: Function,
       showArray: Function,
       showObjectArray: Function,
       getVisualisationLink: Function,
@@ -148,7 +149,10 @@
     methods: {
       has,
       isNil,
-      truncate
+      truncate,
+      filterDateFormatEU(date) {
+        return formatDatetime(date)
+      }
     }
   };
   </script>
