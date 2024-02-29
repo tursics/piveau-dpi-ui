@@ -363,7 +363,7 @@
                                 {{ $t('message.metadata.updated') }}
                               </tooltip>
                             </td>
-                            <td>{{ filterDateFormatEU(getModificationDate) }}</td>
+                            <td>{{ formatDatetime(getModificationDate) }}</td>
                           </tr>
                           <tr v-if="showString(getReleaseDate)">
                             <td class=" by-caption">
@@ -371,7 +371,7 @@
                                 {{ $t('message.metadata.created') }}
                               </tooltip>
                             </td>
-                            <td>{{ filterDateFormatEU(getReleaseDate) }}</td>
+                            <td>{{ formatDatetime(getReleaseDate) }}</td>
                           </tr>
                           <!-- <tr v-if="showObject(getCatalogRecord)">
                             <td class=" by-caption">
@@ -679,7 +679,7 @@
                           </td>
                           <td>
                             <div v-for="(temporal, i) of getTemporal" :key="i">
-                              <div v-if="has(temporal, 'gte') && !isNil(temporal.gte) && has(temporal, 'lte') && !isNil(temporal.lte)">{{ filterDateFormatEU(temporal.gte) }} - {{ filterDateFormatEU(temporal.lte) }}</div>
+                              <div v-if="has(temporal, 'gte') && !isNil(temporal.gte) && has(temporal, 'lte') && !isNil(temporal.lte)">{{ formatDatetime(temporal.gte) }} - {{ formatDatetime(temporal.lte) }}</div>
                             </div>
                           </td>
                         </tr>
@@ -1009,6 +1009,7 @@
                   AppLink,
                   dateFilters
                 } from "@piveau/piveau-hub-ui-modules";
+                import { formatDatetime } from '../../utils/utils';
                 // import { ArrowSquareOut } from "phosphor-vue";
 
                 export default {
@@ -1124,29 +1125,7 @@
                     addPrecedingZero(value) {
                       return `${parseInt(value, 10) < 10 ? 0 : ''}${parseInt(value, 10)}`;
                     },
-                    formatDatetime(datetime) {
-                      let date = datetime.split('T')[0].substr(1,);
-
-                      const year = date.split('Y')[0];
-                      date = date.split('Y')[1];
-
-                      const month = this.addPrecedingZero(date.split('M')[0]);
-                      date = date.split('M')[1];
-
-                      const day = this.addPrecedingZero(date.split('D')[0]);
-
-                      let time = datetime.split('T')[1];
-
-                      const hour = this.addPrecedingZero(time.split('H')[0]);
-                      time = time.split('H')[1];
-
-                      const minute = this.addPrecedingZero(time.split('M')[0]);
-                      time = time.split('M')[1];
-
-                      const second = this.addPrecedingZero(time.split('S')[0]);
-
-                      return `${hour}:${minute}:${second} - ${day}.${month}.${year}`;
-                    },
+                    formatDatetime,
                     toggleInfo() {
                       this.infoVisible = !this.infoVisible;
                     },
