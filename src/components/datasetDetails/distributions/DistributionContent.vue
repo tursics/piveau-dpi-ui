@@ -107,8 +107,8 @@
           </tooltip>
         </td>
         <td>
-          <div v-for="(language, i) of distribution.languages.map(lang => lang.label)" :key="i">
-            <span>{{ language }}</span>
+          <div v-for="(language, i) of distribution.languages" :key="i">
+            <span>{{ localeCodeToGermanMini[language.id] || language.label || '-' }}</span>
           </div>
         </td>
       </tr>
@@ -330,6 +330,7 @@ import {
   Tooltip,
   helpers
 } from '@piveau/piveau-hub-ui-modules';
+import { localeCodeToGermanMini } from '../../../utils/utils'
 const { formatDatetime, getTranslationFor, truncate } = helpers;
 
 export default {
@@ -337,6 +338,11 @@ export default {
   components: {
     AppLink,
     Tooltip
+  },
+  data: () => {
+    return {
+      localeCodeToGermanMini,
+    }
   },
   props: [
     'contentList',

@@ -20,3 +20,35 @@ export function formatDatetime(date: string) {
   
   return dateObj.toLocaleDateString('de', { year: 'numeric', month: '2-digit', day: '2-digit' });
 }
+
+/**
+ * Maps some locale codes to German region
+ */
+export const localeCodeToGermanMini = {
+  // Just add a bunch of European countries.
+  // We'll just need 'de' anyways, right?
+  'de': 'Deutsch',
+  'en': 'Englisch',
+  'fr': 'Französisch',
+  'es': 'Spanisch',
+  'it': 'Italienisch',
+  'pt': 'Portugiesisch',
+  'nl': 'Niederländisch',
+  'pl': 'Polnisch',
+  'cs': 'Tschechisch',
+  'da': 'Dänisch',
+  'fi': 'Finnisch',
+  'el': 'Griechisch',
+  'hu': 'Ungarisch',
+  'ga': 'Irisch',
+  'lv': 'Lettisch',
+  'lt': 'Litauisch',
+  'mt': 'Maltesisch',
+  'ro': 'Rumänisch',
+  'sk': 'Slowakisch',
+  'sl': 'Slowenisch',
+  'sv': 'Schwedisch',
+  'hr': 'Kroatisch',
+  'bg': 'Bulgarisch',
+  'et': 'Estnisch',
+}
