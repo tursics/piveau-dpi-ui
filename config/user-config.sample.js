@@ -108,7 +108,7 @@ const glueConfig = {
         showFacetsTitle: false,
         cutoff: 5 ,
         MIN_FACET_LIMIT: 5,
-        MAX_FACET_LIMIT: 50,
+        MAX_FACET_LIMIT: 150,
         FACET_OPERATORS: Object.freeze({ or: 'OR', and: 'AND' }),
         FACET_GROUP_OPERATORS: Object.freeze({ or: 'OR', and: 'AND' }),
         defaultFacetOrder: ['categories', 'publisher', 'format', 'license', 'catalog', 'country'],
