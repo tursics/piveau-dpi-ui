@@ -53,7 +53,7 @@
           </td>
           <td>
             <div v-for="(language, i) of getLanguages" :key="i">
-              <app-link class="text-by-blue-80" v-if="!isNil(language) && isString(language.label) && isString(language.resource)" :to="language.resource">{{ language.label }}</app-link>
+              <app-link class="text-by-blue-80" v-if="!isNil(language) && isString(language.label) && isString(language.resource)" :to="language.resource">{{ (language.id && localeCodeToGermanMini[language.id]) || language.label || '-' }}</app-link>
             </div>
           </td>
         </tr>
@@ -1009,7 +1009,7 @@
                   AppLink,
                   dateFilters
                 } from "@piveau/piveau-hub-ui-modules";
-                import { formatDatetime } from '../../utils/utils';
+                import { formatDatetime, localeCodeToGermanMini } from '../../utils/utils';
                 // import { ArrowSquareOut } from "phosphor-vue";
 
                 export default {
@@ -1020,7 +1020,8 @@
                       infoVisible: true,
                       initialHeight: 0,
                       restrictedHeight: 200,
-                      expanded: false
+                      expanded: false,
+                      localeCodeToGermanMini
                     };
                   },
                   computed: {
