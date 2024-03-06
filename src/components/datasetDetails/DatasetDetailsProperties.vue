@@ -363,7 +363,7 @@
                                 {{ $t('message.metadata.updated') }}
                               </tooltip>
                             </td>
-                            <td>{{ formatDatetime(getModificationDate) }}</td>
+                            <td>{{ formatDatetime(getModificationDate) || 'Unbekannt' }}</td>
                           </tr>
                           <tr v-if="showString(getReleaseDate)">
                             <td class=" by-caption">
@@ -371,7 +371,7 @@
                                 {{ $t('message.metadata.created') }}
                               </tooltip>
                             </td>
-                            <td>{{ formatDatetime(getReleaseDate) }}</td>
+                            <td>{{ formatDatetime(getReleaseDate) || 'Unbekannt' }}</td>
                           </tr>
                           <!-- <tr v-if="showObject(getCatalogRecord)">
                             <td class=" by-caption">
@@ -948,7 +948,7 @@
                           </td>
                           <td>
                             <div v-for="(temporalResolution, i) of getTemporalResolution" :key="i">
-                              {{ formatDatetime(temporalResolution) }}
+                              {{ formatDatetime(temporalResolution) || 'Unbekannt' }}
                             </div>
                           </td>
                         </tr>
