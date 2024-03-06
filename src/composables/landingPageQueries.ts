@@ -100,23 +100,21 @@ export function useStatsQuery({
   });
 
   const statsModel = computed(() => ({
-    // round numbers of datasets and distributions down to nearest hundred,
-    // round numbers of publishers down to nearest ten
     datasets: {
       count: numDatasets.value
-        ? `${Math.floor(numDatasets.value / 100) * 100}+`
+        ? `${numDatasets.value}`
         : `${defaultStats.numOfDatasets}+`,
-      description: 'Verfügbare Datensätze'
+      description: 'Datensätze'
     },
     distributions: {
       count: numDistributions.value
-        ? `${Math.floor(numDistributions.value / 100) * 100}+`
+        ? `${numDistributions.value}`
         : `${defaultStats.numOfDistributions}+`,
       description: 'Distributionen'
     },
     publishers: {
       count: numPublishers.value
-        ? `${Math.floor(numPublishers.value / 10) * 10}+`
+        ? `${numPublishers.value}`
         : `${defaultStats.numOfPublishers}+`,
       description: 'Datenbereitsteller'
     }
