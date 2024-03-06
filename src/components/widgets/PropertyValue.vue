@@ -21,6 +21,7 @@
 
 <script>
 import { DatasetDate } from "@piveau/piveau-hub-ui-modules";
+import { formatDatetime } from '../../utils/utils';
 export default {
   name: "PropertyValue",
   components: {DatasetDate},
@@ -33,7 +34,7 @@ export default {
   computed: {
     formattedDate() {
       // Example: 30.01.2024
-      return new Date(this.value).toLocaleDateString('de', { year: 'numeric', month: '2-digit', day: '2-digit' });
+      return formatDatetime(this.value) || 'Unbekannt'
     }
   }
 }

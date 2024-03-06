@@ -151,7 +151,7 @@
       isNil,
       truncate,
       filterDateFormatEU(date) {
-        return formatDatetime(date)
+        return formatDatetime(date) || 'Unbekannt'
       }
     }
   };
