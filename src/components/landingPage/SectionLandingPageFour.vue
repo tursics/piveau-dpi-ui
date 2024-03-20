@@ -7,7 +7,10 @@
       <div class="community-strength w-100">
         <p class="by-copy-large-regular text-by-neutral-5 text-center">Als Open-Data-Team für den Freistaat Bayern stärken
           wir Kompetenzen in der Verwaltung, entwickeln innovative Lösungen für vernetzte Daten im Sinne von Linked Open
-          Data und schaffen gemeinsam mit Open-Data-Communities echten Mehrwert.</p>
+          Data und schaffen gemeinsam mit Open-Data-Communities echten Mehrwert.
+          <br><br>
+          Triff uns beim <a href="/events/open-data-day-muenchen-2024">Open Data Day München 2024</a> und tauche mit uns und Datenbegeisterten aus der Region in die Welt der Daten ein!
+          </p>
       </div>
       <div class="d-flex flex-column align-items-center justify-content-center">
         <div class="avatar-container d-flex flex-wrap justify-content-center w-100">
