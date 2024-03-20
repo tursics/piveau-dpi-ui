@@ -119,7 +119,7 @@
               <p class="mb-5 by-copy-small-regular text-by-neutral-60">Einen Tag lang eintauchen in die Welt der offenen Daten. Ein Treffen von Open Data
               Communities aus Zivilgesellschaft, Wissenschaft, Wirtschaft und Verwaltung.</p>
               <div class="d-flex mt-auto">
-                <a href="/events/odd24"
+                <a href="/events/open-data-day-muenchen-2024"
                    class="by-btn-secondary-large-light">
                   Mehr Info
                 </a>
