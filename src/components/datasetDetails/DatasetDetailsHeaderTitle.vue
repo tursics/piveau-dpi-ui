@@ -10,7 +10,7 @@
         {{ $t('message.metadata.dataset').toUpperCase() }}
       </span>
       <div v-if="isHvdDataset" class="ml-2 by-chip by-chip-static">
-        Hochwertiger Datensatz (HVD)
+        High Value Dataset (HVD)
       </div>
     </div>
     <h1 v-if="getTitle" class="by-heading-2 text-by-blue-100 dataset-details-title" data-cy="dataset-title">{{ getTranslationFor(getTitle,
