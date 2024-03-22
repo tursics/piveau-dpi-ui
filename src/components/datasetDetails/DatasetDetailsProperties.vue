@@ -209,7 +209,7 @@
                   </tooltip>
                 </td>
                 <td >
-                  <div> {{ getTranslationFor(getGeocodingDescriptionDe) }}</div>
+                  <div> {{ getTranslationFor(getGeocodingDescriptionDe, $route.query.locale || 'de') }}</div>
                 </td>
               </tr>
               <tr v-if="showObject(getLegalBasis)">
@@ -219,7 +219,7 @@
                   </tooltip>
                 </td>
                 <td >
-                  <div> {{ getTranslationFor(getLegalBasis) }}</div>
+                  <div> {{ getTranslationFor(getLegalBasis, $route.query.locale || 'de') }}</div>
                 </td>
               </tr>
               <tr v-if="showString(getQualityProcessURI)">
@@ -697,7 +697,7 @@
                               {{ $t('message.metadata.versionNotes') }}
                             </tooltip>
                           </td>
-                          <td>{{ getTranslationFor(getVersionNotes) }}</td>
+                          <td>{{ getTranslationFor(getVersionNotes, $route.query.locale || 'de') }}</td>
                         </tr>
                         <tr v-if="showArray(getAttributes)">
                           <td class=" by-caption">{{ $t('message.metadata.attributes') }}</td>
@@ -979,7 +979,7 @@
                             <ul>
                               <li v-for="(category, i) of getHvdCategory" :key="i">
                                 <a class="text-by-blue-80" :href="category.resource">
-                                  {{ getTranslationFor(category.label) }}
+                                  {{ getTranslationFor(category.label, $route.query.locale || 'de') }}
                                 </a>
                               </li>
                             </ul>
