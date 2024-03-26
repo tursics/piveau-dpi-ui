@@ -56,6 +56,7 @@
           <p class="restrict-max-width mb-0 by-copy-large-semibold text-by-neutral-100">Neben spannenden Eröffnungsvorträgen und Networking-Möglichkeiten wird es 3 Workshop-Slots á 60 Minuten in bis zu vier Räumen geben. Hier eine Vorschau auf die Workshop-Themen – Änderungen vorbehalten:
           </p>
           <ul>
+            <li>Bayern #openbydata machen, gemeinsam Netzwerke schaffen</li>
             <li>Open Data in 60 Minuten</li>
             <li>Open Science: Sensitive Gesundheitsdaten - Was ist für die Wissenschaft von  Interesse, und wie geht sie damit um</li>
             <li>City API – Einführung in API Gateways oder ‚Wie baut man einen Knowledge Graph‘</li>
