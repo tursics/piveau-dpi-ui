@@ -42,7 +42,7 @@
           <div class="px-0 pr-md-3 px-xl-3 col-xs-12 col-md-4 col-lg-4 mb-7">
             <p class="by-copy-large-semibold text-by-blue-100 mb-2">Wie kann ich mitmachen?</p>
             <p class="by-copy-small-regular text-by-neutral-60 m-0">
-              Einen Link zur Anmeldung teilen wir noch. Die Anmeldung ist natürlich kostenlos. Bei Fragen oder Anregungen vorab freuen wir
+              Die Anmeldung ist natürlich kostenlos - gleich jetzt <a href="https://veranstaltungen.muenchen.de/rit/veranstaltungen/open-data-day-muenchen-2024/">anmelden</a> und einen Platz sichern! Bei Fragen oder Anregungen vorab freuen wir
               uns auf einen Austausch unter <a href="mailto:openbydata@byte.bayern">openbydata@byte.bayern</a>.
             </p>
           </div>
