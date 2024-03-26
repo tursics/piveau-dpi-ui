@@ -21,7 +21,7 @@
       <div
         class="mb-9" style="text-align: center;">
         <img class="embed-responsive-item" aria-hidden="true"
-             src="../assets/img/odd24_fullwidth.png" alt="Ankündigungsposter für den Open Data Day München 2024. Dunkler Hintergrund mit gelben Verbindungslinien, save the date: 04.05.2024" style="max-width:1280px; max-height: 640px; width: 100%;" />
+             src="../assets/img/odd24_fullwidth.png" alt="Ankündigungsposter für den Open Data Day München 2024. Dunkler Hintergrund mit isometrischen Würfeln in verschiedenen Farben und dem Datum 4. Mai 2024." style="max-width:1280px; width: 100%;" />
       </div>
       <div class="px-7 px-xl-9">
         <div class="row mx-auto" style="max-width: 1280px;">
@@ -36,16 +36,40 @@
             <p class="by-copy-large-semibold text-by-blue-100 mb-2">Was machen wir?</p>
             <p class="by-copy-small-regular text-by-neutral-60 m-0">
               Den ganzen Tag werden Vorträge und Workshops stattfinden, die Impulse und Einblicke in die facettenreiche Welt der Daten geben.
-              Es warten spezielle Angebote zum Kennenlernen, Vernetzen und Austauschen auf die Teilnehmenden. Das genaue Programm folgt noch.
+              Es warten spezielle Angebote zum Kennenlernen, Vernetzen und Austauschen auf die Teilnehmenden.
             </p>
           </div>
           <div class="px-0 pr-md-3 px-xl-3 col-xs-12 col-md-4 col-lg-4 mb-7">
             <p class="by-copy-large-semibold text-by-blue-100 mb-2">Wie kann ich mitmachen?</p>
             <p class="by-copy-small-regular text-by-neutral-60 m-0">
-              Einen Link zur Anmeldung teilen wir noch. Die Anmeldung ist natürlich kostenlos. Bei Fragen oder Anregungen vorab freuen wir
+              Die Anmeldung ist natürlich kostenlos - gleich jetzt <a href="https://veranstaltungen.muenchen.de/rit/veranstaltungen/open-data-day-muenchen-2024/">anmelden</a> und einen Platz sichern! Bei Fragen oder Anregungen vorab freuen wir
               uns auf einen Austausch unter <a href="mailto:openbydata@byte.bayern">openbydata@byte.bayern</a>.
             </p>
           </div>
+        </div>
+      </div>
+    </section>
+    <section class="section-daten-liefern px-7 px-xl-9 m-0">
+      <div style="max-width:1280px" class="mx-auto">
+        <h1 class="by-heading-2 text-by-blue-100 mb-5">Was steht auf dem Programm?</h1>
+        <div class="introduction-container">
+          <p class="restrict-max-width mb-0 by-copy-large-semibold text-by-neutral-100">Neben spannenden Eröffnungsvorträgen und Networking-Möglichkeiten wird es 3 Workshop-Slots á 60 Minuten in bis zu vier Räumen geben. Hier eine Vorschau auf die Workshop-Themen – Änderungen vorbehalten:
+          </p>
+          <ul>
+            <li>Bayern #openbydata machen, gemeinsam Netzwerke schaffen</li>
+            <li>Open Data in 60 Minuten</li>
+            <li>Open Science: Sensitive Gesundheitsdaten - Was ist für die Wissenschaft von  Interesse, und wie geht sie damit um</li>
+            <li>City API – Einführung in API Gateways oder ‚Wie baut man einen Knowledge Graph‘</li>
+            <li>Linked Open Data für Verwaltung: Eine Einführung</li>
+            <li>Sprachassistenten für offene Daten erstellen</li>
+            <li>Open Data in der Kultur: Was können wir vom Kultur-Hackathon Coding da Vinci lernen?</li>
+            <li>Open Data Best Practices aus der Start-up-Welt: Chancen und Herausforderungen</li>
+            <li>Die Möglichkeiten von Piveau – wie eine Open Source Community hinter Piveau aussehen kann</li>
+            <li>Open Data Best Practices aus der Zivilgesellschaft für die Gestaltung von Smart Cities: Chancen erkennen und Potentiale entfalten</li>
+            <li>Open Data Bad Practices - Vermeidbare Fehler bei der Verwaltungsdigitalisierung</li>
+          </ul>
+          <p class="by-copy-small-regular text-by-neutral-60 m-0">Jetzt schon <a href="https://veranstaltungen.muenchen.de/rit/veranstaltungen/open-data-day-muenchen-2024/">anmelden</a> und einen Platz sichern!
+          </p>
         </div>
       </div>
     </section>

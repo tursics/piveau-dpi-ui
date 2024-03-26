@@ -262,8 +262,13 @@ function generateRoutes({
         component: Hvd,
       },
       {
-        path: '/events/odd24',
+        path: '/events/open-data-day-muenchen-2024',
         component: Odd24,
+      },
+      {
+        path: '/events/odd24',
+        redirect: { name: 'Odd24' },
+        meta: defaultMeta,
       },
       {
         path: '/info/inventory',

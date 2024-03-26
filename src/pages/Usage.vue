@@ -108,7 +108,9 @@
       <div style="max-width: 1280px" class="mx-auto">
         <h2 class="by-heading-2 text-by-blue-100">Events</h2>
         <p class="text-by-neutral-100 by-copy-large-regular mb-9 restrict-max-width">
-          Trefft uns und Open Data Communities aus ganz Bayern, bringt dich ein in die Welt der offenen Daten. Wir freuen uns auf den Austausch!
+          Trefft uns und Open Data Communities aus ganz Bayern, bring dich ein in die Welt der offenen Daten. Wir freuen uns auf den Austausch!
+          <br>
+          Du hast Interesse an unseren Events rund Open Data und möchtest direkt über Termine auf dem Laufenden gehalten werden? Hier kannst Du Dich für den Erhalt von Einladungen zu unseren Events <a href="https://www.byte.bayern/was-wir-machen/open-data-bayern/open-data-infos">anmelden</a>.
         </p>
         <div class="row">
           <div class="col-xs-12 col-xl-4 mb-7 mb-xl-0">
@@ -119,7 +121,7 @@
               <p class="mb-5 by-copy-small-regular text-by-neutral-60">Einen Tag lang eintauchen in die Welt der offenen Daten. Ein Treffen von Open Data
               Communities aus Zivilgesellschaft, Wissenschaft, Wirtschaft und Verwaltung.</p>
               <div class="d-flex mt-auto">
-                <a href="/events/odd24"
+                <a href="/events/open-data-day-muenchen-2024"
                    class="by-btn-secondary-large-light">
                   Mehr Info
                 </a>
