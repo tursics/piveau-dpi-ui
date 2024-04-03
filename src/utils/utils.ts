@@ -1,13 +1,9 @@
-export const DISALLOWED_CATALOG_IDS = ['open', 'odb', 'localhost', 'data', 'staging'];
+import { KNOWN_DISALLOWED_CATALOG_IDS, KNOWN_ODP_CATALOG_IDS } from './constants';
 
-export function getSubdomainCatalogIdFromUrl(url: string, disallowedCatalogIds : string[] = DISALLOWED_CATALOG_IDS): string {
+export function getSubdomainCatalogIdFromUrl(url: string, disallowedCatalogIds : string[] = KNOWN_DISALLOWED_CATALOG_IDS): string {
   const host = new URL(url).host;
-  const parts = host.split('.');
-  if (parts.length > 1) {
-    const catalogId = parts[0];
-    return disallowedCatalogIds.includes(catalogId) ? '' : catalogId;
-  }
-  return '';
+  const maybeSubdomain = getLeftmostSubdomain(host);
+  return disallowedCatalogIds.includes(maybeSubdomain) ? '' : maybeSubdomain;
 }
 
 export function formatDatetime(date: string) {
@@ -51,4 +47,45 @@ export const localeCodeToGermanMini = {
   'hr': 'Kroatisch',
   'bg': 'Bulgarisch',
   'et': 'Estnisch',
+}
+
+export function getLeftmostSubdomain(hostname: string) {
+  // Strip port number if present
+  const domainWithoutPort = hostname.split(':')[0];
+  
+  // Construct regex patterns
+  const secondLevelPattern = '(co\\.uk|com\\.au|co\\.nz|co\\.za|com\\.br|staging\\.bydata\\.de|bydata\\.de)';
+  // Update the generalPattern to match any subdomain before the main domain and TLD
+  const generalPattern = new RegExp(`^(www\\.)?(.*?)\\.(?:[^\\.]+\\.${secondLevelPattern}|[^\\.]+\\.[^\\.]+)$`);
+  const localPattern = /^([^.]+)\.local$/;
+  
+  // Match against .local pattern
+  const localMatch = domainWithoutPort.match(localPattern);
+  if (localMatch) {
+      return localMatch[1];
+  }
+  
+  // Match the subdomain for general domains
+  const match = domainWithoutPort.match(generalPattern);
+  
+  if (match && match[2] && match[2] !== 'www') {
+      // Split the subdomains and return the leftmost one
+      return match[2].split('.')[0];
+  }
+  
+  return '';
+}
+
+export async function isOdp(catalogId, hubSearchApiBaseUrl) {
+  if (KNOWN_DISALLOWED_CATALOG_IDS.includes(catalogId)) {
+    return false;
+  }
+
+  if (KNOWN_ODP_CATALOG_IDS.includes(catalogId)) {
+    return true;
+  }
+
+  const url = `${hubSearchApiBaseUrl}catalogues/${catalogId}`;
+  const response = await fetch(url, {method: 'GET'});
+  return response.ok;
 }
