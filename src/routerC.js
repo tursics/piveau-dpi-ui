@@ -70,6 +70,7 @@ export async function createRouter(hubSearchApiBaseUrl) {
       maybeCatalogId && !_isOdp
     const shouldRedirect = isInvalidOdp && !r.test(host);
     if (shouldRedirect) {
+      console.log("redirecting to open.bydata.de", host, maybeCatalogId, _isOdp, isInvalidOdp)
       window.location.href = "https://open.bydata.de";
     }
 
