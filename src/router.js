@@ -1,5 +1,6 @@
 /* eslint-disable */
 import Vue from "vue";
+import { defineComponent, h } from 'vue';
 import Router from "vue-router";
 import { glueConfig as GLUE_CONFIG } from "../config/user-config";
 import {
@@ -312,7 +313,7 @@ export async function createRouter(hubSearchApiBaseUrl) {
     return routes;
   }
 
-  const routes = generateRoutes({ isOdp: _isOdp});
+  const routes = generateRoutes({ isOdp: _isOdp });
 
   const router = new Router({
     base: "/",
