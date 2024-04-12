@@ -49,6 +49,8 @@ import Hvd from "@/pages/Hvd.vue";
 import Odd24 from "@/pages/Odd24.vue";
 import Inventory from "@/pages/Inventory.vue";
 
+import { routes as odpRoutes } from './routesOc';
+
 import { getLeftmostSubdomain, isOdp } from "./utils/utils";
 
 Vue.use(Router);
@@ -77,7 +79,7 @@ export async function createRouter(hubSearchApiBaseUrl) {
     }
 
 
-  function generateRoutes({ isOdp = true }) {
+  function generateRoutes({ isOdp = true, isDev = false}) {
     let routes = [];
     const defaultMeta = {
       title,
@@ -295,7 +297,13 @@ export async function createRouter(hubSearchApiBaseUrl) {
           path: "/info/inventory",
           component: Inventory,
         },
-
+        ...isDev
+          ? [{
+            path: "/oc",
+            component: defineComponent({ render: () => h('router-view') }),
+            children: odpRoutes,
+          }]
+          : [],
         ...defaultRoutes,
       ];
     } else {
@@ -313,7 +321,7 @@ export async function createRouter(hubSearchApiBaseUrl) {
     return routes;
   }
 
-  const routes = generateRoutes({ isOdp: _isOdp });
+  const routes = generateRoutes({ isOdp: _isOdp, isDev: import.meta.env.MODE === 'development'});
 
   const router = new Router({
     base: "/",
