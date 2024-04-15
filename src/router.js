@@ -98,9 +98,11 @@ export async function createRouter(hubSearchApiBaseUrl) {
           }
         }),
         children: ocRoutes,
-        meta: defaultMeta,
-        // Note: don't change the name of the route, otherwise other parts of this application (e.g., OC header) will break
-        name: "OC"
+        meta: {
+          ...defaultMeta,
+          // Note: must be true, otherwise other parts of this application related to OC (e.g., OC header) will break
+          oc: true
+        },
       }
     }
 

@@ -186,7 +186,7 @@ export default {
       if (typeof this.$piwik?.resume === "function") this.$piwik.trackOutlink(url);
     },
     menuItems(items) {
-      const isOcRoute = this.$route.matched.some(route => route.name === "OC");
+      const isOcRoute = this.$route.matched.some(route => !!route.meta?.oc);
       return isOcRoute
         ? [
           // Replace nav items with OC items
