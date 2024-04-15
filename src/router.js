@@ -56,38 +56,11 @@ import { OC_HOSTNAMES } from "./utils/constants"
 
 Vue.use(Router);
 
-function generateOcRoute(path = "/") {
-  return {
-    path: path,
-    component: defineComponent({
-      render() {
-        return h('router-view')
-      }
-    }),
-    children: ocRoutes,
-    meta: defaultMeta,
-  }
-}
-
 const title = GLUE_CONFIG.metadata.title;
 const host = window.location.host;
 
 export async function createRouter(hubSearchApiBaseUrl) {
   const host = window.location.host;
-
-  const isOcApp = import.meta.env.MODE === 'production' && OC_HOSTNAMES.includes(host);
-  if (isOcApp) {
-    return [
-      generateOcRoute("/"),
-      {
-        path: "/404",
-        alias: "*",
-        name: "NotFound",
-        component: NotFound,
-        meta: defaultMeta,
-      },
-    ]
-  }
 
   const maybeCatalogId = getLeftmostSubdomain(host);
   const _isOdp = maybeCatalogId
@@ -112,6 +85,33 @@ export async function createRouter(hubSearchApiBaseUrl) {
     const defaultMeta = {
       title,
     };
+
+    function generateOcRoute(path = "/") {
+      return {
+        path: path,
+        component: defineComponent({
+          render() {
+            return h('router-view')
+          }
+        }),
+        children: ocRoutes,
+        meta: defaultMeta,
+      }
+    }
+
+    const isOcApp = import.meta.env.MODE === 'production' && OC_HOSTNAMES.includes(host);
+    if (isOcApp) {
+      return [
+        generateOcRoute("/"),
+        {
+          path: "/404",
+          alias: "*",
+          name: "NotFound",
+          component: NotFound,
+          meta: defaultMeta,
+        },
+      ]
+    }
 
     const datasetDetailsChildren = [
       {
