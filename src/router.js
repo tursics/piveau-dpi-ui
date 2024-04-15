@@ -56,62 +56,64 @@ import { OC_HOSTNAMES } from "./utils/constants"
 
 Vue.use(Router);
 
-function generateOcRoute(path = "/") {
-  return {
-    path: path,
-    component: defineComponent({
-      render() {
-        return h('router-view')
-      }
-    }),
-    children: ocRoutes,
-    meta: defaultMeta,
-  }
-}
-
 const title = GLUE_CONFIG.metadata.title;
 const host = window.location.host;
 
 export async function createRouter(hubSearchApiBaseUrl) {
   const host = window.location.host;
 
-  const isOcApp = import.meta.env.MODE === 'production' && OC_HOSTNAMES.includes(host);
-  if (isOcApp) {
-    return [
-      generateOcRoute("/"),
-      {
-        path: "/404",
-        alias: "*",
-        name: "NotFound",
-        component: NotFound,
-        meta: defaultMeta,
-      },
-    ]
-  }
-
   const maybeCatalogId = getLeftmostSubdomain(host);
+  const isOcApp = import.meta.env.MODE === 'production' && OC_HOSTNAMES.includes(host);
   const _isOdp = maybeCatalogId
     ? await isOdp(maybeCatalogId, hubSearchApiBaseUrl)
     : false;
   
-    // if there is catalog id, but it is not odp, redirect to landing page
-    // check via regex if hostname is open.bydata.de or staging.bydata.de with no subdomain in front except www
-    const regexBydataDe = /^(www\.)?(open|staging)\.bydata\.de$/;
-    const regexInternalHost = /^(www\.)?open-data-bayern.apps/;
-    const isInvalidOdp = 
-      maybeCatalogId && !_isOdp
-    const shouldRedirect = isInvalidOdp && !regexBydataDe.test(host) && !regexInternalHost.test(host);
-    if (shouldRedirect) {
-      console.log("redirecting to open.bydata.de", host, maybeCatalogId, _isOdp, isInvalidOdp)
-      window.location.href = "https://open.bydata.de";
+    if (!isOcApp) {
+      // if there is catalog id, but it is not odp, redirect to landing page
+      // check via regex if hostname is open.bydata.de or staging.bydata.de with no subdomain in front except www
+      const regexBydataDe = /^(www\.)?(open|staging)\.bydata\.de$/;
+      const regexInternalHost = /^(www\.)?open-data-bayern.apps/;
+      const isInvalidOdp = 
+        maybeCatalogId && !_isOdp
+      const shouldRedirect = isInvalidOdp && !regexBydataDe.test(host) && !regexInternalHost.test(host);
+      if (shouldRedirect) {
+        console.log("redirecting to open.bydata.de", host, maybeCatalogId, _isOdp, isInvalidOdp)
+        window.location.href = "https://open.bydata.de";
+      }
     }
 
 
-  function generateRoutes({ isOdp = true, isDev = false, host = window.location.host}) {
+  function generateRoutes({ isOdp = true, isDev = false, isOc = false}) {
     let routes = [];
     const defaultMeta = {
       title,
     };
+
+    function generateOcRoute(path = "/") {
+      return {
+        path: path,
+        component: defineComponent({
+          render() {
+            return h('router-view')
+          }
+        }),
+        children: ocRoutes,
+        meta: defaultMeta,
+      }
+    }
+
+    if (isOc) {
+      return [
+        generateOcRoute("/"),
+        {
+          path: "/404",
+          alias: "*",
+          name: "NotFound",
+          component: NotFound,
+          meta: defaultMeta,
+        },
+      ]
+    }
 
     const datasetDetailsChildren = [
       {
@@ -345,7 +347,7 @@ export async function createRouter(hubSearchApiBaseUrl) {
     return routes;
   }
 
-  const routes = generateRoutes({ isOdp: _isOdp, isDev: import.meta.env.MODE === 'development'});
+  const routes = generateRoutes({ isOdp: _isOdp, isDev: import.meta.env.MODE === 'development', isOc: isOcApp});
 
   const router = new Router({
     base: "/",
