@@ -186,10 +186,8 @@ export default {
       if (typeof this.$piwik?.resume === "function") this.$piwik.trackOutlink(url);
     },
     menuItems(items) {
-      const isDev = import.meta.env.MODE === 'development';
-      const isDevAndInOc = isDev && this.$route.matched.some(route => route.name === "OC");
-      const isTeamsDomain = false // todo
-      return isDevAndInOc || isTeamsDomain
+      const isOcRoute = this.$route.matched.some(route => route.name === "OC");
+      return isOcRoute
         ? [
           // Replace nav items with OC items
           // see https://gitlab.fokus.fraunhofer.de/open-data-bayern/utilities/piveau-header-footer/-/blob/master/src/components/Header.vue?ref_type=heads
