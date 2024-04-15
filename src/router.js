@@ -49,9 +49,10 @@ import Hvd from "@/pages/Hvd.vue";
 import Odd24 from "@/pages/Odd24.vue";
 import Inventory from "@/pages/Inventory.vue";
 
-import { routes as odpRoutes } from './routesOc';
+import { routes as ocRoutes } from './routesOc';
 
 import { getLeftmostSubdomain, isOdp } from "./utils/utils";
+import { OC_HOSTNAMES } from "./utils/constants"
 
 Vue.use(Router);
 
@@ -79,11 +80,38 @@ export async function createRouter(hubSearchApiBaseUrl) {
     }
 
 
-  function generateRoutes({ isOdp = true, isDev = false}) {
+  function generateRoutes({ isOdp = true, isDev = false, host = window.location.host}) {
     let routes = [];
     const defaultMeta = {
       title,
     };
+
+    function generateOcRoute(path = "/") {
+      return {
+        path: path,
+        component: defineComponent({
+          render() {
+            return h('router-view')
+          }
+        }),
+        children: ocRoutes,
+        meta: defaultMeta,
+      }
+    }
+
+    const isOcApp = import.meta.env.MODE === 'production' && OC_HOSTNAMES.includes(host);
+    if (isOcApp) {
+      return [
+        generateOcRoute("/"),
+        {
+          path: "/404",
+          alias: "*",
+          name: "NotFound",
+          component: NotFound,
+          meta: defaultMeta,
+        },
+      ]
+    }
 
     const datasetDetailsChildren = [
       {
@@ -298,11 +326,7 @@ export async function createRouter(hubSearchApiBaseUrl) {
           component: Inventory,
         },
         ...isDev
-          ? [{
-            path: "/oc",
-            component: defineComponent({ render: () => h('router-view') }),
-            children: odpRoutes,
-          }]
+          ? [generateOcRoute("/oc")]
           : [],
         ...defaultRoutes,
       ];

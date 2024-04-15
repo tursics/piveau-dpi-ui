@@ -187,7 +187,7 @@ export default {
     },
     menuItems(items) {
       const isDev = import.meta.env.MODE === 'development';
-      const isDevAndInOc = isDev && this.$route.matched.some(route => route.path.includes('/oc'));
+      const isDevAndInOc = isDev && this.$route.matched.some(route => route.name === "OC");
       const isTeamsDomain = false // todo
       return isDevAndInOc || isTeamsDomain
         ? [
