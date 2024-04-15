@@ -1,5 +1,6 @@
 /* eslint-disable */
 import Vue from "vue";
+import { defineComponent, h } from 'vue';
 import Router from "vue-router";
 import { glueConfig as GLUE_CONFIG } from "../config/user-config";
 import {
@@ -48,7 +49,10 @@ import Hvd from "@/pages/Hvd.vue";
 import Odd24 from "@/pages/Odd24.vue";
 import Inventory from "@/pages/Inventory.vue";
 
+import { routes as ocRoutes } from './routesOc';
+
 import { getLeftmostSubdomain, isOdp } from "./utils/utils";
+import { OC_HOSTNAMES } from "./utils/constants"
 
 Vue.use(Router);
 
@@ -76,11 +80,38 @@ export async function createRouter(hubSearchApiBaseUrl) {
     }
 
 
-  function generateRoutes({ isOdp = true }) {
+  function generateRoutes({ isOdp = true, isDev = false, host = window.location.host}) {
     let routes = [];
     const defaultMeta = {
       title,
     };
+
+    function generateOcRoute(path = "/") {
+      return {
+        path: path,
+        component: defineComponent({
+          render() {
+            return h('router-view')
+          }
+        }),
+        children: ocRoutes,
+        meta: defaultMeta,
+      }
+    }
+
+    const isOcApp = import.meta.env.MODE === 'production' && OC_HOSTNAMES.includes(host);
+    if (isOcApp) {
+      return [
+        generateOcRoute("/"),
+        {
+          path: "/404",
+          alias: "*",
+          name: "NotFound",
+          component: NotFound,
+          meta: defaultMeta,
+        },
+      ]
+    }
 
     const datasetDetailsChildren = [
       {
@@ -294,7 +325,9 @@ export async function createRouter(hubSearchApiBaseUrl) {
           path: "/info/inventory",
           component: Inventory,
         },
-
+        ...isDev
+          ? [generateOcRoute("/oc")]
+          : [],
         ...defaultRoutes,
       ];
     } else {
@@ -312,7 +345,7 @@ export async function createRouter(hubSearchApiBaseUrl) {
     return routes;
   }
 
-  const routes = generateRoutes({ isOdp: _isOdp});
+  const routes = generateRoutes({ isOdp: _isOdp, isDev: import.meta.env.MODE === 'development'});
 
   const router = new Router({
     base: "/",
