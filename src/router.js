@@ -35,6 +35,7 @@ import PrivacyPolicy from "./pages/PrivacyPolicy.vue";
 import LandingPage from "./pages/LandingPage.vue";
 import DatasetDetails from "./components/DatasetDetails.vue";
 import BayernDatasetsPage from "./pages/BayernDatasetsPage.vue";
+import OdpLandingPage from "./pages/catalogues/LandingPage.vue";
 import Definition from "./pages/Definition.vue";
 import Licenses from "./pages/Licenses.vue";
 import Metadata from "./pages/Metadata.vue";
@@ -179,6 +180,12 @@ export async function createRouter(hubSearchApiBaseUrl) {
           path: "/catalogues/:ctlg_id",
           name: "CatalogueDetails",
           component: BayernCatalogPage,
+          meta: defaultMeta,
+        },
+        {
+          path: "/cataloguesn/:ctlg_id",
+          name: "CatalogueDetails",
+          component: OdpLandingPage,
           meta: defaultMeta,
         },
         {

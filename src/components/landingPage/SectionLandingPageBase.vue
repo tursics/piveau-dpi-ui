@@ -4,7 +4,6 @@
       <div class="w-100">
         <component :is="big ? 'h1' : 'h2'"
           :class="computedHeadingClass"
-          class="text-by-blue-10"
         >
           <slot name="title">
             title
@@ -30,18 +29,34 @@ export default defineComponent({
     big: {
       type: Boolean,
       default: false,
+    },
+    odp: {
+      type: Boolean,
+      default: false,
     }
   },
   setup(props) {
-    const computedHeadingClass = computed(() => {
-      if (props.big)
-        return 'by-heading-1';
+    // const computedHeadingClass = computed(() => {
+    //   if (props.big)
+    //     return 'by-heading-1';
 
-      if (props.small)
-        return 'by-heading-4 text-center';
+    //   if (props.small)
+    //     return 'by-heading-4 text-center';
 
-      return 'by-heading-2 text-center';
-    })
+    //   return 'by-heading-2 text-center';
+    // })
+
+    // return { computedHeadingClass }
+
+    const computedHeadingClass = computed(() => ([
+      {
+        'by-heading-1': props.big && !props.odp,
+        'by-heading-2': props.big && props.odp,
+        'by-heading-4 text-center': props.small	,
+        'by-heading-2 text-center': !props.big && !props.small,
+        'text-by-blue-10': !props.odp
+      }
+    ]))
 
     return { computedHeadingClass }
   }
