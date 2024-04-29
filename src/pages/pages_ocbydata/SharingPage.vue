@@ -292,7 +292,7 @@
                   <div
                     class="embed-responsive embed-responsive-16by9 bg-by-blue-30 d-flex justify-content-center align-items-center">
                     <img style="width: 6rem" aria-hidden="true"
-                         src="../assets/icon/icon-open.svg" alt="Open Icon"/>
+                         src="../../assets/icon/icon-open.svg" alt="Open Icon"/>
                   </div>
                   <h4 class="px-4 pt-4 by-heading-4 text-by-blue-100 mb-3">Was sind offene
                     Daten</h4>
@@ -320,7 +320,7 @@
                   <div
                     class="embed-responsive embed-responsive-16by9 bg-by-blue-30 d-flex justify-content-center align-items-center">
                     <img style="width: 6rem" aria-hidden="true"
-                         src="../assets/icon/icon-license.svg" alt="License Icon"/>
+                         src="../../assets/icon/icon-license.svg" alt="License Icon"/>
                   </div>
                   <h4 class="px-4 pt-4 by-heading-4 text-by-blue-100 mb-3">Welche Lizenzen sollte
                     ich
@@ -350,7 +350,7 @@
                   <div
                     class="embed-responsive embed-responsive-16by9 bg-by-blue-30 d-flex justify-content-center align-items-center">
                     <img style="width: 6rem" aria-hidden="true"
-                         src="../assets/icon/icon-data.svg" alt="Data Icon"/>
+                         src="../../assets/icon/icon-data.svg" alt="Data Icon"/>
                   </div>
                   <h4 class="px-4 pt-4 by-heading-4 text-by-blue-100 mb-3">Wie beschreibe ich
                     Datensätze?</h4>
@@ -374,7 +374,6 @@
           </div>
         </div>
       </div>
-      </div>
     </section>
     <section class="m-0 pt-9 pb-11 px-7 px-xl-9 pb-9 bg-by-neutral-5">
       <div style="max-width:1280px" class="mx-auto text-center">
@@ -387,11 +386,11 @@
           "Ich sorge dafür, dass Ihre Daten unkompliziert nutzbar sind. Arbeiten Sie mit uns an
           einem besseren Bayern durch Daten!"
         </p>
-        <img src="../assets/img/luis_mossburger.jpg" class="mb-2 d-md-none"
+        <img src="../../assets/img/luis_mossburger.jpg" class="mb-2 d-md-none"
              style="border-radius: 6rem; width: 6rem; height: 6rem;"/>
-        <img src="../assets/img/luis_mossburger.jpg" class="mb-2 d-none d-md-inline d-xl-none"
+        <img src="../../assets/img/luis_mossburger.jpg" class="mb-2 d-none d-md-inline d-xl-none"
              style="border-radius: 7.5rem; width: 7.5rem; height: 7.5rem;"/>
-        <img src="../assets/img/luis_mossburger.jpg" class="mb-2 d-none d-xl-inline"
+        <img src="../../assets/img/luis_mossburger.jpg" class="mb-2 d-none d-xl-inline"
              style="border-radius: 10rem; width: 10rem; height: 10rem;"/>
         <p class="by-copy-small-semibold text-by-neutral-100 mb-0">
           Luis Moßburger
@@ -422,7 +421,7 @@
     width: 24px;
     height: 24px;
     margin-right: .5rem;
-    background: url('../assets/icon/icon-envelope.svg') no-repeat;
+    background: url('../../assets/icon/icon-envelope.svg') no-repeat;
   }
 }
 
@@ -432,7 +431,7 @@
     width: 24px;
     height: 24px;
     margin-left: .5rem;
-    background: url('../assets/icon/icon-caretright.svg') no-repeat;
+    background: url('../../assets/icon/icon-caretright.svg') no-repeat;
   }
 }
 
