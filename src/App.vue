@@ -17,7 +17,7 @@
         @logout="logout"
       >
         <template #logo>
-          <a href="https://open.bydata.de"><img src="/static/bydata_logo_wordmark_medium.svg" alt="Open Bydata" class="odb-logo img-fluid"></a>
+          <a href="https://open.bydata.de"><img src="/static/bydata_logo_wordmark_medium.svg" alt="open.bydata" class="odb-logo img-fluid"></a>
         </template>
       </piveau-header>
 
@@ -69,7 +69,7 @@ export default {
     return {
       titleTemplate: (chunk) => {
         if (this.$route.name === 'LandingPage') {
-          return 'open bydata - Das Open-Data-Portal für Bayern';
+          return 'open.bydata - Das Open-Data-Portal für Bayern';
         }
 
         const hasCatalogId = Boolean(getSubdomainCatalogIdFromUrl(window.location.href));
