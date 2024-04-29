@@ -17,9 +17,6 @@
           Aktuell bietet open bydata drei verschiedene APIs an – ohne Anmeldung oder Registrierung.
           <br>
           Lass uns gerne wissen, für welche Projekte du die Schnittstellen nutzt!
-          <br>
-          <br>
-          Um deinen Einstieg mit unseren APIs so einfach wie möglich zu machen, haben wir <a class="by-link-light" href="https://github.com/byte-bayern/API-Examples-OpenByData" target="_blank">Jupyter Notebooks für einen Quick Start</a> geschrieben.
         </p>
         <div class="row">
           <div class="col-xs-12 col-xl-4 mb-7 mb-xl-0">
@@ -94,11 +91,10 @@
           Über die bereitgestellten API-Dokumentationen hinaus bieten wir gerne unsere Hilfe an!
           <br><br>
           Du hast ein Projekt und möchtest dazu offene Daten aus Bayern nutzen? Dann schreib uns
-          gerne
-          einfach eine Mail und wir schauen, wie wir helfen können.
+          gerne einfach und wir sehen, wie wir helfen können.
         </p>
         <div class="d-flex">
-          <a href="mailto:openbydata@byte.bayern"
+          <a href="https://form.typeform.com/to/ewn4iItc" target="_blank"
              class="by-btn-primary-large-light mt-7 btn-mail">
             Eine Nachricht schreiben</a>
         </div>
@@ -106,22 +102,19 @@
     </section>
      <section class="my-0 py-11 px-7 px-xl-9 bg-by-neutral-10">
       <div style="max-width: 1280px" class="mx-auto">
-        <h2 class="by-heading-2 text-by-blue-100">Events</h2>
+        <h2 class="by-heading-2 text-by-blue-100">Quick Start</h2>
         <p class="text-by-neutral-100 by-copy-large-regular mb-9 restrict-max-width">
-          Trefft uns und Open Data Communities aus ganz Bayern, bring dich ein in die Welt der offenen Daten. Wir freuen uns auf den Austausch!
-          <br>
-          Du hast Interesse an unseren Events rund Open Data und möchtest direkt über Termine auf dem Laufenden gehalten werden? Hier kannst Du Dich für den Erhalt von Einladungen zu unseren Events <a href="https://www.byte.bayern/was-wir-machen/open-data-bayern/open-data-infos">anmelden</a>.
+          Um den Einstieg in die Benutzung unserer Schnittstellen zu erleichtern haben wir kleine Jupyter Notebooks gebaut, die beispielhaft Abfragen zeigen. Wir freuen uns über weitere Ideen, wie wir das Loslegen vereinfachen können und natürlich gern eure eigenen Beispiele.
         </p>
         <div class="row">
           <div class="col-xs-12 col-xl-4 mb-7 mb-xl-0">
             <div class="h-100 p-4 bg-white d-flex flex-column justify-content-between" style="box-shadow: 0px 1px 0px 0px #E6E7E9; ">
               <img width="48" class="mb-4" aria-hidden="true" src="../assets/icon/icon-sparkle.svg"
                    alt="Sparkle Icon"/>
-              <h4 class="mb-4 by-heading-4 text-by-blue-100">Open Data Day München 2024</h4>
-              <p class="mb-5 by-copy-small-regular text-by-neutral-60">Einen Tag lang eintauchen in die Welt der offenen Daten. Ein Treffen von Open Data
-              Communities aus Zivilgesellschaft, Wissenschaft, Wirtschaft und Verwaltung.</p>
+              <h4 class="mb-4 by-heading-4 text-by-blue-100">Jupyter Notebooks</h4>
+              <p class="mb-5 by-copy-small-regular text-by-neutral-60">Kleine Python Scripts, die mit unseren Schnittstellen eine beispielhafte Datenexploration machen.</p>
               <div class="d-flex mt-auto">
-                <a href="/events/open-data-day-muenchen-2024"
+                <a href="https://github.com/byte-bayern/API-Examples-OpenByData"
                    class="by-btn-secondary-large-light">
                   Mehr Info
                 </a>
@@ -154,9 +147,9 @@
 </style>
 <script>
 export default {
-  name: "Daten nutzen",
+  name: "API",
   metaInfo() {
-    const title = "Daten nutzen";
+    const title = "Schnittstellen";
     return {
       titleTemplate(chunk) {
         return title;

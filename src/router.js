@@ -336,6 +336,10 @@ export async function createRouter(hubSearchApiBaseUrl) {
           path: "/more",
           component: More,
         },
+        {
+          path: "/api",
+          component: API,
+        },
         ...isDev
           ? [generateOcRoute("/oc")]
           : [],
