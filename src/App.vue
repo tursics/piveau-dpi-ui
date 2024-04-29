@@ -268,7 +268,7 @@ export default {
 .app {
   background-color: transparent;
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .site-wrapper {
