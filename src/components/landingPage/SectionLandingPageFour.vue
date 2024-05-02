@@ -19,13 +19,13 @@
           <img class="avatar" src="../../assets/img/Mitarbyterin.png" alt="Ein isometrisches Muster">
           <img class="avatar" src="../../assets/img/Bianca.png" alt="Bianca Sammer auf einem isometrischen Muster">
         </div>
-        <div class="avatar-container avatar-ocbydata d-flex flex-wrap justify-content-center w-100">
+        <div class="avatar-container avatar-byte d-flex flex-wrap justify-content-center w-100 mt-5 mb-8">
           <img class="avatar" src="../../assets/img/Kai.png" alt="Kai Wanschura auf einem blauen Kreis">
           <img class="avatar" src="../../assets/img/Julia.png" alt="Julia Radermacher auf einem blauen Kreis">
           <img class="avatar" src="../../assets/img/Patryk.png" alt="Patryk Brzoza auf einem blauen Kreis">
           <img class="avatar" src="../../assets/img/Julian.png" alt="Julian Grote auf einem blauen Kreis">
         </div>
-        <a class="by-btn-primary-large-dark btn-mail" href="https://oc.bydata.de">Mehr zum Team</a>
+        <a class="by-btn-primary-large-dark" href="https://oc.bydata.de">Mehr zum Team</a>
       </div>
     </div>
   </SectionLandingPageBase>
@@ -49,7 +49,21 @@ export default defineComponent({
 }
 
 .avatar-container.avatar-ocbydata {
-  gap: 2rem;
+  gap: 8rem;
+  padding: 0 2rem;
+  margin-bottom: 2.5rem;
+
+  .avatar {
+    display: grid;
+    place-items: center;
+    height: 7rem;
+    background-color: none !important;
+    border-radius: none !important;
+  }
+}
+
+.avatar-container.avatar-byte {
+  gap: 6rem;
   padding: 0 2rem;
   margin-bottom: 2.5rem;
 
@@ -57,6 +71,8 @@ export default defineComponent({
     display: grid;
     place-items: center;
     height: 6rem;
+    background-color: none !important;
+    border-radius: none !important;
   }
 }
 

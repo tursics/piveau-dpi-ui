@@ -6,12 +6,12 @@
         <p class="by-copy-large-semibold text-by-neutral-100 mb-0 restrict-max-width-xl">
           open.bydata ist ein Produkt des open bydata competence centers. Erfahre mehr darüber, wie wir beim Daten teilen und nutzen in Bayern unterstützen.
         </p>
-      </div>
-      <div class="d-flex">
+        <div class="d-flex">
           <a href="https://oc.bydata.de"
-             class="by-btn-primary-large-light mt-7">
+              class="by-btn-primary-large-light mt-7">
             Mehr Information</a>
         </div>
+      </div>
     </section>
     <section class="my-0 py-11 px-7 px-xl-9 bg-by-neutral-10">
       <div style="max-width: 1280px" class="mx-auto">
@@ -57,7 +57,7 @@
               <h4 class="mb-4 by-heading-4 text-by-blue-100">Datennutzung stärken</h4>
               <p class="mb-5 by-copy-small-regular text-by-neutral-60">Wir bringen Verwaltung, Wirtschaft, Forschung und Zivilgesellschaft an einen Tisch, um gemeinsam Daten sinnvoll einzusetzen. </p>
               <div class="d-flex mt-auto">
-                <a href="https://oc.bydata/using"
+                <a href="https://oc.bydata.de/using"
                    class="by-btn-secondary-large-light">
                   Unser Angebot
                 </a>
