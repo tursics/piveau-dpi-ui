@@ -72,7 +72,7 @@ export default defineComponent({
 .community-strength-container .avatar-container.avatar-byte .avatar {
     display: grid;
     place-items: center;
-    height: 7rem;
+    width: auto;
     background-color: transparent !important;
     border-radius: 0 !important;
 }
