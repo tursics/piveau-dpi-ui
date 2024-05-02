@@ -49,6 +49,9 @@ import Hvd from "@/pages/Hvd.vue";
 import Odd24 from "@/pages/Odd24.vue";
 import Inventory from "@/pages/Inventory.vue";
 
+import API from "@/pages/API.vue";
+import More from "@/pages/More.vue";
+
 import { routes as ocRoutes } from './routesOc';
 
 import { getLeftmostSubdomain, isOdp } from "./utils/utils";
@@ -330,6 +333,14 @@ export async function createRouter(hubSearchApiBaseUrl) {
         {
           path: "/info/inventory",
           component: Inventory,
+        },
+        {
+          path: "/api",
+          component: API,
+        },
+        {
+          path: "/more",
+          component: More,
         },
         ...isDev
           ? [generateOcRoute("/oc")]
