@@ -60,9 +60,8 @@
             über unsere
             SPARQL-Schnittstelle.
           </p>
-          <router-link :to="{ name: 'API' }"
-             class="by-btn-secondary-large-dark">Zur
-            API-Dokumentation</router-link>
+          <a href="/api" class="by-btn-secondary-large-dark">
+            Zur API-Dokumentation</a>
         </div>
       </div>
     </div>
