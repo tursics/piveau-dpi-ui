@@ -17,7 +17,7 @@
         @logout="logout"
       >
         <template #logo>
-          <a href="https://open.bydata.de"><img src="/static/bydata_logo_wordmark_medium.svg" alt="Open Bydata" class="odb-logo img-fluid"></a>
+          <a href="https://open.bydata.de"><img src="/static/bydata_logo_wordmark_medium.svg" alt="open.bydata" class="odb-logo img-fluid"></a>
         </template>
       </piveau-header>
 
@@ -68,7 +68,7 @@ export default {
     return {
       titleTemplate: (chunk) => {
         if (this.$route.name === 'LandingPage') {
-          return 'open bydata - Das Open-Data-Portal für Bayern';
+          return 'open.bydata - Das Open-Data-Portal für Bayern';
         }
 
         const hasCatalogId = Boolean(getSubdomainCatalogIdFromUrl(window.location.href));
@@ -77,7 +77,7 @@ export default {
         return hasCatalogId ? this.baseTitle : titleChunk;
       },
       meta: [
-        { name: 'description', vmid: 'description', content: 'Open Data aus Bayern: Kostenlose, offene Daten für innovative Projekte - und Unterstützung für die Verwaltung, um noch mehr Daten zu teilen.' },
+        { name: 'description', vmid: 'description', content: 'Open Data aus Bayern: Kostenlose, offene Daten für innovative Projekte - und Unterstützung, um noch mehr Daten zu teilen.' },
         { name: 'keywords', vmid: 'keywords', content: this.$env.metadata.keywords },
         ...this.metaPropertiesOg,
         ...this.metaPropertiesTwitter,
@@ -128,7 +128,7 @@ export default {
         capitalizedCatalogId += parts[i].charAt(0).toUpperCase() + parts[i].slice(1);
       }
       return maybeCatalogId
-        ? `${capitalizedCatalogId} by data`
+        ? `${capitalizedCatalogId}.bydata`
         : this.$env.metadata.title;
     },
 
@@ -210,21 +210,21 @@ export default {
             title: 'Daten nutzen',
             to: true,
             href: { name: 'Using' },
-            path: ['todo'],
+            path: ['/oc/using'],
             show: true,
           },
           {
             title: 'Team',
             to: true,
             href: { name: 'TeamLandingPage' },
-            path: ['todo'],
+            path: ['/oc/team'],
             show: true,
           },
           {
             title: 'Stories',
             to: true,
             href: { name: 'TeamLandingPage' },
-            path: ['todo'],
+            path: ['/oc/using'],
             show: true,
           },
         ]

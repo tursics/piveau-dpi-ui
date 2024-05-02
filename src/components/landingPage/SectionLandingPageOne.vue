@@ -18,14 +18,13 @@
         </div>
       </form>
       <div class="category-shortcuts by-copy-small-bold mb-5">
-        <!-- todo -->
         <router-link v-for="(category, index) in categories" :key="index" :to="{ name: 'Datasets', query: { query: category.query, locale: 'de' } }"
           class="category-shortcuts__link link-primary">
           {{ category.label }}
         </router-link>
       </div>
       <p class="by-copy-large-regular text-by-neutral-20">
-        Hier finden Datenbegeisterte freie Datensätze und die Verwaltung Unterstützung, um mehr Daten zu teilen. Damit
+        Hier finden Datenbegeisterte freie Datensätze und Unterstützung, um noch mehr Daten zu teilen. Damit
         schaffen wir gemeinsam – Verwaltung, Unternehmen, aber auch Wissenschaft und Zivilgesellschaft – Mehrwert für uns
         alle.
       </p>

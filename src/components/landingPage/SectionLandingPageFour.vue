@@ -1,26 +1,31 @@
 <template>
   <SectionLandingPageBase small class="bayern-landing-page__section bayern-landing-page__section--four">
     <template #title>
-      Ein besseres Bayern durch Daten:<br />Einfach, vertrauenswürdig, vernetzt.
+      oc.bydata, das open bydata competence center
     </template>
     <div class="community-strength-container d-flex flex-wrap flex-row text-center justify-content-center">
       <div class="community-strength w-100">
-        <p class="by-copy-large-regular text-by-neutral-5 text-center">Als Open-Data-Team für den Freistaat Bayern stärken
+        <p class="by-copy-large-regular text-by-neutral-5 text-center">Als Kompetenzzentrum für das Thema Open Data in Bayern stärken
           wir Kompetenzen in der Verwaltung, entwickeln innovative Lösungen für vernetzte Daten im Sinne von Linked Open
-          Data und schaffen gemeinsam mit Open-Data-Communities echten Mehrwert.
+          Data und schaffen gemeinsam mit Open Data Communities echten Mehrwert.
           <br><br>
-          Triff uns beim <a href="/events/open-data-day-muenchen-2024">Open Data Day München 2024</a> und tauche mit uns und Datenbegeisterten aus der Region in die Welt der Daten ein!
+          Arbeite mit uns gemeinsam an einem besseren Bayern durch Daten: Einfach, vertrauenswürdig, vernetzt.
           </p>
       </div>
       <div class="d-flex flex-column align-items-center justify-content-center">
-        <div class="avatar-container d-flex flex-wrap justify-content-center w-100">
-          <div class="avatar avatar--one"></div>
-          <div class="avatar avatar--two"></div>
-          <div class="avatar avatar--three"></div>
-          <div class="avatar avatar--four"></div>
-          <div class="avatar avatar--five"></div>
+        <div class="avatar-container avatar-ocbydata d-flex flex-wrap justify-content-center w-100">
+          <img class="avatar" src="../../assets/img/Luis.png" alt="Luis Moßburger auf einem isometrischen Muster">
+          <img class="avatar" src="../../assets/img/Ruth.png" alt="Ruth Neeser auf einem isometrischen Muster">
+          <img class="avatar" src="../../assets/img/Mitarbyterin.png" alt="Ein isometrisches Muster">
+          <img class="avatar" src="../../assets/img/Bianca.png" alt="Bianca Sammer auf einem isometrischen Muster">
         </div>
-        <a class="by-btn-primary-large-dark btn-mail" href="mailto:openbydata@byte.bayern">Eine Nachricht schreiben</a>
+        <div class="avatar-container avatar-ocbydata d-flex flex-wrap justify-content-center w-100">
+          <img class="avatar" src="../../assets/img/Kai.png" alt="Kai Wanschura auf einem blauen Kreis">
+          <img class="avatar" src="../../assets/img/Julia.png" alt="Julia Radermacher auf einem blauen Kreis">
+          <img class="avatar" src="../../assets/img/Patryk.png" alt="Patryk Brzoza auf einem blauen Kreis">
+          <img class="avatar" src="../../assets/img/Julian.png" alt="Julian Grote auf einem blauen Kreis">
+        </div>
+        <a class="by-btn-primary-large-dark btn-mail" href="https://oc.bydata.de">Mehr zum Team</a>
       </div>
     </div>
   </SectionLandingPageBase>
@@ -43,7 +48,7 @@ export default defineComponent({
   gap: 2.5rem;
 }
 
-.avatar-container {
+.avatar-container.avatar-ocbydata {
   gap: 2rem;
   padding: 0 2rem;
   margin-bottom: 2.5rem;
@@ -51,16 +56,7 @@ export default defineComponent({
   .avatar {
     display: grid;
     place-items: center;
-    width: 6rem;
     height: 6rem;
-    border-radius: 50%;
-    background-color: #C4C4C4;
-
-    @each $num, $img in (one: "face1", two: "face2", three: "face3", four: "face4", five: "face5") {
-      &--#{$num} {
-        background: url('../../assets/img/#{$img}.jpg') lightgray 50% / cover no-repeat;
-      }
-    }
   }
 }
 

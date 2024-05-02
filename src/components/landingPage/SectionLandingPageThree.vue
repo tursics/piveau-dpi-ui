@@ -8,9 +8,9 @@
         <div class="col-lg px-0">
           <div class="open-data-basis">
             <p class="text-by-neutral-5 by-copy-large-regular">
-              Offene Daten schaffen die Basis für innovative Produkte und Services. Wir unterstützen die Verwaltung bei der Veröffentlichung von Daten mit individueller Beratung und Services.
+              Offene Daten schaffen die Basis für innovative Produkte und Services. Das open bydata competence center unterstützt bei der Veröffentlichung von Daten mit individueller Beratung und Services.
             </p>
-            <a href="/info" class="by-btn-secondary-large-dark">
+            <a href="https://oc.bydata.de/sharing" class="by-btn-secondary-large-dark">
               <span class="d-lg-none">Mehr Informationen</span>
               <span class="d-none d-lg-inline">Mehr Informationen zur Datenbereitstellung</span>
             </a>
