@@ -54,11 +54,7 @@ export default defineComponent({
   margin-bottom: 2.5rem;
 
   .avatar {
-    display: grid;
-    place-items: center;
     height: 7rem;
-    background-color: none !important;
-    border-radius: none !important;
   }
 }
 
@@ -68,12 +64,17 @@ export default defineComponent({
   margin-bottom: 2.5rem;
 
   .avatar {
+    height: 6rem;
+  }
+}
+
+.community-strength-container .avatar-container.avatar-ocbydata .avatar,
+.community-strength-container .avatar-container.avatar-byte .avatar {
     display: grid;
     place-items: center;
-    height: 6rem;
-    background-color: none !important;
-    border-radius: none !important;
-  }
+    height: 7rem;
+    background-color: transparent !important;
+    border-radius: 0 !important;
 }
 
 .btn-mail {

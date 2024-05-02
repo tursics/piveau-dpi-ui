@@ -9,7 +9,7 @@
         <div class="d-flex">
           <a href="https://oc.bydata.de"
               class="by-btn-primary-large-light mt-7">
-            Mehr Information</a>
+            Mehr Informationen</a>
         </div>
       </div>
     </section>
