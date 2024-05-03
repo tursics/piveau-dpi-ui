@@ -26,7 +26,7 @@ export const DEFAULT_VISUALIZATION_STATS = [
 
 export const KNOWN_ODP_CATALOG_IDS = [
   'augsburg',
-] as const;
+]
 
 export const KNOWN_DISALLOWED_CATALOG_IDS = [
   'open',
@@ -34,11 +34,4 @@ export const KNOWN_DISALLOWED_CATALOG_IDS = [
   'localhost',
   'www',
   'staging',
-] as const;
-
-export const OC_HOSTNAMES = [
-  'oc.staging.bydata.de',
-  'oc.bydata.de',
-  'www.oc.staging.bydata.de',
-  'www.oc.bydata.de',
-] as const;
+]

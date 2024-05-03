@@ -12,7 +12,6 @@
         :use-language-selector="false"
         :enable-authentication="authEnabled"
         :authenticated="isAuthenticated"
-        :nav-items-hook="menuItems"
         @login="login"
         @logout="logout"
       >
@@ -183,52 +182,6 @@ export default {
     },
     handleFollowClick(url) {
       if (typeof this.$piwik?.resume === "function") this.$piwik.trackOutlink(url);
-    },
-    menuItems(items) {
-      const isOcRoute = this.$route.matched.some(route => !!route.meta?.oc);
-      return isOcRoute
-        ? [
-          // Replace nav items with OC items
-          // see https://gitlab.fokus.fraunhofer.de/open-data-bayern/utilities/piveau-header-footer/-/blob/master/src/components/Header.vue?ref_type=heads
-          // todo: align with actual routes
-          // todo: ensure route-active class works properly in dev (http://localhost:8080/oc/sharing...) and prod (oc.bydata.de/sharing) 
-          {
-            title: 'Daten teilen',
-            to: true,
-            href: { name: 'TeamLandingPage' },
-            path: ['/oc'],
-            show: true,
-          },
-          {
-            title: 'Daten vernetzen',
-            to: true,
-            href: { name: 'Connecting' },
-            path: ['/oc/connecting'],
-            show: true,
-          },
-          {
-            title: 'Daten nutzen',
-            to: true,
-            href: { name: 'Using' },
-            path: ['/oc/using'],
-            show: true,
-          },
-          {
-            title: 'Team',
-            to: true,
-            href: { name: 'TeamLandingPage' },
-            path: ['/oc/team'],
-            show: true,
-          },
-          {
-            title: 'Stories',
-            to: true,
-            href: { name: 'TeamLandingPage' },
-            path: ['/oc/using'],
-            show: true,
-          },
-        ]
-        : items;
     },
   },
 };
