@@ -2,7 +2,7 @@
   <div class="suggested-dataset-card">
     <slot name="category">
       <div class="suggested-dataset-card__category d-flex flex-row align-items-center by-copy-small-regular text-by-neutral-60">
-        <img class="suggested-dataset-card__category__img text-by-neutral-60" src="../assets/icon/icon-star.svg" />
+        <PhStar class="suggested-dataset-card__category__img text-by-neutral-60" />
         <span class="ml-2">Empfehlung</span>
       </div>
     </slot>
@@ -10,7 +10,7 @@
       <div class="suggested-dataset-card__body-footer">
         <div class="suggested-dataset-card__body">
           <div>
-            <h4 class="by-heading-4 text-by-blue-100">Geologische Karte von Ingolstad</h4>
+            <h4 class="by-heading-4 text-by-blue-100">Geologische Karte von Ingolstadt</h4>
             <p class="by-copy-small-semibold text-by-neutral-60">Stadt Ingolstadt</p>
           </div>
           <p class="by-copy-small-regular text-by-neutral-60 suggested-dataset-card__body__description">Die vorliegenden Daten enthalten eine überjährige monatliche Übersicht der Entwicklung der Kuhmilchpreisarten: - Ab Hof mit standardisiertem Fett- und Eiweißgehalt von 4,0 % Fett und 3,4 % Eiweiß - Ab Hof mit tatsächlichem Fett- und Eiweißgehalt - Frei Molkerei mit standardisiertem Fett- und Eiweißgehalt von 4,0 % Fett und 3,4 % Eiweiß in Deutschland und den Bundesländern.est</p>
@@ -24,7 +24,7 @@
         <div class="suggested-dataset-card__footer">
           <a class="by-link-light">
             Zum Datensatz
-            <img class="" src="../assets/icon/icon-caretright.svg" />
+            <PhCaretRight />
           </a>
         </div>
       </div>
@@ -33,7 +33,8 @@
 </template>
 
 <script setup lang="ts">
-
+import PhCaretRight from '~icons/ph/caret-right';
+import PhStar from '~icons/ph/star';
 </script>
 
 <style scoped lang="scss">
@@ -90,7 +91,7 @@
       gap: 8px;
     }
   }
-  
+
   &__body-footer {
     display: flex;
     flex-direction: column;

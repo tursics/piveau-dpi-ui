@@ -1,46 +1,70 @@
 <template>
   <div class="bayern-odp-landing-page p-0">
-
-    <section class="bayern-odp-landing-page__section bayern-odp-landing-page__section--one">
-      <div class="d-flex flex-column">
-        <div>
-          <img src="/static/catalogs/augsburg/badge.svg" alt="">
+    <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--one position-relative">
+      <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--one">
+        <div class="d-flex flex-column">
+          <div>
+            <img src="/static/catalogs/augsburg/badge.svg" alt="">
+          </div>
+          <h1 class="by-heading-2 text-by-blue-100 mt-4 mb-0">Entdecke<br/>Windischeschenbach<br/>by data</h1>
         </div>
-        <h1 class="by-heading-2 mt-4">Entdecke Windischeschenbach by data</h1>
+        <span class="by-copy-large-regular">Hier finden Datenbegeisterte freie Datensätze aus Augsburg</span>
+        <button class="by-btn-primary-large-light link-to-dataset">Datensätze durchsuchen <PhCaretRight class="ml-2" /></button>
       </div>
-      <div>Hier finden Datenbegeisterte freie Datensätze aus Augsburg</div>
-      <button class="by-btn-primary-large-light link-to-dataset">Datensätze durchsuchen</button>
-    </section>
+      <div class="masked-image-grid">
+        <svg class="griddy-grid" width="506" height="514" viewBox="0 0 506 514" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M113 1L57 33M113 1L169 33M113 1V65M57 33L1 1V65M57 33L113 65M57 33V97M1 65L57 97M1 65V129M57 97L1 129M57 97L113 65M57 97L113 129M57 97V161M57 97L169 33M57 97L169 161M1 129L57 161M1 129V193M113 65L169 33M113 65L169 97M113 65V129M113 129L57 161M113 129L169 97M113 129L169 161M113 129V193M57 161L1 193M57 161L113 193M57 161V225M1 193L57 225M1 193V257M57 225L113 257M57 225V289M57 225L169 289M1 257L57 289M1 257V321M113 193L169 225M113 193V257M113 257L57 289M113 257L169 225M113 257L169 289M113 257V321M57 289L1 321M57 289L113 321M57 289V353M1 321L57 353M1 321V385M57 353L1 385M57 353L113 321M57 353L113 385M57 353V417M57 353L169 289M57 353L169 417M1 385L57 417M113 321L169 289M113 321L169 353M113 321V385M113 385L169 417M113 385V449M57 417L113 449M113 449L169 417M113 449L169 481M225 1L169 33M225 1L281 33M225 1V65M169 33L225 65M169 33V97M169 33L281 97M169 33V161M281 33L225 65M281 33V97M225 65L169 97M225 65L281 97M225 65V129M169 97L225 129M169 97V161M281 97V161M225 129L281 161M225 129V193M169 161L225 193M169 161V225M169 161L281 225M169 161V289M281 161L225 193M281 161V225M225 193L281 225M225 193V257M169 225L225 257M169 225V289M281 225L225 257M281 225L337 257M281 225V289M281 225L169 289M281 225L393 289M225 257L169 289M225 257L281 289M225 257V321M169 289L225 321M169 289V353M169 289L281 353M169 289V417M337 257L393 289M337 257V321M281 289L337 321M281 289V353M225 321L281 353M225 321V385M169 353L225 385M169 353V417M281 353L337 321M281 353L337 385M281 353V417M281 353L393 289M281 353L393 417M225 385L169 417M225 385L281 417M225 385V449M169 417L225 449M169 417V481M169 417L281 481M337 321L393 289M337 321L393 353M337 321V385M337 385L281 417M337 385L393 353M337 385L393 417M337 385V449M281 417L225 449M281 417L337 449M281 417V481M225 449L169 481M225 449L281 481M225 449V513M169 481L225 513M281 481L225 513M281 481L337 449M281 481L393 417M337 449L393 417M393 289L449 321M393 289V353M393 289L505 353M393 289V417M449 321L393 353M449 321L505 353M449 321V385M393 353L449 385M393 353V417M505 353L449 385" stroke="#AEDFF8"/>
+</svg>
 
-    <section class="bayern-odp-landing-page__section bayern-odp-landing-page__section--two bg-by-neutral-10">
-      <div class="dataviz-mock">diagram 1</div>
-      <div class="dataviz-mock">diagram 2</div>
-    </section>
 
-    <section class="bayern-odp-landing-page__section bayern-odp-landing-page__section--three">
-      <div name="additional-datsets-header" class="d-flex flex-column">
-        <h2 class="by-heading-2">Weitere Datensätze</h2>
-        <div class="mt-4">
-          <p>Eine Auswahl spannender Datensätze aus Augsburg.</p>
-          <p>Auf der Suche nach mehr? Alle Datensätze anzeigen</p>
+
+
+
+        <div class="mask-group">
+          <svg class="mask-polygon" width="448" height="512" viewBox="0 0 448 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M224 0H448V384L224 512L0 384V128L224 0Z" fill="black"/>
+          </svg>
         </div>
-        
-      </div>
-      <div name="additional-datasets-cards">
-        <SuggestedDatasetCard />
       </div>
     </section>
 
-    <section class="bayern-odp-landing-page__section bayern-odp-landing-page__section--four">
-      <div class="odb-ref">
-        <span>augsburg.bydata ist Teil von</span>
-        <span>
-          <img src="/static/bydata_logo_wordmark_medium.svg" alt="">
-        </span>
-        <a class="by-link-light d-flex flex-row">
-          <span>Alle offenen Daten Bayerns entdecken</span>
-          <img class="" src="../../assets/icon/icon-caretright.svg" />
-        </a>
+    <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--two">
+      <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--two bg-by-neutral-10">
+        <div class="dataviz dataviz-mock">diagram 1</div>
+        <div class="dataviz dataviz-mock">diagram 2</div>
+      </div>
+    </section>
+
+    <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--three">
+      <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--three">
+        <div name="additional-datsets-header" class="d-flex flex-column">
+          <h2 class="by-heading-2 text-by-blue-100">Weitere Datensätze</h2>
+          <div class="mt-4">
+            <p>Eine Auswahl spannender Datensätze aus Augsburg.</p>
+            <p>Auf der Suche nach mehr? <a class="by-link-light d-inline-flex flex-row"><span>Alle Datensätze anzeigen</span><PhArrowRight class="ml-2" />
+          </a></p>
+          </div>
+        </div>
+        <div class="additional-datasets-cards">
+          <SuggestedDatasetCard />
+          <SuggestedDatasetCard />
+          <SuggestedDatasetCard />
+        </div>
+      </div>
+    </section>
+
+    <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--four">
+      <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--four">
+        <div class="odb-ref">
+          <span>augsburg.bydata ist Teil von</span>
+          <span>
+            <img src="/static/bydata_logo_wordmark_medium.svg" alt="">
+          </span>
+          <a class="by-link-light d-flex flex-row">
+            <span>Alle offenen Daten Bayerns entdecken</span>
+            <PhArrowRight class="ml-2" />
+          </a>
+        </div>
       </div>
     </section>
   </div>
@@ -50,12 +74,16 @@
 import { defineComponent } from 'vue';
 import SectionLandingPageBase from '@/components/landingPage/SectionLandingPageBase.vue';
 import SuggestedDatasetCard from '@/components/SuggestedDatasetCard.vue';
+import PhCaretRight from '~icons/ph/caret-right';
+import PhArrowRight from '~icons/ph/arrow-right';
 
 export default defineComponent({
   name: 'BayernODPLandingPage',
   components: {
     SectionLandingPageBase,
-    SuggestedDatasetCard
+    SuggestedDatasetCard,
+    PhCaretRight,
+    PhArrowRight
   }
 });
 </script>
@@ -82,8 +110,10 @@ export default defineComponent({
   align-items: flex-start;
   background: #fff;
 
-  &__section {
-    position: relative;
+  &__section-container {
+    width: 100%;
+    display: grid;
+    place-items: center;
     padding-left: 2rem;
     padding-right: 2rem;
     background-color: $by-neutral-5;
@@ -99,6 +129,32 @@ export default defineComponent({
     &--one {
       padding-top: 2.5rem;
       padding-bottom: 6rem;
+    }
+
+    &--two {
+      padding-top: 2rem;
+      padding-bottom: 2rem;
+      background-color: $by-neutral-10;
+    }
+
+    &--three {
+      padding-top: 7rem;
+      padding-bottom: 7rem;
+    }
+
+    &--four {
+      padding-top: 2rem;
+      padding-bottom: 2rem;
+    }
+  }
+
+  &__section {
+    position: relative;
+    background-color: $by-neutral-5;
+    width: 100%;
+    max-width: 1280px;
+
+    &--one {
       display: flex;
       flex-direction: column;
       align-items: flex-start;
@@ -108,29 +164,32 @@ export default defineComponent({
     }
 
     &--two {
-      padding-top: 2rem;
-      padding-bottom: 2rem;
       align-self: stretch;
       justify-content: center;
+      align-items: center;
       display: flex;
       gap: 1.5rem;
       flex-direction: column;
+      flex: none;
+      flex-shrink: 0;
+      overflow: scroll;
+
+      @include media-breakpoint-up(sm) {
+        flex-direction: row;
+        justify-content: start;
+      }
     }
 
     &--three {
-      padding-top: 7rem;
-      padding-bottom: 7rem;
       display: flex;
       max-width: 1280px;
       flex-direction: column;
-      align-items: center;
+      align-items: flex-start;
       gap: 3rem;
       align-self: stretch;
     }
 
     &--four {
-      padding-top: 2rem;
-      padding-bottom: 2rem;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -149,10 +208,63 @@ export default defineComponent({
       align-self: stretch;
     }
 
-    @include media-breakpoint-up(xl) {
-      padding-left: 5rem;
-      padding-right: 5rem;
+    // @include media-breakpoint-up(xl) {
+    //   padding-left: 2rem;
+    //   padding-right: 2rem;
+    // }
+  }
+
+  .additional-datasets-cards {
+    display: flex;
+    max-width: 1280px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--Spacer-4, 24px);
+    align-self: stretch;
+
+    @include media-breakpoint-up(lg) {
+      display: flex;
+      max-width: 1280px;
+      align-items: flex-start;
+      align-content: flex-start;
+      gap: 24px var(--Spacer-4, 24px);
+      align-self: stretch;
+      flex-wrap: wrap;
     }
+  }
+
+  .masked-image-grid {
+    position: absolute;
+    right: -144px;
+    top: -40px;
+    width: 560px;
+    height: 512px;
+    z-index: 10;
+
+    .griddy-grid {
+      width: 504px;
+      height: 512px;
+      flex-shrink: 0;
+    }
+
+    .mask-group {
+      position: absolute;
+      // top: -33px;
+      top: 0;
+      margin-left: 112px;
+      flex-shrink: 0;
+
+      .mask-polygon {
+        position: absolute;
+        top: 0;
+        // left: 112px;
+        flex-shrink: 0;
+      }
+    }
+  }
+
+  .dataviz {
+
   }
 
   .dataviz-mock {
@@ -160,6 +272,8 @@ export default defineComponent({
     place-items: center;
     width: 296px;
     height: 360px;
+    min-width: 296px;
+    min-height: 360px;
     border-radius: var(--Border-Radius, 8px);
     background: #FFF;
   }
