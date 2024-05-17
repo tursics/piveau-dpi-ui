@@ -10,15 +10,12 @@
       <div class="suggested-dataset-card__body-footer">
         <div class="suggested-dataset-card__body">
           <div>
-            <h4 class="by-heading-4 text-by-blue-100">Geologische Karte von Ingolstadt</h4>
+            <h4 class="by-heading-4 text-by-blue-100">{{ title }}</h4>
             <p class="by-copy-small-semibold text-by-neutral-60">Stadt Ingolstadt</p>
           </div>
-          <p class="by-copy-small-regular text-by-neutral-60 suggested-dataset-card__body__description">Die vorliegenden Daten enthalten eine überjährige monatliche Übersicht der Entwicklung der Kuhmilchpreisarten: - Ab Hof mit standardisiertem Fett- und Eiweißgehalt von 4,0 % Fett und 3,4 % Eiweiß - Ab Hof mit tatsächlichem Fett- und Eiweißgehalt - Frei Molkerei mit standardisiertem Fett- und Eiweißgehalt von 4,0 % Fett und 3,4 % Eiweiß in Deutschland und den Bundesländern.est</p>
-          <div class="suggested-dataset-card__body__chips">
-            <div class="by-chip by-chip-static">WMS</div>
-            <div class="by-chip by-chip-static">WMS</div>
-            <div class="by-chip by-chip-static">WMS</div>
-            <div class="by-chip by-chip-static">WMS</div>
+          <p class="by-copy-small-regular text-by-neutral-60 suggested-dataset-card__body__description">{{ description }}</p>
+          <div v-for="(format, i) in formats" :key="i" class="suggested-dataset-card__body__chips">
+            <div class="by-chip by-chip-static">{{ format }}</div>
           </div>
         </div>
         <div class="suggested-dataset-card__footer">
@@ -32,9 +29,37 @@
   </div>
 </template>
 
-<script setup lang="ts">
+<script lang="ts">
+import { defineComponent } from 'vue';
 import PhCaretRight from '~icons/ph/caret-right';
 import PhStar from '~icons/ph/star';
+
+export default defineComponent({
+  props: {
+    id: {
+      type: String,
+      required: true,
+    },
+    title: {
+      type: String,
+      required: true,
+    },
+    description: {
+      type: String,
+      required: true,
+    },
+    formats: {
+      type: Array,
+      default() {
+        return [];
+      },
+    },
+  },
+  components: {
+    PhCaretRight,
+    PhStar,
+  },
+});
 </script>
 
 <style scoped lang="scss">

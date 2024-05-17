@@ -13,23 +13,29 @@
       </div>
       <div class="masked-image-grid">
         <svg class="griddy-grid" width="506" height="514" viewBox="0 0 506 514" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M113 1L57 33M113 1L169 33M113 1V65M57 33L1 1V65M57 33L113 65M57 33V97M1 65L57 97M1 65V129M57 97L1 129M57 97L113 65M57 97L113 129M57 97V161M57 97L169 33M57 97L169 161M1 129L57 161M1 129V193M113 65L169 33M113 65L169 97M113 65V129M113 129L57 161M113 129L169 97M113 129L169 161M113 129V193M57 161L1 193M57 161L113 193M57 161V225M1 193L57 225M1 193V257M57 225L113 257M57 225V289M57 225L169 289M1 257L57 289M1 257V321M113 193L169 225M113 193V257M113 257L57 289M113 257L169 225M113 257L169 289M113 257V321M57 289L1 321M57 289L113 321M57 289V353M1 321L57 353M1 321V385M57 353L1 385M57 353L113 321M57 353L113 385M57 353V417M57 353L169 289M57 353L169 417M1 385L57 417M113 321L169 289M113 321L169 353M113 321V385M113 385L169 417M113 385V449M57 417L113 449M113 449L169 417M113 449L169 481M225 1L169 33M225 1L281 33M225 1V65M169 33L225 65M169 33V97M169 33L281 97M169 33V161M281 33L225 65M281 33V97M225 65L169 97M225 65L281 97M225 65V129M169 97L225 129M169 97V161M281 97V161M225 129L281 161M225 129V193M169 161L225 193M169 161V225M169 161L281 225M169 161V289M281 161L225 193M281 161V225M225 193L281 225M225 193V257M169 225L225 257M169 225V289M281 225L225 257M281 225L337 257M281 225V289M281 225L169 289M281 225L393 289M225 257L169 289M225 257L281 289M225 257V321M169 289L225 321M169 289V353M169 289L281 353M169 289V417M337 257L393 289M337 257V321M281 289L337 321M281 289V353M225 321L281 353M225 321V385M169 353L225 385M169 353V417M281 353L337 321M281 353L337 385M281 353V417M281 353L393 289M281 353L393 417M225 385L169 417M225 385L281 417M225 385V449M169 417L225 449M169 417V481M169 417L281 481M337 321L393 289M337 321L393 353M337 321V385M337 385L281 417M337 385L393 353M337 385L393 417M337 385V449M281 417L225 449M281 417L337 449M281 417V481M225 449L169 481M225 449L281 481M225 449V513M169 481L225 513M281 481L225 513M281 481L337 449M281 481L393 417M337 449L393 417M393 289L449 321M393 289V353M393 289L505 353M393 289V417M449 321L393 353M449 321L505 353M449 321V385M393 353L449 385M393 353V417M505 353L449 385" stroke="#AEDFF8"/>
-</svg>
-
-
-
-
+          <path d="M113 1L57 33M113 1L169 33M113 1V65M57 33L1 1V65M57 33L113 65M57 33V97M1 65L57 97M1 65V129M57 97L1 129M57 97L113 65M57 97L113 129M57 97V161M57 97L169 33M57 97L169 161M1 129L57 161M1 129V193M113 65L169 33M113 65L169 97M113 65V129M113 129L57 161M113 129L169 97M113 129L169 161M113 129V193M57 161L1 193M57 161L113 193M57 161V225M1 193L57 225M1 193V257M57 225L113 257M57 225V289M57 225L169 289M1 257L57 289M1 257V321M113 193L169 225M113 193V257M113 257L57 289M113 257L169 225M113 257L169 289M113 257V321M57 289L1 321M57 289L113 321M57 289V353M1 321L57 353M1 321V385M57 353L1 385M57 353L113 321M57 353L113 385M57 353V417M57 353L169 289M57 353L169 417M1 385L57 417M113 321L169 289M113 321L169 353M113 321V385M113 385L169 417M113 385V449M57 417L113 449M113 449L169 417M113 449L169 481M225 1L169 33M225 1L281 33M225 1V65M169 33L225 65M169 33V97M169 33L281 97M169 33V161M281 33L225 65M281 33V97M225 65L169 97M225 65L281 97M225 65V129M169 97L225 129M169 97V161M281 97V161M225 129L281 161M225 129V193M169 161L225 193M169 161V225M169 161L281 225M169 161V289M281 161L225 193M281 161V225M225 193L281 225M225 193V257M169 225L225 257M169 225V289M281 225L225 257M281 225L337 257M281 225V289M281 225L169 289M281 225L393 289M225 257L169 289M225 257L281 289M225 257V321M169 289L225 321M169 289V353M169 289L281 353M169 289V417M337 257L393 289M337 257V321M281 289L337 321M281 289V353M225 321L281 353M225 321V385M169 353L225 385M169 353V417M281 353L337 321M281 353L337 385M281 353V417M281 353L393 289M281 353L393 417M225 385L169 417M225 385L281 417M225 385V449M169 417L225 449M169 417V481M169 417L281 481M337 321L393 289M337 321L393 353M337 321V385M337 385L281 417M337 385L393 353M337 385L393 417M337 385V449M281 417L225 449M281 417L337 449M281 417V481M225 449L169 481M225 449L281 481M225 449V513M169 481L225 513M281 481L225 513M281 481L337 449M281 481L393 417M337 449L393 417M393 289L449 321M393 289V353M393 289L505 353M393 289V417M449 321L393 353M449 321L505 353M449 321V385M393 353L449 385M393 353V417M505 353L449 385" stroke="#AEDFF8"/>
+        </svg>
 
         <div class="mask-group">
-          <svg class="mask-polygon" width="448" height="512" viewBox="0 0 448 512" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M224 0H448V384L224 512L0 384V128L224 0Z" fill="black"/>
+          <svg class="mask-polygon" width="0" height="0" viewBox="0 0 448 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <clipPath id="maskShape">
+                <path d="M224 0H448V384L224 512L0 384V128L224 0Z" fill="black"/>
+              </clipPath>
+            </defs>
           </svg>
+
+          <img class="hero-img" src="/static/catalogs/augsburg/hero.png" alt="">
         </div>
       </div>
     </section>
 
     <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--two">
       <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--two bg-by-neutral-10">
+        <div class="dataviz dataviz-mock">
+          <TestEchart />
+
+        </div>
         <div class="dataviz dataviz-mock">diagram 1</div>
         <div class="dataviz dataviz-mock">diagram 2</div>
       </div>
@@ -46,9 +52,14 @@
           </div>
         </div>
         <div class="additional-datasets-cards">
-          <SuggestedDatasetCard />
-          <SuggestedDatasetCard />
-          <SuggestedDatasetCard />
+          <SuggestedDatasetCard
+            v-for="(ds) in interestingDatasetsFallback"
+            :key="ds.id"
+            :id="ds.id"
+            :title="ds.title"
+            :description="ds.description"
+            :formats="ds.formats"
+          />
         </div>
       </div>
     </section>
@@ -71,11 +82,16 @@
 </template>
 
 <script lang="ts">
-import { defineComponent } from 'vue';
+import { computed, defineComponent, getCurrentInstance, type ComputedRef } from 'vue';
+import * as z from 'zod';
+import { useRoute } from 'vue-router/composables';
 import SectionLandingPageBase from '@/components/landingPage/SectionLandingPageBase.vue';
 import SuggestedDatasetCard from '@/components/SuggestedDatasetCard.vue';
 import PhCaretRight from '~icons/ph/caret-right';
 import PhArrowRight from '~icons/ph/arrow-right';
+import TestEchart from '@/components/TestEchart.vue'
+import { useSafeAxiosFetch } from '@/composables/landingPageQueries';
+import { getSubdomainCatalogIdFromUrl } from '@/utils/utils';
 
 export default defineComponent({
   name: 'BayernODPLandingPage',
@@ -83,7 +99,64 @@ export default defineComponent({
     SectionLandingPageBase,
     SuggestedDatasetCard,
     PhCaretRight,
-    PhArrowRight
+    PhArrowRight,
+    TestEchart,
+  },
+  setup() {
+    const catalogId = useRoute()?.params?.ctlg_id || getSubdomainCatalogIdFromUrl(window.location.href) ||  '';
+    console.log('catalogId', catalogId);
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    const env = (getCurrentInstance()?.proxy.$root as any).$env;
+    if (!env) {
+      throw new Error('[LandingPage] $env not found');
+    }
+
+    const baseUrl = env?.api?.baseUrl;
+    if (!baseUrl) {
+      throw new Error('[LandingPage] $env.api.baseUrl not found');
+    }
+
+    const maybeTrailingSlash = baseUrl.endsWith('/') ? '' : '/';
+
+    const params = {
+      q: '',
+      filter: 'dataset',
+      limit: '3',
+      page: '0',
+      sort: 'relevance+desc,+modified+desc,+title.de+asc',
+      facetOperator: 'AND',
+      facetGroupOperator: 'AND',
+      dataServices: 'false',
+      includes: 'id,title.de,description.de,languages,modified,issued,catalog.id,catalog.title,catalog.country.id,distributions.id,distributions.format.label,distributions.format.id,distributions.license,categories.label,publisher',
+      facets: JSON.stringify({
+        superCatalog: [catalogId],
+      }),
+    }
+    const encodedParams = new URLSearchParams(params).toString();
+    console.log('encodedParams', encodedParams)
+
+    const { data: datasets } = useSafeAxiosFetch(z.any(), `${baseUrl}${maybeTrailingSlash}/search?${encodedParams}`);
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    const interestingDatasetsFallback: ComputedRef<{
+      id: string;
+      title: string;
+      description: string;
+      formats: string[];
+    }[]> = computed(() => datasets?.value?.result?.results.map((ds: any) => {
+      return {
+        id: ds.id || '',
+        title: ds.title?.de || '',
+        description: ds.description?.de || '',
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
+        formats: [...new Set(ds.distributions?.map((dist: any) => dist?.format?.label || null).filter(Boolean)),]
+      }
+    }));
+
+    return {
+      catalogId,
+      datasets,
+      interestingDatasetsFallback,
+    }
   }
 });
 </script>
@@ -145,6 +218,7 @@ export default defineComponent({
     &--four {
       padding-top: 2rem;
       padding-bottom: 2rem;
+      background-color: $by-neutral-0;
     }
   }
 
@@ -225,6 +299,7 @@ export default defineComponent({
     @include media-breakpoint-up(lg) {
       display: flex;
       max-width: 1280px;
+      flex-direction: row;
       align-items: flex-start;
       align-content: flex-start;
       gap: 24px var(--Spacer-4, 24px);
@@ -234,12 +309,27 @@ export default defineComponent({
   }
 
   .masked-image-grid {
+    display: none;
     position: absolute;
     right: -144px;
     top: -40px;
     width: 560px;
     height: 512px;
     z-index: 10;
+
+    @include media-breakpoint-up(lg) {
+      display: block;
+    }
+
+    @include media-breakpoint-up(xl) {
+      right: -40px;
+      top: -40px;
+    }
+
+    @media (min-width: 1440px) {
+      right: 154px;
+      top: -40px;
+    }
 
     .griddy-grid {
       width: 504px;
@@ -259,6 +349,15 @@ export default defineComponent({
         top: 0;
         // left: 112px;
         flex-shrink: 0;
+      }
+
+      .hero-img {
+        width: 477px;
+        height: 505px;
+        object-fit: cover;
+        object-position: -211.177px 0;
+        -webkit-clip-path: url(#maskShape);
+        clip-path: url(#maskShape);
       }
     }
   }

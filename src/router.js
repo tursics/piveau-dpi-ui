@@ -1,6 +1,6 @@
 /* eslint-disable */
 import Vue from "vue";
-import { defineComponent, h } from 'vue';
+import { h } from 'vue';
 import Router from "vue-router";
 import { glueConfig as GLUE_CONFIG } from "../config/user-config";
 import {
@@ -35,7 +35,6 @@ import PrivacyPolicy from "./pages/PrivacyPolicy.vue";
 import LandingPage from "./pages/LandingPage.vue";
 import DatasetDetails from "./components/DatasetDetails.vue";
 import BayernDatasetsPage from "./pages/BayernDatasetsPage.vue";
-import OdpLandingPage from "./pages/catalogues/LandingPage.vue";
 import Definition from "./pages/Definition.vue";
 import Licenses from "./pages/Licenses.vue";
 import Metadata from "./pages/Metadata.vue";
@@ -50,8 +49,12 @@ import Hvd from "@/pages/Hvd.vue";
 import Odd24 from "@/pages/Odd24.vue";
 import Inventory from "@/pages/Inventory.vue";
 
+// ODPv2
+import OdpLandingPage from "./pages/cataloguesn/LandingPage.vue";
+
 import API from "@/pages/API.vue";
 import More from "@/pages/More.vue";
+
 
 import { getLeftmostSubdomain, isOdp } from "./utils/utils";
 
@@ -67,12 +70,12 @@ export async function createRouter(hubSearchApiBaseUrl) {
   const _isOdp = maybeCatalogId
     ? await isOdp(maybeCatalogId, hubSearchApiBaseUrl)
     : false;
-  
+
     // if there is catalog id, but it is not odp, redirect to landing page
     // check via regex if hostname is open.bydata.de or staging.bydata.de with no subdomain in front except www
     const regexBydataDe = /^(www\.)?(open|staging)\.bydata\.de$/;
     const regexInternalHost = /^(www\.)?open-data-bayern.apps/;
-    const isInvalidOdp = 
+    const isInvalidOdp =
       maybeCatalogId && !_isOdp
     const shouldRedirect = isInvalidOdp && !regexBydataDe.test(host) && !regexInternalHost.test(host);
     if (shouldRedirect) {
@@ -184,9 +187,15 @@ export async function createRouter(hubSearchApiBaseUrl) {
         },
         {
           path: "/cataloguesn/:ctlg_id",
-          name: "CatalogueDetails",
-          component: OdpLandingPage,
-          meta: defaultMeta,
+          component: { setup() { return () => h('router-view') } },
+          children: [
+            {
+              path: "",
+              name: "CatalogueDetails",
+              component: OdpLandingPage,
+              meta: defaultMeta,
+            },
+          ],
         },
         {
           path: "/imprint",
