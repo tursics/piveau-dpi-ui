@@ -51,6 +51,7 @@ import Inventory from "@/pages/Inventory.vue";
 
 // ODPv2
 import OdpLandingPage from "./pages/cataloguesn/LandingPage.vue";
+import OdpPresencePage from "./pages/cataloguesn/PresencePage.vue";
 
 import API from "@/pages/API.vue";
 import More from "@/pages/More.vue";
@@ -193,6 +194,12 @@ export async function createRouter(hubSearchApiBaseUrl) {
               path: "",
               name: "CatalogueDetails",
               component: OdpLandingPage,
+              meta: defaultMeta,
+            },
+            {
+              path: "presence",
+              name: "CatalogueDetailsPresence",
+              component: OdpPresencePage,
               meta: defaultMeta,
             },
           ],
