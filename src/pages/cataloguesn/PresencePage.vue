@@ -1,23 +1,25 @@
 <template>
     <div class="bayern-odp-landing-page p-0">
       <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--one position-relative">
-        <h2>[Kommunename] - Entdecke Windischeschenbach by data</h2>
-        <div class="mt-4">
-            <img class="hero-img" src="/static/catalogs/augsburg/hero.png" alt="" height="300">
+        <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--one">
+          <h2 class="by-heading-2 text-by-blue-100">[Kommunename] - [Headline für diesen Auftritt]</h2>
         </div>
-        <div class="mt-4">
-            <p>
-                Lorem ipsum semper habeo duo, ut vis. Aliquyam eu splendide. Ut mei eteu nec antiopam corpora. Kasd pretium cetero qui arcu. Assentior ei his usu invidunt kasd justo justo. Semper Ne eleifend Per ut Eam graeci tincidunt. Impedit temporibus duo et et facilisis insolens, consequat cursus partiendo ullamcorper. Vulputate facilisi Donec Aliquam labore inimicus voluptua. Penatibus sea Vel amet. His ius audire In mea Repudiandae nullam sed assentior. Takimata eos At odio consequat iusto imperdiet Dicunt, abhorreant adipisci. Officiis rhoncus leo dicta vitae, clita elementum mauris definiebas. Consetetur te inimicus nec mus. Lorem Usu Duo Aenean corrumpit aliquyam est eum. Ligula ipsum nam luctus eruditi sea ea sit vivendum, dolor cu nihil Qui deleniti Donec Nullam. Takimata Maecenas consetetur incorrupte Aenean eirmod senserit eos. Amet, ocurreret et pro atomorum et rebum. Pro quis ut nec meis brute nunc.   
-                Lorem cum nihil platea tincidunt sed eleifend et imperdiet sitsem. Tempor usu et tesea Sed ligula id, persequeris ei. Sem at vero disputando ultricies labore no. Incorrupte ut et affert vitae, Lorem doctus, ne dolore elit. Est ius mucius et, oblique est ut Lorem no. Dolor consequat forensibus torquatos singulis mea soluta ut tamquam clita. Stet magna imperdiet ceteros et eum dolor eu cum. Sed pellentesque eros saperet te takimata eu est.   
-                Condimentum intellegat ante ut et tempor everti laoreet. Cum eu, ut Minim eget consequat Aenean rebum. Adipiscing vitae, eget ullum Lorem eu quis sit enim. Scriptorem ipsum vivendo vero in Et eligendi quaerendum ipsum rebum lorem. Corrumpit dolor facete legimus Sed temea Ea cu solet regione reformidans leo Dolorem scripserit et, dapibus dolores quot Te Etiam quam Eros.   
-                Has quam iudico duo ut, perfecto Mei libero eos ex aeterno et voluptua dicam pri prodesset oratio. His vero voluptua Cum ad. Amet eget Mea
-            </p>
+      </section>
+
+      <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--two position-relative">
+        <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--two">
+          <div class="mt-4">
+            <img class="hero-img" src="/static/catalogs/augsburg/hero.png" alt="">
+          </div>
+          <div class="mt-4">
+            Die Stadt Ingolstadt ist eine wirtschaftsstarke und wachsende Großstadt im Herzen Bayerns. Die über 142.000 Einwohnerinnen und Einwohner der kreisfreien Stadt genießen die gute Schienen- und Straßenverkehrsinfrastruktur sowie das vielfältige kulturelle Angebot. Als starker Hochschul- und Wissenschaftsstandort mit der Technischen Hochschule Ingolstadt und der Katholischen Universität Eichstätt-Ingolstadt wird Forschung und Innovation am Standort großgeschrieben. Davon profitiert auch die Wirtschaft.    
+          </div>
         </div>
       </section>
   
 
-      <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--two">
-        <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--two">
+      <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--three">
+        <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--three">
           <div name="additional-datsets-header" class="d-flex flex-column">
             <h2 class="by-heading-2 text-by-blue-100">Kontaktieren Sie uns!</h2>
             <div class="mt-5 font-weight-bold h5">
@@ -37,7 +39,20 @@
         </div>
       </section>
   
-
+      <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--four">
+      <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--four">
+        <div class="odb-ref">
+          <span>[Kommune].bydata ist Teil von</span>
+          <span>
+            <img src="/static/bydata_logo_wordmark_medium.svg" alt="">
+          </span>
+          <a class="by-link-light d-flex flex-row">
+            <span>Alle offenen Daten Bayerns entdecken</span>
+            <PhArrowRight class="ml-2" />
+          </a>
+        </div>
+      </div>
+    </section>
     </div>
   </template>
   
@@ -130,81 +145,117 @@
 </style>
   
 <style scoped lang="scss">
-  @import 'node_modules/bootstrap/scss/functions';
-  @import 'node_modules/bootstrap/scss/variables';
-  @import 'node_modules/bootstrap/scss/mixins';
-  @import '../../styles/custom_theme.scss';
+@import 'node_modules/bootstrap/scss/functions';
+@import 'node_modules/bootstrap/scss/variables';
+@import 'node_modules/bootstrap/scss/mixins';
+@import '../../styles/custom_theme.scss';
   
-  .bayern-odp-landing-page {
-    position: relative;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    background: #fff;
-  
-    &__section-container {
-      width: 100%;
-      display: grid;
-      place-items: center;
-      padding-left: 2rem;
-      padding-right: 2rem;
-      background-color: $by-neutral-5;
-  
-      &--one,
-      &--two,
-  
-      &--one {
-        padding-top: 2.5rem;
-        padding-bottom: 6rem;
-      }
-  
-      &--two {
-        padding-top: 2rem;
-        padding-bottom: 2rem;
-        background-color: $by-neutral-10;
-      }
+.bayern-odp-landing-page {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: #fff;
+
+  &__section-container {
+    width: 100%;
+    display: grid;
+    place-items: center;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    background-color: $by-neutral-5;
+
+    &--one,
+    &--two,
+    &--three,
+    &--four {
+      padding-top: 7rem;
+      padding-bottom: 7rem;
     }
-  
-    &__section {
-      position: relative;
-      background-color: $by-neutral-5;
-      width: 100%;
-      max-width: 1280px;
-  
-      &--one {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 40px;
-        align-self: stretch;
-        max-width: 1280px;
-      }
-  
-      &--two {
-        align-self: stretch;
-        background-color: $by-neutral-10;
-        justify-content: center;
-        align-items: center;
-        display: flex;
-        gap: 1.5rem;
-        flex-direction: column;
-  
-        @include media-breakpoint-up(sm) {
-          flex-direction: row;
-          justify-content: start;
-        }
-      }
-  
-      .odb-ref {
-        display: flex;
-        max-width: 1280px;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 16px;
-        align-self: stretch;
-      }
+
+    &--one {
+      padding-top: 2.5rem;
+      padding-bottom: 6rem;
+    }
+
+    &--two {
+      padding-top: 2rem;
+      padding-bottom: 2rem;
+    }
+
+    &--three {
+      padding-top: 7rem;
+      padding-bottom: 7rem;
+      background-color: $by-neutral-10;
+    }
+
+    &--four {
+      padding-top: 2rem;
+      padding-bottom: 2rem;
+      background-color: $by-neutral-0;
     }
   }
+
+  &__section {
+    position: relative;
+    background-color: $by-neutral-5;
+    width: 100%;
+    max-width: 1280px;
+
+    &--one {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 20px;
+      align-self: stretch;
+      max-width: 1280px;
+    }
+
+    &--two {
+      gap: 50px;
+      max-width: 600px;
+
+      @include media-breakpoint-up(sm) {
+        flex-direction: row;
+        justify-content: start;
+      }
+
+      img {
+        max-width:100%;
+        height: auto;
+      }
+    }
+
+    &--three {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 3rem;
+      align-self: stretch;
+      max-width: 600px;
+      background-color: $by-neutral-10;
+    }
+
+    &--four {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: var(--Border-Radius, 8px);
+      align-self: stretch;
+      background: var(--Neutral-0, #FFF);
+    }
+
+    .odb-ref {
+      display: flex;
+      max-width: 1280px;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 16px;
+      align-self: stretch;
+    }
+  }
+}
 </style>
   
