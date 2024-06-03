@@ -14,8 +14,8 @@
             <p class="by-copy-small-semibold text-by-neutral-60">Stadt Ingolstadt</p>
           </div>
           <p class="by-copy-small-regular text-by-neutral-60 suggested-dataset-card__body__description">{{ description }}</p>
-          <div v-for="(format, i) in formats" :key="i" class="suggested-dataset-card__body__chips">
-            <div class="by-chip by-chip-static">{{ format }}</div>
+          <div class="suggested-dataset-card__body__chips">
+            <div v-for="(format, i) in formats" :key="i" class="by-chip by-chip-static">{{ format }}</div>
           </div>
         </div>
         <div class="suggested-dataset-card__footer">

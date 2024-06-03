@@ -284,7 +284,7 @@ $grid-breakpoints: (
   // https://stackoverflow.com/questions/54027024/adding-xxl-xxxl-breakpoints-what-is-container-max-widths
   xxl: 1440px,
   xxxl: 1600px
-) !default;
+);
 
 @include _assert-ascending($grid-breakpoints, "$grid-breakpoints");
 @include _assert-starts-at-zero($grid-breakpoints);
@@ -302,7 +302,7 @@ $container-max-widths: (
   // https://stackoverflow.com/questions/54027024/adding-xxl-xxxl-breakpoints-what-is-container-max-widths
   xxl: 1380px,
   xxxl: 1560px
-) !default;
+);
 
 @include _assert-ascending($container-max-widths, "$container-max-widths");
 

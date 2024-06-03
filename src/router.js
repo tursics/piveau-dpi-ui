@@ -50,6 +50,7 @@ import Odd24 from "@/pages/Odd24.vue";
 import Inventory from "@/pages/Inventory.vue";
 
 // ODPv2
+import PresencePage from "./pages/PresencePage.vue";
 import OdpLandingPage from "./pages/cataloguesn/LandingPage.vue";
 import OdpPresencePage from "./pages/cataloguesn/PresencePage.vue";
 
@@ -188,7 +189,7 @@ export async function createRouter(hubSearchApiBaseUrl) {
         },
         {
           path: "/cataloguesn/:ctlg_id",
-          component: { setup() { return () => h('router-view') } },
+          component: PresencePage,
           children: [
             {
               path: "",

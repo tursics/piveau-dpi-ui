@@ -1,0 +1,99 @@
+<template>
+  <div>
+    <router-view />
+  </div>
+</template>
+
+<script lang="ts">
+import { useSafeAxiosFetch } from '@/composables/landingPageQueries';
+import { useRuntimeEnv } from '@/composables/useRuntimeEnv';
+import { getSubdomainCatalogIdFromUrl } from '@/utils/utils';
+import { computed, defineComponent, provide, watch } from 'vue'
+import { useAsyncState } from '@vueuse/core'
+import { useRoute } from 'vue-router/composables';
+import { z } from 'zod';
+import axios from 'axios';
+
+export default defineComponent({
+  setup() {
+    const catalogId = useRoute()?.params?.ctlg_id || getSubdomainCatalogIdFromUrl(window.location.href) ||  '';
+    const env = useRuntimeEnv();
+
+    const baseUrl = env?.api?.baseUrl;
+    if (!baseUrl) {
+      throw new Error('[LandingPage] $env.api.baseUrl not found');
+    }
+
+    const maybeTrailingSlash = baseUrl.endsWith('/') ? '' : '/';
+
+    const {
+      data: catalog,
+      isLoading: isCatalogLoading,
+      isError: isCatalogError,
+    } = useSafeAxiosFetch(z.any(), `${baseUrl}${maybeTrailingSlash}catalogues/${catalogId}`)
+
+    const interestingDatasetIds = computed(() => catalog?.value?.result?.catalogueInterestingDatasets || [])
+
+    const {
+      execute: fetchInterestingDatasets,
+      state: interestingDatasets,
+      isLoading: isLoadingInterestingDatasets,
+      isReady: isReadyInterestingDatasets,
+      error: errorInterestingDatasets
+    } = useAsyncState(async () => {
+      return Promise.all(interestingDatasetIds.value.map(async (id: string) => {
+        const response = await axios.get(`${baseUrl}${maybeTrailingSlash}datasets/${id}`)
+        return response.data?.result
+      }))
+    }, undefined, {
+      immediate: false,
+    })
+
+    watch(interestingDatasetIds, (value) => {
+      if (value.length > 0)
+        fetchInterestingDatasets()
+    }, { immediate: true })
+
+    const params = {
+      q: '',
+      filter: 'dataset',
+      limit: '3',
+      page: '0',
+      sort: 'relevance+desc,+modified+desc,+title.de+asc',
+      facetOperator: 'AND',
+      facetGroupOperator: 'AND',
+      dataServices: 'false',
+      includes: 'id,title.de,description.de,languages,modified,issued,catalog.id,catalog.title,catalog.country.id,distributions.id,distributions.format.label,distributions.format.id,distributions.license,categories.label,publisher',
+      facets: JSON.stringify({
+        superCatalog: [catalogId],
+      }),
+    }
+    const encodedParams = new URLSearchParams(params).toString();
+    console.log('encodedParams', encodedParams)
+
+    const { data: datasets } = useSafeAxiosFetch(z.any(), `${baseUrl}${maybeTrailingSlash}/search?${encodedParams}`);
+
+    const interestingDatasetsFallback = computed(() => {
+      return datasets?.value?.result?.results || []
+    })
+
+    const resolvedInterestingDatasets = computed(() => {
+      return [...interestingDatasets.value || [], ...interestingDatasetsFallback.value || []].splice(0, 3)
+    })
+
+    const isReady = computed(() => !!catalog.value && !!resolvedInterestingDatasets.value)
+
+    provide('presenceData', {
+      isReady,
+      catalogId,
+      catalog,
+      interestingDatasets: resolvedInterestingDatasets,
+    })
+  }
+})
+
+</script>
+
+<style lang="scss" scoped>
+
+</style>
