@@ -51,8 +51,9 @@ import Inventory from "@/pages/Inventory.vue";
 
 // ODPv2
 import PresencePage from "./pages/PresencePage.vue";
-import OdpLandingPage from "./pages/cataloguesn/LandingPage.vue";
-import OdpPresencePage from "./pages/cataloguesn/PresencePage.vue";
+import OdpLandingPage from "./pages/cataloguesn/OdpLandingPage.vue";
+import OdpDatasetSearchPage from "./pages/cataloguesn/OdpDatasetSearchPage.vue";
+import OdpPresencePage from "./pages/cataloguesn/OdpAboutPage.vue";
 
 import API from "@/pages/API.vue";
 import More from "@/pages/More.vue";
@@ -193,15 +194,21 @@ export async function createRouter(hubSearchApiBaseUrl) {
           children: [
             {
               path: "",
-              name: "CatalogueDetails",
+              name: "CatalogueNDetails",
               component: OdpLandingPage,
-              meta: defaultMeta,
+              meta: { ...defaultMeta, key: 'catalog' },
+            },
+            {
+              path: "datasets",
+              name: "CatalogueNDetailsDatasetsSearch",
+              component: OdpDatasetSearchPage,
+              meta: { ...defaultMeta, key: 'catalog' },
             },
             {
               path: "presence",
-              name: "CatalogueDetailsPresence",
+              name: "CatalogueNDetailsPresence",
               component: OdpPresencePage,
-              meta: defaultMeta,
+              meta: { ...defaultMeta, key: 'catalog' },
             },
           ],
         },
@@ -336,9 +343,27 @@ export async function createRouter(hubSearchApiBaseUrl) {
       routes = [
         {
           path: "/",
-          name: "CatalogueDetails",
-          component: BayernCatalogPage,
-          meta: defaultMeta,
+          component: PresencePage,
+          children: [
+            {
+              path: "",
+              name: "CatalogueNDetails",
+              component: OdpLandingPage,
+              meta: { ...defaultMeta, key: 'catalog' },
+            },
+            {
+              path: "datasets",
+              name: "CatalogueNDetailsDatasetsSearch",
+              component: OdpDatasetSearchPage,
+              meta: { ...defaultMeta, key: 'catalog' },
+            },
+            {
+              path: "presence",
+              name: "CatalogueNDetailsPresence",
+              component: OdpPresencePage,
+              meta: { ...defaultMeta, key: 'catalog' },
+            },
+          ],
         },
         ...defaultRoutes,
       ];

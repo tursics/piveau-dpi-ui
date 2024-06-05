@@ -13,15 +13,15 @@
         }"
       >
         <div class="d-flex flex-column">
-          <div>
-            <img src="/static/catalogs/augsburg/badge.svg" alt="">
+          <div v-if="!useFallbackHero && !!assets.icon">
+            <img class="presence-icon" :src="assets.icon" :alt="`${catalogTitle} Wappen`" @error="handleImgError">
           </div>
           <h1 class="by-heading-2 text-by-blue-100 mt-4 mb-0">Entdecke<br/>{{ catalogTitle }}<br/>by data</h1>
         </div>
         <span class="by-copy-large-regular">Hier finden Datenbegeisterte freie Datensätze aus {{ catalogTitle }}</span>
         <button class="by-btn-primary-large-light link-to-dataset">Datensätze durchsuchen <PhCaretRight class="ml-2" /></button>
       </div>
-      <div class="griddy-grid-fallback" v-if="useFallbackHero">
+      <div class="griddy-grid-fallback d-none d-lg-block" v-if="useFallbackHero">
         <div class="griddy-grid-fallback__primary" v-if="useFallbackHero">
           <svg width="329" height="386" viewBox="0 0 329 386" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M113 33L169 1V65M113 33L57 65M113 33L169 65M113 33V97M57 65L1 97M57 65L113 97M57 65V129M1 97L57 129M1 97V161M113 97L57 129M113 97L169 65M113 97L169 129M113 97V161M113 97L1 161M57 129L1 161M57 129L113 161M57 129V193M1 161L57 193M1 161V225M1 161L113 225M1 161V289M169 65V129M169 129L113 161M169 129V193M113 161L57 193M113 161L169 193M113 161V225M57 193L1 225M57 193L113 225M57 193V257M1 225L57 257M1 225V289M113 225L57 257M113 225L169 193M113 225L169 257M113 225V289M113 225L1 289M113 225L225 289M57 257L1 289M57 257L113 289M57 257V321M1 289L57 321M1 289L113 353M169 193L225 225M169 193V257M169 257L113 289M169 257L225 225M169 257L225 289M169 257V321M113 289L57 321M113 289L169 321M113 289V353M57 321L113 353M113 353L169 321M113 353L169 385M113 353L225 289M169 321L225 289M169 321L225 353M169 321V385M169 385L225 353M225 225L281 257M225 225V289M281 257L225 289M281 257L337 289L281 321M281 257V321M225 289L281 321M225 289V353M281 321L225 353" stroke="#67C5F0"/>
@@ -47,7 +47,7 @@
             </defs>
           </svg>
 
-          <img class="hero-img" src="/static/catalogs/augsburg/hero.png" alt="">
+          <img v-if="!!assets.hero" class="hero-img" :src="assets.hero" :alt="`Repräsentatives Bild aus ${catalogTitle}`" @error="handleImgError">
         </div>
       </div>
     </section>
@@ -66,7 +66,7 @@
     <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--three">
       <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--three">
         <div name="additional-datsets-header" class="d-flex flex-column">
-          <h2 class="by-heading-2 text-by-blue-100">Weitere Datensätze</h2>
+          <h2 class="by-heading-2 text-by-blue-100">Empfohlene Datensätze</h2>
           <div class="mt-4">
             <p>Eine Auswahl spannender Datensätze aus {{ catalogTitle }}.</p>
             <p>Auf der Suche nach mehr? <a class="by-link-light d-inline-flex flex-row"><span>Alle Datensätze anzeigen</span><PhArrowRight class="ml-2" />
@@ -81,6 +81,7 @@
             :title="ds.title"
             :description="ds.description"
             :formats="ds.formats"
+            class="w-100"
           />
         </div>
       </div>
@@ -104,16 +105,15 @@
 </template>
 
 <script lang="ts">
-import { computed, defineComponent, getCurrentInstance, inject, ref, type ComputedRef } from 'vue';
-import * as z from 'zod';
+import { computed, defineComponent, inject, ref, type ComputedRef } from 'vue';
+import { useRoute } from 'vue-router/composables';
 import SuggestedDatasetCard from '@/components/SuggestedDatasetCard.vue';
 import PhCaretRight from '~icons/ph/caret-right';
 import PhArrowRight from '~icons/ph/arrow-right';
 import TestEchart from '@/components/TestEchart.vue'
-import { useSafeAxiosFetch } from '@/composables/landingPageQueries';
 
 export default defineComponent({
-  name: 'BayernODPLandingPage',
+  name: 'OdpLandingPage',
   components: {
     SuggestedDatasetCard,
     PhCaretRight,
@@ -124,46 +124,21 @@ export default defineComponent({
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const injectedPresenceData = inject('presenceData') as any
     if (!injectedPresenceData) {
-      throw new Error('[LandingPage] presenceData not provided. Make sure to wrap the component in a <PresencePage> component')
+      throw new Error('[OdpLandingPage] presenceData not provided. Make sure to wrap the component in a <PresencePage> component')
     }
 
+    const route = useRoute();
+    const forceFallbackHero = !!route?.query?.fallback
+
     const {
+      isReady,
       catalogId,
       catalog,
       interestingDatasets,
+      errorCatalog,
+      errorInterestingDatasets,
     } = injectedPresenceData
 
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    const env = (getCurrentInstance()?.proxy.$root as any).$env;
-    if (!env) {
-      throw new Error('[LandingPage] $env not found');
-    }
-
-    const baseUrl = env?.api?.baseUrl;
-    if (!baseUrl) {
-      throw new Error('[LandingPage] $env.api.baseUrl not found');
-    }
-
-    const maybeTrailingSlash = baseUrl.endsWith('/') ? '' : '/';
-
-    const params = {
-      q: '',
-      filter: 'dataset',
-      limit: '3',
-      page: '0',
-      sort: 'relevance+desc,+modified+desc,+title.de+asc',
-      facetOperator: 'AND',
-      facetGroupOperator: 'AND',
-      dataServices: 'false',
-      includes: 'id,title.de,description.de,languages,modified,issued,catalog.id,catalog.title,catalog.country.id,distributions.id,distributions.format.label,distributions.format.id,distributions.license,categories.label,publisher',
-      facets: JSON.stringify({
-        superCatalog: [catalogId],
-      }),
-    }
-    const encodedParams = new URLSearchParams(params).toString();
-    console.log('encodedParams', encodedParams)
-
-    const { data: datasets } = useSafeAxiosFetch(z.any(), `${baseUrl}${maybeTrailingSlash}/search?${encodedParams}`);
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const interestingDatasetsView: ComputedRef<{
       id: string;
@@ -184,14 +159,38 @@ export default defineComponent({
       return catalog?.value?.result?.title?.de || catalogId.split('-').map((word: string) => word.charAt(0).toUpperCase() + word.slice(1)).join(' ')
     })
 
-    const useFallbackHero = ref(true)
+    const isImgError = ref(false)
+
+    const isNetworkError = computed(() => errorCatalog.value || errorInterestingDatasets.value)
+
+    const assets = computed(() => ({
+      icon: catalog?.value?.result?.catalogueFavIcon?.[0] || undefined,
+      hero: catalog?.value?.result?.catalogueProfile?.[0] || undefined,
+    }))
+
+    const useFallbackHero = computed(() =>
+      forceFallbackHero ||
+      !isReady.value ||
+      isImgError.value ||
+      isNetworkError.value ||
+      !assets.value.hero
+    )
+
+    function handleImgError(e) {
+      console.error(e)
+      isImgError.value = true
+    }
 
     return {
-      useFallbackHero,
       catalog,
       catalogTitle,
       catalogId,
       interestingDatasetsView,
+      assets,
+      handleImgError,
+      isImgError,
+      isNetworkError,
+      useFallbackHero,
     }
   }
 });
@@ -268,6 +267,8 @@ export default defineComponent({
     background-color: $by-neutral-5;
     width: 100%;
     max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
 
     &--one {
       display: flex;
@@ -331,6 +332,11 @@ export default defineComponent({
     //   padding-left: 2rem;
     //   padding-right: 2rem;
     // }
+  }
+
+  .presence-icon {
+    width: 64px;
+    height: 64px;
   }
 
   .additional-datasets-cards {

@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div id="bayern-presence-page">
     <router-view />
   </div>
 </template>
@@ -8,15 +8,16 @@
 import { useSafeAxiosFetch } from '@/composables/landingPageQueries';
 import { useRuntimeEnv } from '@/composables/useRuntimeEnv';
 import { getSubdomainCatalogIdFromUrl } from '@/utils/utils';
-import { computed, defineComponent, provide, watch } from 'vue'
+import { computed, defineComponent, provide, watch, unref } from 'vue'
 import { useAsyncState } from '@vueuse/core'
 import { useRoute } from 'vue-router/composables';
 import { z } from 'zod';
 import axios from 'axios';
+import { useCatalogId } from '@/composables/useCatalogId';
 
 export default defineComponent({
   setup() {
-    const catalogId = useRoute()?.params?.ctlg_id || getSubdomainCatalogIdFromUrl(window.location.href) ||  '';
+    const catalogId = unref(useCatalogId()) || '';
     const env = useRuntimeEnv();
 
     const baseUrl = env?.api?.baseUrl;
@@ -28,8 +29,8 @@ export default defineComponent({
 
     const {
       data: catalog,
-      isLoading: isCatalogLoading,
-      isError: isCatalogError,
+      isLoading: isLoadingCatalog,
+      isError: errorCatalog,
     } = useSafeAxiosFetch(z.any(), `${baseUrl}${maybeTrailingSlash}catalogues/${catalogId}`)
 
     const interestingDatasetIds = computed(() => catalog?.value?.result?.catalogueInterestingDatasets || [])
@@ -88,12 +89,20 @@ export default defineComponent({
       catalogId,
       catalog,
       interestingDatasets: resolvedInterestingDatasets,
+      errorCatalog,
+      errorInterestingDatasets,
     })
   }
 })
 
 </script>
 
-<style lang="scss" scoped>
+<style lang="scss">
+
+#bayern-presence-page.content {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  padding: 0 !important;
+}
 
 </style>
