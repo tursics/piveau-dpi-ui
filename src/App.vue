@@ -19,7 +19,7 @@
       >
         <template #logo>
           <router-link v-if="catalogId" class="odp-logo" :to="{ name: 'CatalogueNDetails' }">
-            <div>{{ catalogId }}</div>
+            <div>{{ catalogTitleLogoCased }}</div>
             <div class="odp-logo--bydata">bydata</div>
           </router-link>
           <a v-else href="https://open.bydata.de"><img src="/static/bydata_logo_wordmark_medium.svg" alt="open.bydata" class="odb-logo img-fluid"></a>
@@ -69,6 +69,7 @@
 
 <script>
 /* eslint-disable no-underscore-dangle */
+import { computed } from 'vue';
 import { mapGetters, mapActions } from 'vuex';
 import { isNumber } from 'lodash';
 import { getSubdomainCatalogIdFromUrl } from './utils/utils';
@@ -244,8 +245,15 @@ export default {
     },
   },
   setup() {
+    const catalogId = useCatalogId();
+    // augsburg -> Augsburg
+    // augsburg-land -> Augsburg-Land
+    const catalogTitleLogoCased = computed(() => {
+      return catalogId.value.split('-').map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join('-')
+    });
     return {
-      catalogId: useCatalogId(),
+      catalogId,
+      catalogTitleLogoCased,
     }
   }
 };
