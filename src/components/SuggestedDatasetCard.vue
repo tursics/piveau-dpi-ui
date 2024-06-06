@@ -11,7 +11,7 @@
         <div class="suggested-dataset-card__body">
           <div>
             <h4 class="by-heading-4 text-by-blue-100">{{ title }}</h4>
-            <p class="by-copy-small-semibold text-by-neutral-60">Stadt Ingolstadt</p>
+            <p class="by-copy-small-semibold text-by-neutral-60">{{ catalog }}</p>
           </div>
           <p class="by-copy-small-regular text-by-neutral-60 suggested-dataset-card__body__description">{{ description }}</p>
           <div class="suggested-dataset-card__body__chips">
@@ -19,10 +19,10 @@
           </div>
         </div>
         <div class="suggested-dataset-card__footer">
-          <a class="by-link-light">
+          <router-link :to="{ name: 'DatasetDetailsDataset', params: { 'ds_id': id } }" class="by-btn-tertiary-medium-light">
             Zum Datensatz
             <PhCaretRight />
-          </a>
+          </router-link>
         </div>
       </div>
     </slot>
@@ -41,6 +41,10 @@ export default defineComponent({
       required: true,
     },
     title: {
+      type: String,
+      required: true,
+    },
+    catalog: {
       type: String,
       required: true,
     },

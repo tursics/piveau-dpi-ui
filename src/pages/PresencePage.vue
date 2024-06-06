@@ -7,10 +7,8 @@
 <script lang="ts">
 import { useSafeAxiosFetch } from '@/composables/landingPageQueries';
 import { useRuntimeEnv } from '@/composables/useRuntimeEnv';
-import { getSubdomainCatalogIdFromUrl } from '@/utils/utils';
 import { computed, defineComponent, provide, watch, unref } from 'vue'
 import { useAsyncState } from '@vueuse/core'
-import { useRoute } from 'vue-router/composables';
 import { z } from 'zod';
 import axios from 'axios';
 import { useCatalogId } from '@/composables/useCatalogId';

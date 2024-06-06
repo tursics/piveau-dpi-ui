@@ -1,5 +1,5 @@
 <template>
-  <div id="echart" style="width: 300px; height:300px;">
+  <div id="echart" >
 
   </div>
 </template>

@@ -19,7 +19,7 @@
           <h1 class="by-heading-2 text-by-blue-100 mt-4 mb-0">Entdecke<br/>{{ catalogTitle }}<br/>by data</h1>
         </div>
         <span class="by-copy-large-regular">Hier finden Datenbegeisterte freie Datensätze aus {{ catalogTitle }}</span>
-        <button class="by-btn-primary-large-light link-to-dataset">Datensätze durchsuchen <PhCaretRight class="ml-2" /></button>
+        <router-link :to="{ name: 'CatalogueNDetailsDatasetsSearch'}" class="by-btn-primary-large-light link-to-dataset">Datensätze durchsuchen <PhCaretRight class="ml-2" /></router-link>
       </div>
       <div class="griddy-grid-fallback d-none d-lg-block" v-if="useFallbackHero">
         <div class="griddy-grid-fallback__primary" v-if="useFallbackHero">
@@ -52,14 +52,20 @@
       </div>
     </section>
 
-    <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--two">
+    <section v-if="!disableViz" class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--two">
       <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--two bg-by-neutral-10">
-        <div class="dataviz dataviz-mock">
-          <TestEchart />
-
+        <div class="dataviz-mock">
+          <EchartBevoelkerung class="w-100 h-100" />
         </div>
-        <div class="dataviz dataviz-mock">diagram 1</div>
-        <div class="dataviz dataviz-mock">diagram 2</div>
+        <div class="dataviz-mock">
+          <EchartMobile class="w-100 h-100" />
+        </div>
+        <div class="dataviz-mock">
+          <EchartEnergie class="w-100 h-100"/>
+        </div>
+        <div class="dataviz-mock">
+          <EchartKfz class="w-100 h-100" />
+        </div>
       </div>
     </section>
 
@@ -69,8 +75,7 @@
           <h2 class="by-heading-2 text-by-blue-100">Empfohlene Datensätze</h2>
           <div class="mt-4">
             <p>Eine Auswahl spannender Datensätze aus {{ catalogTitle }}.</p>
-            <p>Auf der Suche nach mehr? <a class="by-link-light d-inline-flex flex-row"><span>Alle Datensätze anzeigen</span><PhArrowRight class="ml-2" />
-          </a></p>
+            <p>Auf der Suche nach mehr? <router-link :to="{ name: 'CatalogueNDetailsDatasetsSearch' }" class="by-link-light d-inline-flex flex-row"><span>Alle Datensätze anzeigen</span><PhArrowRight class="ml-2" /></router-link></p>
           </div>
         </div>
         <div class="additional-datasets-cards">
@@ -81,6 +86,7 @@
             :title="ds.title"
             :description="ds.description"
             :formats="ds.formats"
+            :catalog="ds.catalog"
             class="w-100"
           />
         </div>
@@ -94,7 +100,7 @@
           <span>
             <img src="/static/bydata_logo_wordmark_medium.svg" alt="">
           </span>
-          <a class="by-link-light d-flex flex-row">
+          <a href="https://open.bydata.de/datasets" class="by-link-light d-flex flex-row" target="_blank">
             <span>Alle offenen Daten Bayerns entdecken</span>
             <PhArrowRight class="ml-2" />
           </a>
@@ -111,6 +117,10 @@ import SuggestedDatasetCard from '@/components/SuggestedDatasetCard.vue';
 import PhCaretRight from '~icons/ph/caret-right';
 import PhArrowRight from '~icons/ph/arrow-right';
 import TestEchart from '@/components/TestEchart.vue'
+import EchartEnergie from '@/components/echarts/EchartEnergie.vue'
+import EchartBevoelkerung from '@/components/echarts/EchartBevoelkerung.vue'
+import EchartKfz from '@/components/echarts/EchartKfz.vue'
+import EchartMobile from '@/components/echarts/EchartMobile.vue'
 
 export default defineComponent({
   name: 'OdpLandingPage',
@@ -119,6 +129,10 @@ export default defineComponent({
     PhCaretRight,
     PhArrowRight,
     TestEchart,
+    EchartEnergie,
+    EchartBevoelkerung,
+    EchartKfz,
+    EchartMobile
   },
   setup() {
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -129,6 +143,7 @@ export default defineComponent({
 
     const route = useRoute();
     const forceFallbackHero = !!route?.query?.fallback
+    const forceDisableDataViz = !!route?.query?.disableViz
 
     const {
       isReady,
@@ -139,35 +154,43 @@ export default defineComponent({
       errorInterestingDatasets,
     } = injectedPresenceData
 
+
+    const catalogTitle = computed(() => {
+      return catalog?.value?.result?.title?.de || catalogId.split('-').map((word: string) => word.charAt(0).toUpperCase() + word.slice(1)).join(' ')
+    })
+
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     const interestingDatasetsView: ComputedRef<{
       id: string;
       title: string;
       description: string;
       formats: string[];
+      catalog: string;
     }[]> = computed(() => interestingDatasets?.value?.map((ds: any) => {
       return {
         id: ds.id || '',
         title: ds.title?.de || '',
         description: ds.description?.de || '',
+        catalog: catalogTitle.value || '',
         // eslint-disable-next-line @typescript-eslint/no-explicit-any
         formats: [...new Set(ds.distributions?.map((dist: any) => dist?.format?.label || null).filter(Boolean)),]
       }
     }));
 
-    const catalogTitle = computed(() => {
-      return catalog?.value?.result?.title?.de || catalogId.split('-').map((word: string) => word.charAt(0).toUpperCase() + word.slice(1)).join(' ')
-    })
-
-    const isImgError = ref(false)
-
-    const isNetworkError = computed(() => errorCatalog.value || errorInterestingDatasets.value)
-
+    // Image data
     const assets = computed(() => ({
       icon: catalog?.value?.result?.catalogueFavIcon?.[0] || undefined,
       hero: catalog?.value?.result?.catalogueProfile?.[0] || undefined,
     }))
 
+    // Error handling/states
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    function handleImgError(e: any) {
+      console.error(e)
+      isImgError.value = true
+    }
+    const isImgError = ref(false)
+    const isNetworkError = computed(() => errorCatalog.value || errorInterestingDatasets.value)
     const useFallbackHero = computed(() =>
       forceFallbackHero ||
       !isReady.value ||
@@ -175,11 +198,10 @@ export default defineComponent({
       isNetworkError.value ||
       !assets.value.hero
     )
-
-    function handleImgError(e) {
-      console.error(e)
-      isImgError.value = true
-    }
+    const disableViz = computed(() =>
+      forceDisableDataViz ||
+      false
+    )
 
     return {
       catalog,
@@ -191,6 +213,7 @@ export default defineComponent({
       isImgError,
       isNetworkError,
       useFallbackHero,
+      disableViz,
     }
   }
 });
@@ -452,7 +475,10 @@ export default defineComponent({
   }
 
   .dataviz {
-
+    width: 296px;
+    height: 360px;
+    min-width: 296px;
+    min-height: 360px;
   }
 
   .dataviz-mock {
@@ -464,6 +490,19 @@ export default defineComponent({
     min-height: 360px;
     border-radius: var(--Border-Radius, 8px);
     background: #FFF;
+    padding: 1rem;
+
+    > * {
+      width: calc(100%);
+      height: calc(100%);
+    }
+
+    @include media-breakpoint-up(sm) {
+      width: 360px;
+      height: 360px;
+      min-width: 360px;
+      min-height: 360px;
+    }
   }
 }
 </style>
