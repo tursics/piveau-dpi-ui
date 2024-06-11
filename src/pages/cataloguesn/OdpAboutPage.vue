@@ -4,7 +4,7 @@
         <div class="bayern-odp-article-page__title-block">
           <h1 class="by-heading-2 text-by-blue-100">{{ pageTitle }}</h1>
           <div class="d-flex flex-column w-100 align-items-center justify-content-center">
-            <div class=""><img class="bayern-odp-article-page__catalog-img bayern-odp-article-page__text-content" :src="imageUrl" alt=""></div>
+            <div v-if="imageUrl"><img class="bayern-odp-article-page__catalog-img bayern-odp-article-page__text-content" :src="imageUrl" alt="" @error="handleCatalogImgError"></div>
             <div class="mt-4">
               <AppMarkdownContent class="bayern-odp-article-page__text-content" :text="description" />
             </div>
@@ -91,6 +91,11 @@
       homepage: catalog?.value?.result?.publisher?.homepage || undefined,
     }))
 
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    function handleCatalogImgError(e: any) {
+      e.target.style.display = 'none'
+    }
+
     return {
       isReady,
       catalogId,
@@ -100,6 +105,7 @@
       imageUrl,
       description,
       contact,
+      handleCatalogImgError,
     }
   },
   });
