@@ -9,6 +9,7 @@ import { defineComponent } from 'vue'
 import * as echarts from 'echarts'
 
 export default defineComponent({
+  props: ['data'],
   mounted() {
     // Initialize the echarts instance based on the prepared dom
     var myChart = echarts.init(document.getElementById('echartMobile'));
@@ -25,7 +26,7 @@ export default defineComponent({
 
     var colors = ['#0172AD', '#3D6E26', '#A9242C']
 
-    var data = { '2G': 100.0, '4G': 100.0, '5G': 98.7, 'link': 'https://open.bydata.de/datasets/6b0b713d-1a68-4a78-8730-83823d4407bf~~1?locale=de' }//{'2G':98.5, '4G':87.3, '5G':73.9, 'link':'https://open.bydata.de/datasets/6b0b713d-1a68-4a78-8730-83823d4407bf~~1?locale=de'}
+    var data = this.data
 
     const gaugeData = [
       {

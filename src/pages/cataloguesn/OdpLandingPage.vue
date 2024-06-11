@@ -54,17 +54,11 @@
 
     <section v-if="!disableViz" class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--two">
       <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--two bg-by-neutral-10">
-        <div class="dataviz-mock">
-          <EchartBevoelkerung class="w-100 h-100" />
-        </div>
-        <div class="dataviz-mock">
-          <EchartMobile class="w-100 h-100" />
-        </div>
-        <div class="dataviz-mock">
-          <EchartEnergie class="w-100 h-100"/>
-        </div>
-        <div class="dataviz-mock">
-          <EchartKfz class="w-100 h-100" />
+        <div v-for="(chart) in visualisationSelection" :key="chart" class="dataviz-mock">
+          <EchartBevoelkerung :data="visualisationData[chart]" v-if="chart === 'Bevoelkerung'" class="w-100 h-100" />
+          <EchartMobile :data="visualisationData[chart]" v-if="chart === 'Mobilfunk'" class="w-100 h-100" />
+          <EchartEnergie :data="visualisationData[chart]" v-if="chart === 'Energie'" class="w-100 h-100" />
+          <EchartKfz :data="visualisationData[chart]" v-if="chart === 'KFZ'" class="w-100 h-100" />
         </div>
       </div>
     </section>
@@ -144,6 +138,7 @@ export default defineComponent({
     const route = useRoute();
     const forceFallbackHero = !!route?.query?.fallback
     const forceDisableDataViz = !!route?.query?.disableViz
+    const forceMockViz = !!route?.query?.mockViz
 
     const {
       isReady,
@@ -183,6 +178,126 @@ export default defineComponent({
       hero: catalog?.value?.result?.catalogueProfile?.[0] || undefined,
     }))
 
+    // Data visualization
+    const chartTypes = ['Energie', 'KFZ', 'Bevoelkerung', 'Mobilfunk']
+    const byChartTypeOnly = (chart: string) => chartTypes.includes(chart)
+    const visualisationSelection = computed(() =>
+      forceMockViz
+        ? ['Mobilfunk', 'Energie']
+        : (catalog?.value?.result?.visualisation_selection?.filter(byChartTypeOnly) || [])
+      )
+    const visualisationData = computed(() =>
+    forceMockViz
+      ? {
+        "Energie": {
+          "Wind": 0,
+          "Solar": 22,
+          "Biomasse": 26.5,
+          "Wasser": 51.5,
+          "Anteil": 12,
+          "link": "https://www.karten.energieatlas.bayern.de/start/?c=677751,5422939&z=8.01&l=atkis,37864384-e4fe-47de-8227-619bd33e1eda&t=energie"
+        },
+        "KFZ": {
+          "Jahr": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023
+          ],
+          "Benzin": [
+            57050,
+            59373,
+            60391,
+            56102,
+            54044,
+            53632
+          ],
+          "Diesel": [
+            35355,
+            34035,
+            31774,
+            29436,
+            27638,
+            27632
+          ],
+          "Hybrid": [
+            2372,
+            2848,
+            6745,
+            9239,
+            11433,
+            12873
+          ],
+          "Elektro": [
+            210,
+            972,
+            928,
+            2047,
+            3252,
+            4086
+          ],
+          "Anteil": {
+            "Benzin": 54,
+            "Diesel": 28,
+            "Hybrid": 13,
+            "Elektro": 4
+          },
+          "link": "https://open.bydata.de/datasets?query=kraftfahrzeugbestand&locale=de&catalog=lfstat&page=1&limit=10&categories=TRAN"
+        },
+        "Bevoelkerung": {
+          "Jahr": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023
+          ],
+          "Gesamt": [
+            128045,
+            129370,
+            131405,
+            132140,
+            133974,
+            135538,
+            137408,
+            136831,
+            137314,
+            138537,
+            141515
+          ],
+          "Entwicklung": [
+            1506,
+            1325,
+            2035,
+            735,
+            1834,
+            1564,
+            1870,
+            -577,
+            483,
+            1223,
+            2978
+          ],
+          "link": "https://open.bydata.de/datasets/12411-000-d?locale=de"
+        },
+        "Mobilfunk": {
+          "2G": 100,
+          "4G": 100,
+          "5G": 98.7,
+          "link": "https://open.bydata.de/datasets/6b0b713d-1a68-4a78-8730-83823d4407bf~~1?locale=de"
+        }
+      }
+      : JSON.parse(catalog?.value?.result?.visualisation_data) || {}
+    )
+
     // Error handling/states
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     function handleImgError(e: any) {
@@ -200,7 +315,8 @@ export default defineComponent({
     )
     const disableViz = computed(() =>
       forceDisableDataViz ||
-      false
+      visualisationSelection.value.length === 0 ||
+      !visualisationData.value
     )
 
     return {
@@ -214,6 +330,8 @@ export default defineComponent({
       isNetworkError,
       useFallbackHero,
       disableViz,
+      visualisationSelection,
+      visualisationData,
     }
   }
 });

@@ -9,6 +9,7 @@ import { defineComponent } from 'vue'
 import * as echarts from 'echarts'
 
 export default defineComponent({
+  props: ['data'],
   mounted() {
     // Initialize the echarts instance based on the prepared dom
     var myChart = echarts.init(document.getElementById('echartKfz'));
@@ -21,14 +22,7 @@ export default defineComponent({
 
     var font_family = 'Inter Variable, Inter, sans-serif'
 
-    var data = {
-      'Jahr': [2018, 2019, 2020, 2021, 2022, 2023],
-      'Benzin': [57050, 59373, 60391, 56102, 54044, 53632],
-      'Diesel': [35355, 34035, 31774, 29436, 27638, 27632],
-      'Hybrid': [2372, 2848, 6745, 9239, 11433, 12873],
-      'Elektro': [210, 972, 928, 2047, 3252, 4086],
-      'Anteil': { 'Benzin': 54, 'Diesel': 28, 'Hybrid': 13, 'Elektro': 4 }
-    }
+    var data = this.data
 
     var option = {
       textStyle: { fontFamily: font_family },

@@ -9,6 +9,7 @@ import { defineComponent } from 'vue'
 import * as echarts from 'echarts'
 
 export default defineComponent({
+  props: ['data'],
   mounted() {
           // Initialize the echarts instance based on the prepared dom
       var myChart = echarts.init(document.getElementById('echartBevoelkerung'));
@@ -22,7 +23,7 @@ export default defineComponent({
 
       var font_family = 'Inter Variable'
 
-      var data = {'Jahr': [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023], 'Gesamt': [128045, 129370, 131405, 132140, 133974, 135538, 137408, 136831, 137314, 138537, 141515], 'Entwicklung': [1506, 1325, 2035, 735, 1834, 1564, 1870, -577, 483, 1223, 2978], 'link': 'https://open.bydata.de/datasets/12411-000-d?locale=de'}
+      var data = this.data
       //{'Jahr':['2016','2017','2018','2019','2020','2021','2022'],
                   //'Gesamt':[133639, 135244, 136981, 137392, 136952, 138016, 141029],
                   //'Entwicklung':[1030, 1321, 1386, 97, -611, 905, 2977],

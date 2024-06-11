@@ -9,6 +9,7 @@ import { defineComponent } from 'vue'
 import * as echarts from 'echarts'
 
 export default defineComponent({
+  props: ['data'],
   mounted() {
     // Initialize the echarts instance based on the prepared dom
     var myChart = echarts.init(document.getElementById('echartEnergie'));
@@ -23,7 +24,7 @@ export default defineComponent({
     var font_family = 'Inter Variable'
 
     //var data = {'Wind':0, 'Solar':22, 'Biomasse':26.5, 'Wasser':51.5, 'Anteil': 12, 'link': 'https://www.karten.energieatlas.bayern.de/start/?c=677751,5422939&z=8.01&l=atkis,37864384-e4fe-47de-8227-619bd33e1eda&t=energie'}
-    var data = { 'Wind': 65.8, 'Solar': 10.2, 'Biomasse': 23.9, 'Wasser': 0.08, 'Anteil': 6.7, 'link': 'https://www.karten.energieatlas.bayern.de/start/?c=677751,5422939&z=8.01&l=atkis,37864384-e4fe-47de-8227-619bd33e1eda&t=energie' }
+    var data = this.data
 
     var axis_max = Math.ceil(Math.max(data['Wind'], data['Solar'], data['Biomasse'], data['Wasser']) / 10) * 10
 
