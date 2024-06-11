@@ -545,7 +545,7 @@ export default defineComponent({
 
       .hero-img {
         width: 477px;
-        height: 505px;
+        height: 512px;
         object-fit: cover;
         object-position: -211.177px 0;
         -webkit-clip-path: url(#maskShape);
