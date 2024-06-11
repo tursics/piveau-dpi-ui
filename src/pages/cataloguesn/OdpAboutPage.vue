@@ -1,31 +1,24 @@
 <template>
-    <div class="bayern-odp-landing-page p-0">
-      <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--one position-relative">
-        <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--one">
-          <h2 class="by-heading-2 text-by-blue-100">{{ pageTitle }}</h2>
-        </div>
-      </section>
-
-      <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--two position-relative">
-        <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--two">
-          <div class="mt-4">
-            <img class="hero-img" :src="imageUrl" alt="">
-          </div>
-          <div class="mt-4">
-            <AppMarkdownContent :text="description" />
-            Die Stadt Ingolstadt ist eine wirtschaftsstarke und wachsende Großstadt im Herzen Bayerns. Die über 142.000 Einwohnerinnen und Einwohner der kreisfreien Stadt genießen die gute Schienen- und Straßenverkehrsinfrastruktur sowie das vielfältige kulturelle Angebot. Als starker Hochschul- und Wissenschaftsstandort mit der Technischen Hochschule Ingolstadt und der Katholischen Universität Eichstätt-Ingolstadt wird Forschung und Innovation am Standort großgeschrieben. Davon profitiert auch die Wirtschaft.
+    <div class="bayern-odp-article-page p-0">
+      <section class="bayern-odp-article-page__block">
+        <div class="bayern-odp-article-page__title-block">
+          <h1 class="by-heading-2 text-by-blue-100">{{ pageTitle }}</h1>
+          <div class="d-flex flex-column w-100 align-items-center justify-content-center">
+            <div class=""><img class="bayern-odp-article-page__catalog-img bayern-odp-article-page__text-content" :src="imageUrl" alt=""></div>
+            <div class="mt-4">
+              <AppMarkdownContent class="bayern-odp-article-page__text-content" :text="description" />
+            </div>
           </div>
         </div>
       </section>
 
-
-      <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--three">
-        <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--three">
-          <div name="additional-datsets-header" class="d-flex flex-column">
+      <section class="bayern-odp-article-page__block bayern-odp-article-page__block--emphasized">
+        <div class="bayern-odp-article-page__title-block">
+          <div class="bayern-odp-article-page__text-content">
             <h2 class="by-heading-2 text-by-blue-100">Kontaktieren Sie uns!</h2>
             <div class="mt-5 font-weight-bold h5">
               <div>Fragen zu dieser open-bydata-Präsenz?</div>
-              <div>Interesse an weiteren Daten aus [Kommune]?</div>
+              <div>Interesse an weiteren Daten aus {{ catalog.result.title.de }}?</div>
             </div>
             <div class="mt-3">
                 <p class="font-weight-bold">{{ contact.name }}</p>
@@ -40,25 +33,25 @@
         </div>
       </section>
 
-      <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--four">
-      <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--four">
-        <div class="odb-ref">
-          <span>[Kommune].bydata ist Teil von</span>
-          <span>
-            <img src="/static/bydata_logo_wordmark_medium.svg" alt="">
-          </span>
-          <a class="by-link-light d-flex flex-row">
-            <span>Alle offenen Daten Bayerns entdecken</span>
-            <PhArrowRight class="ml-2" />
-          </a>
+      <section class="bayern-odp-article-page__section-container bayern-odp-article-page__section-container--four">
+        <div class="bayern-odp-article-page__section bayern-odp-article-page__section--four">
+          <div class="odb-ref">
+            <span>{{ catalogId }}.bydata ist Teil von</span>
+            <span>
+              <img src="/static/bydata_logo_wordmark_medium.svg" alt="">
+            </span>
+            <a href="https://open.bydata.de/datasets" class="by-link-light d-flex flex-row" target="_blank">
+              <span>Alle offenen Daten Bayerns entdecken</span>
+              <PhArrowRight class="ml-2" />
+            </a>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
     </div>
   </template>
 
 <script lang="ts">
-  import { computed, defineComponent, inject, reactive } from 'vue';
+  import { computed, defineComponent, inject } from 'vue';
   import { AppMarkdownContent } from '@piveau/piveau-hub-ui-modules'
   import PhCaretRight from '~icons/ph/caret-right';
   import PhArrowRight from '~icons/ph/arrow-right';
@@ -68,6 +61,7 @@
     components: {
       PhCaretRight,
       PhArrowRight,
+      AppMarkdownContent,
     },
     setup() {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -125,13 +119,72 @@
 @import 'node_modules/bootstrap/scss/mixins';
 @import '../../styles/custom_theme.scss';
 
-.bayern-odp-landing-page {
+.bayern-odp-article-page {
   position: relative;
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  background: #fff;
+  align-items: center;
+  background: $by-neutral-5;
+
+  @include media-breakpoint-up(sm) {
+    padding: 0 2rem;
+  }
+
+  &__block {
+    width: 100%;
+    display: flex;
+    padding: 112px var(--Spacer-Custom-1, 32px);
+    flex-direction: column;
+    align-items: center;
+    gap: 80px;
+    background: $by-neutral-5;
+
+    &--emphasized {
+      background: $by-neutral-10;
+    }
+  }
+
+  &__title-block {
+    display: flex;
+    max-width: 1280px;
+    flex-direction: column;
+    gap: 48px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+
+    @include media-breakpoint-up(md) {
+      width: auto;
+    }
+  }
+
+  &__text-content {
+    align-self: stretch;
+
+    @include media-breakpoint-up(md) {
+      max-width: 624px;
+      width: 624px;
+    }
+  }
+
+  &__catalog-img {
+    height: auto;
+    max-width: 100%;
+    align-self: stretch;
+
+    @include media-breakpoint-up(xl) {
+      width: 624px;
+      height: 571px;
+      max-width: 624px;
+    }
+
+    @include media-breakpoint-up(xxl) {
+      height: 571px;
+      max-width: 624px;
+      align-self: stretch;
+    }
+  }
 
   &__section-container {
     width: 100%;
