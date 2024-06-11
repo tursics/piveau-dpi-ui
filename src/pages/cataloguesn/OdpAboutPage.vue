@@ -1,23 +1,18 @@
 <template>
     <div class="bayern-odp-landing-page p-0">
-      <pre>{{ JSON.stringify({
-        isReady,
-        catalogId,
-        catalog,
-      }, null, 2) }}</pre>
-
       <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--one position-relative">
         <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--one">
-          <h2 class="by-heading-2 text-by-blue-100">[Kommunename] - [Headline für diesen Auftritt]</h2>
+          <h2 class="by-heading-2 text-by-blue-100">{{ pageTitle }}</h2>
         </div>
       </section>
 
       <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--two position-relative">
         <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--two">
           <div class="mt-4">
-            <img class="hero-img" src="/static/catalogs/augsburg/hero.png" alt="">
+            <img class="hero-img" :src="imageUrl" alt="">
           </div>
           <div class="mt-4">
+            <AppMarkdownContent :text="description" />
             Die Stadt Ingolstadt ist eine wirtschaftsstarke und wachsende Großstadt im Herzen Bayerns. Die über 142.000 Einwohnerinnen und Einwohner der kreisfreien Stadt genießen die gute Schienen- und Straßenverkehrsinfrastruktur sowie das vielfältige kulturelle Angebot. Als starker Hochschul- und Wissenschaftsstandort mit der Technischen Hochschule Ingolstadt und der Katholischen Universität Eichstätt-Ingolstadt wird Forschung und Innovation am Standort großgeschrieben. Davon profitiert auch die Wirtschaft.
           </div>
         </div>
@@ -33,13 +28,13 @@
               <div>Interesse an weiteren Daten aus [Kommune]?</div>
             </div>
             <div class="mt-3">
-                <p class="font-weight-bold">Stadt Ingolstadt - Amt für Informations- und Datenverarbeitung</p>
+                <p class="font-weight-bold">{{ contact.name }}</p>
                 <p>
-                    Hindenburgstraße 17<br/>
-                    85057 Ingolstadt<br/>
-                    edv@ingolstadt.de<br/>
+                    {{ contact.address.street }}<br/>
+                    {{ contact.address.postalCode }} {{ contact.address.locality }}<br/>
+                    {{ contact.address.email }}<br/>
                 </p>
-                <p>https://www.Ingolstadt.de/Service/Weitere-Themen/Open-Data/</p>
+                <p><a :href="contact.homepage">{{ contact.homepage }}</a></p>
             </div>
           </div>
         </div>
@@ -63,7 +58,8 @@
   </template>
 
 <script lang="ts">
-  import { defineComponent, inject } from 'vue';
+  import { computed, defineComponent, inject, reactive } from 'vue';
+  import { AppMarkdownContent } from '@piveau/piveau-hub-ui-modules'
   import PhCaretRight from '~icons/ph/caret-right';
   import PhArrowRight from '~icons/ph/arrow-right';
 
@@ -87,13 +83,31 @@
       interestingDatasets,
     } = injectedPresenceData
 
+    const pageTitle = computed(() => `${catalog?.value?.result?.publisher?.name || catalog?.value?.result?.title?.de || catalogId}`)
+    const imageUrl = computed(() => catalog?.value?.result?.catalogueProfile?.[0] || undefined)
+    const description = computed(() => catalog?.value?.result?.description?.de || catalog?.value?.result?.description?.en || undefined)
+    const contact = computed(() => ({
+      name: pageTitle.value,
+      address: {
+        street: catalog?.value?.result?.publisher?.address?.street || undefined,
+        postalCode: catalog?.value?.result?.publisher?.address?.postalCode || undefined,
+        locality: catalog?.value?.result?.publisher?.address?.locality || undefined,
+        email: catalog?.value?.result?.publisher?.email || undefined,
+      },
+      homepage: catalog?.value?.result?.publisher?.homepage || undefined,
+    }))
+
     return {
       isReady,
       catalogId,
       catalog,
       interestingDatasets,
+      pageTitle,
+      imageUrl,
+      description,
+      contact,
     }
-    },
+  },
   });
 </script>
 
