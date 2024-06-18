@@ -154,7 +154,7 @@ deploy to staging-review:
   variables:
     TF_IMAGES: "vars/images.tfvars"
     TF_PROJECT: "gitlab.fokus.fraunhofer.de/open-data-bayern/misc/terraform.git"
-    TF_VAR_NAME: "piveau_hub_review_image"
+    TF_VAR_NAME: "piveau_hub_review_digest"
   stage: deploy
   dependencies:
     - register review as review
