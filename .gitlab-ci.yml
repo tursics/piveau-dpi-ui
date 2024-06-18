@@ -15,6 +15,7 @@ build-asset:
   only:
     - master
     - develop
+    - review
   script:
     - npm ci
     - cp config/user-config.sample.js config/user-config.js
