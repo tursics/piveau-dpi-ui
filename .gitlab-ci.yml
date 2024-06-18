@@ -170,4 +170,4 @@ deploy to staging-review:
     - sed -i -e "s/^$TF_VAR_NAME = .*/$TF_VAR_NAME = \"$IMAGE_DIGEST\"/g" $TF_IMAGES
     - git add $TF_IMAGES
     - git commit -m "CI Update \"$CI_PROJECT_NAME:review\" image to sha256:${IMAGE_DIGEST:0:6}"
-    - git push origin -o ci.variable="piveau_hub_review_install=1" HEAD:main
+    - git push origin -o ci.variable="TF_VAR_piveau_hub_review_install=1" HEAD:main
