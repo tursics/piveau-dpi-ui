@@ -1,5 +1,5 @@
 <template>
-    <div class="bayern-odp-article-page p-0">
+    <div v-if="isReady" class="bayern-odp-article-page p-0">
       <section class="bayern-odp-article-page__block">
         <div class="bayern-odp-article-page__title-block">
           <h1 class="by-heading-2 text-by-blue-100">{{ pageTitle }}</h1>
@@ -47,6 +47,8 @@
           </div>
         </div>
       </section>
+    </div>
+    <div v-else class="bayern-odp-article-page--placeholder">
     </div>
   </template>
 
@@ -132,6 +134,15 @@
   flex-direction: column;
   align-items: center;
   background: $by-neutral-5;
+
+  &--placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+  }
 
   @include media-breakpoint-up(sm) {
     padding: 0 2rem;
