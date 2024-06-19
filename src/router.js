@@ -202,7 +202,7 @@ export async function createRouter(hubSearchApiBaseUrl) {
               path: "datasets",
               name: "CatalogueNDetailsDatasetsSearch",
               component: OdpDatasetSearchPage,
-              meta: { ...defaultMeta, key: 'catalog' },
+              meta: { ...defaultMeta },
             },
             {
               path: "presence",
