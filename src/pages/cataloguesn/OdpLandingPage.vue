@@ -310,7 +310,6 @@ export default defineComponent({
       forceFallbackHero ||
       !isReady.value ||
       isImgError.value ||
-      isNetworkError.value ||
       !assets.value.hero
     )
     const disableViz = computed(() =>
