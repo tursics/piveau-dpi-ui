@@ -34,4 +34,5 @@ export const KNOWN_DISALLOWED_CATALOG_IDS = [
   'localhost',
   'www',
   'staging',
+  'review',
 ]
