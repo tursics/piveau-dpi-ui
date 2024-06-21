@@ -1,7 +1,7 @@
 <template>
   <div class="suggested-dataset-card">
     <slot name="category">
-      <div class="suggested-dataset-card__category d-flex flex-row align-items-center by-copy-small-regular text-by-neutral-60">
+      <div v-if="false" class="suggested-dataset-card__category d-flex flex-row align-items-center by-copy-small-regular text-by-neutral-60">
         <PhStar class="suggested-dataset-card__category__img text-by-neutral-60" />
         <span class="ml-2">Empfehlung</span>
       </div>
@@ -10,14 +10,14 @@
       <div class="suggested-dataset-card__body-footer">
         <div class="suggested-dataset-card__body">
           <div>
-            <h4 class="by-heading-4 text-by-blue-100">{{ title }}</h4>
-            <p class="by-copy-small-semibold text-by-neutral-60">{{ catalog }}</p>
+            <h4 class="suggested-dataset-card__title by-heading-4 text-by-blue-100">{{ title }}</h4>
+            <p class="suggested-dataset-card__subtitle by-copy-small-semibold text-by-neutral-60">{{ catalog }}</p>
           </div>
           <p class="by-copy-small-regular text-by-neutral-60 suggested-dataset-card__body__description">{{ description }}</p>
+          </div>
           <div class="suggested-dataset-card__body__chips">
             <div v-for="(format, i) in formats" :key="i" class="by-chip by-chip-static">{{ format }}</div>
           </div>
-        </div>
         <div class="suggested-dataset-card__footer">
           <router-link :to="{ name: 'DatasetDetailsDataset', params: { 'ds_id': id } }" class="by-btn-tertiary-medium-light">
             Zum Datensatz
@@ -69,6 +69,9 @@ export default defineComponent({
 <style scoped lang="scss">
 .suggested-dataset-card {
   display: flex;
+  min-height: 520px;
+  height: 520px;
+  max-height: 520px;
   min-width: 260px;
   padding: 32px;
   flex-direction: column;
@@ -80,6 +83,16 @@ export default defineComponent({
   border-bottom: 1px solid var(--Neutral-10, #F1F1F3);
   background: var(--Neutral-0, #FFF);
 
+  &__title {
+    width: 100%;
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+    overflow: hidden;
+  }
+
   &__category {
     &__img {
       width: var(--Spacer-Custom-1, 32px);
@@ -90,8 +103,9 @@ export default defineComponent({
   &__body {
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
     align-items: flex-start;
-    gap: var(--Spacer-Custom-1, 32px);
+    flex: 1 0 0;
     align-self: stretch;
 
     &__description {
@@ -109,6 +123,9 @@ export default defineComponent({
       gap: 8px;
       align-self: stretch;
       flex-wrap: wrap;
+      // Ensure that the chips don't take more than two rows
+      max-height: 4.5rem; // === 2 rows of chips
+      overflow: hidden;
     }
   }
 
@@ -126,6 +143,7 @@ export default defineComponent({
     flex-direction: column;
     align-items: flex-end;
     gap: var(--Spacer-Custom-1, 32px);
+    flex: 1 0 0;
     align-self: stretch;
   }
 }
