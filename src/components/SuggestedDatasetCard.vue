@@ -1,7 +1,7 @@
 <template>
   <div class="suggested-dataset-card">
     <slot name="category">
-      <div class="suggested-dataset-card__category d-flex flex-row align-items-center by-copy-small-regular text-by-neutral-60">
+      <div v-if="false" class="suggested-dataset-card__category d-flex flex-row align-items-center by-copy-small-regular text-by-neutral-60">
         <PhStar class="suggested-dataset-card__category__img text-by-neutral-60" />
         <span class="ml-2">Empfehlung</span>
       </div>
@@ -10,8 +10,8 @@
       <div class="suggested-dataset-card__body-footer">
         <div class="suggested-dataset-card__body">
           <div>
-            <h4 class="by-heading-4 text-by-blue-100">{{ title }}</h4>
-            <p class="by-copy-small-semibold text-by-neutral-60">{{ catalog }}</p>
+            <h4 class="suggested-dataset-card__title by-heading-4 text-by-blue-100">{{ title }}</h4>
+            <p class="suggested-dataset-card__subtitle by-copy-small-semibold text-by-neutral-60">{{ catalog }}</p>
           </div>
           <p class="by-copy-small-regular text-by-neutral-60 suggested-dataset-card__body__description">{{ description }}</p>
           <div class="suggested-dataset-card__body__chips">
@@ -69,6 +69,8 @@ export default defineComponent({
 <style scoped lang="scss">
 .suggested-dataset-card {
   display: flex;
+  height: 520px;
+  max-height: 520px;
   min-width: 260px;
   padding: 32px;
   flex-direction: column;
@@ -79,6 +81,16 @@ export default defineComponent({
   border-radius: var(--Border-Radius, 8px);
   border-bottom: 1px solid var(--Neutral-10, #F1F1F3);
   background: var(--Neutral-0, #FFF);
+
+  &__title {
+    width: 100%;
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+    overflow: hidden;
+  }
 
   &__category {
     &__img {
