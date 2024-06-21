@@ -14,10 +14,10 @@
             <p class="suggested-dataset-card__subtitle by-copy-small-semibold text-by-neutral-60">{{ catalog }}</p>
           </div>
           <p class="by-copy-small-regular text-by-neutral-60 suggested-dataset-card__body__description">{{ description }}</p>
+          </div>
           <div class="suggested-dataset-card__body__chips">
             <div v-for="(format, i) in formats" :key="i" class="by-chip by-chip-static">{{ format }}</div>
           </div>
-        </div>
         <div class="suggested-dataset-card__footer">
           <router-link :to="{ name: 'DatasetDetailsDataset', params: { 'ds_id': id } }" class="by-btn-tertiary-medium-light">
             Zum Datensatz
@@ -69,6 +69,7 @@ export default defineComponent({
 <style scoped lang="scss">
 .suggested-dataset-card {
   display: flex;
+  min-height: 520px;
   height: 520px;
   max-height: 520px;
   min-width: 260px;
@@ -102,8 +103,9 @@ export default defineComponent({
   &__body {
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
     align-items: flex-start;
-    gap: var(--Spacer-Custom-1, 32px);
+    flex: 1 0 0;
     align-self: stretch;
 
     &__description {
@@ -121,6 +123,9 @@ export default defineComponent({
       gap: 8px;
       align-self: stretch;
       flex-wrap: wrap;
+      // Ensure that the chips don't take more than two rows
+      max-height: 4.5rem; // === 2 rows of chips
+      overflow: hidden;
     }
   }
 
@@ -138,6 +143,7 @@ export default defineComponent({
     flex-direction: column;
     align-items: flex-end;
     gap: var(--Spacer-Custom-1, 32px);
+    flex: 1 0 0;
     align-self: stretch;
   }
 }
