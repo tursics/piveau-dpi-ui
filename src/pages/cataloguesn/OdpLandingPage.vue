@@ -18,7 +18,7 @@
           </div>
           <h1 class="by-heading-2 text-by-blue-100 mt-4 mb-0">Entdecke<br/>{{ catalogTitle }}<br/>by data</h1>
         </div>
-        <span class="by-copy-large-regular">Hier finden Datenbegeisterte freie Datensätze aus {{ catalogTitle }}</span>
+        <span class="by-copy-large-regular">Hier finden Datenbegeisterte freie Datensätze und weitere Informationen zu diesem Datenbereitsteller.</span>
         <router-link :to="{ name: 'CatalogueNDetailsDatasetsSearch'}" class="by-btn-primary-large-light link-to-dataset">Datensätze durchsuchen <PhCaretRight class="ml-2" /></router-link>
       </div>
       <div class="griddy-grid-fallback d-none d-lg-block" v-if="useFallbackHero">
@@ -68,7 +68,7 @@
         <div name="additional-datsets-header" class="d-flex flex-column">
           <h2 class="by-heading-2 text-by-blue-100">Empfohlene Datensätze</h2>
           <div class="mt-4">
-            <p>Eine Auswahl spannender Datensätze aus {{ catalogTitle }}.</p>
+            <p>Eine Auswahl spannender Datensätze – getroffen vom Bereitsteller.</p>
             <p>Auf der Suche nach mehr? <router-link :to="{ name: 'CatalogueNDetailsDatasetsSearch' }" class="by-link-light d-inline-flex flex-row"><span>Alle Datensätze anzeigen</span><PhArrowRight class="ml-2" /></router-link></p>
           </div>
         </div>
