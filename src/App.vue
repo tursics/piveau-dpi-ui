@@ -72,8 +72,7 @@
 import { computed } from 'vue';
 import { mapGetters, mapActions } from 'vuex';
 import { isNumber } from 'lodash';
-import { getSubdomainCatalogIdFromUrl, patchAxiosDatasetSearchWithOpenDataPresenceFacet } from './utils/utils';
-import axios from 'axios';
+import { getSubdomainCatalogIdFromUrl } from './utils/utils';
 
 
 // import CookieConsent from '@deu/deu-cookie-consent';
@@ -84,7 +83,6 @@ import {
 } from '@piveau/piveau-hub-ui-modules';
 import { useCatalogId } from './composables/useCatalogId';
 import { useRoute } from 'vue-router/composables';
-import { useRuntimeEnv } from './composables/useRuntimeEnv';
 
 export default {
   name: 'app',
@@ -248,7 +246,6 @@ export default {
     },
   },
   setup() {
-    const env = useRuntimeEnv();
     const route = useRoute();
     const catalogId = useCatalogId();
     // augsburg -> Augsburg
@@ -260,10 +257,6 @@ export default {
     const nearestRouteCatalogMeta = computed(() => route.matched.slice().reverse().find((r) => r.meta?.key)?.meta.key || '');
     // const routerKey = computed(() => route.matched.reverse().find((r) => r.meta?.key)?.meta.key || route.fullPath);
     const routerKey = computed(() => nearestRouteCatalogMeta.value || route.fullPath);
-
-    // Patch axios instance to add openDataPresence facet to all dataset search requests
-    patchAxiosDatasetSearchWithOpenDataPresenceFacet({ axiosInstance: axios, openDataPresence: `${catalogId.value}.bydata` ,  hubSearchApiBaseUrl: env.api.baseUrl });
-
     return {
       catalogId,
       catalogTitleLogoCased,
