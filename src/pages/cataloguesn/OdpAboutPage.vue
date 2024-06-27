@@ -16,18 +16,20 @@
         <div class="bayern-odp-article-page__title-block">
           <div class="bayern-odp-article-page__text-content">
             <h2 class="by-heading-2 text-by-blue-100">Kontaktieren Sie uns!</h2>
-            <div class="mt-5 font-weight-bold h5">
-              <div>Fragen zu dieser open-bydata-Präsenz?</div>
-              <div>Interesse an weiteren Daten aus {{ catalog.result.title.de }}?</div>
-            </div>
-            <div class="mt-3">
-                <p class="font-weight-bold">{{ contact.name }}</p>
-                <p>
-                    {{ contact.address.street }}<br/>
-                    {{ contact.address.postalCode }} {{ contact.address.locality }}<br/>
-                    {{ contact.address.email }}<br/>
-                </p>
-                <p><a :href="contact.homepage">{{ contact.homepage }}</a></p>
+            <div class="bayern-odp-article-page__body">
+              <div class="mt-5 font-weight-bold by-heading-5">
+                <div>Fragen zu dieser open-bydata-Präsenz?</div>
+                <div>Interesse an weiteren Daten aus {{ catalog.result.title.de }}?</div>
+              </div>
+              <div class="mt-3">
+                  <p class="font-weight-bold">{{ contact.name }}</p>
+                  <p>
+                      {{ contact.address.street }}<br/>
+                      {{ contact.address.postalCode }} {{ contact.address.locality }}<br/>
+                      {{ contact.address.email }}<br/>
+                  </p>
+                  <p><a :href="contact.homepage">{{ contact.homepage }}</a></p>
+              </div>
             </div>
           </div>
         </div>
@@ -146,6 +148,12 @@
 
   @include media-breakpoint-up(sm) {
     padding: 0 2rem;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
   }
 
   &__block {
