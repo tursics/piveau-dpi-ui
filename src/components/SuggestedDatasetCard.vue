@@ -19,7 +19,7 @@
             <div v-for="(format, i) in formats" :key="i" class="by-chip by-chip-static">{{ format }}</div>
           </div>
         <div class="suggested-dataset-card__footer">
-          <div class="by-copy-small-semibold">
+          <div class="to-dataset by-copy-small-semibold">
             Zum Datensatz
             <PhCaretRight />
           </div>
@@ -161,9 +161,22 @@ export default defineComponent({
     align-self: stretch;
   }
 
+  .to-dataset {
+    border: 0 !important;
+    border-radius: 24px !important;
+    padding: 7px 20px 7px 20px !important;
+  }
+
   &:hover {
     .suggested-dataset-card__title {
-      color: $by-blue-80!important;
+      color: $by-blue-60!important;
+    }
+
+    .to-dataset {
+      background-color: #D4EDFC !important;
+      color: #0172AD !important;
+      -webkit-text-decoration: none !important;
+      text-decoration: none !important;
     }
   }
 }
