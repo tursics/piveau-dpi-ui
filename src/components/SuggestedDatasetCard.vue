@@ -9,7 +9,7 @@
     <slot name="body">
       <div class="suggested-dataset-card__body-footer">
         <div class="suggested-dataset-card__body">
-          <div>
+          <div class="suggested-dataset-card__headline">
             <h4 class="suggested-dataset-card__title by-heading-4 text-by-blue-100">{{ title }}</h4>
             <p class="suggested-dataset-card__subtitle by-copy-small-semibold text-by-neutral-60">{{ catalog }}</p>
           </div>
@@ -82,6 +82,12 @@ export default defineComponent({
   border-radius: var(--Border-Radius, 8px);
   border-bottom: 1px solid var(--Neutral-10, #F1F1F3);
   background: var(--Neutral-0, #FFF);
+
+  &__headline {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
 
   &__title {
     width: 100%;
