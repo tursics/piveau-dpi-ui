@@ -197,7 +197,7 @@
     height: auto;
     max-width: 100%;
     align-self: stretch;
-    object-fit: cover;
+    object-fit: contain;
 
     @include media-breakpoint-up(xl) {
       width: 624px;
