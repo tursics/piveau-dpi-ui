@@ -18,7 +18,7 @@
           </div>
           <h1 class="by-heading-2 text-by-blue-100 mt-4 mb-0">Entdecke<br/>{{ catalogTitle }}<br/>by data</h1>
         </div>
-        <span class="by-copy-large-regular">Hier finden Datenbegeisterte freie Datensätze und weitere Informationen zu diesem Datenbereitsteller.</span>
+        <span class="hero-description by-copy-large-regular">Hier finden Datenbegeisterte freie Datensätze und weitere Informationen zu diesem Datenbereitsteller.</span>
         <router-link :to="{ name: 'CatalogueNDetailsDatasetsSearch'}" class="by-btn-primary-large-light link-to-dataset">Datensätze durchsuchen <PhCaretRight class="ml-2" /></router-link>
       </div>
       <div class="griddy-grid-fallback d-none d-lg-block" v-if="useFallbackHero">
@@ -417,6 +417,18 @@ export default defineComponent({
       gap: 40px;
       align-self: stretch;
       max-width: 1280px;
+
+      .hero-description {
+        max-width: 100%;
+
+        @include media-breakpoint-up(sm) {
+          max-width: 50ch;
+        }
+
+        @include media-breakpoint-up(xl) {
+          max-width: 60ch;
+        }
+      }
     }
 
     &--one-fallback-hero {
