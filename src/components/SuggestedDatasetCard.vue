@@ -1,5 +1,5 @@
 <template>
-  <div class="suggested-dataset-card">
+  <RouterLink :to="{ name: 'DatasetDetailsDataset', params: { 'ds_id': id } }" class="suggested-dataset-card">
     <slot name="category">
       <div v-if="false" class="suggested-dataset-card__category d-flex flex-row align-items-center by-copy-small-regular text-by-neutral-60">
         <PhStar class="suggested-dataset-card__category__img text-by-neutral-60" />
@@ -10,7 +10,7 @@
       <div class="suggested-dataset-card__body-footer">
         <div class="suggested-dataset-card__body">
           <div class="suggested-dataset-card__headline">
-            <h4 class="suggested-dataset-card__title by-heading-4 text-by-blue-100">{{ title }}</h4>
+            <h4 class="text-by-blue-100 suggested-dataset-card__title by-heading-4">{{ title }}</h4>
             <p class="suggested-dataset-card__subtitle by-copy-small-semibold text-by-neutral-60">{{ catalog }}</p>
           </div>
           <p class="by-copy-small-regular text-by-neutral-60 suggested-dataset-card__body__description">{{ description }}</p>
@@ -19,14 +19,14 @@
             <div v-for="(format, i) in formats" :key="i" class="by-chip by-chip-static">{{ format }}</div>
           </div>
         <div class="suggested-dataset-card__footer">
-          <router-link :to="{ name: 'DatasetDetailsDataset', params: { 'ds_id': id } }" class="by-btn-tertiary-medium-light">
+          <div class="by-copy-small-semibold">
             Zum Datensatz
             <PhCaretRight />
-          </router-link>
+          </div>
         </div>
       </div>
     </slot>
-  </div>
+  </RouterLink>
 </template>
 
 <script lang="ts">
@@ -67,6 +67,11 @@ export default defineComponent({
 </script>
 
 <style scoped lang="scss">
+@import 'node_modules/bootstrap/scss/functions';
+@import 'node_modules/bootstrap/scss/variables';
+@import 'node_modules/bootstrap/scss/mixins';
+@import '../styles/custom_theme.scss';
+
 .suggested-dataset-card {
   display: flex;
   min-height: 520px;
@@ -78,6 +83,8 @@ export default defineComponent({
   align-items: flex-start;
   gap: 64px;
   flex: 1 0 0;
+
+  text-decoration: none;
 
   border-radius: var(--Border-Radius, 8px);
   border-bottom: 1px solid var(--Neutral-10, #F1F1F3);
@@ -136,11 +143,12 @@ export default defineComponent({
   }
 
   &__footer {
-    a {
+    div {
       display: flex;
       padding: 4px 16px;
       align-items: center;
       gap: 8px;
+      color: $by-blue-80;
     }
   }
 
@@ -151,6 +159,12 @@ export default defineComponent({
     gap: var(--Spacer-Custom-1, 32px);
     flex: 1 0 0;
     align-self: stretch;
+  }
+
+  &:hover {
+    .suggested-dataset-card__title {
+      color: $by-blue-80!important;
+    }
   }
 }
 </style>
