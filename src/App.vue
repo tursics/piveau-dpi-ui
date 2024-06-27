@@ -330,6 +330,8 @@ export default {
   font-weight: 700;
   line-height: 1.25;
 
+  text-decoration: none;
+
   &--bydata {
     color: var(--blue-primary-blue-100-secondary, #003F6F);
     font-family: "Space Grotesk Variable";
