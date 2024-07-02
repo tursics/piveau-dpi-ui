@@ -18,7 +18,7 @@
         </div>
       </form>
       <div class="category-shortcuts by-copy-small-bold mb-5">
-        <router-link v-for="(category, index) in categories" :key="index" :to="{ name: 'Datasets', query: { query: category.query, locale: 'de' } }"
+        <router-link v-for="(category, index) in categories" :key="index" :to="{ name: 'Datasets', query: { query: category.query } }"
           class="category-shortcuts__link link-primary">
           {{ category.label }}
         </router-link>
@@ -52,7 +52,7 @@ export default defineComponent({
   },
   methods: {
     submitSearch() {
-      this.$router.push({ name: 'Datasets', query: { query: this.query, locale: 'de' } });
+      this.$router.push({ name: 'Datasets', query: { query: this.query } });
     }
   }
 });
@@ -67,7 +67,7 @@ export default defineComponent({
 .bayern-landing-page__section--one {
   .bayern-landing-page-section-content {
     position: relative;
-    
+
     &> * {
       position: relative;
       z-index: 1;

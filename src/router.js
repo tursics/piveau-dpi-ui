@@ -528,9 +528,6 @@ export async function createRouter(hubSearchApiBaseUrl) {
           isAuthenticated ? next() : next({ name: "Datasets" });
         });
       }
-    } else if (!to.query.locale && from.query.locale) {
-      const pathWithCurrentLocale = `${to.path}?locale=${from.query.locale}`;
-      next({ path: pathWithCurrentLocale });
     } else {
       document.title = to.meta.title;
       next();
