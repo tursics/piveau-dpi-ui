@@ -44,6 +44,19 @@ import BayernDatasetDetailsDataset from '../components/datasetDetails/BayernData
 import Info from "../pages/Info.vue";
 import Usage from "../pages/Usage.vue";
 import TermsOfUse from "../pages/TermsOfUse.vue";
+import Hvd from "../pages/Hvd.vue";
+import Odd24 from "../pages/Odd24.vue";
+import Inventory from "../pages/Inventory.vue";
+
+// ODPv2
+import PresencePage from "../pages/PresencePage.vue";
+import OdpLandingPage from "../pages/cataloguesn/OdpLandingPage.vue";
+import OdpDatasetSearchPage from "../pages/cataloguesn/OdpDatasetSearchPage.vue";
+import OdpPresencePage from "../pages/cataloguesn/OdpAboutPage.vue";
+
+import API from "../pages/API.vue";
+import More from "../pages/More.vue";
+
 import type { ResolvedConfig } from '@piveau/piveau-hub-ui-modules';
 import { App } from 'vue';
 
@@ -124,157 +137,217 @@ function generateRoutes({
   if (!isOdp) {
     routes = [
       {
-        path: '/',
-        redirect: { name: 'LandingPage' },
+        path: "/",
+        redirect: { name: "LandingPage" },
         meta: defaultMeta,
       },
       {
-        path: '/home',
-        name: 'LandingPage',
+        path: "/home",
+        name: "LandingPage",
         component: LandingPage,
         meta: defaultMeta,
       },
       {
-        path: '/dataprovider',
-        name: 'DataProvider',
-        component: DataProvider,
+        path: "/dataprovider", // Relic from MVP, therefore redirect
+        redirect: { name: "Info" },
         meta: defaultMeta,
       },
       {
-        path: '/datasets',
-        name: 'Datasets',
+        path: "/datasets",
+        name: "Datasets",
         component: BayernDatasetsPage,
         meta: defaultMeta,
       },
       {
-        path: '/catalogues',
-        name: 'Catalogues',
+        path: "/catalogues",
+        name: "Catalogues",
         component: Catalogues,
         meta: defaultMeta,
       },
       {
-        path: '/catalogues/:ctlg_id',
-        name: 'CatalogueDetails',
+        path: "/catalogues/:ctlg_id",
+        name: "CatalogueDetails",
         component: BayernCatalogPage,
         meta: defaultMeta,
       },
       {
-        path: '/imprint',
-        name: 'Imprint',
+        path: "/cataloguesn/:ctlg_id",
+        component: PresencePage,
+        children: [
+          {
+            path: "",
+            name: "CatalogueNDetails",
+            component: OdpLandingPage,
+            meta: { ...defaultMeta, key: 'catalog' },
+          },
+          {
+            path: "datasets",
+            name: "CatalogueNDetailsDatasetsSearch",
+            component: OdpDatasetSearchPage,
+            meta: { ...defaultMeta },
+          },
+          {
+            path: "presence",
+            name: "CatalogueNDetailsPresence",
+            component: OdpPresencePage,
+            meta: { ...defaultMeta, key: 'catalog' },
+          },
+        ],
+      },
+      {
+        path: "/imprint",
+        name: "Imprint",
         component: Imprint,
         meta: defaultMeta,
       },
       {
-        path: '/privacypolicy',
-        name: 'PrivacyPolicy',
+        path: "/privacypolicy",
+        name: "PrivacyPolicy",
         component: PrivacyPolicy,
         meta: defaultMeta,
       },
       {
-        path: '/de/legal-notice',
-        redirect: { name: 'PrivacyPolicy' },
+        path: "/de/legal-notice",
+        redirect: { name: "PrivacyPolicy" },
         meta: defaultMeta,
       },
       {
-        path: '/accessibility',
-        name: 'Accessibility',
+        path: "/accessibility",
+        name: "Accessibility",
         component: Accessibility,
         meta: defaultMeta,
       },
       {
-        path: '/info/definition',
-        name: 'Definition',
+        path: "/info/definition",
+        name: "Definition",
         component: Definition,
         meta: defaultMeta,
       },
       {
-        path: '/info/licenses',
-        name: 'Licenses',
+        path: "/info/licenses",
+        name: "Licenses",
         component: Licenses,
         meta: defaultMeta,
       },
       {
-        path: '/info/metadata',
-        name: 'Metadata',
+        path: "/info/metadata",
+        name: "Metadata",
         component: Metadata,
         meta: defaultMeta,
       },
       {
-        path: '/info/provisioning',
-        name: 'Provisioning',
+        path: "/info/provisioning",
+        name: "Provisioning",
         component: Provisioning,
         meta: defaultMeta,
       },
       {
-        path: '/usage',
-        name: 'API',
+        path: "/usage",
+        name: "API",
         component: Usage,
         meta: defaultMeta,
       },
       {
-        path: '/info',
-        name: 'Info',
+        path: "/info",
+        name: "Info",
         component: Info,
         meta: defaultMeta,
       },
       {
-        path: '/termsofuse',
-        name: 'TermsOfUse',
+        path: "/termsofuse",
+        name: "TermsOfUse",
         component: TermsOfUse,
         meta: defaultMeta,
       },
       {
-        path: '/maps',
-        name: 'MapBasic',
+        path: "/maps",
+        name: "MapBasic",
         component: MapBasic,
         meta: defaultMeta,
       },
       {
-        path: '/mapsBoundsReceiver',
-        name: 'MapBoundsReceiver',
+        path: "/mapsBoundsReceiver",
+        name: "MapBoundsReceiver",
         component: MapBoundsReceiver,
         meta: defaultMeta,
       },
       {
-        path: '/logout',
-        name: 'Logout',
+        path: "/logout",
+        name: "Logout",
         component: Auth,
         meta: defaultMeta,
       },
       {
-        path: '/404',
-        alias: '/:pathMatch(.*)*',
-        name: 'NotFound',
+        path: "/404",
+        alias: "/:pathMatch(.*)*",
+        name: "NotFound",
         component: NotFound,
         meta: defaultMeta,
       },
       {
-        path: '/sparql',
-        name: 'SparqlSearch',
+        path: "/sparql",
+        name: "SparqlSearch",
         component: SparqlSearch,
       },
       {
-        path: '/partners',
+        path: "/partners",
         component: Partners,
         meta: defaultMeta,
       },
-      ...defaultRoutes
+      {
+        path: "/info/hvd",
+        component: Hvd,
+      },
+      {
+        path: "/events/open-data-day-muenchen-2024",
+        component: Odd24,
+      },
+      {
+        path: "/events/odd24",
+        redirect: { name: "Odd24" },
+        meta: defaultMeta,
+      },
+      {
+        path: "/info/inventory",
+        component: Inventory,
+      },
+      {
+        path: "/api",
+        component: API,
+      },
+      {
+        path: "/more",
+        component: More,
+      },
+      ...defaultRoutes,
     ];
   } else {
     routes = [
       {
-        path: '/',
-        name: 'CatalogueDetails',
-        component: BayernCatalogPage,
-        meta: defaultMeta,
+        path: "/",
+        component: PresencePage,
+        children: [
+          {
+            path: "",
+            name: "CatalogueNDetails",
+            component: OdpLandingPage,
+            meta: { ...defaultMeta, key: 'catalog' },
+          },
+          {
+            path: "datasets",
+            name: "CatalogueNDetailsDatasetsSearch",
+            component: OdpDatasetSearchPage,
+            meta: { ...defaultMeta, key: 'catalog' },
+          },
+          {
+            path: "presence",
+            name: "CatalogueNDetailsPresence",
+            component: OdpPresencePage,
+            meta: { ...defaultMeta, key: 'catalog' },
+          },
+        ],
       },
-      {
-        path: '/datasets',
-        name: 'Datasets',
-        component: BayernDatasetsPage,
-        meta: defaultMeta,
-      },
-      ...defaultRoutes
+      ...defaultRoutes,
     ];
   }
 
@@ -294,7 +367,7 @@ export function createPvRouter({ app, userConfig, keycloak, host }: { app: App, 
     // },
     routes,
   });
-  
+
   // if (GLUE_CONFIG.content?.dataProviderInterface?.useService) {
   //   router.addRoute({
   //     path: '/dpi/draft',
@@ -343,7 +416,7 @@ export function createPvRouter({ app, userConfig, keycloak, host }: { app: App, 
   //           requiresAuth: true,
   //         },
   //         children: [
-  //           { 
+  //           {
   //             path: ':property',
   //             redirect: to => {
   //               return { name: 'DataProviderInterface-Input', params: to.params }
@@ -373,7 +446,7 @@ export function createPvRouter({ app, userConfig, keycloak, host }: { app: App, 
   //       },
   //     );
   // }
-  
+
   // router.beforeEach((to, from, next) => {
   //   // Hash mode backward-compatibility
   //   // Fixes https://gitlab.fokus.fraunhofer.de/viaduct/organisation/issues/432
@@ -388,16 +461,16 @@ export function createPvRouter({ app, userConfig, keycloak, host }: { app: App, 
   //     next({path, replace: true});
   //     return;
   //   }
-  
+
   //   let isLinkedDataRequest = false;
-  
+
   //   // RDF|N3|JSON-LD redirects
   //   if (/^\/(data\/)?datasets\/[a-z0-9-_]+(\.rdf|\.n3|\.jsonld|\.ttl|\.nt)/.test(to.path)) {
   //     isLinkedDataRequest = true;
   //     let locale = to.query.locale ? `&locale=${to.query.locale}` : '';
   //     window.location.href = `${userConfig.api.hubUrl}${to.path}?useNormalizedId=true${locale}`;
   //   }
-  
+
   //   if (/^\/(data\/)?api\/datasets\/[a-z0-9-_]+(\.rdf|\.n3|\.jsonld|\.ttl|\.nt)/.test(to.path)) {
   //     isLinkedDataRequest = true;
   //     let locale = to.query.locale ? `?locale=${to.query.locale}` : '';
@@ -406,7 +479,7 @@ export function createPvRouter({ app, userConfig, keycloak, host }: { app: App, 
   //       .replace('?useNormalizedId=true', '');
   //     window.location.href = `${window.location.protocol}//${window.location.host}${userConfig.routing?.routerOptions?.base}${returnPath}${locale}`;
   //   }
-  
+
   //   if (isLinkedDataRequest) {
   //     // Redirect to the same page but without linked data file ending suffix
   //     // to prevent the 404 redirection due to app trying to fetch the wrong dataset id
@@ -415,7 +488,7 @@ export function createPvRouter({ app, userConfig, keycloak, host }: { app: App, 
   //     next(newRoute);
   //     return;
   //   }
-  
+
   //   // Authentication
   //   if (to.matched.some(record => record.meta.requiresAuth)) {
   //     const auth = userConfig.authentication.useService

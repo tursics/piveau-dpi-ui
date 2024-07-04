@@ -51,11 +51,9 @@
       getRepresentativeLocaleOf,
       getTranslationFor,
     },
-    beforeRouteEnter(to, from, next) {
-      console.log('beforeRouteEnter', to, from);	
-      next(vm => {
-        vm.previousRoute = from;
-      })
+    created () {
+      console.log('back', this.$router.options.history.state)
+      this.previousRoute = this.$router.options.history.state?.back;
     },
     setup() {
       head.useDatasetDetailsHead();

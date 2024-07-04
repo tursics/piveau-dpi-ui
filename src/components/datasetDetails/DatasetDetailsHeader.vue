@@ -51,8 +51,8 @@
       },
       props: {
         previousRoute: {
-          type: Object,
-          default: () => {}
+          type: String,
+          default: '',
         }
       },
       dependencies: 'DatasetService',

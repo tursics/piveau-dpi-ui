@@ -665,13 +665,13 @@ table.distribution-details-table > tr > th, table.distribution-details-table > t
   }
 }
 
-#odp-bayern {
-  @import './by/bayern-header';
-  @import './by/bayern-catalog-page';
-  @import './by/bayern-datasets-page';
-  @import './by/bayern-static-info-page';
-  @import './by/bayern-dataset-details-page';
-}
+
+@import './by/bayern-header';
+@import './by/bayern-catalog-page';
+@import './by/bayern-datasets-page';
+@import './by/bayern-static-info-page';
+@import './by/bayern-dataset-details-page';
+
 
 
 .event-card {

@@ -12,6 +12,7 @@
         :use-language-selector="false"
         :enable-authentication="authEnabled"
         :authenticated="isAuthenticated"
+        disable-init-locale
         @login="login"
         @logout="logout"
       >
@@ -31,7 +32,6 @@
         @login="login"
         @logout="logout"
       >
-        hello world
       </piveau-footer>
       <!-- <div class="bg-primary text-light p-3">
         Put a footer here. Made with <span class="text-danger">♥</span> by <a href="https://www.piveau.eu" class="text-light">piveau</a>.
@@ -181,7 +181,7 @@ export default defineComponent({
     // const meta = head.useRootHead();
     // meta.
 
-    
+
 
 
     // Some computed properties to generate social media meta tags.
@@ -195,7 +195,7 @@ export default defineComponent({
         metaDescriptionContent.value = newVal;
       }
     });
-    
+
     const metaPropertiesOg = computed(() => {
       return [
         { property: 'og:title', vmid: 'og:title', content: '' },

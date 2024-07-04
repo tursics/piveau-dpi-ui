@@ -23,6 +23,7 @@ import {
   // vueKeycloak,
   helpers,
 } from '@piveau/piveau-hub-ui-modules';
+import '@piveau/piveau-hub-ui-modules/styles';
 
 import '@fontsource-variable/inter';
 import '@fontsource-variable/space-grotesk';
@@ -32,7 +33,6 @@ import 'popper.js';
 import 'bootstrap';
 import 'leaflet/dist/leaflet.css';
 
-import '@piveau/piveau-hub-ui-modules/styles';
 
 import runtimeConfig from '../config/runtime-config';
 import { glueConfig as GLUE_CONFIG, i18n as messages } from '../config/user-config';
@@ -47,6 +47,8 @@ import { setupPiwik } from "./setup/piwik";
 import { setupSkeletor } from "./setup/vue-skeletor";
 import { setupHeaderFooter } from "./setup/setupHeaderFooter";
 import { setupPiveauHubUiModules } from "./setup/setupPiveauHubUiModules";
+import { setupFormKit } from "./setup/formkit";
+import keycloakPlugin from './services/keycloakService';
 
 
 const app = createApp(Appa)
@@ -60,12 +62,13 @@ setupSkeletor(app);
 setupMeta(app);
 setupHeaderFooter(app);
 setupPiveauHubUiModules(app, userConfig);
+setupFormKit(app);
 
 app.use(VueClickAway);
 // Vue.use(corsProxyService, env.api.vueAppCorsproxyApiUrl);
 
-app.use(corsProxyService, userConfig.api.vueAppCorsproxyApiUrl)
-app.use(bulkDownloadCorsProxyService, userConfig, userConfig.api.vueAppCorsproxyApiUrl);
+app.use(corsProxyService, userConfig.api.corsproxyApiUrl)
+app.use(bulkDownloadCorsProxyService, userConfig, userConfig.api.corsproxyApiUrl);
 
 app.use(store);
 const router = createPvRouter({
@@ -74,7 +77,6 @@ const router = createPvRouter({
   userConfig,
   keycloak: undefined,
 });
-router.beforeEach(helpers.createStickyLocale('de'));
 
 setupPiwik(app, router, userConfig)
 app.use(router);
@@ -94,8 +96,27 @@ app.component('SelectedFacetsOverview', SelectedFacetsOverview);
 
 app.config.globalProperties.i18n = i18nInstance;
 
-// await router.isReady();
-
-app.mount('#app');
-
-
+if (userConfig.authentication.useService) {
+  app.use(keycloakPlugin, {
+    config: {
+      rtp: userConfig.authentication.rtp,
+      ...userConfig.authentication.keycloak,
+    },
+    init: {
+      onLoad: 'check-sso',
+      silentCheckSsoRedirectUri: `${location.origin}/silent-check-sso.html`,
+      ...userConfig.authentication.keycloakInit,
+    },
+    onReady: () => {
+      console.log("Keycloak loaded");
+      app.mount('#app');
+    },
+    onInitError: (error: Error) => {
+      console.log("Error loading keycloak");
+      console.log(error);
+      app.mount('#app');
+    }
+  });
+} else {
+  app.mount('#app');
+}
