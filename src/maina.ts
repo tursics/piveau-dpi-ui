@@ -38,7 +38,6 @@ import runtimeConfig from '../config/runtime-config';
 import { glueConfig as GLUE_CONFIG, i18n as messages } from '../config/user-config';
 
 import VueClickAway from "vue3-click-away";
-import { createPvRouter } from "./setup/router";
 import { i18n } from "./setup/i18n";
 import { setupFontawesome } from "./setup/fontawesome";
 import { setupProgressbar } from "./setup/progressbar";
@@ -71,16 +70,6 @@ app.use(corsProxyService, userConfig.api.corsproxyApiUrl)
 app.use(bulkDownloadCorsProxyService, userConfig, userConfig.api.corsproxyApiUrl);
 
 app.use(store);
-const router = createPvRouter({
-  app,
-  host: window.location.host,
-  userConfig,
-  keycloak: undefined,
-});
-
-setupPiwik(app, router, userConfig)
-app.use(router);
-
 
 const i18nInstance = i18n({
   locale: userConfig.languages.locale,
@@ -104,16 +93,39 @@ if (userConfig.authentication.useService) {
     },
     init: {
       onLoad: 'check-sso',
-      silentCheckSsoRedirectUri: `${location.origin}/silent-check-sso.html`,
       ...userConfig.authentication.keycloakInit,
+      pkceMethod: 'S256',
+      flow: 'standard',
+      silentCheckSsoRedirectUri: `${location.origin}/silent-check-sso.html`,
+      responseMode: 'query',
+      checkLoginIframe: true,
     },
-    onReady: () => {
-      console.log("Keycloak loaded");
+    onReady: async () => {
+      console.log("Keycloak uloaded");
+      const { createPvRouter } = await import('./setup/router')
+      const router = createPvRouter({
+        app,
+        host: window.location.host,
+        userConfig,
+        keycloak: undefined,
+      });
+
+      setupPiwik(app, router, userConfig)
+      app.use(router);
       app.mount('#app');
     },
-    onInitError: (error: Error) => {
-      console.log("Error loading keycloak");
-      console.log(error);
+    onInitError: async (error: Error) => {
+      console.log("Keycloak dloaded");
+      const { createPvRouter } = await import('./setup/router')
+      const router = createPvRouter({
+        app,
+        host: window.location.host,
+        userConfig,
+        keycloak: undefined,
+      });
+
+      setupPiwik(app, router, userConfig)
+      app.use(router);
       app.mount('#app');
     }
   });

@@ -1,5 +1,13 @@
 // @ts-nocheck
 /* eslint-disable */
+
+// Allow usage of this.$keycloak in components
+declare module '@vue/runtime-core' {
+  interface ComponentCustomProperties  {
+    $keycloak: VueKeycloakInstance
+  }
+}
+
 import { reactive } from 'vue';
 import Keycloak from 'keycloak-js';
 import qs from 'qs';

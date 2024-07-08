@@ -37,7 +37,7 @@
         Put a footer here. Made with <span class="text-danger">♥</span> by <a href="https://www.piveau.eu" class="text-light">piveau</a>.
       </div> -->
     </div>
-    <dpi-menu v-if="isAuthenticated"></dpi-menu>
+    <DpiMenu v-if="isAuthenticated"></DpiMenu>
   </div>
 
 </template>
@@ -57,7 +57,8 @@ import {
   usePiwikSuspendFilter,
   head,
   useRuntimeEnv,
-  useRouteMetaBreadcrumbs
+  useRouteMetaBreadcrumbs,
+  DpiMenu,
 } from '@piveau/piveau-hub-ui-modules';
 import { useHead } from '@unhead/vue';
 // import { active } from '@unhead/vue'
@@ -66,7 +67,7 @@ export default defineComponent({
   name: 'app',
   components: {
     // CookieConsent,
-    // DpiMenu,
+    DpiMenu,
   },
   mixins: [
     usePiwikSuspendFilter,

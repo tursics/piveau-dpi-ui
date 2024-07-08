@@ -368,84 +368,84 @@ export function createPvRouter({ app, userConfig, keycloak, host }: { app: App, 
     routes,
   });
 
-  // if (GLUE_CONFIG.content?.dataProviderInterface?.useService) {
-  //   router.addRoute({
-  //     path: '/dpi/draft',
-  //     name: 'DataProviderInterface-Draft',
-  //     component: DraftsPage,
-  //     meta: {
-  //       requiresAuth: true,
-  //     }
-  //   }),
-  //     router.addRoute({
-  //       path: '/dpi/draft/:name.:format',
-  //       name: 'DataProviderInterface-LinkedData',
-  //       component: LinkedDataViewer,
-  //       props: true,
-  //       meta: {
-  //         requiresAuth: true,
-  //       }
-  //     }),
-  //     router.addRoute({
-  //       path: '/dpi/user/',
-  //       name: 'DataProviderInterface-UserProfile',
-  //       component: UserProfilePage,
-  //       meta: {
-  //         requiresAuth: true,
-  //       }
-  //     }),
-  //     router.addRoute({
-  //       path: '/dpi/user-catalogues',
-  //       name: 'DataProviderInterface-UserCatalogues',
-  //       component: UserCataloguesPage,
-  //       meta: {
-  //         requiresAuth: true,
-  //       }
-  //     }),
-  //     router.addRoute({
-  //       path: '/dpi/edit/:catalog/:property/:id',
-  //       name: "DataProviderInterface-Edit",
-  //       component: DataFetchingComponent,
-  //       props: true
-  //     }),
-  //     router.addRoute({
-  //         path: "/dpi",
-  //         name: "DataProviderInterface",
-  //         component: DataProviderInterface,
-  //         meta: {
-  //           requiresAuth: true,
-  //         },
-  //         children: [
-  //           {
-  //             path: ':property',
-  //             redirect: to => {
-  //               return { name: 'DataProviderInterface-Input', params: to.params }
-  //             },
-  //           },
-  //           {
-  //             path: ":property/overview",
-  //             name: "DataProviderInterface-Overview",
-  //             component: OverviewPage,
-  //             props: true
-  //           },
-  //           {
-  //             path: ":property/:page",
-  //             name: "DataProviderInterface-Input",
-  //             component: InputPage,
-  //             props: true,
-  //             children: [
-  //               {
-  //                 path: ":id",
-  //                 name: "DataProviderInterface-ID",
-  //                 component: InputPage,
-  //                 props: true,
-  //               },
-  //             ],
-  //           },
-  //         ]
-  //       },
-  //     );
-  // }
+  if (userConfig.content.dataProviderInterface.useService) {
+    router.addRoute({
+      path: '/dpi/draft',
+      name: 'DataProviderInterface-Draft',
+      component: DraftsPage,
+      meta: {
+        requiresAuth: true,
+      }
+    }),
+    router.addRoute({
+      path: '/dpi/draft/:name.:format',
+      name: 'DataProviderInterface-LinkedData',
+      component: LinkedDataViewer,
+      props: true,
+      meta: {
+        requiresAuth: true,
+      }
+    }),
+    router.addRoute({
+      path: '/dpi/user/',
+      name: 'DataProviderInterface-UserProfile',
+      component: UserProfilePage,
+      meta: {
+        requiresAuth: true,
+      }
+    }),
+    router.addRoute({
+      path: '/dpi/user-catalogues',
+      name: 'DataProviderInterface-UserCatalogues',
+      component: UserCataloguesPage,
+      meta: {
+        requiresAuth: true,
+      }
+    }),
+    router.addRoute({
+      path: '/dpi/edit/:catalog/:property/:id',
+      name: "DataProviderInterface-Edit",
+      component: DataFetchingComponent,
+      props: true
+    }),
+    router.addRoute({
+      path: "/dpi",
+      name: "DataProviderInterface",
+      component: DataProviderInterface,
+      meta: {
+        requiresAuth: true,
+      },
+      children: [
+        {
+          path: ":property",
+          name: "DataProviderInterface-Input",
+          component: InputPage,
+          props: true
+        },
+        // {
+        //   path: ":property/overview",
+        //   name: "DataProviderInterface-Overview",
+        //   component: OverviewPage,
+        //   props: true
+        // },
+        // {
+        //   path: ":property/:page",
+        //   name: "DataProviderInterface-Input",
+        //   component: InputPage,
+        //   props: true,
+        //   children: [
+        //     {
+        //       path: ":id",
+        //       name: "DataProviderInterface-ID",
+        //       component: InputPage,
+        //       props: true,
+        //     },
+        //   ],
+        // },
+      ]
+    });
+  }
+
 
   // router.beforeEach((to, from, next) => {
   //   // Hash mode backward-compatibility
