@@ -171,13 +171,13 @@ export default defineComponent({
     .suggested-dataset-card__title {
       color: $by-blue-60!important;
     }
+  }
 
-    .to-dataset {
-      background-color: #D4EDFC !important;
-      color: #0172AD !important;
-      -webkit-text-decoration: none !important;
-      text-decoration: none !important;
-    }
+  .to-dataset:hover {
+    background-color: #D4EDFC !important;
+    color: #0172AD !important;
+    -webkit-text-decoration: none !important;
+    text-decoration: none !important;
   }
 }
 </style>
