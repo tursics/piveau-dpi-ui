@@ -17,7 +17,31 @@
         @logout="logout"
       >
         <template #logo>
-          <a href="https://open.bydata.de"><img src="/static/bydata_logo_wordmark_medium.svg" alt="Open Bydata" class="odb-logo img-fluid"></a>
+          <router-link v-if="catalogId" class="odp-logo" :to="{ name: 'CatalogueNDetails' }">
+            <div>{{ catalogTitleLogoCased }}</div>
+            <div class="odp-logo--bydata">bydata</div>
+          </router-link>
+          <a v-else href="https://open.bydata.de"><img src="/static/bydata_logo_wordmark_medium.svg" alt="open.bydata" class="odb-logo img-fluid"></a>
+        </template>
+
+        <template v-if="catalogId" #nav-item="{ navItem }">
+          <router-link
+            v-if="navItem.to && navItem.show === true"
+            :to="navItem.href"
+            class="nav-link"
+            active-class="active"
+            exact-path
+          >
+            {{ navItem.title }}
+          </router-link>
+          <a
+            v-else-if="navItem.show === true"
+            :href="navItem.href"
+            :class="{ active: $route.path.includes(navItem.path) || navItem.path.includes($route.path)}"
+            class="nav-link"
+          >
+            {{ navItem.title }}
+          </a>
         </template>
       </piveau-header>
 
@@ -49,6 +73,7 @@ import { mapGetters, mapActions } from 'vuex';
 import { isNumber } from 'lodash';
 import { getSubdomainCatalogIdFromUrl } from './utils/utils';
 import { useRoute } from 'vue-router';
+import { useCatalogId } from './composables/useCatalogId';
 
 // import CookieConsent from '@deu/deu-cookie-consent';
 import '@deu/deu-cookie-consent/dist/deu-cookie-consent.css';
@@ -61,6 +86,7 @@ import {
   DpiMenu,
 } from '@piveau/piveau-hub-ui-modules';
 import { useHead } from '@unhead/vue';
+import { useLogoCase } from './composables/useLogoCase';
 // import { active } from '@unhead/vue'
 
 export default defineComponent({
@@ -173,6 +199,37 @@ export default defineComponent({
     handleFollowClick(url) {
       if (typeof this.$piwik?.resume === "function") this.$piwik.trackOutlink(url);
     },
+    menuItems(items) {
+      return this.catalogId
+        ? [
+          // Replace nav items with OC items
+          // see https://gitlab.fokus.fraunhofer.de/open-data-bayern/utilities/piveau-header-footer/-/blob/master/src/components/Header.vue?ref_type=heads
+          // todo: align with actual routes
+          // todo: ensure route-active class works properly in dev (http://localhost:8080/oc/sharing...) and prod (oc.bydata.de/sharing)
+          {
+            title: 'Startseite',
+            to: true,
+            href: { name: 'CatalogueNDetails' },
+            path: ['/cataloguesn'],
+            show: true,
+          },
+          {
+            title: 'Alle Datensätze',
+            to: true,
+            href: { name: 'CatalogueNDetailsDatasetsSearch' },
+            path: ['/oc/connecting'],
+            show: true,
+          },
+          {
+            title: 'Über diese Präsenz',
+            to: true,
+            href: { name: 'CatalogueNDetailsPresence' },
+            path: ['/oc/using'],
+            show: true,
+          },
+        ]
+        : items;
+    },
   },
   setup() {
     const route = useRoute();
@@ -237,8 +294,21 @@ export default defineComponent({
 
     useHead(theHead);
 
+    const catalogId = useCatalogId();
+    // augsburg -> Augsburg
+    // augsburg-land -> Augsburg-Land
+    const catalogTitleLogoCased = useLogoCase(catalogId)
+
+    const nearestRouteCatalogMeta = computed(() => route.matched.slice().reverse().find((r) => r.meta?.key)?.meta.key || '');
+    // const routerKey = computed(() => route.matched.reverse().find((r) => r.meta?.key)?.meta.key || route.fullPath);
+    const routerKey = computed(() => nearestRouteCatalogMeta.value || route.fullPath);
+
+
     return {
       metaDescription,
+      catalogId,
+      catalogTitleLogoCased,
+      routerKey,
     }
 
 
@@ -299,5 +369,26 @@ export default defineComponent({
 .app-snackbar {
   z-index: 9999;
   pointer-events: none;
+}
+
+.odp-logo {
+  width: 160px;
+  color: var(--blue-primary-blue-70, #0196D8);
+  font-family: "Space Grotesk Variable";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.25;
+
+  text-decoration: none;
+
+  &--bydata {
+    color: var(--blue-primary-blue-100-secondary, #003F6F);
+    font-family: "Space Grotesk Variable";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.25
+  }
 }
 </style>
