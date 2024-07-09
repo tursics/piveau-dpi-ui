@@ -38,7 +38,7 @@
       <section class="bayern-odp-article-page__section-container bayern-odp-article-page__section-container--four">
         <div class="bayern-odp-article-page__section bayern-odp-article-page__section--four">
           <div class="odb-ref">
-            <span>{{ catalogId }}.bydata ist Teil von</span>
+            <span>{{ catalogTitleLogoCased }}.bydata ist Teil von</span>
             <span>
               <img src="/static/bydata_logo_wordmark_medium.svg" alt="">
             </span>
@@ -59,6 +59,7 @@
   import { AppMarkdownContent } from '@piveau/piveau-hub-ui-modules'
   import PhCaretRight from '~icons/ph/caret-right';
   import PhArrowRight from '~icons/ph/arrow-right';
+import { useLogoCase } from '@/composables/useLogoCase';
 
   export default defineComponent({
     name: 'OdpAboutPage',
@@ -100,6 +101,8 @@
       e.target.style.display = 'none'
     }
 
+    const catalogTitleLogoCased = useLogoCase(catalogId)
+
     return {
       isReady,
       catalogId,
@@ -110,6 +113,7 @@
       description,
       contact,
       handleCatalogImgError,
+      catalogTitleLogoCased,
     }
   },
   });
