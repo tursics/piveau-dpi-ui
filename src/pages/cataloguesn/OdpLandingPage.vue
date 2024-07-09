@@ -52,13 +52,15 @@
       </div>
     </section>
 
-    <section v-if="!disableViz" class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--two">
+    <section :key="debouncedWindowWidth" v-if="!disableViz" class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--two">
       <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--two bg-by-neutral-10">
-        <div v-for="(chart) in visualisationSelection" :key="chart" class="dataviz-mock">
-          <EchartBevoelkerung :data="visualisationData[chart]" v-if="chart === 'Bevoelkerung'" class="w-100 h-100" />
-          <EchartMobile :data="visualisationData[chart]" v-if="chart === 'Mobilfunk'" class="w-100 h-100" />
-          <EchartEnergie :data="visualisationData[chart]" v-if="chart === 'Energie'" class="w-100 h-100" />
-          <EchartKfz :data="visualisationData[chart]" v-if="chart === 'KFZ'" class="w-100 h-100" />
+        <div class="viz-container">
+          <template v-for="(chart) in visualisationSelection">
+            <EchartBevoelkerung :key="chart" class="dataviz-mock dataviz-mock--bevoelkerung" :data="visualisationData[chart]" v-if="chart === 'Bevoelkerung'" />
+            <EchartMobile :key="chart" class="dataviz-mock dataviz-mock--mobile" :data="visualisationData[chart]" v-if="chart === 'Mobilfunk'" />
+            <EchartEnergie :key="chart" class="dataviz-mock dataviz-mock--energie" :data="visualisationData[chart]" v-if="chart === 'Energie'" />
+            <EchartKfz :key="chart" class="dataviz-mock dataviz-mock--kfz" :data="visualisationData[chart]" v-if="chart === 'KFZ'" />
+          </template>
         </div>
       </div>
     </section>
@@ -90,7 +92,7 @@
     <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--four">
       <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--four">
         <div class="odb-ref">
-          <span>{{ catalogId }}.bydata ist Teil von</span>
+          <span>{{ catalogTitleLogoCased }}.bydata ist Teil von</span>
           <span>
             <img src="/static/bydata_logo_wordmark_medium.svg" alt="">
           </span>
@@ -115,6 +117,8 @@ import EchartEnergie from '@/components/echarts/EchartEnergie.vue'
 import EchartBevoelkerung from '@/components/echarts/EchartBevoelkerung.vue'
 import EchartKfz from '@/components/echarts/EchartKfz.vue'
 import EchartMobile from '@/components/echarts/EchartMobile.vue'
+import { useLogoCase } from '@/composables/useLogoCase';
+import { useDebounce, useWindowSize } from '@vueuse/core';
 
 export default defineComponent({
   name: 'OdpLandingPage',
@@ -318,6 +322,12 @@ export default defineComponent({
       !visualisationData.value
     )
 
+    const catalogTitleLogoCased = useLogoCase(catalogId)
+
+    // Debounced window size change handling to re-render the charts
+    const { width } = useWindowSize()
+    const debouncedWindowWidth = useDebounce(width, 300)
+
     return {
       catalog,
       catalogTitle,
@@ -331,6 +341,8 @@ export default defineComponent({
       disableViz,
       visualisationSelection,
       visualisationData,
+      catalogTitleLogoCased,
+      debouncedWindowWidth,
     }
   }
 });
@@ -444,7 +456,7 @@ export default defineComponent({
       flex-direction: column;
       flex: none;
       flex-shrink: 0;
-      overflow: scroll;
+      overflow-x: auto;
 
       @include media-breakpoint-up(sm) {
         flex-direction: row;
@@ -489,6 +501,7 @@ export default defineComponent({
   .presence-icon {
     width: 64px;
     height: 64px;
+    object-fit: contain;
   }
 
   .additional-datasets-cards {
@@ -603,6 +616,22 @@ export default defineComponent({
     }
   }
 
+  .viz-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 1280px;
+    width: 100%;
+    flex: 1 0 0;
+
+    @include media-breakpoint-up(sm) {
+      flex-direction: row;
+      width: 1280px;
+      min-width: 1280px;
+      gap: 1.5rem;
+    }
+  }
+
   .dataviz {
     width: 296px;
     height: 360px;
@@ -611,12 +640,13 @@ export default defineComponent({
   }
 
   .dataviz-mock {
+    flex: 0 1 auto;
     display: grid;
     place-items: center;
-    width: 296px;
-    height: 360px;
+    width: 100%;
+    height: 380px;
     min-width: 296px;
-    min-height: 360px;
+    min-height: 380px;
     border-radius: var(--Border-Radius, 8px);
     background: #FFF;
     padding: 1rem;
@@ -627,10 +657,33 @@ export default defineComponent({
     }
 
     @include media-breakpoint-up(sm) {
-      width: 360px;
-      height: 360px;
-      min-width: 360px;
-      min-height: 360px;
+      flex-shrink: 0;
+      flex-grow: 0;
+      flex-basis: 360px;
+    }
+
+    &--kfz {
+      @include media-breakpoint-up(sm) {
+        flex-basis: 367px;
+      }
+    }
+
+    &--mobile {
+      @include media-breakpoint-up(sm) {
+        flex-basis: 360px;
+      }
+    }
+
+    &--energie {
+      @include media-breakpoint-up(sm) {
+        flex-basis: 437px;
+      }
+    }
+
+    &--bevoelkerung {
+      @include media-breakpoint-up(sm) {
+        width: 376px;
+      }
     }
   }
 }
