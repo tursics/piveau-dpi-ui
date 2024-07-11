@@ -48,7 +48,7 @@
 
       <router-view
           class="content"
-          :key="`${routerKey}`"
+          :key="`${$route.fullPath}`"
       />
 
       <piveau-footer
@@ -82,7 +82,6 @@ import {
   usePiwikSuspendFilter,
 } from '@piveau/piveau-hub-ui-modules';
 import { useCatalogId } from './composables/useCatalogId';
-import { useRoute } from 'vue-router/composables';
 
 export default {
   name: 'app',
@@ -246,21 +245,15 @@ export default {
     },
   },
   setup() {
-    const route = useRoute();
     const catalogId = useCatalogId();
     // augsburg -> Augsburg
     // augsburg-land -> Augsburg-Land
     const catalogTitleLogoCased = computed(() => {
       return catalogId.value.split('-').map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join('-')
     });
-
-    const nearestRouteCatalogMeta = computed(() => route.matched.slice().reverse().find((r) => r.meta?.key)?.meta.key || '');
-    // const routerKey = computed(() => route.matched.reverse().find((r) => r.meta?.key)?.meta.key || route.fullPath);
-    const routerKey = computed(() => nearestRouteCatalogMeta.value || route.fullPath);
     return {
       catalogId,
       catalogTitleLogoCased,
-      routerKey,
     }
   }
 };
