@@ -16,7 +16,7 @@
           <div v-if="!useFallbackHero && !!assets.icon">
             <img class="presence-icon" :src="assets.icon" :alt="`${catalogTitle} Wappen`" @error="handleImgError">
           </div>
-          <h1 class="by-heading-2 text-by-blue-100 mt-4 mb-0">Entdecke<br/>{{ catalogTitle }}<br/>by data</h1>
+          <h1 class="bayern-odp-landing-page__title by-heading-2 text-by-blue-100 mt-4 mb-0">Entdecke<br/>{{ catalogTitle }}<br/>by data</h1>
         </div>
         <span class="hero-description by-copy-large-regular">Hier finden Datenbegeisterte freie Datensätze und weitere Informationen zu diesem Datenbereitsteller.</span>
         <router-link :to="{ name: 'CatalogueNDetailsDatasetsSearch'}" class="by-btn-primary-large-light link-to-dataset">Datensätze durchsuchen <PhCaretRight class="ml-2" /></router-link>
@@ -369,6 +369,10 @@ export default defineComponent({
   flex-direction: column;
   align-items: flex-start;
   background: #fff;
+
+  &__title {
+    max-width: 560px;
+  }
 
   &__section-container {
     width: 100%;
