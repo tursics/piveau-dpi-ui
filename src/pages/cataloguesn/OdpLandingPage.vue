@@ -179,7 +179,7 @@ export default defineComponent({
     // Image data
     const assets = computed(() => ({
       icon: catalog?.value?.result?.catalogueFavIcon?.[0] || undefined,
-      hero: catalog?.value?.result?.catalogueProfile?.[0] || undefined,
+      hero: catalog?.value?.result?.catalogueBackground?.[0] || undefined,
     }))
 
     // Data visualization
