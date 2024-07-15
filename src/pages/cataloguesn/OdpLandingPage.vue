@@ -188,7 +188,10 @@ export default defineComponent({
     const visualisationSelection = computed(() =>
       forceMockViz
         ? ['Mobilfunk', 'Energie']
-        : (catalog?.value?.result?.visualisation_selection?.filter(byChartTypeOnly) || [])
+        : (catalog?.value?.result?.visualisation_selection?.filter(byChartTypeOnly).sort((a: any, b: any) => {
+          const order = ['KFZ', 'Mobilfunk', 'Energie', 'Bevoelkerung']
+          return order.indexOf(a) - order.indexOf(b)
+        }) || [])
       )
     const visualisationData = computed(() =>
     forceMockViz
