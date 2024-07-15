@@ -88,21 +88,6 @@
         </div>
       </div>
     </section>
-
-    <section class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--four">
-      <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--four">
-        <div class="odb-ref">
-          <span>{{ catalogTitleLogoCased }}.bydata ist Teil von</span>
-          <span>
-            <img src="/static/bydata_logo_wordmark_medium.svg" alt="">
-          </span>
-          <a href="https://open.bydata.de/datasets" class="by-link-light d-flex flex-row" target="_blank">
-            <span>Alle offenen Daten Bayerns entdecken</span>
-            <PhArrowRight class="ml-2" />
-          </a>
-        </div>
-      </div>
-    </section>
   </div>
 </template>
 

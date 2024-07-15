@@ -51,6 +51,19 @@
           :key="`${$route.fullPath}`"
       />
 
+      <section v-if="catalogId" class="odp-ref-container">
+        <div class="odp-ref-content">
+          <span>{{ catalogTitleLogoCased }}.bydata ist Teil von</span>
+          <span>
+            <img src="/static/bydata_logo_wordmark_medium.svg" alt="">
+          </span>
+          <a href="https://open.bydata.de/datasets" class="by-link-light d-flex flex-row" target="_blank">
+            <span>Alle offenen Daten Bayerns entdecken</span>
+            <PhArrowRight class="ml-2" />
+          </a>
+        </div>
+      </section>
+
       <piveau-footer
         :enable-authentication="authEnabled"
         :authenticated="isAuthenticated"
@@ -73,6 +86,7 @@ import { computed } from 'vue';
 import { mapGetters, mapActions } from 'vuex';
 import { isNumber } from 'lodash';
 import { getSubdomainCatalogIdFromUrl } from './utils/utils';
+import PhArrowRight from '~icons/ph/arrow-right';
 
 
 // import CookieConsent from '@deu/deu-cookie-consent';
@@ -88,6 +102,7 @@ export default {
   components: {
     // CookieConsent,
     DpiMenu,
+    PhArrowRight,
   },
   mixins: [
     usePiwikSuspendFilter,
@@ -332,6 +347,28 @@ export default {
     font-style: normal;
     font-weight: 700;
     line-height: 1.25
+  }
+}
+
+.odp-ref-container {
+  display: grid;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  background-color: #FFFFFF;
+  width: 100%;
+  place-items: center;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  overflow: hidden;
+
+  .odp-ref-content {
+    display: flex;
+    max-width: 1280px;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    align-self: stretch;
   }
 }
 </style>
