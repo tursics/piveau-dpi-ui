@@ -315,7 +315,7 @@ export default {
 }
 
 .odp-logo {
-  width: 160px;
+  padding-right: .5rem;
   color: var(--blue-primary-blue-70, #0196D8);
   font-family: "Space Grotesk Variable";
   font-size: 20px;
