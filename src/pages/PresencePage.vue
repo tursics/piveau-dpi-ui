@@ -68,7 +68,6 @@ export default defineComponent({
       }),
     }
     const encodedParams = new URLSearchParams(params).toString();
-    console.log('encodedParams', encodedParams)
 
     const { data: datasets } = useSafeAxiosFetch(z.any(), `${baseUrl}${maybeTrailingSlash}/search?${encodedParams}`);
 
