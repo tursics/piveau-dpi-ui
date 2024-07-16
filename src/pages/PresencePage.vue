@@ -64,7 +64,7 @@ export default defineComponent({
       dataServices: 'false',
       includes: 'id,title.de,description.de,languages,modified,issued,catalog.id,catalog.title,catalog.country.id,distributions.id,distributions.format.label,distributions.format.id,distributions.license,categories.label,publisher',
       facets: JSON.stringify({
-        superCatalog: [catalogId],
+        open_data_presence: [`${catalogId}.bydata`],
       }),
     }
     const encodedParams = new URLSearchParams(params).toString();
