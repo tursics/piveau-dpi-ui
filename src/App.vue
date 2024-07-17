@@ -13,7 +13,6 @@
         :enable-authentication="authEnabled"
         :authenticated="isAuthenticated"
         :nav-items-hook="menuItems"
-        disable-init-locale
         @login="login"
         @logout="logout"
       >
