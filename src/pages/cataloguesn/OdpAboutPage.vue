@@ -19,7 +19,7 @@
             <div class="bayern-odp-article-page__body">
               <div class="mt-5 font-weight-bold by-heading-5">
                 <div>Fragen zu dieser open-bydata-Präsenz?</div>
-                <div>Interesse an weiteren Daten aus {{ catalog.result.title.de }}?</div>
+                <div>Interesse an weiteren Daten?</div>
               </div>
               <div class="mt-3" v-if="contact">
                   <p class="font-weight-bold">{{ contact.name }}</p>
