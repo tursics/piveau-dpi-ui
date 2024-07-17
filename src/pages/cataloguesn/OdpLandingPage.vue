@@ -155,7 +155,9 @@ export default defineComponent({
         id: ds.id || '',
         title: ds.title?.de || '',
         description: ds.description?.de || '',
-        catalog: catalogTitle.value || '',
+        catalog: typeof ds.publisher === 'string'
+          ? ds.publisher
+          : ds.publisher?.name?.de || ds.publisher?.name || '',
         // eslint-disable-next-line @typescript-eslint/no-explicit-any
         formats: [...new Set(ds.distributions?.map((dist: any) => dist?.format?.label || null).filter(Boolean)),]
       }
@@ -331,6 +333,7 @@ export default defineComponent({
       visualisationData,
       catalogTitleLogoCased,
       debouncedWindowWidth,
+      interestingDatasets,
     }
   }
 });
