@@ -21,14 +21,14 @@
                 <div>Fragen zu dieser open-bydata-Präsenz?</div>
                 <div>Interesse an weiteren Daten aus {{ catalog.result.title.de }}?</div>
               </div>
-              <div class="mt-3">
+              <div class="mt-3" v-if="contact">
                   <p class="font-weight-bold">{{ contact.name }}</p>
-                  <p>
-                      {{ contact.address.street }}<br/>
-                      {{ contact.address.postalCode }} {{ contact.address.locality }}<br/>
-                      {{ contact.address.email }}<br/>
+                  <p v-if="contact.address">
+                      <span v-if="contact.address.street">{{ contact.address.street }}<br/></span>
+                      <span v-if="contact.address.postalCode && contact.address.locality">{{ contact.address.postalCode }} {{ contact.address.locality }}<br/></span>
+                      <span v-if="contact.address.email"><a :href="`mailto:${contact.address.email}`">{{ contact.address.email }}</a></span>
                   </p>
-                  <p><a :href="contact.homepage">{{ contact.homepage }}</a></p>
+                  <p v-if="contact.homepage"><a :href="contact.homepage">{{ contact.homepage }}</a></p>
               </div>
             </div>
           </div>
@@ -70,13 +70,16 @@ import { useLogoCase } from '@/composables/useLogoCase';
     const pageTitle = computed(() => `${catalog?.value?.result?.publisher?.name || catalog?.value?.result?.title?.de || catalogId}`)
     const imageUrl = computed(() => catalog?.value?.result?.catalogueProfile?.[0] || undefined)
     const description = computed(() => catalog?.value?.result?.description?.de || catalog?.value?.result?.description?.en || undefined)
+    const publisher = computed(() => catalog?.value?.result?.publisher || undefined)
     const contact = computed(() => ({
       name: pageTitle.value,
       address: {
-        street: catalog?.value?.result?.publisher?.address?.street || undefined,
-        postalCode: catalog?.value?.result?.publisher?.address?.postalCode || undefined,
-        locality: catalog?.value?.result?.publisher?.address?.locality || undefined,
-        email: catalog?.value?.result?.publisher?.email || undefined,
+        street: publisher.value?.address?.street || undefined,
+        postalCode: publisher.value?.address?.postalCode || undefined,
+        locality: publisher.value?.address?.locality || undefined,
+        email: publisher.value.email.startsWith("mailto:")
+          ? publisher.value.email.slice(7)
+          : publisher.value.email
       },
       homepage: catalog?.value?.result?.publisher?.homepage || undefined,
     }))
