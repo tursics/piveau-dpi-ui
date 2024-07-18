@@ -41,8 +41,13 @@ export default defineComponent({
       error: errorInterestingDatasets
     } = useAsyncState(async () => {
       return Promise.all(interestingDatasetIds.value.map(async (id: string) => {
-        const response = await axios.get(`${baseUrl}${maybeTrailingSlash}datasets/${id}`)
-        return response.data?.result
+        try {
+          const response = await axios.get(`${baseUrl}${maybeTrailingSlash}datasets/${id}`)
+          return response.data?.result
+        } catch (ex) {
+          console.error(ex)
+          return false
+        }
       }))
     }, undefined, {
       immediate: false,
@@ -76,7 +81,7 @@ export default defineComponent({
     })
 
     const resolvedInterestingDatasets = computed(() => {
-      return [...interestingDatasets.value || [], ...interestingDatasetsFallback.value || []].splice(0, 3)
+      return [...interestingDatasets.value?.filter(Boolean) || [], ...interestingDatasetsFallback.value?.filter(Boolean) || []].splice(0, 3)
     })
 
     const isReady = computed(() => !!catalog.value && !!resolvedInterestingDatasets.value)
@@ -89,6 +94,13 @@ export default defineComponent({
       errorCatalog,
       errorInterestingDatasets,
     })
+
+    return {
+      interestingDatasetIds,
+      interestingDatasets,
+      interestingDatasetsFallback,
+      resolvedInterestingDatasets,
+    }
   }
 })
 
