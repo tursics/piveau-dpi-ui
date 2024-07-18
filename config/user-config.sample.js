@@ -25,7 +25,7 @@ const glueConfig = {
     // similarityBaseUrl: 'https://ppe.data.europa.eu/api/similarities/',
     // similarityBaseUrl: 'https://piveau-metrics-dataset-similarities-data-europa-eu.apps.osc.fokus.fraunhofer.de/',
 
-   
+
     similarityServiceName: 'similarity',
 
     fileUploadUrl: 'https://data.europa.eu/api/hub/store/',
@@ -241,7 +241,7 @@ const glueConfig = {
         isVisible: false,
       },
       relatedResources: {
-        isVisible: false,
+        isVisible: true,
       },
       bulkDownload: {
         buttonPosition: "top",
