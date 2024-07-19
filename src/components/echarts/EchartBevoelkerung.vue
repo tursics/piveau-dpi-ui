@@ -111,7 +111,7 @@ export default defineComponent({
         {
           text: 'Zum gesamten Datensatz {svg|}',
           bottom: 20,
-          right: 50,
+          right: 20,
           overflow: 'truncate', // Use 'truncate' to handle overflow
           ellipsis: '...',
           textStyle: {
@@ -131,10 +131,11 @@ export default defineComponent({
         grid: {
           show: true,
           backgroundColor: '#FAFAFB',
+          left: 70,
           right: '3%',
           top: 60,
           bottom: 60,
-          left: 60,
+
           containLabel: true
         },
         tooltip: {

@@ -98,7 +98,7 @@ export default defineComponent({
         {
           text: 'Zum gesamten Datensatz {svg|}',
           bottom: 20,
-          right: 50,
+          right: 20,
           overflow: 'truncate', // Use 'truncate' to handle overflow
           ellipsis: '...',
           textStyle: {

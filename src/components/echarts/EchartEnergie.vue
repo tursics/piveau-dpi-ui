@@ -126,7 +126,7 @@ export default defineComponent({
         {
           text: 'Zum gesamten Datensatz {svg|}',
           bottom: 20,
-          right: 50,
+          right: 20,
           overflow: 'truncate', // Use 'truncate' to handle overflow
           ellipsis: '...',
           textStyle: {
@@ -147,10 +147,10 @@ export default defineComponent({
 
         grid: {
           backgroundColor: '#FAFAFB',
-          right: '5%',
+          left: 100,
+          right: '3%',
           top: 60,
           bottom: 70,
-          width: '60%',
           show: true // Set background color for the data canvas
         },
         yAxis: {
