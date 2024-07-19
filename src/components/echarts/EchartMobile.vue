@@ -102,16 +102,10 @@ export default defineComponent({
             fontSize: 11,
             rich: {
               ccby: {
-                color: 'FAFAFB',
-                fontWeight: 10,
                 link: 'https://creativecommons.org/licenses/by/4.0/',
-                fontSize: 11
               },
               mig: {
-                color: 'FAFAFB',
-                fontWeight: 10,
                 link: 'https://creativecommons.org/licenses/by/4.0/',
-                fontSize: 11
               }
             }
           },
@@ -148,6 +142,8 @@ export default defineComponent({
           text: 'Zum gesamten Datensatz {svg|}',
           bottom: '5%',
           right: 50,
+          overflow: 'truncate', // Use 'truncate' to handle overflow
+          ellipsis: '...',
           textStyle: {
             color: '#0172AD', fontSize: text_size,
             rich: {

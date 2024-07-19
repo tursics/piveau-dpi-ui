@@ -1,6 +1,5 @@
 <template>
   <div id="echartKfz">
-
   </div>
 </template>
 
@@ -48,15 +47,10 @@ export default defineComponent({
             fontSize: 12,
             rich: {
               ccby: {
-                color: '#687178',
                 link: 'https://creativecommons.org/licenses/by/4.0/',
-                fontSize: 12
               },
               bls: {
-                color: '#687178',
-                fontWeight: 10,
                 link: 'https://creativecommons.org/licenses/by/4.0/',
-                fontSize: 12
               }
             }
           },
@@ -105,6 +99,8 @@ export default defineComponent({
           text: 'Zum gesamten Datensatz {svg|}',
           bottom: 20,
           right: 50,
+          overflow: 'truncate', // Use 'truncate' to handle overflow
+          ellipsis: '...',
           textStyle: {
             color: '#0172AD', fontSize: text_size,
             rich: {

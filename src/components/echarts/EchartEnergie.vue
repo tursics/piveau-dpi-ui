@@ -61,7 +61,7 @@ export default defineComponent({
         },
 
         {
-          text: '{ccby|CC BY} – {blu|Bayerisches Landesamt für Umwelt, www.lfu.bayern.de}',
+          text: '{ccby|CC BY}{blu|– Bayerisches Landesamt für Umwelt, www.lfu.bayern.de}',
           top: 25,
           left: '3%',
           textStyle: {
@@ -71,18 +71,10 @@ export default defineComponent({
             ellipsis: '...',
             rich: {
               ccby: {
-                color: '#687178',
-                textDecoration: 'underline',
-                fontWeight: 10,
                 link: 'https://creativecommons.org/licenses/by',
-                fontSize: 12
               },
               blu: {
-                color: '#687178',
-                textDecoration: 'underline',
-                fontWeight: 10,
                 link: 'https://creativecommons.org/licenses/by',
-                fontSize: 12
               }
             }
           },
@@ -135,6 +127,8 @@ export default defineComponent({
           text: 'Zum gesamten Datensatz {svg|}',
           bottom: 20,
           right: 50,
+          overflow: 'truncate', // Use 'truncate' to handle overflow
+          ellipsis: '...',
           textStyle: {
             color: '#0172AD', fontSize: text_size,
             rich: {
