@@ -87,18 +87,34 @@ export default defineComponent({
     const option = {
       textStyle: { fontFamily: font_family },
       title: [{
-        text: 'Mobilfunknetzabdeckung'
+        text: 'Mobilfunknetzabdeckung',
+        left: '3%',
       },
+
       {
-        subtext: 'CC BY – MIG, BMDV. Datenstand 01.07.2022',
-        top: 15,
-        subtextStyle: { color: '#687178', fontSize: 12 }
+        text: '{ccby|CC BY} – MIG, BMDV. Datenstand 01.07.2024',
+        top: 25,
+        left: '3%',
+        textStyle: {
+          color: '#687178',
+          fontSize: 11,
+          rich: {
+            ccby: {
+              color: '#0172AD',
+              textDecoration: 'underline',
+              fontWeight: 10,
+              link: 'https://creativecommons.org/licenses/by',
+              fontSize: 11
+            }
+          }
+        },
+        link: 'https://creativecommons.org/licenses/by'
       },
       //KPIs
       {
         text: data['5G'].toLocaleString() + '%',
         subtext: '5G',
-        top: 50,
+        top: header_size * 4,
         left: '3%',
         textStyle: { color: colors[0], fontSize: header_size },
         subtextStyle: { color: colors[0], fontSize: text_size }
@@ -106,7 +122,7 @@ export default defineComponent({
       {
         text: data['4G'].toLocaleString() + '%',
         subtext: '4G',
-        top: 120,
+        top: header_size * 7,
         left: '3%',
         textStyle: { color: colors[1], fontSize: header_size },
         subtextStyle: { color: colors[1], fontSize: text_size }
@@ -114,7 +130,7 @@ export default defineComponent({
       {
         text: data['2G'].toLocaleString() + '%',
         subtext: '2G',
-        top: 190,
+        top: header_size * 10,
         left: '3%',
         textStyle: { color: colors[2], fontSize: header_size },
         subtextStyle: { color: colors[2], fontSize: text_size }
@@ -123,8 +139,8 @@ export default defineComponent({
       //Link
       {
         text: 'Zum gesamten Datensatz {svg|}',
-        bottom: '5%',
-        right: '16%',
+        bottom: '12%',
+        right: '15%',
         textStyle: {
           color: '#0172AD', fontSize: text_size,
           rich: {
@@ -150,9 +166,9 @@ export default defineComponent({
         {
           type: 'gauge',
           startAngle: 90,
-          endAngle: -270,
+          endAngle: -261.5, //270 or -261.5
           center: ['61%', '50%'],
-          radius: '64%',//120,
+          radius: '60%',//120,
           pointer: {
             show: false
           },
@@ -160,7 +176,7 @@ export default defineComponent({
             show: true,
             overlap: false,
             roundCap: true,
-            clip: false,
+            clip: true,
             itemStyle: {
               borderWidth: 1
             }
@@ -188,8 +204,9 @@ export default defineComponent({
             show: true,
             color: '#FAFAFB',
             backgroundColor: 'FAFAFB',
+            top: 60,
             width: '200%',//244,
-            height: 244,
+            height: '70%',
             offsetCenter: [0, 0]
           },
           backgroundColor: '#FAFAFB',

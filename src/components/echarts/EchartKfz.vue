@@ -29,15 +29,34 @@ export default defineComponent({
 
     var option = {
       textStyle: { fontFamily: font_family },
+
       title: [{
         text: 'Kraftfahrzeuge nach Antriebsart',
+        left: '3%',
         textStyle: { fontSize: header_size }
       },
+
       {
-        subtext: 'CC BY 4.0 – Bayerisches Landesamt für Statistik',
-        top: 18,
-        subtextStyle: { color: '#687178', fontSize: 12 }
+        text: '{ccby|CC BY 4.0} – Bayerisches Landesamt für Statistik',
+        top: 25,
+        left: '3%',
+        textStyle: {
+          color: '#687178',
+          fontSize: 11,
+          rich: {
+            ccby: {
+              color: '#0172AD',
+              textDecoration: 'underline',
+              fontWeight: 10,
+              link: 'https://creativecommons.org/licenses/by/4.0/',
+              fontSize: 11
+            }
+          }
+
+        },
+        link: 'https://creativecommons.org/licenses/by/4.0/'
       },
+
       //KPIs
       {
         text: data['Anteil']['Benzin'].toLocaleString() + '%',
@@ -78,8 +97,8 @@ export default defineComponent({
       //Link
       {
         text: 'Zum gesamten Datensatz {svg|}',
-        bottom: '5%',
-        right: '12%',
+        top: '75%',
+        right: '12.5%',
         textStyle: {
           color: '#0172AD', fontSize: text_size,
           rich: {
@@ -91,7 +110,7 @@ export default defineComponent({
             }
           }
         },
-        link: 'https://open.bydata.de/datasets?query=kraftfahrzeugbestand&locale=de&catalog=lfstat&page=1&limit=10&categories=TRAN'
+        link: data['link']
       }
       ],
 
@@ -103,10 +122,10 @@ export default defineComponent({
       grid: {
         backgroundColor: '#FAFAFB',
         show: true,
-        right: '4%',
-        top: 70,
-        height: 224,
-        width: '75%',//240,
+        right: '5%',
+        top: 60,
+        height: '60%',
+        width: '70%',
         containLabel: true
       },
       xAxis: {
