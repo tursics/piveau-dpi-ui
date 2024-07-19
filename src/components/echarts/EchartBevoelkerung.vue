@@ -37,7 +37,7 @@ export default defineComponent({
         if (dataValue >= 0) {
           return '+' + dataValue;
         } else {
-          return '-' + dataValue;
+          return dataValue;
         }
       }
 
