@@ -94,7 +94,7 @@ export default defineComponent({
         },
 
         {
-          text: '{ccby|CC BY} – MIG, BMDV. Datenstand 01.07.2024',
+          text: '{ccby|CC BY} – {mig|MIG, BMDV. Datenstand 01.07.2024}',
           top: 25,
           left: '3%',
           textStyle: {
@@ -102,15 +102,20 @@ export default defineComponent({
             fontSize: 11,
             rich: {
               ccby: {
-                color: '#0172AD',
-                textDecoration: 'underline',
+                color: 'FAFAFB',
                 fontWeight: 10,
-                link: 'https://creativecommons.org/licenses/by',
+                link: 'https://creativecommons.org/licenses/by/4.0/',
+                fontSize: 11
+              },
+              mig: {
+                color: 'FAFAFB',
+                fontWeight: 10,
+                link: 'https://creativecommons.org/licenses/by/4.0/',
                 fontSize: 11
               }
             }
           },
-          link: 'https://creativecommons.org/licenses/by'
+          link: 'https://creativecommons.org/licenses/by/4.0/'
         },
         //KPIs
         {
@@ -141,8 +146,8 @@ export default defineComponent({
         //Link
         {
           text: 'Zum gesamten Datensatz {svg|}',
-          bottom: '12%',
-          right: '15%',
+          bottom: '5%',
+          right: 50,
           textStyle: {
             color: '#0172AD', fontSize: text_size,
             rich: {
@@ -166,9 +171,9 @@ export default defineComponent({
         },
         series: [
           {
-            type: 'gauge',
+            type: 'gauge', // https://echarts.apache.org/en/option.html#series-gauge.type
             startAngle: 90,
-            endAngle: -261.5, //270 or -261.5
+            endAngle: -270, //270 or -261.5
             center: ['61%', '50%'],
             radius: '60%',//120,
             pointer: {
@@ -177,8 +182,8 @@ export default defineComponent({
             progress: {
               show: true,
               overlap: false,
-              roundCap: true,
-              clip: true,
+              roundCap: false,
+              clip: false,
               itemStyle: {
                 borderWidth: 1
               }
@@ -206,9 +211,11 @@ export default defineComponent({
               show: true,
               color: '#FAFAFB',
               backgroundColor: 'FAFAFB',
-              top: 60,
+              top: 0,
               width: '200%',//244,
-              height: '70%',
+              height: '200%',
+              borderWidth: 1, // Add border width to ensure the edges are visible
+
               offsetCenter: [0, 0]
             },
             backgroundColor: '#FAFAFB',

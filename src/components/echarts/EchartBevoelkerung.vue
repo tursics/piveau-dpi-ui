@@ -73,25 +73,27 @@ export default defineComponent({
           textStyle: { fontSize: header_size }
         },
         {
-          text: '{ccby|CC BY 4.0} – Bayerisches Landesamt für Statistik',
+          text: '{ccby|CC BY 4.0} – {bls|Bayerisches Landesamt für Statistik}',
           top: 25,
           left: '3%',
           textStyle: {
             color: '#687178',
-            fontSize: 11,
+            fontSize: 12,
             rich: {
-              datenstand: {
-                text: datenstand,
-              },
               ccby: {
-                color: '#0172AD',
+                color: '#687178',
                 textDecoration: 'underline',
                 fontWeight: 10,
                 link: 'https://creativecommons.org/licenses/by/4.0/',
-                fontSize: 11
+                fontSize: 12
+              },
+              bls: {
+                color: '#687178',
+                fontWeight: 10,
+                link: 'https://creativecommons.org/licenses/by/4.0/',
+                fontSize: 12
               }
             }
-
           },
           link: 'https://creativecommons.org/licenses/by/4.0/'
         },
@@ -115,8 +117,8 @@ export default defineComponent({
         //Link
         {
           text: 'Zum gesamten Datensatz {svg|}',
-          bottom: '12%',
-          right: '15%',
+          bottom: 20,
+          right: 50,
           textStyle: {
             color: '#0172AD', fontSize: text_size,
             rich: {
@@ -134,9 +136,9 @@ export default defineComponent({
         grid: {
           show: true,
           backgroundColor: '#FAFAFB',
-          right: '5%',
-          top: '15%',
-          height: '60%',
+          right: '3%',
+          top: 60,
+          bottom: 60,
           width: '75%',
           containLabel: true
         },

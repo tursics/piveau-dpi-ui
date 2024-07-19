@@ -61,21 +61,28 @@ export default defineComponent({
         },
 
         {
-          text: '{ccby|CC BY} – Bayerisches Landesamt für Umwelt, www.ifu.bayern.de',
+          text: '{ccby|CC BY} – {blu|Bayerisches Landesamt für Umwelt, www.lfu.bayern.de}',
           top: 25,
           left: '3%',
           textStyle: {
             color: '#687178',
-            fontSize: 11,
+            fontSize: 12,
             overflow: 'truncate',
             ellipsis: '...',
             rich: {
               ccby: {
-                color: '#0172AD',
+                color: '#687178',
                 textDecoration: 'underline',
                 fontWeight: 10,
                 link: 'https://creativecommons.org/licenses/by',
-                fontSize: 11
+                fontSize: 12
+              },
+              blu: {
+                color: '#687178',
+                textDecoration: 'underline',
+                fontWeight: 10,
+                link: 'https://creativecommons.org/licenses/by',
+                fontSize: 12
               }
             }
           },
@@ -126,8 +133,8 @@ export default defineComponent({
         //Link
         {
           text: 'Zum gesamten Datensatz {svg|}',
-          bottom: '12%',
-          right: '15%',
+          bottom: 20,
+          right: 50,
           textStyle: {
             color: '#0172AD', fontSize: text_size,
             rich: {
@@ -148,7 +155,7 @@ export default defineComponent({
           backgroundColor: '#FAFAFB',
           right: '5%',
           top: 60,
-          height: '55%',
+          bottom: 70,
           width: '60%',
           show: true // Set background color for the data canvas
         },
