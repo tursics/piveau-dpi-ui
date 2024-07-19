@@ -123,26 +123,26 @@ export default defineComponent({
         //subtextStyle:{fontSize: text_size, width:div_width, overflow: 'break', rich: {bold:{fontWeight:'bold',fontSize:16}}}},
 
         //Link
-        {
-          text: 'Zum gesamten Datensatz {svg|}',
-          bottom: 20,
-          right: 50,
-          overflow: 'truncate', // Use 'truncate' to handle overflow
-          ellipsis: '...',
-          textStyle: {
-            color: '#0172AD', fontSize: text_size,
-            rich: {
-              svg: {
-                height: 20,
-                verticalAlign: "bottom",
-                backgroundColor: {
-                  image: 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svgContent)
-                }
-              }
-            }
-          },
-          link: data['link'],
-        },
+        // {
+        //   text: 'Zum gesamten Datensatz {svg|}',
+        //   bottom: 20,
+        //   right: 50,
+        //   overflow: 'truncate', // Use 'truncate' to handle overflow
+        //   ellipsis: '...',
+        //   textStyle: {
+        //     color: '#0172AD', fontSize: text_size,
+        //     rich: {
+        //       svg: {
+        //         height: 20,
+        //         verticalAlign: "bottom",
+        //         backgroundColor: {
+        //           image: 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svgContent)
+        //         }
+        //       }
+        //     }
+        //   },
+        //   link: data['link'],
+        // },
         ],
 
         grid: {

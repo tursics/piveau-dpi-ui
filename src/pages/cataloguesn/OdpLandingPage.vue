@@ -56,10 +56,24 @@
       <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--two bg-by-neutral-10">
         <div class="viz-container">
           <template v-for="(chart) in visualisationSelection">
-            <EchartBevoelkerung :key="chart" class="dataviz-mock dataviz-mock--bevoelkerung" :data="visualisationData[chart]" v-if="chart === 'Bevoelkerung'" />
-            <EchartMobile :key="chart" class="dataviz-mock dataviz-mock--mobile" :data="visualisationData[chart]" v-if="chart === 'Mobilfunk'" />
-            <EchartEnergie :key="chart" class="dataviz-mock dataviz-mock--energie" :data="visualisationData[chart]" v-if="chart === 'Energie'" />
-            <EchartKfz :key="chart" class="dataviz-mock dataviz-mock--kfz" :data="visualisationData[chart]" v-if="chart === 'KFZ'" />
+            <div :key="chart" class="vizzy vizzy--bevoelkerung" v-if="chart === 'Bevoelkerung'">
+              <EchartBevoelkerung class="dataviz-mock" :data="visualisationData[chart]" />
+              <div class="vizzy__footer"><a :href="visualisationData[chart].link" class="by-btn-tertiary-small-light">Zum gesamten Datensatz <PhCaretRight/></a></div>
+            </div>
+            <div :key="chart" class="vizzy vizzy--mobile" v-if="chart === 'Mobilfunk'">
+              <EchartMobile class="dataviz-mock" :data="visualisationData[chart]" />
+              <div class="vizzy__footer"><a :href="visualisationData[chart].link" class="by-btn-tertiary-small-light">Zum gesamten Datensatz <PhCaretRight/></a></div>
+            </div>
+            <div :key="chart" class="vizzy vizzy--energie" v-if="chart === 'Energie'">
+              <EchartEnergie class="dataviz-mock" :data="visualisationData[chart]" />
+              <div class="vizzy__footer"><a :href="visualisationData[chart].link" class="by-btn-tertiary-small-light">Zum gesamten Datensatz <PhCaretRight/></a></div>
+            </div>
+            <div :key="chart" class="vizzy vizzy--kfz" v-if="chart === 'KFZ'">
+              <EchartKfz class="dataviz-mock" :data="visualisationData[chart]" />
+              <div class="vizzy__footer">
+                <a :href="visualisationData[chart].link" class="by-btn-tertiary-small-light">Zum gesamten Datensatz <PhCaretRight/></a>
+              </div>
+            </div>
           </template>
         </div>
       </div>
@@ -633,27 +647,33 @@ export default defineComponent({
     min-height: 360px;
   }
 
-  .dataviz-mock {
+  .vizzy {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
     flex: 0 1 auto;
-    display: grid;
-    place-items: center;
-    width: 100%;
-    height: 380px;
-    min-width: 296px;
-    min-height: 380px;
+    width: calc(100% + 0rem);
+    height: calc(380px + 0rem);
+    min-width: calc(296px + 0rem);
+    min-height: calc(380px + 0rem);
     border-radius: var(--Border-Radius, 8px);
     background: #FFF;
     padding: 1rem;
 
-    > * {
-      width: calc(100%);
-      height: calc(100%);
+    a {
+      display: inline-flex;
+      flex-direction: row;
+      gap: 1rem;
     }
 
     @include media-breakpoint-up(sm) {
       flex-shrink: 0;
       flex-grow: 0;
       flex-basis: 360px;
+      width: calc(100% + 2rem);
+      height: calc(380px + 0rem);
+      min-width: calc(296px + 2rem);
+      min-height: calc(380px + 0rem);
     }
 
     &--kfz {
@@ -678,6 +698,24 @@ export default defineComponent({
       @include media-breakpoint-up(sm) {
         width: 376px;
       }
+    }
+
+    &__footer {
+      display: flex;
+      margin-left: auto;
+    }
+  }
+
+  .dataviz-mock {
+    flex: 0 1 auto;
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+
+    > * {
+      width: calc(100%);
+      height: calc(100%);
     }
   }
 }
