@@ -41,7 +41,11 @@ export default defineComponent({
         }
       }
 
-      if (Math.max(...data['Gesamt']) < 20000) {
+      if (Math.max(...data['Gesamt']) < 5000) {
+        var axis_max_trend = Math.ceil(Math.max(...data['Entwicklung']) / 50) * 1000
+        var axis_max_gesamt = Math.ceil(Math.max(...data['Gesamt']) / 50) * 60
+      }
+      else if (Math.max(...data['Gesamt']) < 20000) {
         var axis_max_trend = Math.ceil(Math.max(...data['Entwicklung']) / 500) * 1000
         var axis_max_gesamt = Math.ceil(Math.max(...data['Gesamt']) / 5000) * 5000
       } else {
@@ -49,9 +53,11 @@ export default defineComponent({
         var axis_max_gesamt = Math.ceil(Math.max(...data['Gesamt']) / 50000) * 50000
       }
 
-      var axis_min_trend = Math.floor(Math.min(...data['Entwicklung']) / 2000) * 2000
-
-
+      if (Math.min(...data['Entwicklung']) < 500) {
+        var axis_min_trend = Math.floor(Math.min(...data['Entwicklung']) / 200) * 200
+      } else {
+        var axis_min_trend = Math.floor(Math.min(...data['Entwicklung']) / 2000) * 2000
+      }
 
       if (axis_min_trend < 0) {
         var axis_min_gesamt = axis_min_trend * axis_max_gesamt / axis_max_trend;
@@ -72,6 +78,7 @@ export default defineComponent({
           left: '3%',
           textStyle: { fontSize: header_size }
         },
+
         {
           text: '{ccby|CC BY 4.0} – {bls|Bayerisches Landesamt für Statistik}',
           top: 25,
