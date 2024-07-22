@@ -138,7 +138,7 @@ export default defineComponent({
         grid: {
           show: true,
           backgroundColor: '#FAFAFB',
-          left: 70,
+          left: 100,
           width: '80%',
           top: 60,
           bottom: 60,

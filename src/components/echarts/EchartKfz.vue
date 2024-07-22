@@ -35,6 +35,8 @@ export default defineComponent({
         title: [{
           text: 'Kraftfahrzeuge nach Antriebsart',
           left: '3%',
+          overflow: 'truncate',
+          ellipsis: '...',
           textStyle: { fontSize: header_size }
         },
 
@@ -59,10 +61,19 @@ export default defineComponent({
 
         //KPIs
         {
+          text: data['Anteil']['Elektro'].toLocaleString() + '%',
+          subtext: 'Elektro',
+          top: header_size * 3,
+          left: '3%',
+          textStyle: { color: colors[2], fontSize: header_size },
+          subtextStyle: { color: colors[2], fontSize: text_size }
+        },
+
+        {
           text: data['Anteil']['Benzin'].toLocaleString() + '%',
           subtext: 'Benzin',
-          top: 60,
-          left: '2%',
+          top: header_size * 6,
+          left: '3%',
           textStyle: { color: colors[0], fontSize: header_size },
           subtextStyle: { color: colors[0], fontSize: text_size },
         },
@@ -70,8 +81,8 @@ export default defineComponent({
         {
           text: data['Anteil']['Diesel'].toLocaleString() + '%',
           subtext: 'Diesel',
-          top: 125,
-          left: '2%',
+          top: header_size * 9,
+          left: '3%',
           textStyle: { color: colors[1], fontSize: header_size },
           subtextStyle: { color: colors[1], fontSize: text_size }
         },
@@ -79,26 +90,19 @@ export default defineComponent({
         {
           text: data['Anteil']['Hybrid'].toLocaleString() + '%',
           subtext: 'Hybrid',
-          top: 190,
-          left: '2%',
+          top: header_size * 12,
+          left: '3%',
           textStyle: { color: colors[3], fontSize: header_size },
           subtextStyle: { color: colors[3], fontSize: text_size }
         },
 
-        {
-          text: data['Anteil']['Elektro'].toLocaleString() + '%',
-          subtext: 'Elektro',
-          top: 255,
-          left: '2%',
-          textStyle: { color: colors[2], fontSize: header_size },
-          subtextStyle: { color: colors[2], fontSize: text_size }
-        },
+
 
         //Link
         {
           text: 'Zum gesamten Datensatz {svg|}',
           bottom: 20,
-          right: 20,
+          right: 70,
           overflow: 'truncate', // Use 'truncate' to handle overflow
           ellipsis: '...',
           textStyle: {
@@ -124,7 +128,7 @@ export default defineComponent({
         grid: {
           backgroundColor: '#FAFAFB',
           show: true,
-          left: 70,
+          left: 80,
           right: '5%',
           top: 60,
           bottom: 60,
