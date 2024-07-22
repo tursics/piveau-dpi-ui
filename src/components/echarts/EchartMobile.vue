@@ -115,7 +115,7 @@ export default defineComponent({
         {
           text: data['5G'].toLocaleString() + '%',
           subtext: '5G',
-          top: header_size * 4,
+          top: header_size * 3,
           left: '3%',
           textStyle: { color: colors[0], fontSize: header_size },
           subtextStyle: { color: colors[0], fontSize: text_size }
@@ -123,7 +123,7 @@ export default defineComponent({
         {
           text: data['4G'].toLocaleString() + '%',
           subtext: '4G',
-          top: header_size * 7,
+          top: header_size * 6,
           left: '3%',
           textStyle: { color: colors[1], fontSize: header_size },
           subtextStyle: { color: colors[1], fontSize: text_size }
@@ -131,7 +131,7 @@ export default defineComponent({
         {
           text: data['2G'].toLocaleString() + '%',
           subtext: '2G',
-          top: header_size * 10,
+          top: header_size * 9,
           left: '3%',
           textStyle: { color: colors[2], fontSize: header_size },
           subtextStyle: { color: colors[2], fontSize: text_size }
@@ -141,7 +141,7 @@ export default defineComponent({
         {
           text: 'Zum gesamten Datensatz {svg|}',
           bottom: '5%',
-          right: 20,
+          right: 50,
           overflow: 'truncate', // Use 'truncate' to handle overflow
           ellipsis: '...',
           textStyle: {
@@ -169,9 +169,9 @@ export default defineComponent({
           {
             type: 'gauge', // https://echarts.apache.org/en/option.html#series-gauge.type
             startAngle: 90,
-            endAngle: -270, //270 or -261.5
+            endAngle: -270,
             center: ['61%', '50%'],
-            radius: '60%',//120,
+            radius: 120,
             pointer: {
               show: false
             },

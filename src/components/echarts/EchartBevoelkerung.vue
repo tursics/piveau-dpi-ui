@@ -100,7 +100,7 @@ export default defineComponent({
         {
           text: data['Gesamt'].slice(-1).toLocaleString(),
           subtext: 'Gesamt',
-          top: 100,
+          top: header_size * 6,
           left: '3%',
           textStyle: { color: colors[0], fontSize: header_size },
           subtextStyle: { color: colors[0], fontSize: text_size }
@@ -108,7 +108,7 @@ export default defineComponent({
         {
           text: plus_minus(data['Entwicklung'].slice(-1).toLocaleString()),
           subtext: 'letztes Jahr',
-          top: 170,
+          top: header_size * 9,
           left: '3%',
           textStyle: { color: colors[1], fontSize: header_size },
           subtextStyle: { color: colors[1], fontSize: text_size }
@@ -118,7 +118,7 @@ export default defineComponent({
         {
           text: 'Zum gesamten Datensatz {svg|}',
           bottom: 20,
-          right: 20,
+          right: 70,
           overflow: 'truncate', // Use 'truncate' to handle overflow
           ellipsis: '...',
           textStyle: {
@@ -139,10 +139,9 @@ export default defineComponent({
           show: true,
           backgroundColor: '#FAFAFB',
           left: 70,
-          right: '3%',
+          width: '80%',
           top: 60,
           bottom: 60,
-
           containLabel: true
         },
         tooltip: {

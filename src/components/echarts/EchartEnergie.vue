@@ -84,7 +84,7 @@ export default defineComponent({
         {
           text: data['Wind'].toLocaleString() + '%',
           subtext: 'Wind',
-          top: '15%',
+          top: header_size * 3,
           left: '3%',
           textStyle: { color: '#0172AD', fontSize: header_size },
           subtextStyle: { color: '#0172AD', fontSize: text_size }
@@ -93,7 +93,7 @@ export default defineComponent({
         {
           text: data['Solar'].toLocaleString() + '%',
           subtext: 'Solar',
-          top: '30%',
+          top: header_size * 6,
           left: '3%',
           textStyle: { color: '#A9242C', fontSize: header_size },
           subtextStyle: { color: '#A9242C', fontSize: text_size }
@@ -102,7 +102,7 @@ export default defineComponent({
         {
           text: data['Biomasse'].toLocaleString() + '%',
           subtext: 'Biomasse',
-          top: '45%',
+          top: header_size * 9,
           left: '3%',
           textStyle: { color: '#3D6E26', fontSize: header_size },
           subtextStyle: { color: '#3D6E26', fontSize: text_size }
@@ -111,7 +111,7 @@ export default defineComponent({
         {
           text: data['Wasser'].toLocaleString() + '%',
           subtext: 'Wasser',
-          top: '60%',
+          top: header_size * 12,
           left: '3%',
           textStyle: { color: '#872E8F', fontSize: header_size },
           subtextStyle: { color: '#872E8F', fontSize: text_size }
@@ -126,7 +126,7 @@ export default defineComponent({
         {
           text: 'Zum gesamten Datensatz {svg|}',
           bottom: 20,
-          right: 20,
+          right: 60,
           overflow: 'truncate', // Use 'truncate' to handle overflow
           ellipsis: '...',
           textStyle: {
@@ -150,7 +150,7 @@ export default defineComponent({
           left: 100,
           right: '3%',
           top: 60,
-          bottom: 70,
+          bottom: 90,
           show: true // Set background color for the data canvas
         },
         yAxis: {
@@ -163,6 +163,8 @@ export default defineComponent({
           splitLine: {
             show: false
           },
+
+
           min: 0,
           max: axis_max,
           interval: axis_interval,
