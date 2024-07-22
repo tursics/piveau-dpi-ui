@@ -170,8 +170,8 @@ export default defineComponent({
             type: 'gauge', // https://echarts.apache.org/en/option.html#series-gauge.type
             startAngle: 90,
             endAngle: -270,
-            center: ['61%', '50%'],
-            radius: 120,
+            center: ['61%', '45%'],
+            radius: '60%', //120,
             pointer: {
               show: false
             },

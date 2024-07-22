@@ -150,7 +150,7 @@ export default defineComponent({
           left: 100,
           right: '3%',
           top: 60,
-          bottom: 90,
+          height: header_size * 12,
           show: true // Set background color for the data canvas
         },
         yAxis: {
