@@ -127,6 +127,21 @@
     @extend %font-semi-bold;
   }
 
+  &-copy-mini-regular {
+    @include font-style(.75rem, 1.125rem);
+    @extend %font-regular;
+  }
+
+  &-copy-mini-bold {
+    @include font-style(.75rem, 1.125rem);
+    @extend %font-bold;
+  }
+
+  &-copy-mini-semibold {
+    @include font-style(.75rem, 1.125rem);
+    @extend %font-semi-bold;
+  }
+
 
   &-chip {
     @extend .by-copy-small-regular;
