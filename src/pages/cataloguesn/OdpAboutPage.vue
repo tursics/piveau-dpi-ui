@@ -192,15 +192,7 @@ import { useLogoCase } from '@/composables/useLogoCase';
     object-fit: contain;
 
     @include media-breakpoint-up(xl) {
-      width: 624px;
-      height: 571px;
       max-width: 624px;
-    }
-
-    @include media-breakpoint-up(xxl) {
-      height: 571px;
-      max-width: 624px;
-      align-self: stretch;
     }
   }
 
