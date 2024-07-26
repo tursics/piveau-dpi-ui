@@ -88,76 +88,32 @@ export default defineComponent({
       ];
       const option = {
         textStyle: { fontFamily: font_family },
-        title: [{
-          text: 'Mobilfunknetzabdeckung',
-          left: '3%',
-        },
-
-        {
-          text: '{ccby|CC BY} – {mig|MIG, BMDV. Datenstand 01.07.2024}',
-          top: 25,
-          left: '3%',
-          textStyle: {
-            color: '#687178',
-            fontSize: 11,
-            rich: {
-              ccby: {
-                link: 'https://creativecommons.org/licenses/by/4.0/',
-              },
-              mig: {
-                link: 'https://creativecommons.org/licenses/by/4.0/',
-              }
-            }
+        title: [
+          //KPIs
+          {
+            text: data['5G'].toLocaleString() + '%',
+            subtext: '5G',
+            top: header_size * 0,
+            left: '3%',
+            textStyle: { color: colors[0], fontSize: header_size },
+            subtextStyle: { color: colors[0], fontSize: text_size }
           },
-          link: 'https://creativecommons.org/licenses/by/4.0/'
-        },
-        //KPIs
-        {
-          text: data['5G'].toLocaleString() + '%',
-          subtext: '5G',
-          top: header_size * 3,
-          left: '3%',
-          textStyle: { color: colors[0], fontSize: header_size },
-          subtextStyle: { color: colors[0], fontSize: text_size }
-        },
-        {
-          text: data['4G'].toLocaleString() + '%',
-          subtext: '4G',
-          top: header_size * 6,
-          left: '3%',
-          textStyle: { color: colors[1], fontSize: header_size },
-          subtextStyle: { color: colors[1], fontSize: text_size }
-        },
-        {
-          text: data['2G'].toLocaleString() + '%',
-          subtext: '2G',
-          top: header_size * 9,
-          left: '3%',
-          textStyle: { color: colors[2], fontSize: header_size },
-          subtextStyle: { color: colors[2], fontSize: text_size }
-        },
-
-        //Link
-        {
-          text: 'Zum gesamten Datensatz {svg|}',
-          bottom: '5%',
-          right: 50,
-          overflow: 'truncate', // Use 'truncate' to handle overflow
-          ellipsis: '...',
-          textStyle: {
-            color: '#0172AD', fontSize: text_size,
-            rich: {
-              svg: {
-                height: 20,
-                backgroundColor: {
-                  image: 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svgContent)
-                }
-              }
-            }
+          {
+            text: data['4G'].toLocaleString() + '%',
+            subtext: '4G',
+            top: header_size * 3,
+            left: '3%',
+            textStyle: { color: colors[1], fontSize: header_size },
+            subtextStyle: { color: colors[1], fontSize: text_size }
           },
-          link: data['link']
-        }
-
+          {
+            text: data['2G'].toLocaleString() + '%',
+            subtext: '2G',
+            top: header_size * 6,
+            left: '3%',
+            textStyle: { color: colors[2], fontSize: header_size },
+            subtextStyle: { color: colors[2], fontSize: text_size }
+          },
 
         ],
         tooltip: {
@@ -170,8 +126,8 @@ export default defineComponent({
             type: 'gauge', // https://echarts.apache.org/en/option.html#series-gauge.type
             startAngle: 90,
             endAngle: -270,
-            center: ['61%', '45%'],
-            radius: '60%', //120,
+            center: ['64%', '50%'],
+            radius: '112', //120,
             pointer: {
               show: false
             },

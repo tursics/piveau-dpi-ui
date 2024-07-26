@@ -41,116 +41,51 @@ export default defineComponent({
 
       var option = {
         textStyle: { fontFamily: font_family },
-        title: [{
-          text: 'Strom aus erneuerbaren Energien nach Energieträgern [%]',
-          left: '3%',
-          textStyle: {
-            fontSize: header_size,
-            width: div_width,
-            overflow: 'truncate', // Use 'truncate' to handle overflow
-            ellipsis: '...',      // Add ellipsis to indicate truncated text
+        title: [
+          // KPIs
+          {
+            text: data['Wind'].toLocaleString() + '%',
+            subtext: 'Wind',
+            top: header_size * 0,
+            left: '3%',
+            textStyle: { color: '#0172AD', fontSize: header_size },
+            subtextStyle: { color: '#0172AD', fontSize: text_size }
           },
-          tooltip: {
-            trigger: 'item',
-            formatter: function (params) {
-              if (params.componentType === 'title') {
-                return params.name; // Show the full title text in the tooltip
-              }
-            }
-          }
-        },
 
-        {
-          text: '{ccby|CC BY}{blu|– Bayerisches Landesamt für Umwelt, www.lfu.bayern.de}',
-          top: 25,
-          left: '3%',
-          textStyle: {
-            color: '#687178',
-            fontSize: 12,
-            overflow: 'truncate',
-            ellipsis: '...',
-            rich: {
-              ccby: {
-                link: 'https://creativecommons.org/licenses/by',
-              },
-              blu: {
-                link: 'https://creativecommons.org/licenses/by',
-              }
-            }
+          {
+            text: data['Solar'].toLocaleString() + '%',
+            subtext: 'Solar',
+            top: header_size * 3,
+            left: '3%',
+            textStyle: { color: '#A9242C', fontSize: header_size },
+            subtextStyle: { color: '#A9242C', fontSize: text_size }
           },
-          link: 'https://creativecommons.org/licenses/by/4.0/'
-        },
-        // KPIs
-        {
-          text: data['Wind'].toLocaleString() + '%',
-          subtext: 'Wind',
-          top: header_size * 3,
-          left: '3%',
-          textStyle: { color: '#0172AD', fontSize: header_size },
-          subtextStyle: { color: '#0172AD', fontSize: text_size }
-        },
 
-        {
-          text: data['Solar'].toLocaleString() + '%',
-          subtext: 'Solar',
-          top: header_size * 6,
-          left: '3%',
-          textStyle: { color: '#A9242C', fontSize: header_size },
-          subtextStyle: { color: '#A9242C', fontSize: text_size }
-        },
-
-        {
-          text: data['Biomasse'].toLocaleString() + '%',
-          subtext: 'Biomasse',
-          top: header_size * 9,
-          left: '3%',
-          textStyle: { color: '#3D6E26', fontSize: header_size },
-          subtextStyle: { color: '#3D6E26', fontSize: text_size }
-        },
-
-        {
-          text: data['Wasser'].toLocaleString() + '%',
-          subtext: 'Wasser',
-          top: header_size * 12,
-          left: '3%',
-          textStyle: { color: '#872E8F', fontSize: header_size },
-          subtextStyle: { color: '#872E8F', fontSize: text_size }
-        },
-
-        //{subtext: ['Das sind {bold|' + data['Anteil'].toLocaleString() + '%} der Energieproduktion im Landkreis.'].join('\n'),
-        //bottom: 60,
-        //left: '3%',
-        //subtextStyle:{fontSize: text_size, width:div_width, overflow: 'break', rich: {bold:{fontWeight:'bold',fontSize:16}}}},
-
-        //Link
-        {
-          text: 'Zum gesamten Datensatz {svg|}',
-          bottom: 20,
-          right: 60,
-          overflow: 'truncate', // Use 'truncate' to handle overflow
-          ellipsis: '...',
-          textStyle: {
-            color: '#0172AD', fontSize: text_size,
-            rich: {
-              svg: {
-                height: 20,
-                verticalAlign: "bottom",
-                backgroundColor: {
-                  image: 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svgContent)
-                }
-              }
-            }
+          {
+            text: data['Biomasse'].toLocaleString() + '%',
+            subtext: 'Biomasse',
+            top: header_size * 6,
+            left: '3%',
+            textStyle: { color: '#3D6E26', fontSize: header_size },
+            subtextStyle: { color: '#3D6E26', fontSize: text_size }
           },
-          link: data['link'],
-        },
+
+          {
+            text: data['Wasser'].toLocaleString() + '%',
+            subtext: 'Wasser',
+            top: header_size * 9,
+            left: '3%',
+            textStyle: { color: '#872E8F', fontSize: header_size },
+            subtextStyle: { color: '#872E8F', fontSize: text_size }
+          },
         ],
 
         grid: {
           backgroundColor: '#FAFAFB',
           left: 100,
-          right: '3%',
-          top: 60,
-          bottom: 80,
+          right: '5%',
+          top: 10,
+          bottom: 20,
           show: true // Set background color for the data canvas
         },
         yAxis: {

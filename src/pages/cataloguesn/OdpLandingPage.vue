@@ -55,12 +55,39 @@
     <section :key="debouncedWindowWidth" v-if="!disableViz" class="bayern-odp-landing-page__section-container bayern-odp-landing-page__section-container--two">
       <div class="bayern-odp-landing-page__section bayern-odp-landing-page__section--two bg-by-neutral-10">
         <div class="viz-container">
-          <template v-for="(chart) in visualisationSelection">
-            <EchartBevoelkerung :key="chart" class="dataviz-mock dataviz-mock--bevoelkerung" :data="visualisationData[chart]" v-if="chart === 'Bevoelkerung'" />
-            <EchartMobile :key="chart" class="dataviz-mock dataviz-mock--mobile" :data="visualisationData[chart]" v-if="chart === 'Mobilfunk'" />
-            <EchartEnergie :key="chart" class="dataviz-mock dataviz-mock--energie" :data="visualisationData[chart]" v-if="chart === 'Energie'" />
-            <EchartKfz :key="chart" class="dataviz-mock dataviz-mock--kfz" :data="visualisationData[chart]" v-if="chart === 'KFZ'" />
-          </template>
+          <div
+            v-for="(chart) in visualisationSelection"
+            :key="chart"
+            class="dataviz"
+            :class="{
+              'dataviz--kfz': chart === 'KFZ',
+              'dataviz--mobile': chart === 'Mobilfunk',
+              'dataviz--energie': chart === 'Energie',
+              'dataviz--bevoelkerung': chart === 'Bevoelkerung',
+            }"
+          >
+            <div class="dataviz__header">
+              <h5 class="dataviz__title by-heading-5 m-0 text-by-neutral-100">
+                <template v-if="chart === 'KFZ'">Kraftfahrzeuge nach Antriebsart</template>
+                <template v-if="chart === 'Mobilfunk'">Mobilfunknetzabdeckung</template>
+                <template v-if="chart === 'Energie'">Strom aus erneuerbaren Energien nach Energieträgern [%]</template>
+                <template v-if="chart === 'Bevoelkerung'">Bevölkerungsentwicklung</template>
+              </h5>
+              <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" class="by-copy-mini-regular text-by-neutral-60">
+                <template v-if="chart === 'KFZ'">CC BY 4.0 - Bayerisches Landesamt für Statistik</template>
+                <template v-if="chart === 'Mobilfunk'">CC BY - MIG, BMDV. Datenstand 01.07.2022</template>
+                <template v-if="chart === 'Energie'">CC BY - Bayerisches Landesamt für Umwelt, www.lfu.bayern.de</template>
+                <template v-if="chart === 'Bevoelkerung'">CC BY 4.0 - Bayerisches Landesamt für Statistik</template>
+              </a>
+            </div>
+            <EchartBevoelkerung class="dataviz__diagram" :key="chart" :data="visualisationData[chart]" v-if="chart === 'Bevoelkerung'" />
+            <EchartMobile class="dataviz__diagram" :key="chart" :data="visualisationData[chart]" v-if="chart === 'Mobilfunk'" />
+            <EchartEnergie class="dataviz__diagram" :key="chart" :data="visualisationData[chart]" v-if="chart === 'Energie'" />
+            <EchartKfz class="dataviz__diagram" :key="chart" :data="visualisationData[chart]" v-if="chart === 'KFZ'" />
+            <div class="dataviz__footer">
+              <a :href="visualisationData[chart].link" target="_blank" rel="" class="dataviz__to-dataset by-btn-tertiary-small-light"><span>Zum gesamten Datensatz</span> <PhCaretRight /></a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -639,10 +666,97 @@ export default defineComponent({
   }
 
   .dataviz {
-    width: 296px;
-    height: 360px;
-    min-width: 296px;
-    min-height: 360px;
+    flex: 0 0 auto;
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+    width: 100%;
+    height: 380px;
+    padding: 1rem;
+    background: white;
+    border-radius: .5rem;
+
+    &__header {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      width: 100%;
+    }
+
+    &__title {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    &__diagram {
+      position: relative;
+      flex: 0 1 auto;
+      width: calc(100% + 1rem);
+      height: 100%;
+      margin-left: -1rem;
+
+      &--debug {
+        display: grid;
+        place-items: center;
+        outline: 1px solid red;
+      }
+
+      &--mock {
+        display: grid;
+        place-items: center;
+        background: #ebebeb;
+      }
+    }
+
+    &__footer {
+      display: flex;
+      justify-content: flex-end;
+      width: 100%;
+      // height: 3.5rem;
+    }
+
+    &__to-dataset {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: .5rem;
+      justify-content: center;
+      align-items: center;
+    }
+
+    @include media-breakpoint-up(sm) {
+      flex-shrink: 0;
+      flex-grow: 0;
+      flex-basis: 360px;
+    }
+
+    &--kfz {
+      @include media-breakpoint-up(sm) {
+        flex-basis: 367px;
+        max-width: 367px;
+      }
+    }
+
+    &--mobile {
+      @include media-breakpoint-up(sm) {
+        flex-basis: 360px;
+        max-width: 360px;
+      }
+    }
+
+    &--energie {
+      @include media-breakpoint-up(sm) {
+        flex-basis: 437px;
+        max-width: 437px;
+      }
+    }
+
+    &--bevoelkerung {
+      @include media-breakpoint-up(sm) {
+        flex-basis: 376px;
+        max-width: 376px;
+      }
+    }
   }
 
   .dataviz-mock {

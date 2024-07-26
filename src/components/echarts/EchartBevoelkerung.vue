@@ -73,75 +73,32 @@ export default defineComponent({
 
       var option = {
         textStyle: { fontFamily: font_family },
-        title: [{
-          text: 'Bevölkerungsentwicklung',
-          left: '3%',
-          textStyle: { fontSize: header_size }
-        },
-
-        {
-          text: '{ccby|CC BY 4.0} – {bls|Bayerisches Landesamt für Statistik}',
-          top: 25,
-          left: '3%',
-          textStyle: {
-            color: '#687178',
-            fontSize: 12,
-            rich: {
-              ccby: {
-                link: 'https://creativecommons.org/licenses/by/4.0/',
-              },
-              bls: {
-                link: 'https://creativecommons.org/licenses/by/4.0/',
-              }
-            }
+        title: [
+          {
+            text: data['Gesamt'].slice(-1).toLocaleString(),
+            subtext: 'Gesamt',
+            top: header_size * 3,
+            left: '3%',
+            textStyle: { color: colors[0], fontSize: header_size },
+            subtextStyle: { color: colors[0], fontSize: text_size }
           },
-          link: 'https://creativecommons.org/licenses/by/4.0/'
-        },
-        {
-          text: data['Gesamt'].slice(-1).toLocaleString(),
-          subtext: 'Gesamt',
-          top: header_size * 6,
-          left: '3%',
-          textStyle: { color: colors[0], fontSize: header_size },
-          subtextStyle: { color: colors[0], fontSize: text_size }
-        },
-        {
-          text: plus_minus(data['Entwicklung'].slice(-1).toLocaleString()),
-          subtext: 'letztes Jahr',
-          top: header_size * 9,
-          left: '3%',
-          textStyle: { color: colors[1], fontSize: header_size },
-          subtextStyle: { color: colors[1], fontSize: text_size }
-        },
-
-        //Link
-        {
-          text: 'Zum gesamten Datensatz {svg|}',
-          bottom: 20,
-          right: 70,
-          overflow: 'truncate', // Use 'truncate' to handle overflow
-          ellipsis: '...',
-          textStyle: {
-            color: '#0172AD', fontSize: text_size,
-            rich: {
-              svg: {
-                height: 20,
-                backgroundColor: {
-                  image: 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svgContent)
-                }
-              }
-            }
+          {
+            text: plus_minus(data['Entwicklung'].slice(-1).toLocaleString()),
+            subtext: 'letztes Jahr',
+            top: header_size * 6,
+            left: '3%',
+            textStyle: { color: colors[1], fontSize: header_size },
+            subtextStyle: { color: colors[1], fontSize: text_size }
           },
-          link: data['link']
-        }
+
         ],
         grid: {
           show: true,
           backgroundColor: '#FAFAFB',
           left: 100,
           width: '80%',
-          top: 60,
-          bottom: 60,
+          top: 1,
+          bottom: 0,
           containLabel: true
         },
         tooltip: {
