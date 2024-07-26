@@ -26,98 +26,58 @@ export default defineComponent({
 
       var font_family = 'Inter Variable, Inter, sans-serif'
 
+      var result = {};
+
+      // Extract entries from the "Anteil" object and sort them by their values
+      var sortedEntries = Object.entries(data['Anteil']).sort((a, b) => b[1] - a[1]);
+
+      // Assign the indices based on the sorted order
+      sortedEntries.forEach((entry, index) => {
+        result[entry[0]] = index;
+      });
+
       var svgContent = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">' +
         '<path d="M17.0306 12.5306L9.53055 20.0306C9.46087 20.1003 9.37815 20.1556 9.2871 20.1933C9.19606 20.231 9.09847 20.2504 8.99993 20.2504C8.90138 20.2504 8.8038 20.231 8.71276 20.1933C8.62171 20.1556 8.53899 20.1003 8.4693 20.0306C8.39962 19.9609 8.34435 19.8782 8.30663 19.7872C8.26892 19.6961 8.24951 19.5986 8.24951 19.5C8.24951 19.4015 8.26892 19.3039 8.30663 19.2128C8.34435 19.1218 8.39962 19.0391 8.4693 18.9694L15.4396 12L8.4693 5.03063C8.32857 4.8899 8.24951 4.69903 8.24951 4.50001C8.24951 4.30098 8.32857 4.11011 8.4693 3.96938C8.61003 3.82865 8.80091 3.74959 8.99993 3.74959C9.19895 3.74959 9.38982 3.82865 9.53055 3.96938L17.0306 11.4694C17.1003 11.539 17.1556 11.6218 17.1933 11.7128C17.2311 11.8038 17.2505 11.9014 17.2505 12C17.2505 12.0986 17.2311 12.1962 17.1933 12.2872C17.1556 12.3783 17.1003 12.461 17.0306 12.5306Z" fill="#0172AD"/></svg>';
 
       var option = {
         textStyle: { fontFamily: font_family },
-
-        title: [{
-          text: 'Kraftfahrzeuge nach Antriebsart',
-          left: '3%',
-          overflow: 'truncate',
-          ellipsis: '...',
-          textStyle: { fontSize: header_size }
-        },
-
-        {
-          text: '{ccby|CC BY 4.0} – {bls|Bayerisches Landesamt für Statistik}',
-          top: 25,
-          left: '3%',
-          textStyle: {
-            color: '#687178',
-            fontSize: 12,
-            rich: {
-              ccby: {
-                link: 'https://creativecommons.org/licenses/by/4.0/',
-              },
-              bls: {
-                link: 'https://creativecommons.org/licenses/by/4.0/',
-              }
-            }
+        title: [
+          //KPIs
+          {
+            text: data['Anteil']['Elektro'].toLocaleString() + '%',
+            subtext: 'Elektro',
+            top: header_size * 3 * result['Elektro'],
+            left: '3%',
+            textStyle: { color: colors[2], fontSize: header_size },
+            subtextStyle: { color: colors[2], fontSize: text_size }
           },
-          link: 'https://creativecommons.org/licenses/by/4.0/'
-        },
 
-        //KPIs
-        {
-          text: data['Anteil']['Elektro'].toLocaleString() + '%',
-          subtext: 'Elektro',
-          top: header_size * 3,
-          left: '3%',
-          textStyle: { color: colors[2], fontSize: header_size },
-          subtextStyle: { color: colors[2], fontSize: text_size }
-        },
-
-        {
-          text: data['Anteil']['Benzin'].toLocaleString() + '%',
-          subtext: 'Benzin',
-          top: header_size * 6,
-          left: '3%',
-          textStyle: { color: colors[0], fontSize: header_size },
-          subtextStyle: { color: colors[0], fontSize: text_size },
-        },
-
-        {
-          text: data['Anteil']['Diesel'].toLocaleString() + '%',
-          subtext: 'Diesel',
-          top: header_size * 9,
-          left: '3%',
-          textStyle: { color: colors[1], fontSize: header_size },
-          subtextStyle: { color: colors[1], fontSize: text_size }
-        },
-
-        {
-          text: data['Anteil']['Hybrid'].toLocaleString() + '%',
-          subtext: 'Hybrid',
-          top: header_size * 12,
-          left: '3%',
-          textStyle: { color: colors[3], fontSize: header_size },
-          subtextStyle: { color: colors[3], fontSize: text_size }
-        },
-
-
-
-        //Link
-        {
-          text: 'Zum gesamten Datensatz {svg|}',
-          bottom: 20,
-          right: 70,
-          overflow: 'truncate', // Use 'truncate' to handle overflow
-          ellipsis: '...',
-          textStyle: {
-            color: '#0172AD', fontSize: text_size,
-            rich: {
-              svg: {
-                height: 20,
-                backgroundColor: {
-                  image: 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svgContent)
-                }
-              }
-            }
+          {
+            text: data['Anteil']['Benzin'].toLocaleString() + '%',
+            subtext: 'Benzin',
+            top: header_size * 3 * result['Benzin'],
+            left: '3%',
+            textStyle: { color: colors[0], fontSize: header_size },
+            subtextStyle: { color: colors[0], fontSize: text_size },
           },
-          link: data['link']
-        }
+
+          {
+            text: data['Anteil']['Diesel'].toLocaleString() + '%',
+            subtext: 'Diesel',
+            top: header_size * 3 * result['Diesel'],
+            left: '3%',
+            textStyle: { color: colors[1], fontSize: header_size },
+            subtextStyle: { color: colors[1], fontSize: text_size }
+          },
+
+          {
+            text: data['Anteil']['Hybrid'].toLocaleString() + '%',
+            subtext: 'Hybrid',
+            top: header_size * 3 * result['Hybrid'],
+            left: '3%',
+            textStyle: { color: colors[3], fontSize: header_size },
+            subtextStyle: { color: colors[3], fontSize: text_size }
+          },
         ],
 
         tooltip: {
@@ -130,8 +90,8 @@ export default defineComponent({
           show: true,
           left: 80,
           right: '5%',
-          top: 60,
-          bottom: 60,
+          top: 10,
+          bottom: 20,
 
           containLabel: true
         },
