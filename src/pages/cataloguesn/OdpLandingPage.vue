@@ -451,6 +451,8 @@ export default defineComponent({
       gap: 40px;
       align-self: stretch;
       max-width: 1280px;
+      z-index: 1;
+      background: transparent;
 
       .hero-description {
         max-width: 100%;
