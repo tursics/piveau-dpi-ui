@@ -533,9 +533,7 @@ export default defineComponent({
   }
 
   .presence-icon {
-    width: 64px;
     height: 64px;
-    object-fit: contain;
   }
 
   .additional-datasets-cards {
