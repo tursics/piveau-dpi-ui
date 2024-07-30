@@ -129,7 +129,7 @@ export default defineComponent({
         description: 'Freiflächen, die die Eigentümer für die Errichtung von Photovoltaik-Anlagen für Dritte zur Verfügung stellen.',
         to: {
           name: 'DatasetDetailsDataset',
-          params: {'ds_id': 'c16717f4-a6fa-4632-bd68-87cb73ce992a~~1'}
+          params: {'ds_id': 'c16717f4-a6fa-4632-bd68-87cb73ce992a'}
         }
       },
       {
@@ -139,7 +139,7 @@ export default defineComponent({
         description: 'Blockmodell anhand 15 Attributen im Level of Detail 2 (LoD2) für bayerische Gebäude.',
         to: {
           name: 'DatasetDetailsDataset',
-          params: {'ds_id': 'c6a7f0be-35b7-43a5-8dc2-458fe913821c~~1'}
+          params: {'ds_id': 'c6a7f0be-35b7-43a5-8dc2-458fe913821c'}
         }
       }
     ]);
