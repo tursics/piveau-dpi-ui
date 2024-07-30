@@ -1,6 +1,6 @@
 /* eslint-disable */
 import Vue from "vue";
-import { defineComponent, h } from 'vue';
+import { h } from 'vue';
 import Router from "vue-router";
 import { glueConfig as GLUE_CONFIG } from "../config/user-config";
 import {
@@ -49,8 +49,15 @@ import Hvd from "@/pages/Hvd.vue";
 import Odd24 from "@/pages/Odd24.vue";
 import Inventory from "@/pages/Inventory.vue";
 
+// ODPv2
+import PresencePage from "./pages/PresencePage.vue";
+import OdpLandingPage from "./pages/cataloguesn/OdpLandingPage.vue";
+import OdpDatasetSearchPage from "./pages/cataloguesn/OdpDatasetSearchPage.vue";
+import OdpPresencePage from "./pages/cataloguesn/OdpAboutPage.vue";
+
 import API from "@/pages/API.vue";
 import More from "@/pages/More.vue";
+
 
 import { getLeftmostSubdomain, isOdp } from "./utils/utils";
 
@@ -66,12 +73,12 @@ export async function createRouter(hubSearchApiBaseUrl) {
   const _isOdp = maybeCatalogId
     ? await isOdp(maybeCatalogId, hubSearchApiBaseUrl)
     : false;
-  
+
     // if there is catalog id, but it is not odp, redirect to landing page
     // check via regex if hostname is open.bydata.de or staging.bydata.de with no subdomain in front except www
-    const regexBydataDe = /^(www\.)?(open|staging)\.bydata\.de$/;
+    const regexBydataDe = /^(www\.)?(open|staging|review)\.bydata\.de$/;
     const regexInternalHost = /^(www\.)?open-data-bayern.apps/;
-    const isInvalidOdp = 
+    const isInvalidOdp =
       maybeCatalogId && !_isOdp
     const shouldRedirect = isInvalidOdp && !regexBydataDe.test(host) && !regexInternalHost.test(host);
     if (shouldRedirect) {
@@ -180,6 +187,30 @@ export async function createRouter(hubSearchApiBaseUrl) {
           name: "CatalogueDetails",
           component: BayernCatalogPage,
           meta: defaultMeta,
+        },
+        {
+          path: "/cataloguesn/:ctlg_id",
+          component: PresencePage,
+          children: [
+            {
+              path: "",
+              name: "CatalogueNDetails",
+              component: OdpLandingPage,
+              meta: { ...defaultMeta, key: 'catalog' },
+            },
+            {
+              path: "datasets",
+              name: "CatalogueNDetailsDatasetsSearch",
+              component: OdpDatasetSearchPage,
+              meta: { ...defaultMeta, key: 'catalog' },
+            },
+            {
+              path: "presence",
+              name: "CatalogueNDetailsPresence",
+              component: OdpPresencePage,
+              meta: { ...defaultMeta, key: 'catalog' },
+            },
+          ],
         },
         {
           path: "/imprint",
@@ -312,9 +343,27 @@ export async function createRouter(hubSearchApiBaseUrl) {
       routes = [
         {
           path: "/",
-          name: "CatalogueDetails",
-          component: BayernCatalogPage,
-          meta: defaultMeta,
+          component: PresencePage,
+          children: [
+            {
+              path: "",
+              name: "CatalogueNDetails",
+              component: OdpLandingPage,
+              meta: { ...defaultMeta, key: 'catalog' },
+            },
+            {
+              path: "datasets",
+              name: "CatalogueNDetailsDatasetsSearch",
+              component: OdpDatasetSearchPage,
+              meta: { ...defaultMeta, key: 'catalog' },
+            },
+            {
+              path: "presence",
+              name: "CatalogueNDetailsPresence",
+              component: OdpPresencePage,
+              meta: { ...defaultMeta, key: 'catalog' },
+            },
+          ],
         },
         ...defaultRoutes,
       ];

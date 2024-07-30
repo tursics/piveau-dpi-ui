@@ -97,6 +97,10 @@
 
     .input-group {
       padding-right: 33%;
+
+      &--odp {
+        padding-right: 0;
+      }
     }
   }
 }

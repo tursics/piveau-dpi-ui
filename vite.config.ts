@@ -2,6 +2,7 @@ import vue from '@vitejs/plugin-vue2';
 import { defineConfig } from 'vite';
 import { lstatSync } from 'node:fs';
 import path from 'node:path';
+import Icons from 'unplugin-icons/vite';
 
 const isSymlink = (pkg: string) => {
   const packagePath = path.resolve('..', '..', 'node_modules', pkg);
@@ -28,13 +29,17 @@ export default defineConfig({
   },
 
   plugins: [
-    vue({ 
-      template: { 
-        compilerOptions: { 
+    vue({
+      template: {
+        compilerOptions: {
           whitespace: 'preserve' ,
         },
       },
     }),
+    Icons({
+      compiler: 'vue3',
+      scale: 1.5,
+    })
   ],
 
   resolve: {
@@ -49,10 +54,10 @@ export default defineConfig({
           path.resolve(__dirname, '..', '..', 'node_modules', '@piveau/piveau-hub-ui-modules', 'dist', 'scss')
           : path.resolve(__dirname, 'node_modules', '@piveau/piveau-hub-ui-modules', 'dist', 'scss'),
       },
-      {
-        find: /^~(.*)$/,
-        replacement: '$1',
-      },
+      // {
+      //   find: /^~(.*)$/,
+      //   replacement: '$1',
+      // },
       {
         find: 'lodash',
         replacement: 'lodash-es',

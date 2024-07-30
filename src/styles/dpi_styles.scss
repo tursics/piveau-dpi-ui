@@ -1,7 +1,7 @@
 // import custom theme
 @import 'bootstrap_theme'; // import full bootstrap framework
-@import "~bootstrap/scss/bootstrap.scss"; // Import Piveau modules
-@import "~/node_modules/@piveau/piveau-hub-ui-modules/dist/scss/main.scss";
+@import "../../node_modules/bootstrap/scss/bootstrap.scss"; // Import Piveau modules
+@import "../../node_modules/@piveau/piveau-hub-ui-modules/dist/scss/main.scss";
 
 
 .formulate-input-wrapper, #validationModal{

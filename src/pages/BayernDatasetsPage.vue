@@ -11,10 +11,10 @@
           <!-- Intentionally empty -->
         </div>
         <section class="col-12 col-md-8 mb-0">
-          <h1 class="row page-title col-12 by-heading-2 text-secondary">{{ $t('message.header.navigation.data.datasets') }}</h1>
+          <h1 v-show="!useOdpLayout" class="row page-title col-12 by-heading-2 text-secondary">{{ $t('message.header.navigation.data.datasets') }}</h1>
           <DatasetsFilters>
             <template #search-bar="{ query, bind, on, searchFn }">
-              <form class="input-group" @submit="searchFn(query)">
+              <form class="input-group" :class="{ 'input-group--odp': useOdpLayout }" @submit="searchFn(query)">
                 <input
                   v-bind="bind"
                   @input="on.input($event.target.value || '')"
@@ -133,6 +133,10 @@ export default defineComponent({
       type: String,
       default: '',
     },
+    useOdpLayout: {
+      type: Boolean,
+      default: false,
+    }
   },
   components: {
     Datasets,

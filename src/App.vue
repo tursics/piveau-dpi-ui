@@ -12,11 +12,36 @@
         :use-language-selector="false"
         :enable-authentication="authEnabled"
         :authenticated="isAuthenticated"
+        :nav-items-hook="menuItems"
         @login="login"
         @logout="logout"
       >
         <template #logo>
-          <a href="https://open.bydata.de"><img src="/static/bydata_logo_wordmark_medium.svg" alt="open.bydata" class="odb-logo img-fluid"></a>
+          <router-link v-if="catalogId" class="odp-logo" :to="{ name: 'CatalogueNDetails' }">
+            <div>{{ catalogTitleLogoCased }}</div>
+            <div class="odp-logo--bydata">bydata</div>
+          </router-link>
+          <a v-else href="https://open.bydata.de"><img src="/static/bydata_logo_wordmark_medium.svg" alt="open.bydata" class="odb-logo img-fluid"></a>
+        </template>
+
+        <template v-if="catalogId" #nav-item="{ navItem }">
+          <router-link
+            v-if="navItem.to && navItem.show === true"
+            :to="navItem.href"
+            class="nav-link"
+            active-class="active"
+            exact-path
+          >
+            {{ navItem.title }}
+          </router-link>
+          <a
+            v-else-if="navItem.show === true"
+            :href="navItem.href"
+            :class="{ active: $route.path.includes(navItem.path) || navItem.path.includes($route.path)}"
+            class="nav-link"
+          >
+            {{ navItem.title }}
+          </a>
         </template>
       </piveau-header>
 
@@ -24,6 +49,19 @@
           class="content"
           :key="`${$route.fullPath}`"
       />
+
+      <section v-if="catalogId" class="odp-ref-container">
+        <div class="odp-ref-content">
+          <span>{{ catalogTitleLogoCased }}.bydata ist Teil von</span>
+          <span>
+            <img src="/static/bydata_logo_wordmark_medium.svg" alt="">
+          </span>
+          <a href="https://open.bydata.de/datasets" class="by-link-light d-flex flex-row" target="_blank">
+            <span>Alle offenen Daten Bayerns entdecken</span>
+            <PhArrowRight class="ml-2" />
+          </a>
+        </div>
+      </section>
 
       <piveau-footer
         :enable-authentication="authEnabled"
@@ -43,9 +81,13 @@
 
 <script>
 /* eslint-disable no-underscore-dangle */
+import { computed } from 'vue';
 import { mapGetters, mapActions } from 'vuex';
 import { isNumber } from 'lodash';
-import { getSubdomainCatalogIdFromUrl } from './utils/utils';
+import { getSubdomainCatalogIdFromUrl, patchAxiosDatasetSearchWithOpenDataPresenceFacet } from './utils/utils';
+import axios from 'axios';
+import PhArrowRight from '~icons/ph/arrow-right';
+
 
 // import CookieConsent from '@deu/deu-cookie-consent';
 import '@deu/deu-cookie-consent/dist/deu-cookie-consent.css';
@@ -53,12 +95,16 @@ import {
   DpiMenu,
   usePiwikSuspendFilter,
 } from '@piveau/piveau-hub-ui-modules';
+import { useCatalogId } from './composables/useCatalogId';
+import { useRoute } from 'vue-router/composables';
+import { useRuntimeEnv } from './composables/useRuntimeEnv';
 
 export default {
   name: 'app',
   components: {
     // CookieConsent,
     DpiMenu,
+    PhArrowRight,
   },
   mixins: [
     usePiwikSuspendFilter,
@@ -183,7 +229,60 @@ export default {
     handleFollowClick(url) {
       if (typeof this.$piwik?.resume === "function") this.$piwik.trackOutlink(url);
     },
+    menuItems(items) {
+      return this.catalogId
+        ? [
+          // Replace nav items with OC items
+          // see https://gitlab.fokus.fraunhofer.de/open-data-bayern/utilities/piveau-header-footer/-/blob/master/src/components/Header.vue?ref_type=heads
+          // todo: align with actual routes
+          // todo: ensure route-active class works properly in dev (http://localhost:8080/oc/sharing...) and prod (oc.bydata.de/sharing)
+          {
+            title: 'Startseite',
+            to: true,
+            href: { name: 'CatalogueNDetails' },
+            path: ['/cataloguesn'],
+            show: true,
+          },
+          {
+            title: 'Alle Datensätze',
+            to: true,
+            href: { name: 'CatalogueNDetailsDatasetsSearch' },
+            path: ['/oc/connecting'],
+            show: true,
+          },
+          {
+            title: 'Über diese Präsenz',
+            to: true,
+            href: { name: 'CatalogueNDetailsPresence' },
+            path: ['/oc/using'],
+            show: true,
+          },
+        ]
+        : items;
+    },
   },
+  setup() {
+    const env = useRuntimeEnv();
+    const route = useRoute();
+    const catalogId = useCatalogId();
+    // augsburg -> Augsburg
+    // augsburg-land -> Augsburg-Land
+    const catalogTitleLogoCased = computed(() => {
+      return catalogId.value.split('-').map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join('-')
+    });
+
+    const nearestRouteCatalogMeta = computed(() => route.matched.slice().reverse().find((r) => r.meta?.key)?.meta.key || '');
+    // const routerKey = computed(() => route.matched.reverse().find((r) => r.meta?.key)?.meta.key || route.fullPath);
+    const routerKey = computed(() => nearestRouteCatalogMeta.value || route.fullPath);
+
+    // Patch axios instance to add openDataPresence facet to all dataset search requests
+    patchAxiosDatasetSearchWithOpenDataPresenceFacet({ axiosInstance: axios, openDataPresence: `${catalogId.value}.bydata` ,  hubSearchApiBaseUrl: env.api.baseUrl });
+
+    return {
+      catalogId,
+      catalogTitleLogoCased,
+    }
+  }
 };
 </script>
 
@@ -240,5 +339,48 @@ export default {
 .app-snackbar {
   z-index: 9999;
   pointer-events: none;
+}
+
+.odp-logo {
+  padding-right: .5rem;
+  color: var(--blue-primary-blue-70, #0196D8);
+  font-family: "Space Grotesk Variable";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.25;
+
+  text-decoration: none;
+
+  &--bydata {
+    color: var(--blue-primary-blue-100-secondary, #003F6F);
+    font-family: "Space Grotesk Variable";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.25
+  }
+}
+
+.odp-ref-container {
+  display: grid;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  background-color: #FFFFFF;
+  width: 100%;
+  place-items: center;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  overflow: hidden;
+
+  .odp-ref-content {
+    display: flex;
+    max-width: 1280px;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    align-self: stretch;
+  }
 }
 </style>
