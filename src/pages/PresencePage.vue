@@ -81,7 +81,19 @@ export default defineComponent({
     })
 
     const resolvedInterestingDatasets = computed(() => {
-      return [...interestingDatasets.value?.filter(Boolean) || [], ...interestingDatasetsFallback.value?.filter(Boolean) || []].splice(0, 3)
+      const combinedDatasets = [...interestingDatasets.value?.filter(Boolean) || [], ...interestingDatasetsFallback.value?.filter(Boolean) || []]
+
+      const uniqueDatasets = []
+      const seenIds = new Set()
+
+      for (const dataset of combinedDatasets) {
+        if (!seenIds.has(dataset.id)) {
+          uniqueDatasets.push(dataset)
+          seenIds.add(dataset.id)
+        }
+      }
+
+      return uniqueDatasets.splice(0, 3)
     })
 
     const isReady = computed(() => !!catalog.value && !!resolvedInterestingDatasets.value)
