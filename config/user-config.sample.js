@@ -106,12 +106,12 @@ const glueConfig = {
         useDatasetFacetsMap: false,
         showClearButton: false,
         showFacetsTitle: false,
-        cutoff: 5 ,
+        cutoff: 6 ,
         MIN_FACET_LIMIT: 5,
         MAX_FACET_LIMIT: 150,
         FACET_OPERATORS: Object.freeze({ or: 'OR', and: 'AND' }),
         FACET_GROUP_OPERATORS: Object.freeze({ or: 'OR', and: 'AND' }),
-        defaultFacetOrder: ['categories', 'publisher', 'format', 'license', 'catalog', 'country'],
+        defaultFacetOrder: ['categories', 'publisher', 'format', 'license', 'catalog', 'country', 'is_hvd'],
         scoringFacets: {
           useScoringFacets: false, // TODO: Make use of this property #2764
           defaultScoringFacets: {

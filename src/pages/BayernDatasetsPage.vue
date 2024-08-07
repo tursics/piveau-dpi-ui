@@ -76,7 +76,8 @@
                   @click="removeSelectedFacet(facet.field, facetId)"
                   :title="findFacetTitle(facet.field, facetId)"
                 >
-                  {{ truncate(findFacetTitle(facet.field, facetId), 20) }}
+                  <template v-if="facet.field === 'is_hvd'">{{ facetId === 'true' ? $t('message.metadata.yes') : $t('message.metadata.no') }}</template>
+                  <template v-else>{{ truncate(findFacetTitle(facet.field, facetId), 20) }}</template>
                 </button>
               </template>
             </SelectedFacetsOverview>
@@ -89,13 +90,30 @@
           class="bayern-facets bayern-facets--desktop col-4 mt-3 mt-md-0 px-0 d-none d-md-block"
           :available-facets="getAvailableFacets"
           :fixed-catalog-filter="fixedCatalogFilter"
-        />
+        >
+        <template #default="{ field }">
+          <div v-if="field.id === 'is_hvd'" class="list-group w-100 radio-facet" role="group" aria-labelledby="hvd">
+            <facet-title
+              title="Nur High-Value Datasets"
+              tooltip="Nur High-Value Datasets"
+              title-id="hvd"
+            />
+            <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+              <div class="custom-control custom-switch">
+
+                <input type="checkbox" class="custom-control-input" id="customSwitch1" v-model="hvdModel">
+                <label class="custom-control-label pl-3" for="customSwitch1">Nur HVD</label>
+              </div>
+            </div>
+          </div>
+        </template>
+        </DatasetsFacets>
         <DatasetsFacets
           class="bayern-facets bayern-facets--mobile col-12 col-md-3 mt-3 px-0 d-md-none"
           v-show="isFacetsSidebarVisible"
           :available-facets="getAvailableFacets"
           :fixed-catalog-filter="fixedCatalogFilter"
-        />
+        ></DatasetsFacets>
         <div class="col-12 col-md-8">
           <BayernDatasetList
             :loading="loading"
@@ -117,6 +135,8 @@ import {
   DatasetList,
   DatasetsFilters,
 
+  FacetTitle,
+
   PvDataInfoBox,
   PvDataInfoBoxFooter,
   PvDataInfoBoxFormats,
@@ -126,6 +146,7 @@ import {
 } from '@piveau/piveau-hub-ui-modules'
 
 import BayernDatasetList from '@/components/BayernDatasetList.vue';
+import { useHvdFacet } from '@/composables/useHvdFacet';
 
 export default defineComponent({
   props: {
@@ -149,6 +170,7 @@ export default defineComponent({
     SelectedFacetsOverview,
     DatasetsFiltersTabs,
     BayernDatasetList,
+    FacetTitle,
   },
   data() {
     return {
@@ -172,6 +194,13 @@ export default defineComponent({
       }
       return (str.length > n) ? str.slice(0, n) + '…' : str;
     },
+  },
+  setup() {
+    const { hvdModel } = useHvdFacet();
+
+    return {
+      hvdModel,
+    }
   }
 })
 </script>

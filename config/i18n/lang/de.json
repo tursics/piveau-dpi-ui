@@ -1780,7 +1780,8 @@
                 "categories": "Kategorien",
                 "catalog": "Kataloge",
                 "countrydata": "Länderdaten",
-                "tags": "Tags"
+                "tags": "Tags",
+                "is_hvd": "Nur High-Value Datasets"
             },
             "title": "Filter",
             "and": "UND",
