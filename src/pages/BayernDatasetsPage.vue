@@ -91,7 +91,7 @@
           :available-facets="getAvailableFacets"
           :fixed-catalog-filter="fixedCatalogFilter"
         >
-        <template #default="{ field }">
+        <template #facet="{ field }">
           <div v-if="field.id === 'is_hvd'" class="list-group w-100 radio-facet" role="group" aria-labelledby="hvd">
             <facet-title
               title="Nur High-Value Datasets"
@@ -101,8 +101,8 @@
             <div class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
               <div class="custom-control custom-switch">
 
-                <input type="checkbox" class="custom-control-input" id="customSwitch1" v-model="hvdModel">
-                <label class="custom-control-label pl-3" for="customSwitch1">Nur HVD</label>
+                <input type="checkbox" class="custom-control-input" id="hvdSwitch" v-model="hvdModel">
+                <label class="custom-control-label pl-3" for="hvdSwitch">Nur HVD</label>
               </div>
             </div>
           </div>
