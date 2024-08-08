@@ -1,6 +1,6 @@
 import type { MaybeRefOrGetter } from "@vueuse/core";
 import { computed, ref, watch } from "vue";
-import { useRouter, useRoute } from "vue-router/composables";
+import { useRouter, useRoute } from "vue-router";
 
 export function useHvdFacet(initialValue?: MaybeRefOrGetter<boolean>) {
   const hvdModel = ref(initialValue ?? false);

@@ -123,7 +123,7 @@
 
 <script lang="ts">
 import { computed, defineComponent, inject, ref, type ComputedRef } from 'vue';
-import { useRoute } from 'vue-router/composables';
+import { useRoute } from 'vue-router';
 import SuggestedDatasetCard from '@/components/SuggestedDatasetCard.vue';
 import PhCaretRight from '~icons/ph/caret-right';
 import PhArrowRight from '~icons/ph/arrow-right';
