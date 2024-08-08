@@ -96,8 +96,8 @@ import {
   usePiwikSuspendFilter,
 } from '@piveau/piveau-hub-ui-modules';
 import { useCatalogId } from './composables/useCatalogId';
-import { useRoute } from 'vue-router/composables';
 import { useRuntimeEnv } from './composables/useRuntimeEnv';
+import { useRoute } from 'vue-router';
 
 export default {
   name: 'app',

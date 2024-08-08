@@ -1,18 +1,13 @@
-// @ts-nocheck
-
-import $ from 'jquery';
-import { sync } from 'vuex-router-sync';
-import VueProgressBar from 'vue-progressbar';
-import VueI18n from 'vue-i18n';
-import VueFormulate from '@braid/vue-formulate';
+// import VueProgressBar from 'vue-progressbar';
+import { createApp } from 'vue';
+import { createI18n } from 'vue-i18n';
+// import VueFormulate from '@braid/vue-formulate';
 // The Vue build version to load with the `import` command
 // (runtime-only or standalone) has been set in webpack.base.conf with an alias.
-import Vue from 'vue';
-import Meta from 'vue-meta';
-import injector from 'vue-inject';
-import VeeValidate from 'vee-validate';
-import PiveauHeaderFooter from '@open-data-bayern/piveau-header-footer';
-import UniversalPiwik from '@piveau/piveau-universal-piwik';
+// import Meta from 'vue-meta';
+// import VeeValidate from 'vee-validate';
+// import PiveauHeaderFooter from '@open-data-bayern/piveau-header-footer';
+// import UniversalPiwik from '@piveau/piveau-universal-piwik';
 // import AppToast from '@/components/AppToast';
 // Import v-select
 // Import i18n validation messages for vueformulate
@@ -44,13 +39,13 @@ import {
   faInfoCircle,
   faExclamationTriangle,
 } from '@fortawesome/free-solid-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome';
-import VuePositionSticky from 'vue-position-sticky';
+// import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome';
+// import VuePositionSticky from 'vue-position-sticky';
 // Import main user configurations (glueConfig) and i18n configurations
 import { glueConfig as GLUE_CONFIG, i18n as I18N_CONFIG } from '../config/user-config';
 import runtimeConfig from '../config/runtime-config';
 import { createRouter } from './router';
-import App from './App';
+import App from './App.vue';
 import {
   dateFilters,
   AppSnackbar,
@@ -72,21 +67,22 @@ import {
   configureModules,
   SelectedFacetsOverview
 } from '@piveau/piveau-hub-ui-modules';
-import DatasetDetailsHeader from "@/components/datasetDetails/DatasetDetailsHeader.vue";
-import Distribution from "@/components/datasetDetails/distributions/Distribution.vue";
-import DistributionDetails from "@/components/datasetDetails/distributions/DistributionDetails.vue";
-import DatasetDetailsDescription from "@/components/datasetDetails/DatasetDetailsDescription.vue";
-import DatasetDetailsProperties from "@/components/datasetDetails/DatasetDetailsProperties.vue";
-import DatasetDetailsFeatureHeader from "@/components/datasetDetails/DatasetDetailsFeatureHeader.vue";
-import DatasetDetailsFeatures from "@/components/datasetDetails/DatasetDetailsFeatures.vue";
+import DatasetDetailsHeader from "./components/datasetDetails/DatasetDetailsHeader.vue";
+import Distribution from "./components/datasetDetails/distributions/Distribution.vue";
+import DistributionDetails from "./components/datasetDetails/distributions/DistributionDetails.vue";
+import DatasetDetailsDescription from "./components/datasetDetails/DatasetDetailsDescription.vue";
+import DatasetDetailsProperties from "./components/datasetDetails/DatasetDetailsProperties.vue";
+import DatasetDetailsFeatureHeader from "./components/datasetDetails/DatasetDetailsFeatureHeader.vue";
+import DatasetDetailsFeatures from "./components/datasetDetails/DatasetDetailsFeatures.vue";
 
 // Import custom services
-import vueKeycloak from "@/services/keycloakService"
+import vueKeycloak from "./services/keycloakService"
 
+const app = createApp(App);
 
-Vue.config.devtools = true;
+// app.config.devtools = true;
 
-Vue.use(runtimeConfigurationService, runtimeConfig, { baseConfig: GLUE_CONFIG, debug: false, useExperimentalRuntimeParser: true });
+app.use(runtimeConfigurationService, runtimeConfig, { baseConfig: GLUE_CONFIG, debug: false, useExperimentalRuntimeParser: true });
 const env = Vue.prototype.$env;
 
 configureModules({
@@ -225,9 +221,8 @@ function getCookie(cname) {
 const LOCALE = env.languages.locale;
 const FALLBACKLOCALE = env.languages.fallbackLocale;
 
-Vue.use(VueI18n);
 // eslint-disable-next-line
-export const i18n = new VueI18n({
+export const i18n = createI18n({
   locale: LOCALE,
   fallbackLocale: FALLBACKLOCALE,
   messages: I18N_CONFIG,
@@ -235,6 +230,7 @@ export const i18n = new VueI18n({
 });
 
 // Make i18n globally available
+Vue.use(i18n);
 Vue.i18n = i18n;
 
 // Set locale for dateFilters

@@ -17,7 +17,7 @@
   <script>
   import { mapGetters } from 'vuex';
   import DatasetDetailsHeader from "./datasetDetails/DatasetDetailsHeader.vue";
-  import { DatasetDetailsNavigation, helpers } from "@piveau/piveau-hub-ui-modules";
+  import { DatasetDetailsNavigation, helpers, head } from "@piveau/piveau-hub-ui-modules";
   const { getRepresentativeLocaleOf, getTranslationFor } = helpers;
 
   export default {
@@ -25,15 +25,6 @@
     components: {
       DatasetDetailsHeader,
       DatasetDetailsNavigation,
-    },
-    metaInfo() {
-      const datasetTitleTranslated = this.getTranslationFor(this.getTitle, this.$route.query.locale, this.getLanguages);
-      const title = datasetTitleTranslated ? `${datasetTitleTranslated} - ${this.$env.metadata.title}` : undefined;
-      return {
-        titleTemplate(chunk) {
-          return chunk ? `${chunk} - ${title}` : title;
-        },
-      };
     },
     data() {
       return {
@@ -60,11 +51,12 @@
       getRepresentativeLocaleOf,
       getTranslationFor,
     },
-    beforeRouteEnter(to, from, next) {
-      console.log('beforeRouteEnter', to, from);	
-      next(vm => {
-        vm.previousRoute = from;
-      })
+    created () {
+      console.log('back', this.$router.options.history.state)
+      this.previousRoute = this.$router.options.history.state?.back;
+    },
+    setup() {
+      head.useDatasetDetailsHead();
     }
   };
   </script>
