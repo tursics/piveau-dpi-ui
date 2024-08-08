@@ -1,4 +1,3 @@
-/* eslint-disable */
 import { createRouter, createWebHistory, type Router, type RouteRecordRaw } from 'vue-router';
 import {glueConfig as GLUE_CONFIG} from '../../config/user-config';
 import {
@@ -365,6 +364,21 @@ export function createPvRouter({ app, userConfig, keycloak, host }: { app: App, 
     //   else if (savedPosition) return savedPosition;
     //   else return {left: 0, top: 0};
     // },
+    // add scrollbehavior for vue 3 router
+    scrollBehavior(to, _from, savedPosition) {
+      if (to.hash) {
+        return {
+          el: to.hash,
+          behavior: 'smooth',
+        };
+      } else if (to.matched.some(route => route.meta.scrollTop)) {
+        return { left: 0, top: 0 };
+      } else if (savedPosition) {
+        return savedPosition;
+      } else {
+        return { left: 0, top: 0 };
+      }
+    },
     routes,
   });
 

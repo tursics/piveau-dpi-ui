@@ -143,7 +143,16 @@
         "dataupload": {
             "info": {
                 "defaultdescription": "Klicken Sie auf Information-icon, um eine ausführliche Erläuterung des Feldes anzuzeigen.",
-                "information": "Informationen"
+                "information": "Informationen",
+                "advised": "Advised",
+                "mandatory": "Mandatory",
+                "recommended": "Recommended",
+                "overview": "Overview",
+                "distributions": "Distributions",
+                "add": "add another one",
+                "repeatable": "This is a repeatable property. You can {add} or {remove}.",
+                "remove": "remove this property",
+                "selectDisplayLanguage": "Select display language"
             },
             "distributions": {
                 "licenseAttributionByText": {
