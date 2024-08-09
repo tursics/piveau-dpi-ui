@@ -79,6 +79,7 @@ export default defineConfig({
   },
 
   build: {
+    sourcemap: true,
     // Disable css code splitting because it causes
     // flashing-of-unstyled-content (FOUC) issues on production build
     cssCodeSplit: false,
