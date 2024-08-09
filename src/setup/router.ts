@@ -1,5 +1,4 @@
 import { createRouter, createWebHistory, type Router, type RouteRecordRaw } from 'vue-router';
-import {glueConfig as GLUE_CONFIG} from '../../config/user-config';
 import {
   Auth,
   DatasetDetailsCategories,
@@ -57,51 +56,46 @@ import API from "../pages/API.vue";
 import More from "../pages/More.vue";
 
 import type { ResolvedConfig } from '@piveau/piveau-hub-ui-modules';
-import { App } from 'vue';
+import { getLeftmostSubdomain, isOdp } from '@/utils/utils';
+import { glueConfig as GLUE_CONFIG } from '../../config/user-config';
 
 
 const title = GLUE_CONFIG.metadata?.title;
 
-function generateRoutes({
-  isOdp = true,
-  userConfig,
-}: {
-  isOdp?: boolean,
-  userConfig: ResolvedConfig,
-}): RouteRecordRaw[] {
+function generateRoutes({ isOdp = true }) {
   let routes = [];
   const defaultMeta = {
     title,
   };
 
-  const datasetDetailsChildren : RouteRecordRaw[] = [
+  const datasetDetailsChildren = [
     {
-      path: '',
-      name: 'DatasetDetailsDataset',
+      path: "",
+      name: "DatasetDetailsDataset",
       components: {
         datasetDetailsSubpages: BayernDatasetDetailsDataset,
       },
       meta: defaultMeta,
     },
     {
-      path: 'categories',
-      name: 'DatasetDetailsCategories',
+      path: "categories",
+      name: "DatasetDetailsCategories",
       components: {
         datasetDetailsSubpages: DatasetDetailsCategories,
       },
       meta: defaultMeta,
     },
     {
-      path: 'similarDatasets',
-      name: 'DatasetDetailsSimilarDatasets',
+      path: "similarDatasets",
+      name: "DatasetDetailsSimilarDatasets",
       components: {
         datasetDetailsSubpages: DatasetDetailsSimilarDatasets,
       },
       meta: defaultMeta,
     },
     {
-      path: 'quality',
-      name: 'DatasetDetailsQuality',
+      path: "quality",
+      name: "DatasetDetailsQuality",
       components: {
         datasetDetailsSubpages: DatasetDetailsQuality,
       },
@@ -126,7 +120,7 @@ function generateRoutes({
 
   const defaultRoutes : RouteRecordRaw[] = [
     {
-      path: '/datasets/:ds_id',
+      path: "/datasets/:ds_id",
       component: DatasetDetails,
       children: datasetDetailsChildren,
       meta: defaultMeta,
@@ -183,7 +177,7 @@ function generateRoutes({
             path: "datasets",
             name: "CatalogueNDetailsDatasetsSearch",
             component: OdpDatasetSearchPage,
-            meta: { ...defaultMeta },
+            meta: { ...defaultMeta, key: 'catalog' },
           },
           {
             path: "presence",
@@ -353,9 +347,12 @@ function generateRoutes({
   return routes;
 }
 
-export function createPvRouter({ app, userConfig, keycloak, host }: { app: App, userConfig: ResolvedConfig; keycloak: any; host: string }) : Router {
-  const isOdp = !(host.startsWith('open') || host.startsWith('odb') || host.startsWith('localhost')|| host.startsWith('staging'))
-  const routes = generateRoutes({ isOdp, userConfig });
+export async function createPvRouter({ userConfig, host, hubSearchApiBaseUrl }: { userConfig: ResolvedConfig; host: string; hubSearchApiBaseUrl: string }) : Promise<Router> {
+  const maybeCatalogId = getLeftmostSubdomain(host);
+  const _isOdp = maybeCatalogId
+    ? await isOdp(maybeCatalogId, hubSearchApiBaseUrl)
+    : false;
+  const routes = generateRoutes({ isOdp: _isOdp });
   const router = createRouter({
     history: createWebHistory('/'),
     linkActiveClass: 'active',
@@ -466,7 +463,7 @@ export function createPvRouter({ app, userConfig, keycloak, host }: { app: App, 
   //   // Fixes https://gitlab.fokus.fraunhofer.de/viaduct/organisation/issues/432
   //   if (to?.redirectedFrom?.fullPath.substring(0, 3) === '/#/') {
   //     let path = to.redirectedFrom.fullPath.substring(2);
-  //     const base = `${GLUE_CONFIG?.routing?.routerOptions?.base}/`;
+  //     const base = `${?.routing?.routerOptions?.base}/`;
   //     if (path.startsWith(base)) {
   //       // Restore standard Vue behavior when navigated to '/#/base'
   //       // so you are redirected to '/base' instead of '/base/base'

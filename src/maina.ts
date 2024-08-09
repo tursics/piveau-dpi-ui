@@ -92,7 +92,7 @@ if (userConfig.authentication.useService) {
       ...userConfig.authentication.keycloak,
     },
     init: {
-      onLoad: 'check-sso',
+      // onLoad: 'check-sso',
       ...userConfig.authentication.keycloakInit,
       pkceMethod: 'S256',
       flow: 'standard',
@@ -103,11 +103,12 @@ if (userConfig.authentication.useService) {
     onReady: async () => {
       console.log("Keycloak uloaded");
       const { createPvRouter } = await import('./setup/router')
-      const router = createPvRouter({
-        app,
-        host: window.location.host,
+      const hubSearchApiBaseUrl = userConfig.api.baseUrl;
+      const host = window.location.host;
+      const router = await createPvRouter({
+        hubSearchApiBaseUrl,
+        host,
         userConfig,
-        keycloak: undefined,
       });
 
       setupPiwik(app, router, userConfig)
@@ -117,11 +118,12 @@ if (userConfig.authentication.useService) {
     onInitError: async (error: Error) => {
       console.log("Keycloak dloaded");
       const { createPvRouter } = await import('./setup/router')
-      const router = createPvRouter({
-        app,
-        host: window.location.host,
+      const hubSearchApiBaseUrl = userConfig.api.baseUrl;
+      const host = window.location.host;
+      const router = await createPvRouter({
+        hubSearchApiBaseUrl,
+        host,
         userConfig,
-        keycloak: undefined,
       });
 
       setupPiwik(app, router, userConfig)
