@@ -18,7 +18,7 @@ build-asset:
     - review
   script:
     - npm ci
-    - cp config/user-config.sample.js config/user-config.ts
+    - cp config/user-config.sample.js config/user-config.js
     - npm run build
   artifacts:
     paths:
