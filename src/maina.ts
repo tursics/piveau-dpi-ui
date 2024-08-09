@@ -92,8 +92,8 @@ if (userConfig.authentication.useService) {
       ...userConfig.authentication.keycloak,
     },
     init: {
-      // onLoad: 'check-sso',
       ...userConfig.authentication.keycloakInit,
+      onLoad: 'check-sso',
       pkceMethod: 'S256',
       flow: 'standard',
       silentCheckSsoRedirectUri: `${location.origin}/silent-check-sso.html`,
