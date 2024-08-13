@@ -73,20 +73,23 @@
                 <template v-if="chart === 'Energie'">Strom aus erneuerbaren Energien nach Energieträgern [%]</template>
                 <template v-if="chart === 'Bevoelkerung'">Bevölkerungsentwicklung</template>
               </h5>
-              <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" class="by-copy-mini-regular text-by-neutral-60">
-                <template v-if="chart === 'KFZ'">CC BY 4.0 - Bayerisches Landesamt für Statistik</template>
-                <template v-if="chart === 'Mobilfunk'">CC BY - MIG, BMDV. Datenstand 01.07.2022</template>
-                <template v-if="chart === 'Energie'">CC BY - Bayerisches Landesamt für Umwelt, www.lfu.bayern.de</template>
-                <template v-if="chart === 'Bevoelkerung'">CC BY 4.0 - Bayerisches Landesamt für Statistik</template>
-              </a>
+              <div class="d-flex flex-column">
+                <a :href="visualisationData[chart].link" target="_blank" class="by-copy-mini-regular text-by-neutral-60 align-self-start text-truncate mw-100">Aus bayernweitem Datensatz</a>
+                <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" class="by-copy-mini-regular text-by-neutral-60 align-self-start text-truncate mw-100">
+                  <template v-if="chart === 'KFZ'">CC BY 4.0 - Bayerisches Landesamt für Statistik</template>
+                  <template v-if="chart === 'Mobilfunk'">CC BY - MIG, BMDV. Datenstand 01.07.2022</template>
+                  <template v-if="chart === 'Energie'">CC BY - Bayerisches Landesamt für Umwelt, www.lfu.bayern.de</template>
+                  <template v-if="chart === 'Bevoelkerung'">CC BY 4.0 - Bayerisches Landesamt für Statistik</template>
+                </a>
+              </div>
             </div>
             <EchartBevoelkerung class="dataviz__diagram" :key="chart" :data="visualisationData[chart]" v-if="chart === 'Bevoelkerung'" />
             <EchartMobile class="dataviz__diagram" :key="chart" :data="visualisationData[chart]" v-if="chart === 'Mobilfunk'" />
             <EchartEnergie class="dataviz__diagram" :key="chart" :data="visualisationData[chart]" v-if="chart === 'Energie'" />
             <EchartKfz class="dataviz__diagram" :key="chart" :data="visualisationData[chart]" v-if="chart === 'KFZ'" />
-            <div class="dataviz__footer">
+            <!-- <div class="dataviz__footer">
               <a :href="visualisationData[chart].link" target="_blank" rel="" class="dataviz__to-dataset by-btn-tertiary-small-light"><span>Zum gesamten Datensatz</span> <PhCaretRight /></a>
-            </div>
+            </div> -->
           </div>
         </div>
       </div>
@@ -671,7 +674,7 @@ export default defineComponent({
     gap: 1rem;
     flex-direction: column;
     width: 100%;
-    height: 380px;
+    height: 360px;
     padding: 1rem;
     background: white;
     border-radius: .5rem;
@@ -746,8 +749,8 @@ export default defineComponent({
 
     &--energie {
       @include media-breakpoint-up(sm) {
-        flex-basis: 437px;
-        max-width: 437px;
+        flex-basis: 372px;
+        max-width: 372px;
       }
     }
 
