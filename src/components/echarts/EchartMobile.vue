@@ -127,7 +127,7 @@ export default defineComponent({
             startAngle: 90,
             endAngle: -270,
             center: ['64%', '50%'],
-            radius: '112', //120,
+            radius: '113', //120,
             pointer: {
               show: false
             },

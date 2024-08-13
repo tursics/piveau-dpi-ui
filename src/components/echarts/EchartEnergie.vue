@@ -84,8 +84,8 @@ export default defineComponent({
           backgroundColor: '#FAFAFB',
           left: 100,
           right: '5%',
-          top: 10,
-          bottom: 20,
+          top: 2,
+          bottom: 18,
           show: true // Set background color for the data canvas
         },
         yAxis: {

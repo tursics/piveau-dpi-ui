@@ -128,17 +128,17 @@
   }
 
   &-copy-mini-regular {
-    @include font-style(.75rem, 1.125rem);
+    @include font-style(.75rem, 1rem);
     @extend %font-regular;
   }
 
   &-copy-mini-bold {
-    @include font-style(.75rem, 1.125rem);
+    @include font-style(.75rem, 1rem);
     @extend %font-bold;
   }
 
   &-copy-mini-semibold {
-    @include font-style(.75rem, 1.125rem);
+    @include font-style(.75rem, 1rem);
     @extend %font-semi-bold;
   }
 
@@ -228,10 +228,6 @@
       text-decoration: none;
     }
 
-    &:visited {
-      color: $by-blue-90;
-      text-decoration: none;
-    }
   }
 
   &-link-dark {
@@ -245,11 +241,6 @@
 
     &:active {
       color: $by-blue-60;
-      text-decoration: none;
-    }
-
-    &:visited {
-      color: $by-blue-50;
       text-decoration: none;
     }
   }
