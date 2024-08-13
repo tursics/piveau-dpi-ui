@@ -42,8 +42,8 @@ export function useStatsQuery({
   sparqlUrl,
   defaultStats,
   defaultVisualizationStats,
-}: { 
-  hubSearchUrl: string, 
+}: {
+  hubSearchUrl: string,
   sparqlUrl: string,
   defaultStats: Readonly<{ numOfDatasets: number, numOfDistributions: number, numOfPublishers: number }>,
   defaultVisualizationStats: Readonly<{ value: number, short: string, long: string }[]>
@@ -64,7 +64,6 @@ export function useStatsQuery({
 
   const simpleDatasetSchema = z.object({
     result: z.object({
-      index: z.literal('dataset'),
       count: z.number().gte(0),
       facets: z.array(
         z.object({
@@ -148,4 +147,4 @@ export function useStatsQuery({
     numDatasets,
     numDistributions,
   }
-} 
+}
