@@ -1,5 +1,5 @@
 <template>
-  <BayernDatasetsPage :fixed-catalog-filter="catalogId" use-odp-layout />
+  <BayernDatasetsPage :fixed-catalog-filter="catalogId" />
 </template>
 
 <script lang="ts">
