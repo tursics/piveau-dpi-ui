@@ -1,22 +1,22 @@
 .fader-container {
-  position: absolute;
+  display: grid;
+  place-items: center;
+  position: fixed;
   top: 0;
   left: 0;
-  height: 100%;
-  width: 100%;
-  background-color: #fff;
+  width: 100svw;
+  height: 100svh;
+  background: white;
 }
 
 .fader {
+  display: block;
   width: 48px;
   height: 48px;
   background-size: cover;
   background-color: transparent;
   background-image: url('odb-favicon.svg');
   background-repeat: no-repeat;
-  position: absolute;
-  top: calc(45%);
-  left: calc(50% - 44px);
   opacity: 1; /* Initial opacity */
   animation: fadeAnimation 3000ms infinite; /* 3000ms total duration, infinite loop */
   -webkit-animation: fadeAnimation 3000ms infinite; /* 3000ms total duration, infinite loop */
