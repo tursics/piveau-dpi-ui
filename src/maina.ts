@@ -1,3 +1,5 @@
+import '@formkit/themes/genesis'
+
 import { createApp } from "vue";
 import Appa from './Appa.vue';
 
