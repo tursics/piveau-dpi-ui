@@ -18,8 +18,6 @@ function getCookie(cname) {
 
 export function setupPiwik(app, router, env) {
   const { isPiwikPro, siteId, trackerUrl } = env.tracker;
-  if (!siteId || !trackerUrl)
-    return;
   app.use(UniversalPiwik, {
     router,
     isPiwikPro,
