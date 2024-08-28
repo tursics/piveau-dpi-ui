@@ -349,7 +349,6 @@ export default defineComponent({
 .app {
   background-color: transparent;
   max-width: 100%;
-  overflow-x: hidden;
 }
 
 .site-wrapper {
