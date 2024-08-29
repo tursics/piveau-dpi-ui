@@ -79,6 +79,7 @@ export default defineConfig({
   },
 
   build: {
+    target: 'esnext',
     sourcemap: false,
     // Disable css code splitting because it causes
     // flashing-of-unstyled-content (FOUC) issues on production build
