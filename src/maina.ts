@@ -50,6 +50,7 @@ import { setupHeaderFooter } from "./setup/setupHeaderFooter";
 import { setupPiveauHubUiModules } from "./setup/setupPiveauHubUiModules";
 import { setupFormKit } from "./setup/formkit";
 import keycloakPlugin from './services/keycloakService';
+import { createPvRouter } from './setup/router';
 
 
 const app = createApp(Appa)
@@ -57,6 +58,15 @@ const app = createApp(Appa)
 app.use(runtimeConfigurationService, runtimeConfig, { baseConfig: GLUE_CONFIG, debug: true, useExperimentalRuntimeParser: true });
 const userConfig = app.config.globalProperties.$env;
 
+const hubSearchApiBaseUrl = userConfig.api.baseUrl;
+const host = window.location.host;
+const router = await createPvRouter({
+  hubSearchApiBaseUrl,
+  host,
+  userConfig,
+});
+
+app.use(router);
 setupFontawesome(app);
 setupProgressbar(app);
 setupSkeletor(app);
@@ -64,6 +74,7 @@ setupMeta(app);
 setupHeaderFooter(app);
 setupPiveauHubUiModules(app, userConfig);
 setupFormKit(app);
+setupPiwik(app, router, userConfig)
 
 app.use(VueClickAway);
 // Vue.use(corsProxyService, env.api.vueAppCorsproxyApiUrl);
@@ -104,32 +115,10 @@ if (userConfig.authentication.useService) {
     },
     onReady: async () => {
       console.log("Keycloak uloaded");
-      const { createPvRouter } = await import('./setup/router')
-      const hubSearchApiBaseUrl = userConfig.api.baseUrl;
-      const host = window.location.host;
-      const router = await createPvRouter({
-        hubSearchApiBaseUrl,
-        host,
-        userConfig,
-      });
-
-      setupPiwik(app, router, userConfig)
-      app.use(router);
       app.mount('#app');
     },
     onInitError: async (error: Error) => {
       console.log("Keycloak dloaded");
-      const { createPvRouter } = await import('./setup/router')
-      const hubSearchApiBaseUrl = userConfig.api.baseUrl;
-      const host = window.location.host;
-      const router = await createPvRouter({
-        hubSearchApiBaseUrl,
-        host,
-        userConfig,
-      });
-
-      setupPiwik(app, router, userConfig)
-      app.use(router);
       app.mount('#app');
     }
   });
