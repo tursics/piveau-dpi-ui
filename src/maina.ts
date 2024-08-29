@@ -96,10 +96,10 @@ if (userConfig.authentication.useService) {
     init: {
       ...userConfig.authentication.keycloakInit,
       onLoad: 'check-sso',
-      pkceMethod: 'S256',
+      pkceMethod: '',
       flow: 'standard',
       silentCheckSsoRedirectUri: `${location.origin}/silent-check-sso.html`,
-      responseMode: 'query',
+      responseMode: 'fragment',
       checkLoginIframe: true,
     },
     onReady: async () => {
