@@ -9,6 +9,7 @@
                     :to="replaceHttp(distribution.accessUrl[0])"
                     target="_blank"
                     rel="dcat:distribution noopener"
+                    :matomo-track-download="{ format: distribution?.format?.id }"
                     @after-click="$emit('trackGoto')">
                     {{ "Zum Download" }}
                     <img class="ml-2" src="../../../../assets/icon/icon-arrow-square-out-neutral.svg" alt="Download Icon" />
@@ -23,6 +24,7 @@
           <app-link class="text-decoration-none d-flex justify-content-between w-100 text-white"
                     :to="replaceHttp(downloadURL)"
                     target="_blank"
+                    :matomo-track-download="{ format: distribution?.format?.id }"
                     @after-click="$emit('trackGoto')">
               {{ "Zum Download" }}
               <img class="ml-2" src="../../../../assets/icon/icon-arrow-square-out-neutral.svg" alt="Download Icon" />

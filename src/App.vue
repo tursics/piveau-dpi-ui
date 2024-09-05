@@ -209,6 +209,9 @@ export default {
       }
     }
   },
+  created() {
+    this.$piwik.init();
+  },
   methods: {
     ...mapActions('auth', [
       'authLogin',

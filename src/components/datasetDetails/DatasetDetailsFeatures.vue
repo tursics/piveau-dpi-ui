@@ -14,7 +14,7 @@
        class="dsd-subject-feature"
         v-if="showObjectArray(getSubject)"
       />
-  
+
       <!-- Documentation -->
       <dataset-details-pages
         class="dsd-pages-feature"
@@ -24,13 +24,13 @@
         :nonOverflowingIncrementsForPages="nonOverflowingIncrementsForPages"
         :trackGoto="trackGoto"
       />
-  
+
       <dataset-details-visualisations
         class="dsd-visualisations-feature"
         v-if="showObjectArray(getVisualisations)"
         :trackGoto="trackGoto"
       />
-  
+
       <dataset-details-data-services
         class="dsd-data-services-feature"
         v-if="showObjectArray(getDataServices)"
@@ -42,9 +42,9 @@
         <template #data-service-description="{ dataService }">
           <table class="table table-borderless table-responsive" role="tablist">
             <tbody>
-              <tr 
-                :key="key" 
-                v-for="({key, label}) in 
+              <tr
+                :key="key"
+                v-for="({key, label}) in
                   ['applicableLegislation', 'contactPoint', 'page', 'rights'].map((v, i) => {
                     return {
                       key: v,
@@ -88,41 +88,43 @@
           </table>
         </template>
       </dataset-details-data-services>
-  
+
       <dataset-details-is-used-by
         class="dsd-is-used-by"
         v-if="showObject(getExtendedMetadata)"
       />
-  
+
       <dataset-details-relations
         class="dsd-relations-feature"
         v-if="showArray(getRelations)"
       />
-  
+
+      <!-- Dissable Map -->
+      <!-- Warning: if enabled, it may load cookies due to it loading external map resources -->
       <dataset-details-map
         class="dsd-map-feature"
-        v-if="showObjectArray(getSpatial)"
+        v-if="showObjectArray(getSpatial) && false"
       />
     </div>
   </template>
-  
+
   <script>
   import {
     DatasetDetailsKeywords,
     DatasetDetailsSubject,
-    DatasetDetailsPages,    
+    DatasetDetailsPages,
     DatasetDetailsVisualisations,
     DatasetDetailsDataServices,
-    DatasetDetailsIsUsedBy, 
-    DatasetDetailsRelations,     
-    DatasetDetailsMap,    
-    // DatasetDetailsCategoriesKey 
+    DatasetDetailsIsUsedBy,
+    DatasetDetailsRelations,
+    DatasetDetailsMap,
+    // DatasetDetailsCategoriesKey
   } from "@piveau/piveau-hub-ui-modules"
 
   import DatasetDetailsCategoriesKey from "./DatasetDetailsCategoriesKey.vue"
   import {mapGetters} from "vuex";
   import {has, isEmpty} from "lodash";
-  
+
   export default {
     name: "DatasetDetailsFeatures",
     components: {
@@ -197,6 +199,5 @@
   }
   </script>
   <style lang="scss">
-  
+
   </style>
-  

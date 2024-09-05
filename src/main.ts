@@ -263,8 +263,6 @@ import('@fortawesome/fontawesome-free/css/all.css');
 // OpenStreetMaps popup styles
 import('leaflet/dist/leaflet.css');
 
-import('@piveau/dcatap-frontend/dist/dcatap-frontend.css');
-
 // Vue-progressbar setup
 const progressBarOptions = {
   thickness: '5px',
@@ -302,14 +300,17 @@ const createVueApp = async () => {
   const router = await createRouter(hubSearchApiBaseUrl);
 
 
-  const { isPiwikPro, siteId, trackerUrl } = env.tracker;
+  const { siteId, trackerUrl } = env.tracker;
   Vue.use(UniversalPiwik, {
     router,
-    isPiwikPro,
+    isPiwikPro: false,
     trackerUrl,
     siteId,
-    debug: process.env.NODE_ENV === 'development',
-    useSuspendFeature: true,
+    immediate: true,
+    verbose: true,
+    debug: import.meta.env.MODE === 'development',
+    useSuspendFeature: false,
+    requireConsent: 'cookieConsent',
     pageViewOptions: {
       // Set this to true as long as navigating to the /datasets/ route
       // adds a 'minScore' query to prevent duplicated tracking
@@ -317,16 +318,16 @@ const createVueApp = async () => {
       // Send empty dataset metadata for every page view
       // See https://gitlab.fokus.fraunhofer.de/piveau/organisation/piveau-scrum-board/-/issues/2098
       beforeTrackPageView: (to, from, tracker) => {
-        if (to.name !== 'DatasetDetailsDataset') {
-          tracker.trackDatasetDetailsPageView(null, null, {
-            dataset_AccessRights: '',
-            dataset_AccrualPeriodicity: '',
-            dataset_Catalog: '',
-            dataset_ID: '',
-            dataset_Publisher: '',
-            dataset_Title: '',
-          });
-        }
+        // if (to.name !== 'DatasetDetailsDataset') {
+        //   tracker.trackDatasetDetailsPageView(null, null, {
+        //     dataset_AccessRights: '',
+        //     dataset_AccrualPeriodicity: '',
+        //     dataset_Catalog: '',
+        //     dataset_ID: '',
+        //     dataset_Publisher: '',
+        //     dataset_Title: '',
+        //   });
+        // }
         if (getCookie('noTracking') == "true") {
           _paq.push(['requireCookieConsent'])
         }

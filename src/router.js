@@ -16,7 +16,6 @@ import {
   Catalogues,
   CatalogPage,
   NotFound,
-  SparqlSearch,
   // Imprint,
   // PrivacyPolicy,
   DataProviderInterface,
@@ -35,6 +34,7 @@ import PrivacyPolicy from "./pages/PrivacyPolicy.vue";
 import LandingPage from "./pages/LandingPage.vue";
 import DatasetDetails from "./components/DatasetDetails.vue";
 import BayernDatasetsPage from "./pages/BayernDatasetsPage.vue";
+import BayernSparqlPage from "./pages/BayernSparqlPage.vue";
 import Definition from "./pages/Definition.vue";
 import Licenses from "./pages/Licenses.vue";
 import Metadata from "./pages/Metadata.vue";
@@ -304,8 +304,8 @@ export async function createRouter(hubSearchApiBaseUrl) {
         },
         {
           path: "/sparql",
-          name: "SparqlSearch",
-          component: SparqlSearch,
+          name: "BayernSparqlPage",
+          component: BayernSparqlPage,
         },
         {
           path: "/partners",
