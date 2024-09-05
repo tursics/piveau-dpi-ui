@@ -325,9 +325,9 @@ const glueConfig = {
   },
   tracker: {
     // TODO: Implement disable tracker option based on condition #2767
-    isPiwikPro: true, // true: PiwikPro | false: Matomo
-    siteId: 'fed9dbb7-42d1-4ebc-a8bf-3c0b8fd03e09',
-    trackerUrl: 'https://opanalytics.containers.piwik.pro/'
+    isPiwikPro: false, // true: PiwikPro | false: Matomo
+    siteId: '1',
+    trackerUrl: '__tracker__'
   },
 };
 
