@@ -37,6 +37,35 @@
   <!--<link rel="preconnect" href="https://api.tiles.mapbox.com">-->
 
   <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="afc1a878-666a-418b-a7e1-806178945ee3" data-blockingmode="auto" type="text/javascript"></script>
+  <script>
+    var waitForTrackerCount = 0;
+    function matomoWaitForTracker() {
+      if (typeof _paq === 'undefined' || typeof Cookiebot === 'undefined') {
+        if (waitForTrackerCount < 40) {
+          setTimeout(matomoWaitForTracker, 250);
+          waitForTrackerCount++;
+          return;
+        }
+      } else {
+        window.addEventListener('CookiebotOnAccept', function (e) {
+            consentSet();
+        });
+        window.addEventListener('CookiebotOnDecline', function (e) {
+            consentSet();
+        })
+      }
+    }
+    function consentSet() {
+      if (Cookiebot.consent.statistics) {
+        _paq.push(['rememberCookieConsentGiven']);
+        _paq.push(['setConsentGiven']);
+      } else {
+        _paq.push(['forgetCookieConsentGiven']); 
+        _paq.push(['deleteCookies']);
+      }
+    }
+    document.addEventListener('DOMContentLoaded', matomoWaitForTracker());
+  </script>
   <script type="module" src="/src/main.ts"></script>
 </head>
 <body>

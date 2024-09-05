@@ -268,7 +268,7 @@ const glueConfig = {
       height: '400px',
       width: '100%',
       mapContainerId: 'mapid',
-      urlTemplate: 'https://gisco-services.ec.europa.eu/maps/wmts/1.0.0/WMTSCapabilities.xml/wmts/OSMCartoComposite/EPSG3857/{z}/{x}/{y}.png',
+      urlTemplate: '/',
       geoBoundsId: 'ds-search-bounds',
       sender: {
         startBounds: [[34.5970, -9.8437], [71.4691, 41.4843]],
@@ -284,9 +284,9 @@ const glueConfig = {
         attributionPosition: 'topright',
       },
       options: {
-        id: 'mapbox/streets-v11',
-        accessToken: 'pk.eyJ1IjoiZmFiaWFwZmVsa2VybiIsImEiOiJja2x3MzlvZ3UwNG85MnBseXJ6aGI2MHdkIn0.bFs2g4bPMYULlvDSVsetJg',
-        attribution: '&copy; <a href="https://ec.europa.eu/eurostat/web/gisco/">Eurostat - GISCO</a>',
+        id: '',
+        accessToken: '',
+        attribution: '',
       },
       mapStyle: {
         color: 'red',
@@ -298,7 +298,7 @@ const glueConfig = {
     },
     dataProviderInterface: {
       useService: true,
-      specification: "dcatapde",
+      specification: "dcatap",
       basePath: '/dpi',
       buttons: {
         Dataset: true,
@@ -310,7 +310,7 @@ const glueConfig = {
     },
   },
   languages: {
-    useLanguageSelector: false, // TODO: Make use of this property by passing it to the Header-Footer in App.vue #2766
+  useLanguageSelector: false, // TODO: Make use of this property by passing it to the Header-Footer in App.vue #2766
     locale: 'de',
     fallbackLocale: 'en',
   },

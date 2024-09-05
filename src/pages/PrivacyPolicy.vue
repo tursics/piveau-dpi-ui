@@ -51,7 +51,8 @@
           Daten-Kompetenzzentrum Städte und Regionen DKSR GmbH, Am Karlsbad 16, D10785 Berlin als
           Auftragsverarbeiter<br><br>
 
-          mit Nutzung der Google Cloud Platform, Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland<br><br>
+          mit Nutzung der Google Cloud Platform, Google Ireland Limited, Gordon House, Barrow Street, Dublin 4,
+          Ireland<br><br>
 
           Gegebenenfalls werden Ihre Daten an die zuständigen Aufsichts- und
           Rechnungsprüfungsbehörden zur Wahrnehmung der jeweiligen Kontrollrechte
@@ -72,29 +73,29 @@
         <p class="text-by-neutral-100 by-copy-small-regular mb-9">
           Soweit wir von Ihnen personenbezogene Daten verarbeiten, stehen Ihnen als Betroffener
           nachfolgende Rechte zu:<br><br>
-          <ul class="mb-0 pl-4">
-            <li>Werden Ihre personenbezogenen Daten verarbeitet, so haben Sie das Recht, Auskunft
-              über die zu Ihrer Person gespeicherten Daten zu erhalten (Art. 15 DSGVO).<br><br>
-            </li>
-            <li>Sollten unrichtige personenbezogene Daten verarbeitet werden, steht Ihnen ein Recht
-              auf Berichtigung zu. Unter Berücksichtigung der Zwecke der Verarbeitung haben Sie
-              ebenfalls das Recht, die Vervollständigung unvollständiger personenbezogener Daten –
-              auch mittels einer ergänzenden Erklärung – zu verlangen (Art. 16 DSGVO).<br><br>
-            </li>
-            <li>Liegen die gesetzlichen Voraussetzungen vor, so können Sie die Löschung oder
-              Einschränkung der Verarbeitung verlangen, sowie Widerspruch gegen die Verarbeitung
-              einlegen (Art. 17, 18 und 21 DSGVO).<br><br></li>
-            <li>Wenn Sie in die Verarbeitung eingewilligt haben oder ein Vertrag zur
-              Datenverarbeitung besteht und die Datenverarbeitung mithilfe automatisierter Verfahren
-              durchgeführt wird, steht Ihnen gegebenenfalls ein Recht auf Datenübertragbarkeit zu
-              (Art. 20 DSGVO).<br><br>
-            </li>
-            <li>Falls Sie in die Verarbeitung eingewilligt haben und die Verarbeitung auf dieser
-              Einwilligung beruht, können Sie die Einwilligung jederzeit für die Zukunft widerrufen.
-              Die Rechtmäßigkeit, der aufgrund der Einwilligung bis zum Widerruf erfolgten
-              Datenverarbeitung wird durch diesen nicht berührt.<br><br>
-            </li>
-          </ul>
+        <ul class="mb-0 pl-4">
+          <li>Werden Ihre personenbezogenen Daten verarbeitet, so haben Sie das Recht, Auskunft
+            über die zu Ihrer Person gespeicherten Daten zu erhalten (Art. 15 DSGVO).<br><br>
+          </li>
+          <li>Sollten unrichtige personenbezogene Daten verarbeitet werden, steht Ihnen ein Recht
+            auf Berichtigung zu. Unter Berücksichtigung der Zwecke der Verarbeitung haben Sie
+            ebenfalls das Recht, die Vervollständigung unvollständiger personenbezogener Daten –
+            auch mittels einer ergänzenden Erklärung – zu verlangen (Art. 16 DSGVO).<br><br>
+          </li>
+          <li>Liegen die gesetzlichen Voraussetzungen vor, so können Sie die Löschung oder
+            Einschränkung der Verarbeitung verlangen, sowie Widerspruch gegen die Verarbeitung
+            einlegen (Art. 17, 18 und 21 DSGVO).<br><br></li>
+          <li>Wenn Sie in die Verarbeitung eingewilligt haben oder ein Vertrag zur
+            Datenverarbeitung besteht und die Datenverarbeitung mithilfe automatisierter Verfahren
+            durchgeführt wird, steht Ihnen gegebenenfalls ein Recht auf Datenübertragbarkeit zu
+            (Art. 20 DSGVO).<br><br>
+          </li>
+          <li>Falls Sie in die Verarbeitung eingewilligt haben und die Verarbeitung auf dieser
+            Einwilligung beruht, können Sie die Einwilligung jederzeit für die Zukunft widerrufen.
+            Die Rechtmäßigkeit, der aufgrund der Einwilligung bis zum Widerruf erfolgten
+            Datenverarbeitung wird durch diesen nicht berührt.<br><br>
+          </li>
+        </ul>
         </p>
         <h4 class="by-heading-4 text-by-blue-100 mb-4">
           Beschwerderecht bei der Aufsichtsbehörde
@@ -123,46 +124,46 @@
           Internetbrowser Daten an unseren Webserver. Die folgenden Daten werden während einer
           laufenden Verbindung zur Kommunikation zwischen Ihrem Internetbrowser und unserem
           Webserver aufgezeichnet:<br><br>
-          <ul class="mb-0 pl-4">
-            <li>Datum und Uhrzeit der Anforderung<br>
-            </li>
-            <li>Name der angeforderten Datei<br>
-            </li>
-            <li>Seite, von der aus die Datei angefordert wurde<br></li>
-            <li>Zugriffsstatus (beispielsweise Datei übertragen, Datei nicht gefunden)<br>
-            </li>
-            <li>verwendete Webbrowser und verwendetes Betriebssystem<br>
-            </li>
-            <li>vollständige IP-Adresse des anfordernden Rechners<br>
-            </li>
-            <li>übertragene Datenmenge<br><br>
-            </li>
-          </ul>
-          Aus Gründen der technischen Sicherheit, insbesondere zur Abwehr von Angriffsversuchen auf
-          unseren Webserver, werden diese Daten von uns gespeichert. Die IP-Adresse des anfordernden
-          Rechners wird übertragen, aber durch uns sofort ersetzt,so dass es nicht mehr möglich ist,
-          einen Bezug auf einzelne Nutzer herzustellen. Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. f)
-          DSGVO.
+        <ul class="mb-0 pl-4">
+          <li>Datum und Uhrzeit der Anforderung<br>
+          </li>
+          <li>Name der angeforderten Datei<br>
+          </li>
+          <li>Seite, von der aus die Datei angefordert wurde<br></li>
+          <li>Zugriffsstatus (beispielsweise Datei übertragen, Datei nicht gefunden)<br>
+          </li>
+          <li>verwendete Webbrowser und verwendetes Betriebssystem<br>
+          </li>
+          <li>vollständige IP-Adresse des anfordernden Rechners<br>
+          </li>
+          <li>übertragene Datenmenge<br><br>
+          </li>
+        </ul>
+        Aus Gründen der technischen Sicherheit, insbesondere zur Abwehr von Angriffsversuchen auf
+        unseren Webserver, werden diese Daten von uns gespeichert. Die IP-Adresse des anfordernden
+        Rechners wird übertragen, aber durch uns sofort ersetzt,so dass es nicht mehr möglich ist,
+        einen Bezug auf einzelne Nutzer herzustellen. Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. f)
+        DSGVO.
         </p>
         <h4 class="by-heading-4 text-by-blue-100 mb-4">Kontakt</h4>
         <p class="text-by-neutral-100 by-copy-small-regular mb-9">
-          <ol class="mb-0 pl-4">
-            <li>Sie können über E-Mailauf unserer Webseite mit uns in Kontakt treten. Wir
-              verarbeiten dann die Daten, die Sie mit uns teilen (z. B. Nachname, Vorname,
-              E-Mail-Adresse, Nachricht, Zeitpunkt der Anfrage). Bei der Terminanfrage über Typeform
-              werden Ihre Daten in Typeforms Verantwortung verarbeitet.<br><br>
-            </li>
-            <li>Rechtsgrundlage für die Verarbeitung ist Art. 6 Abs. 1 lit. b DSGVO
-              (Vertragserfüllung). Die Daten verwenden wir ausschließlich, um Ihre Anfrage zu
-              bearbeiten und zu beantworten.<br><br>
-            </li>
-            <li>Wir verarbeiten die von Ihnen zur Kontaktaufnahme erhaltenen personenbezogenen Daten
-              nur solange, bis wir Ihre Anfrage abschließend beantwortet haben. Darüber hinaus
-              speichern wir personenbezogene Daten nur zur Geltendmachung von oder Verteidigung
-              gegen rechtliche Ansprüche oder solange gesetzliche Pflichten zur Speicherung
-              bestehen.
-            </li>
-          </ol>
+        <ol class="mb-0 pl-4">
+          <li>Sie können über E-Mailauf unserer Webseite mit uns in Kontakt treten. Wir
+            verarbeiten dann die Daten, die Sie mit uns teilen (z. B. Nachname, Vorname,
+            E-Mail-Adresse, Nachricht, Zeitpunkt der Anfrage). Bei der Terminanfrage über Typeform
+            werden Ihre Daten in Typeforms Verantwortung verarbeitet.<br><br>
+          </li>
+          <li>Rechtsgrundlage für die Verarbeitung ist Art. 6 Abs. 1 lit. b DSGVO
+            (Vertragserfüllung). Die Daten verwenden wir ausschließlich, um Ihre Anfrage zu
+            bearbeiten und zu beantworten.<br><br>
+          </li>
+          <li>Wir verarbeiten die von Ihnen zur Kontaktaufnahme erhaltenen personenbezogenen Daten
+            nur solange, bis wir Ihre Anfrage abschließend beantwortet haben. Darüber hinaus
+            speichern wir personenbezogene Daten nur zur Geltendmachung von oder Verteidigung
+            gegen rechtliche Ansprüche oder solange gesetzliche Pflichten zur Speicherung
+            bestehen.
+          </li>
+        </ol>
         </p>
         <h4 class="by-heading-4 text-by-blue-100 mb-4">Aktive Komponenten</h4>
         <p class="text-by-neutral-100 by-copy-small-regular mb-9">
@@ -178,6 +179,7 @@
         <h4 class="by-heading-4 text-by-blue-100 mb-4">Cookies und ähnliche Technologien</h4>
         <p ref="cookieconsent" class="text-by-neutral-100 by-copy-small-regular mb-4">
         </p>
+        <div id="matomo-opt-out" class="text-by-neutral-100 by-copy-small-regular mb-4"></div>
       </div>
     </section>
   </article>
@@ -195,24 +197,133 @@ export default {
       },
     };
   },
-mounted() {
-  // get cookieconsent ref as DOM element
-  const cookieconsent = this.$refs.cookieconsent;
+  mounted() {
+    // get cookieconsent ref as DOM element
+    const cookieconsent = this.$refs.cookieconsent;
 
-  if (cookieconsent) {
-    const existingScript = document.getElementById("CookieDeclaration");
-    
-    // If you just want to skip appending if it exists:
-    if (!existingScript) {
-      const script = document.createElement("script");
-      script.id = "CookieDeclaration";
-      script.src = "https://consent.cookiebot.com/afc1a878-666a-418b-a7e1-806178945ee3/cd.js";
-      script.type = "text/javascript";
-      script.async = true;
-      cookieconsent.appendChild(script);
+    if (cookieconsent) {
+      const existingScript = document.getElementById("CookieDeclaration");
+
+      // If you just want to skip appending if it exists:
+      if (!existingScript) {
+        const script = document.createElement("script");
+        script.id = "CookieDeclaration";
+        script.src = "https://consent.cookiebot.com/afc1a878-666a-418b-a7e1-806178945ee3/cd.js";
+        script.type = "text/javascript";
+        script.async = true;
+        cookieconsent.appendChild(script);
+      }
     }
+
+    var settings = { "showIntro": true, "divId": "matomo-opt-out", "useSecureCookies": true, "cookiePath": null, "cookieDomain": null, "cookieSameSite": "Lax", "OptOutComplete": "Opt-out abgeschlossen; Ihre Besuche auf dieser Webseite werden nicht vom Webanalysetool erfasst.", "OptOutCompleteBis": "Bitte beachten Sie, dass auch der Matomo-Deaktivierungs-Cookie dieser Webseite gel\u00f6scht wird, wenn Sie die in Ihrem Browser abgelegten Cookies entfernen. Au\u00dferdem m\u00fcssen Sie, wenn Sie einen anderen Computer oder einen anderen Webbrowser verwenden, die Deaktivierungsprozedur nochmals absolvieren.", "YouMayOptOut2": "Sie haben die M\u00f6glichkeit zu verhindern, dass von Ihnen hier get\u00e4tigte Aktionen analysiert und verkn\u00fcpft werden.", "YouMayOptOut3": "Dies wird Ihre Privatsph\u00e4re sch\u00fctzen, aber wird auch den Besitzer daran hindern, aus Ihren Aktionen zu lernen und die Bedienbarkeit f\u00fcr Sie und andere Benutzer zu verbessern.", "OptOutErrorNoCookies": "Die Tracking opt-out Funktion ben\u00f6tigt aktivierte Cookies.", "OptOutErrorNotHttps": "Die Tracking opt-out Funktion wird m\u00f6glicherweise nicht funktionieren, weil diese Seite nicht \u00fcber HTTPS geladen wurde. Bitte die Seite neu laden um zu pr\u00fcfen ob der opt out Status ge\u00e4ndert hat.", "YouAreNotOptedOut": "Ihr Besuch dieser Webseite wird aktuell von der Matomo Webanalyse erfasst.", "UncheckToOptOut": "Diese Checkbox abw\u00e4hlen f\u00fcr Opt-Out.", "YouAreOptedOut": "Ihr Besuch dieser Webseite wird aktuell von der Matomo Webanalyse nicht erfasst.", "CheckToOptIn": "Diese Checkbox aktivieren f\u00fcr Opt-In." };
+    window.MatomoConsent.init(settings.useSecureCookies, settings.cookiePath, settings.cookieDomain, settings.cookieSameSite);
+    showContent(window.MatomoConsent.hasConsent());
+
+    function showContent(consent, errorMessage = null, useTracker = false) {
+
+      var errorBlock = '<p style="color: red; font-weight: bold;">';
+
+      var div = document.getElementById(settings.divId);
+      if (!div) {
+        const warningDiv = document.createElement("div");
+        var msg = 'Unable to find opt-out content div: "' + settings.divId + '"';
+        warningDiv.id = settings.divId + '-warning';
+        warningDiv.innerHTML = errorBlock + msg + '</p>';
+        document.body.insertBefore(warningDiv, document.body.firstChild);
+        console.log(msg);
+        return;
+      }
+
+      if (!navigator || !navigator.cookieEnabled) {
+        div.innerHTML = errorBlock + settings.OptOutErrorNoCookies + '</p>';
+        return;
+      }
+      if (location.protocol !== 'https:') {
+        div.innerHTML = errorBlock + settings.OptOutErrorNotHttps + '</p>';
+        return;
+      }
+      if (errorMessage !== null) {
+        div.innerHTML = errorBlock + errorMessage + '</p>';
+        return;
+      }
+      var content = '';
+      if (consent) {
+        if (settings.showIntro) {
+          content += '<p>' + settings.YouMayOptOut2 + ' ' + settings.YouMayOptOut3 + '</p>';
+        }
+        if (useTracker) {
+          content += '<input onclick="_paq.push([\'optUserOut\']);showContent(false, null, true);" id="trackVisits" type="checkbox" checked="checked" />';
+        } else {
+          content += '<input onclick="window.MatomoConsent.consentRevoked();showContent(false);" id="trackVisits" type="checkbox" checked="checked" />';
+        }
+        content += '<label for="trackVisits"><strong><span>' + settings.YouAreNotOptedOut + ' ' + settings.UncheckToOptOut + '</span></strong></label>';
+      } else {
+        if (settings.showIntro) {
+          content += '<p>' + settings.OptOutComplete + ' ' + settings.OptOutCompleteBis + '</p>';
+        }
+        if (useTracker) {
+          content += '<input onclick="_paq.push([\'forgetUserOptOut\']);showContent(true, null, true);" id="trackVisits" type="checkbox" />';
+        } else {
+          content += '<input onclick="window.MatomoConsent.consentGiven();showContent(true);" id="trackVisits" type="checkbox" />';
+        }
+        content += '<label for="trackVisits"><strong><span>' + settings.YouAreOptedOut + ' ' + settings.CheckToOptIn + '</span></strong></label>';
+      }
+      div.innerHTML = content;
+    }
+
+    window.MatomoConsent = {
+      cookiesDisabled: (!navigator || !navigator.cookieEnabled),
+      CONSENT_COOKIE_NAME: 'mtm_consent', CONSENT_REMOVED_COOKIE_NAME: 'mtm_consent_removed',
+      cookieIsSecure: false, useSecureCookies: true, cookiePath: '', cookieDomain: '', cookieSameSite: 'Lax',
+      init: function (useSecureCookies, cookiePath, cookieDomain, cookieSameSite) {
+        this.useSecureCookies = useSecureCookies; this.cookiePath = cookiePath;
+        this.cookieDomain = cookieDomain; this.cookieSameSite = cookieSameSite;
+        if (useSecureCookies && location.protocol !== 'https:') {
+          console.log('Error with setting useSecureCookies: You cannot use this option on http.');
+        } else {
+          this.cookieIsSecure = useSecureCookies;
+        }
+      },
+      hasConsent: function () {
+        var consentCookie = this.getCookie(this.CONSENT_COOKIE_NAME);
+        var removedCookie = this.getCookie(this.CONSENT_REMOVED_COOKIE_NAME);
+        if (!consentCookie && !removedCookie) {
+          return true; // No cookies set, so opted in
+        }
+        if (removedCookie && consentCookie) {
+          this.setCookie(this.CONSENT_COOKIE_NAME, '', -129600000);
+          return false;
+        }
+        return (consentCookie || consentCookie !== 0);
+      },
+      consentGiven: function () {
+        this.setCookie(this.CONSENT_REMOVED_COOKIE_NAME, '', -129600000);
+        this.setCookie(this.CONSENT_COOKIE_NAME, new Date().getTime(), 946080000000);
+      },
+      consentRevoked: function () {
+        this.setCookie(this.CONSENT_COOKIE_NAME, '', -129600000);
+        this.setCookie(this.CONSENT_REMOVED_COOKIE_NAME, new Date().getTime(), 946080000000);
+      },
+      getCookie: function (cookieName) {
+        var cookiePattern = new RegExp('(^|;)[ ]*' + cookieName + '=([^;]*)'), cookieMatch = cookiePattern.exec(document.cookie);
+        return cookieMatch ? window.decodeURIComponent(cookieMatch[2]) : 0;
+      },
+      setCookie: function (cookieName, value, msToExpire) {
+        var expiryDate = new Date();
+        expiryDate.setTime((new Date().getTime()) + msToExpire);
+        document.cookie = cookieName + '=' + window.encodeURIComponent(value) +
+          (msToExpire ? ';expires=' + expiryDate.toGMTString() : '') +
+          ';path=' + (this.cookiePath || '/') +
+          (this.cookieDomain ? ';domain=' + this.cookieDomain : '') +
+          (this.cookieIsSecure ? ';secure' : '') +
+          ';SameSite=' + this.cookieSameSite;
+        if ((!msToExpire || msToExpire >= 0) && this.getCookie(cookieName) !== String(value)) {
+          console.log('There was an error setting cookie `' + cookieName + '`. Please check domain and path.');
+        }
+      }
+    };
+
   }
-}
 
 }
 </script>
