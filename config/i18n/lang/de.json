@@ -2190,15 +2190,11 @@
             "label": "Sprache",
             "help": "Wählen Sie die Sprache der angegebenen Beschreibung"
           },
-          "titleLanguage": {
+          "dctTitle": {
             "info": "Wählen Sie die Sprache der angegebenen Beschreibung",
             "placeholder": "Wählen Sie die Sprache",
             "label": "Sprache",
             "help": "Wählen Sie die Sprache der angegebenen Beschreibung"
-          },
-          "dctTitle": {
-            "placeholder": "Sprache wählen",
-            "help": "Bitte geben Sie einen Titel in Ihrer gewählten Sprache an"
           },
           "pageTitlelang": {
             "placeholder": "Sprache wählen",
