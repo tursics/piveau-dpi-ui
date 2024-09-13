@@ -306,7 +306,7 @@ const createVueApp = async () => {
     isPiwikPro: false,
     trackerUrl,
     siteId,
-    immediate: true,
+    immediate: false,
     verbose: true,
     debug: import.meta.env.MODE === 'development',
     useSuspendFeature: false,
@@ -332,6 +332,9 @@ const createVueApp = async () => {
           _paq.push(['requireCookieConsent'])
         }
       },
+      documentTitleResolver(to, from, title) {
+        return `${document.domain}/${title}`
+      }
     },
   });
 
