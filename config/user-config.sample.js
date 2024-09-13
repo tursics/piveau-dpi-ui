@@ -327,7 +327,7 @@ const glueConfig = {
     // TODO: Implement disable tracker option based on condition #2767
     isPiwikPro: false, // true: PiwikPro | false: Matomo
     siteId: '1',
-    trackerUrl: '__tracker__'
+    trackerUrl: '//matomo.byte.bayern/'
   },
 };
 
