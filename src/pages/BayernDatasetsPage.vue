@@ -156,7 +156,7 @@ export default defineComponent({
     },
     useOdpLayout: {
       type: Boolean,
-      default: false,
+      default: true,
     }
   },
   components: {
