@@ -25,7 +25,7 @@
         "relatedResources": "Zugehörige Resourcen",
         "pageDescriptionPublisher": "Fügen Sie Ihrem Datensatz Herausgebertyp, Name und Homepage hinzu!",
         "tooltipTitle": "Geben Sie hier den Titel Ihres Datensatzes ein!",
-        "linkedData": "Verknüpfte Daten",
+        "linkedData": "Linked Data",
         "numSeries": "Anzahl der Datenreihen",
         "releaseDate": "Veröffentlichungsdatum",
         "yes": "Ja",
@@ -82,7 +82,7 @@
         "pageDescriptionDistribution": "Fügen Sie Ihrem Datensatz Distributionen hinzu!",
         "pages": "Seiten",
         "goToCatalog": "Gehe zur Katalogseite",
-        "tooltipDistributionDescription": "Geben Sie hier die Beschreibung Ihrer Verteilung ein!",
+        "tooltipDistributionDescription": "Geben Sie hier die Beschreibung Ihrer Distribution ein!",
         "identifiers": "Identifikatoren",
         "scheme": "Regelung",
         "contactPoints": "Kontaktmöglichkeiten",
@@ -294,14 +294,14 @@
             "updated": "Letztes Datum, an dem die Distribution geändert oder geändert wurde.",
             "title": "Name der Distribution.",
             "linkedSchema": "Festgelegtes Schema, dem die beschriebene Distribution entspricht.",
-            "linkedData": "Optionen zum Herunterladen der Verteilungsmetadaten in verschiedenen verknüpften Datendarstellungen.",
+            "linkedData": "Optionen zum Herunterladen der Distributionsmetadaten in verschiedenen verknüpften Datendarstellungen.",
             "status": "Ausgereiftheit der Distribution. Sie MUSS einen der Werte annehmen, die ausgefüllt, abgewertet, Under Development, zurückgeworfen werden.",
             "licence": "Lizenz, in deren Rahmen der Vertrieb bereitgestellt wird.",
             "availability": "Gibt an, wie lange geplant ist, die Distribution des Datensatzes verfügbar zu halten.",
             "rights": "Erklärung, in der die mit dem Vertrieb verbundenen Rechte angegeben sind.",
             "checksum": "Ein Mechanismus, mit dem überprüft werden kann, ob sich der Inhalt einer Verbreitung nicht verändert hat. Die Prüfsumme bezieht sich auf das DownloadUrl.",
             "mediaType": "Medientyp der Verbreitung gemäß der Definition im amtlichen Register der von der IANA verwalteten Medientypen.",
-            "spatialResolution": "Minimale räumliche Trennung, die in einer Datensatzverteilung lösbar ist, gemessen in Metern.",
+            "spatialResolution": "Minimale räumliche Trennung, die in einer DatensatzDistribution lösbar ist, gemessen in Metern.",
             "byteSize": "Enthält die Größe einer Distribution in Bytes.",
             "download": "Herunterladen oder Zugriff auf die Distribution.",
             "type": "Links zu einer Art der Distribution, z. B. dass es sich um eine Visualisierung handelt.",
@@ -327,7 +327,7 @@
           "language": "Sprache des Datensatzes.",
           "format": "Das für diesen Datensatz oder diesen Dienst verfügbare Format.",
           "conformsTo": "Durchführungsvorschrift oder sonstige Spezifikation.",
-          "landingPage": "Website, auf der der Datensatz, seine Verteilungen und/oder zusätzliche Informationen zugänglich sind.",
+          "landingPage": "Website, auf der der Datensatz, seine Distributionen und/oder zusätzliche Informationen zugänglich sind.",
           "provenance": "Erklärung über die Trennung eines Datensatzes.",
           "documentation": "Seite oder Dokument zu diesem Datensatz.",
           "publisher": "Eine Stelle (Organisation), die für die Bereitstellung des Datensatzes oder Dienstes verantwortlich ist.",
@@ -344,10 +344,10 @@
           "formatMediaTypeVocabularyAlignment": "Prüfformat und Medientyp gehören zu einem kontrollierten Vokabular.&br>&lt;br> Das Format Vokabular ist in der Daten.europa.eu GitLab repository.&lt;br>&lt;br> undlt;br>.Der Medientyp wird mit der IANA-Liste abgeglichen.",
           "licenceAvailability": "Eine Lizenz ist wertvolle Informationen für die Weiterverwendung von Daten.&br>&lt;br> Es wird überprüft, ob die Immobilie eingestellt ist oder nicht.",
           "publisherAvailability": "Bei dem Verleger handelt es sich um eine Person oder Organisation, die die Daten.&br>&lt;br>veröffentlicht hat. Es wird überprüft, ob die Immobilie eingestellt ist oder nicht.",
-          "formatAvailability": "Dieses Feld gibt das Dateiformat der Verteilung an.&br>&lt;br>Es wird überprüft, ob die Eigenschaft eingestellt ist oder nicht.",
+          "formatAvailability": "Dieses Feld gibt das Dateiformat der Distribution an.&br>&lt;br>Es wird überprüft, ob die Eigenschaft eingestellt ist oder nicht.",
           "temporalAvailability": "Die Nutzung zeitlicher Informationen würde es den Nutzern ermöglichen, eine zeitnahe Facettensuche zu ermöglichen.&br>&lt;br>Es wird überprüft, ob die Immobilie eingestellt ist oder nicht.",
           "rightsAvailability": "In einigen Fällen kann eine bestimmte Lizenz nicht auf einen Datensatz angewandt werden. Das Feld „Rechte“ kann verwendet werden, um einen Verweis auf eine Ressource anzugeben, mit der ein Nutzer über die Rechte informiert wird, über die er bei der Verwendung des Datensatzes.&br>&lt;br> verfügt. Es wird geprüft, ob die Immobilie eingestellt ist oder nicht.",
-          "mediaTypeAvailability": "Dieses Feld gibt die Medienart der Verteilung an.&br>&lt;br> Es wird überprüft, ob die Immobilie eingestellt ist oder nicht.",
+          "mediaTypeAvailability": "Dieses Feld gibt die Medienart der Distribution an.&br>&lt;br> Es wird überprüft, ob die Immobilie eingestellt ist oder nicht.",
           "accessRightsVocabularyAlignment": "Die Verwendung eines kontrollierten Vokabulars erhöht die Wiederverwendbarkeit.&lt;br>&br> Es wird überprüft, ob das kontrollierte Vokabular für Zugangsrechte verwendet wird.",
           "dcatApCompliance": "Die DCAT-AP-Einhaltung wird aus allen Quellen und Datensätzen berechnet, die in einem Katalog verfügbar sind. Diese Prüfung wird nur durchgeführt, wenn die Metadaten ursprünglich als DCAT-AP oder als gültiges Derivat abgelesen wurden. &br>&br> DCAT-AP ist eine Spezifikation zur Beschreibung verknüpfter öffentlicher Daten in Europa. Das Portal Data.europe.eu kann auch Metadaten gewinnen, die DCAT-AP nicht vollständig entsprechen. Um die Konformität mit DCAT-AP zu verbessern, prüft das MQA jede Metadaten für seine DCAT-AP Compliance.&br>&lt;br>&br> Die Metadaten werden anhand einer Reihe von SHACL-Formen validiert. Die Metadaten sind nicht konform, wenn die SHACL-Validierung mindestens ein Problem.&br>&br> Der MQA verwendet Data.europe.eu’s DCAT-AP SHACL validation sevice.&br> &br> SCHACL ist eine Empfehlung des W3C und wird zur Validierung von RDF-grafischen Darstellungen anhand einer Reihe von Formen verwendet.",
           "accessRightsAvailability": "Dieses Feld gibt an, ob der Zugang zu den Daten öffentlich oder eingeschränkt ist.&br>&lt;br> Es wird überprüft, ob die Eigenschaft eingestellt ist oder nicht.",
@@ -358,8 +358,8 @@
           "downloadUrlAvailability": "Das DownloadUrl ist ein direkter Link zu den Referenzdaten.&br>&lt;br> Es wird überprüft, ob die Eigenschaft eingestellt ist oder nicht.",
           "spatialAvailability": "Die Nutzung von Geodaten würde es den Nutzern ermöglichen, den Datensatz mit einer geografischen Suche zu finden.&br>&lt;br>. Es wird überprüft, ob die Eigenschaft eingestellt ist oder nicht.",
           "contactPointAvailability": "Die Kontaktstelle enthält Informationen, die bei Fragen zu den Daten.&br>&lt;br> zu beantworten sind. Sie wird überprüft, ob die Eigenschaft eingestellt ist oder nicht.",
-          "dateIssuedAvailability": "Datum, an dem der Datensatz oder die Verteilung freigegeben wurde.&br> &br> Es wird überprüft, ob die Immobilie eingestellt ist oder nicht.",
-          "dateModifiedAvailability": "Datum, an dem der Datensatz oder die Verteilung zuletzt geändert wurde.&br>&lt;br> Es wird überprüft, ob die Eigenschaft eingestellt ist oder nicht."
+          "dateIssuedAvailability": "Datum, an dem der Datensatz oder die Distribution freigegeben wurde.&br> &br> Es wird überprüft, ob die Immobilie eingestellt ist oder nicht.",
+          "dateModifiedAvailability": "Datum, an dem der Datensatz oder die Distribution zuletzt geändert wurde.&br>&lt;br> Es wird überprüft, ob die Eigenschaft eingestellt ist oder nicht."
         },
         "catalogRecord": "Eine Beschreibung des Eintrags eines Datensatzes im Katalog.",
         "lastModified": "Sortierung der Ergebnisse nach der jüngsten Änderung des Datensatzes",
@@ -805,367 +805,6 @@
         "consider": "Sie haben nun folgende Möglichkeiten:"
       },
       "dataupload": {
-        "distributions": {
-          "licenseAttributionByText": {
-            "help": "Verpflichtende Namensnennungstext bei Lizenzangaben..",
-            "info": "Diese Eigenschaft speichert den verpflichtenden Namensnennungstext bei Lizenzangaben. Diese Eigenschaft kann für parallele Sprachversionen des Namensnennungstextes wiederholt werden.",
-            "label": "Namensnennungstext für By-Clauses",
-            "add-label": "Mehr hinzufügen"
-          },
-          "licenseAttributionByTextTitle": {
-            "placeholder": "Bitte Titel angeben",
-            "help": "Titel der verpflichtenden Namensnennungstext bei Lizenzangaben",
-            "info": "Titel der verpflichtenden Namensnennungstext bei Lizenzangaben",
-            "label": "Titel"
-          },
-          "availabilityDisDE": {
-            "help": "Verfügbarkeit der Distribution eines Datensatzes",
-            "info": "Verfügbarkeit der Distribution eines Datensatzes, als Auswahl aus einer festen Liste von Werten via DCAT-AP URIs.",
-            "label": "Verfügbarkeit  (DEPRECATED)"
-          },
-          "accessServiceTitle": {
-            "label": "Titel",
-            "add-label": "Titel in einer weiteren Sprache hinzufügen",
-            "help": "Titel des Datenservices.",
-            "info": "Der Titel des Datenservices."
-          },
-          "accessService": {
-            "label": "Ausliefernder Datenservice",
-            "add-label": "Weiteren Datenservice hinzufügen",
-            "info": "Diese Eigenschaft verweist auf den Datenservice, der Zugang zur Distribution ermöglicht.",
-            "help": "Datenservice, der Zugang zur Distribution ermöglicht."
-          },
-          "accessServiceEndpointDescription": {
-            "label": "Beschreibung",
-            "add-label": "Beschreibung in weiterer Sprache hinzufügen",
-            "help": "Eine Beschreibung des Endpunktes des Datenservices",
-            "info": "Eine Beschreibung des Endpunktes des Datenservices."
-          },
-          "accessServiceDescription": {
-            "label": "Beschreibung",
-            "add-label": "Beschreibung in weiterer Sprache hinzufügen",
-            "help": "Eine Beschreibung des ausliefernden Datenservices",
-            "info": "Eine Beschreibung des ausliefernden Datenservices."
-          },
-          "licenceVocabulary": {
-            "label": "Lizenzvokabular",
-            "help": "Das Vokabular der gültigen Lizenzen",
-            "info": "Das Vokabular der gültigen Lizenzen"
-          },
-          "licenceDetails": {
-            "label": "Lizenz",
-            "help": "",
-            "info": ""
-          },
-          "licence": {
-            "info": "Diese Eigenschaft bezieht sich auf die Lizenz, unter welcher die Distribution zur Verfügung gestellt wird. Es bestehen weitergehende Einschränkungen für die Kooperation GovData, welche im entsprechenden Konventionenhandbuch geklärt sind. ",
-            "placeholder": "Lizenz",
-            "label": "Lizenz",
-            "help": "Lizenz, unter welcher die Distribution zur Verfügung gestellt wird."
-          },
-          "licenceURL": {
-            "label": "Lizenz URL",
-            "placeholder": "URL",
-            "help": "Ein Link zur Lizenz."
-          },
-          "licenceTitle": {
-            "label": "Lizenztitel",
-            "placeholder": "Name",
-            "help": "Der Name der Lizenz."
-          },
-          "licenceDescription": {
-            "placeholder": "Beschreibung",
-            "label": "Lizenzbeschreibung",
-            "help": "Eine Beschreibung der Lizenz"
-          },
-          "modified": {
-            "info": "Diese Eigenschaft erfasst das Datum der letzten Aktualisierung bzw. Modifikation der Distribution.",
-            "help": "Datum der letzten Aktualisierung bzw. Modifikation",
-            "placeholder": "Aktualisierungsdatum",
-            "label": "Aktualisierungsdatum"
-          },
-          "issued": {
-            "label": "Veröffentlichungsdatum",
-            "info": "Diese Eigenschaft enthält das Datum der Herausgabe/Emission (z.B. in Form einer Veröffentlichung) der Distribution.",
-            "help": "Datum der Herausgabe/Emission (z.B. in Form einer Veröffentlichung) der Distribution",
-            "placeholder": "Veröffentlichungsdatum"
-          },
-          "date": {
-            "label": "Datum",
-            "help": "Datumsformat: YYYY-MM-DD.",
-            "info": "Datumsformat: YYYY-MM-DD."
-          },
-          "datetime": {
-            "label": "Datum und Uhrzeit",
-            "help": "Format: YYYY-MM-DD:HH:MM.",
-            "info": "Format: YYYY-MM-DD:HH:MM."
-          },
-          "format": {
-            "label": "Format",
-            "info": "Diese Eigenschaft verweist auf das Datenformat der Distribution.",
-            "help": "Datenformat der Distribution",
-            "placeholder": "Format"
-          },
-          "downloadUrl": {
-            "label": "Download-URL",
-            "info": "Diese Eigenschaft enthält eine URL-Adresse, welche einen direkten Zugriff/Link auf die herunterladbare Datei im beschriebenen Format liefert.",
-            "help": "URL-Adresse, welche einen direkten Zugriff/Link auf die herunterladbare Datei im beschriebenen Format liefert.",
-            "placeholder": "Download-URL",
-            "add-label": "Download-URL hinzufügen"
-          },
-          "description": {
-            "label": "Beschreibung",
-            "placeholder": "Beschreibung",
-            "info": "Diese Eigenschaft enthält eine Freitextbeschreibung der Distribution. Diese Eigenschaft kann für unterschiedliche Sprachversionen wiederholt werden.",
-            "help": "Freitextbeschreibung der Distribution.",
-            "add-label": "Beschreibung in einer anderen Sprache hinzufügen"
-          },
-          "title": {
-            "label": "Titel",
-            "add-label": "Titel in einer anderen Sprache hinzufügen",
-            "info": "Diese Eigenschaft bezeichnet den einer Distribution zugewiesenen Titel. Diese Eigenschaft kann für parallele Sprachversionen des Distributionstitels wiederholt werden.",
-            "help": "Der einer Distribution zugewiesenen Titel.",
-            "placeholder": "Titel"
-          },
-          "accessUrl": {
-            "add-label": "Zugangs-URL hinzufügen",
-            "placeholder": "Distribution Access Url placeholder text",
-            "label": "Zugangs-URL",
-            "info": "Diese Eigenschaft enthält eine URL-Adresse, die Zugriff auf die Distribution eines Datensatzes ermöglicht. Die mit der Zugangs-URL erreichbare Ressource kann Informationen zur Verfügung stellen, wie die Distribution erreicht werden kann oder direkt auf eine Datei verweisen, die die Daten im angegebenen Format beinhaltet.",
-            "help": "URL-Adresse, die Zugriff auf die Distribution eines Datensatzes ermöglicht."
-          },
-          "accessUrlLink": {
-            "label": "URL",
-            "help": "",
-            "info": "",
-            "placeholder": "Zugangs-URL link"
-          },
-          "accessUrlFile": {
-            "label": "Datei",
-            "help": "Eine Datei hochladen",
-            "info": ""
-          },
-          "spatialResolutionInMeters": {
-            "label": "Räumliche Auflösung in Metern",
-            "placeholder": "Verteilung Räumliche Auflösung in Metern Platzhaltertext",
-            "info": "Diese Eigenschaft bezieht sich auf die kleinste in einem Datensatz auflösbare räumliche Trennung, gemessen in Metern.",
-            "help": "Kleinste in einem Datensatz auflösbare räumliche Trennung."
-          },
-          "temporalResolutionSecond": {
-            "placeholder": "Datensatz Zeitliche Auflösung Sekunden Platzhaltertext",
-            "label": "Sekunden",
-            "help": "Anzahl der Sekunden.",
-            "info": "Anzahl der Sekunden."
-          },
-          "temporalResolutionHour": {
-            "label": "Stunden",
-            "placeholder": "Datensatz Zeitliche Auflösung Stunden Platzhaltertext",
-            "help": "Anzahl der Stunden.",
-            "info": "Anzahl der Stunden."
-          },
-          "temporalResolutionMinute": {
-            "placeholder": "Datensatz Zeitliche Auflösung Minuten Platzhaltertext",
-            "label": "Minuten",
-            "help": "Anzahl der Minuten.",
-            "info": "Anzahl der Minuten."
-          },
-          "temporalResolutionMonth": {
-            "label": "Monate",
-            "placeholder": "Datensatz Zeitliche Auflösung Monate Platzhaltertext",
-            "help": "Anzahl der Monate.",
-            "info": "Anzahl der Monate."
-          },
-          "temporalResolutionYear": {
-            "label": "Jahre",
-            "placeholder": "Datensatz Zeitliche Auflösung Jahre Platzhaltertext",
-            "help": "Anzahl der Jahre.",
-            "info": "Anzahl der Jahre."
-          },
-          "temporalResolutionDay": {
-            "label": "Tage",
-            "placeholder": "Datensatz Zeitliche Auflösung Tage Platzhaltertext",
-            "help": "Anzahl der Tage.",
-            "info": "Anzahl der Tage."
-          },
-          "temporalResolution": {
-            "add-label": "Zeitliche Auflösung hinzufügen",
-            "label": "Zeitliche Auflösung",
-            "placeholder": "Verteilung Zeitliche Auflösung Platzhaltertext",
-            "info": "Diese Eigenschaft bezieht sich auf den Mindestzeitraum, der in der Verteilung des Datensatzes auflösbar ist.",
-            "help": "Mindestzeitraum, der in der Verteilung des Datensatzes auflösbar ist."
-          },
-          "status": {
-            "placeholder": "Status Platzhaltertext",
-            "label": "Status",
-            "info": "Diese Eigenschaft bezieht sich auf den Status bzw. Reifegrad der Distribution.",
-            "help": "Status bzw. Reifegrad der Distribution."
-          },
-          "language": {
-            "info": "Diese Eigenschaft bezieht sich auf die in der Distribution verwendete Sprache. Diese Eigenschaft kann wiederholt werden, sofern die Distribution in mehreren Sprachen vorliegt. ",
-            "help": "Die in der Distribution verwendete Sprache.",
-            "label": "Sprache",
-            "placeholder": "Sprache"
-          },
-          "descriptionLanguage": {
-            "info": "Diese Eigenschaft bezieht sich auf die in der Distribution verwendete Sprache. Diese Eigenschaft kann wiederholt werden, sofern die Distribution in mehreren Sprachen vorliegt. ",
-            "help": "Die in der Distribution verwendete Sprache.",
-            "label": "Sprache",
-            "placeholder": "Sprache"
-          },
-          "packageFormat": {
-            "label": "Paketformat",
-            "info": "Diese Eigenschaft bezieht sich auf das Dateiformat, in dem die Daten der Distribution zusammengeschnürt zum Download angeboten werden. Zum Beispiel, um den Download zu erleichtern.",
-            "help": "Dateiformat, in dem die Daten der Distribution zusammengeschnürt zum Download angeboten werden. ",
-            "placeholder": "Paketformat Platzhaltertext"
-          },
-          "compressFormat": {
-            "label": "Kompressionsformat",
-            "info": "Diese Eigenschaft bezieht sich auf das Dateiformat, in dem die Daten der Distribution in komprimierter Form, z.B. um die Größe zu reduzieren, zum Download angeboten werden. ",
-            "help": "Dateiformat, in dem die Daten der Distribution in komprimierter Form zum Download angeboten werden",
-            "placeholder": "Kompressionsformat Platzhaltertext"
-          },
-          "checksum": {
-            "label": "Prüfsumme",
-            "placeholder": "Prüfsumme",
-            "info": "Diese Eigenschaft stellt einen Mechanismus zur Verfügung, mit dem sichergestellt werden kann, dass die Inhalte der Distribution sich nicht verändert haben.",
-            "help": "Ein Wert, der es ermöglicht, die Inhalte einer Datei zu verifizieren"
-          },
-          "checksumAlgorithm": {
-            "label": "Algorithmus",
-            "help": "Der verwendeten Algorithmus zur Erzeugung der Prüfsumme.",
-            "info": "Diese Eigenschaft identifiziert den verwendeten Algorithmus zur Erzeugung der Prüfsumme. DCAT-AP.de macht Vorgaben zur zu verwendenden Codeliste."
-          },
-          "mediaType": {
-            "label": "Medientyp",
-            "info": "Diese Eigenschaft bezieht sich auf den Medientyp der Distribution.",
-            "help": "Medientyp der Distribution.",
-            "placeholder": "Medientyp"
-          },
-          "availability": {
-            "label": "Verfügbarkeit",
-            "placeholder": "Verfügbarkeit",
-            "info": "Verfügbarkeit der Distribution eines Datensatzes, als Auswahl aus einer festen Liste von Werten via DCAT-AP URIs.",
-            "help": "Verfügbarkeit der Distribution eines Datensatzes"
-          },
-          "byteSize": {
-            "label": "Größe in Bytes",
-            "info": "Diese Eigenschaft enthält die Größe der Distribution in Bytes.",
-            "help": "Größe der Distribution in Bytes.",
-            "placeholder": "Größe in Bytes"
-          },
-          "type": {
-            "info": "Diese Eigenschaft bezieht sich auf den Medientyp der Distribution, wie er im offiziellen, von der IANA verwalteten Register der Medientypen definiert ist.",
-            "help": "Medientyp der Distribution.",
-            "label": "Typ"
-          },
-          "accessServiceEndpointURL": {
-            "label": "URL",
-            "placeholder": "Distribution Data Service Endpoint URL placeholder text",
-            "help": "Der Link zur Webseite des Datendienstes.",
-            "info": "Der Link zur Webseite des Datendienstes."
-          },
-          "rights": {
-            "info": "Diese Eigenschaft verweist auf eine juristische Quelle, welche die mit der Distribution assoziierten Rechte spezifiziert.",
-            "help": "juristische Quelle, welche die mit der Distribution assoziierten Rechte spezifiziert.",
-            "placeholder": "Distribution Rights placeholder text",
-            "label": "Grad der Zugänglichkeit"
-          },
-          "rightsUrl": {
-            "label": "Url",
-            "placeholder": "Url",
-            "help": "Ein Link zur Quelle",
-            "info": "Ein Link zur Quelle"
-          },
-          "rightsString": {
-            "label": "Erklärung der Rechte",
-            "placeholder": "Platzhaltertext",
-            "help": "Eine Erklärung, die die mit der Distribution verbundenen Rechte beschreibt",
-            "info": "Eine Erklärung, die die mit der Distribution verbundenen Rechte beschreibt"
-          },
-          "conformsToUrl": {
-            "label": "Url",
-            "placeholder": "Url Platzhaltertext",
-            "help": "Der Link der Eigenschaft.",
-            "info": "Der Link der Eigenschaft."
-          },
-          "conformsTo": {
-            "add-label": "Standard hinzufügen",
-            "label": "Konform zu Standard",
-            "info": "Diese Eigenschaft verweist auf ein etabliertes Schema, zu dem die Distribution konform ist.",
-            "help": "Ein etabliertes Schema, zu dem die Distribution konform ist.",
-            "placeholder": "Standard"
-          },
-          "conformsToTitle": {
-            "label": "Titel",
-            "placeholder": "Platzhaltertext",
-            "help": "Titel des Standards."
-          },
-          "hasPolicy": {
-            "label": "Regelwerk",
-            "info": "Diese Eigenschaft verweist auf ein Regelwerk, das die Rechte die mit dieser Distribution assoziiert werden unter Verwendung des ODRL Vokabulars beschreibt.",
-            "help": "Regelwerk, das die Rechte die mit dieser Distribution assoziiert werden beschreibt.",
-            "add-label": "Regelwerk hinzufügen"
-          },
-          "hasPolicyUrl": {
-            "placeholder": "Distribution Has Policy Url placeholder text",
-            "label": "Url",
-            "help": "Link zum Regelwerk.",
-            "info": "Link zum Regelwerk."
-          },
-          "pageFormat": {
-            "placeholder": "Format der Dokumentation Platzhaltertext",
-            "label": "Format",
-            "help": "Format der Dokumentation",
-            "info": "Format der Dokumentation"
-          },
-          "pageUrl": {
-            "label": "Url",
-            "placeholder": "Link Platzhaltertext",
-            "help": "Link zu der Dokumentation",
-            "info": "Link zu der Dokumentation"
-          },
-          "pageDescription": {
-            "label": "Beschreibung",
-            "placeholder": "Distribution Page Description placeholder text",
-            "help": "Bescrheibung der Dokumentation",
-            "info": "Bescrheibung der Dokumentation"
-          },
-          "page": {
-            "info": "Diese Eigenschaft verweist auf eine Webseite oder ein Dokument (enthält eine URL-Adresse) mit Informationen über die Distribution.",
-            "help": "Webseite oder ein Dokument (enthält eine URL-Adresse) mit Informationen über die Distribution",
-            "label": "Dokumentation",
-            "add-label": "Dokumentation hinzufügen",
-            "placeholder": "Dokumentation"
-          },
-          "pageTitle": {
-            "placeholder": "Titel",
-            "label": "Titel",
-            "help": "Titel der Dokumentation."
-          },
-          "stepper": {
-            "distoverview": {
-              "name": "Distributionsübersicht"
-            },
-            "additional": {
-              "name": "Zus. Eigenschaften"
-            },
-            "advised": {
-              "name": "Empf. Eigenschaften"
-            },
-            "step3": {
-              "name": "Zus. Eigenschaften"
-            },
-            "step2": {
-              "name": "Empf. Eigenschaften"
-            },
-            "step1": {
-              "name": "W. Eigenschaften"
-            },
-            "step4": {
-              "name": "Datendienste"
-            }
-          }
-        },
         "catalogues": {
           "step2": {
             "language": {
@@ -1211,47 +850,77 @@
         "submit": "Reichen Sie bitte ein",
         "newDistribution": "Weitere Distribution hinzufügen",
         "validationerror": "Es liegt ein Fehler bei der Validierung Ihres Formulars vor!",
-        "createDataset": "Datensatz erstellen",
-        "createNewDataset": "Neuen Datensatz erstellen",
-        "createNewCatalogue": "Neuen Katalog erstellen",
-        "defineDatasetProperties": "Festlegung der Eigenschaften des Datensatzes",
-        "createDistributions": "Erstellen Sie Distributionen",
-        "generalInformation": "Generelle Informationen",
-        "additionalInformation": "Zusätzliche Informationen",
+        "drafts": {
+          "intro": "<b>Diese Seite bietet eine umfassende Schnittstelle zur effektiven Verwaltung Ihrer Datensatzentwürfe.</b><br><br>Sie können Ihre Datensätze in <b>verschiedenen Formaten</b> herunterladen, um die Kompatibilität mit verschiedenen Datenanalysetools und -plattformen sicherzustellen. Egal, ob Sie JSON-LD, RDF/XML, Turtle, NOTATION3 oder N-Triples benötigen, diese Seite ermöglicht es Ihnen, Ihre Daten einfach zuzugreifen und herunterzuladen.<br><br><b>Das Bearbeiten von Entwürfen</b> ist unkompliziert; wählen Sie einfach einen Entwurf aus, um dessen Inhalte zu ändern. Diese Funktion ermöglicht es Ihnen, Ihre Datensätze zu aktualisieren und zu verfeinern, um sicherzustellen, dass sie Ihren Anforderungen und Standards entsprechen.<br><br> Wenn Sie Variationen oder Sicherungskopien Ihrer Datensatzentwürfe erstellen müssen, ermöglicht die <b>Duplizierungsfunktion</b> das mühelose Erstellen von Kopien. Dies kann nützlich sein, um verschiedene Datenszenarien zu testen oder Originalversionen vor größeren Änderungen zu bewahren.<br><br> Für Entwürfe, die nicht mehr benötigt oder relevant sind, hilft die <b>Löschoption</b>, Ihren Arbeitsbereich organisiert zu halten, indem unnötige Entwürfe entfernt werden. Verwalten Sie Ihre Datensatzentwürfe effizient und halten Sie Ihren Datenverwaltungsprozess mit den auf dieser Seite bereitgestellten Werkzeugen reibungslos."
+        },
+        "modal": {
+          "resetForm": "Sind Sie sicher, dass Sie das Formular zurücksetzen möchten? ACHTUNG: Dies kann nicht rückgängig gemacht werden und alle Ihre Daten gehen verloren!",
+          "confirmReset": "Alle Felder zurücksetzen",
+          "publishDataset": "Sind Sie sicher, dass Sie diesen Datensatz veröffentlichen möchten?",
+          "confirmHead": "Bitte aufmerksam lesen",
+          "deleteDraft": "Wollen Sie diesen Entwurf wirklich löschen?",
+          "confirmModal": "Bestätigen"
+        },
         "menu": {
-          "loggedInAs": "Eingeloggt als",
-          "deleteDataset": "Datensatz löschen",
-          "editDataset": "Datensatz bearbeiten",
-          "editCatalogue": "Katalog löschen",
-          "setToDraft": "Auf Entwurf setzen",
-          "registerDoi": "DOI registrieren",
-          "logout": "Ausloggen",
-          "dpi": "Datenanbieter-Schnittstelle",
-          "draftDatasets": "Datensatzentwürfe",
-          "datasetDeletion": {
-            "message": "Sind Sie sicher, dass Sie diesen Datensatz löschen wollen? Dies kann nicht rückgängig gemacht werden.",
-            "confirm": "Datensatz löschen (unwiderruflich)"
+          "registerADoi": {
+            "confirm": "DOI registrieren (irreversibel)",
+            "message": "Sind Sie sicher, dass Sie einen DOI registrieren möchten? Dies kann nicht rückgängig gemacht werden."
           },
           "markAsDraft": {
-            "message": "Sind Sie sicher, dass Sie diesen Datensatz als Entwurf markieren wollen?",
-            "confirm": "Auf Entwurf setzen"
+            "confirm": "Als Entwurf speichern",
+            "message": "Sind Sie sicher, dass Sie dieses Datensatz als Entwurf markieren möchten?"
           },
-          "registerADoi": {
-            "message": "Sind Sie sicher, dass Sie eine DOI registrieren wollen? Dies kann nicht rückgängig gemacht werden.",
-            "confirm": "DOI registrieren (unumkehrbar)"
-          }
+          "datasetDeletion": {
+            "confirm": "Datensatz löschen (irreversibel)",
+            "message": "Sind Sie sicher, dass Sie dieses Datensatz löschen möchten? Dies kann nicht rückgängig gemacht werden."
+          },
+          "draftDatasets": "Entwürfe",
+          "dpi": "Data Provider Interface",
+          "registerDoi": "DOI registrieren",
+          "logout": "Abmelden",
+          "setToDraft": "Als Entwurf speichern",
+          "editCatalogue": "Katalog bearbeiten",
+          "editDataset": "Datensatz bearbeiten",
+          "deleteDataset": "Datensatz löschen",
+          "createDataset": "Datensatz erstellen",
+          "loggedInAs": "Eingeloggt als",
+          "Dataset": "Datensatz",
+          "Catalogue": "Kataloge",
+          "myCatalogues": "Katalogübersicht",
+          "userProfile": "Profilübersicht",
+          "EditCatalog": "Katalog bearbeiten",
+          "CreateCatalogue": "Katalog erstellen",
+          "DeleteCatalogue": "Katalog löschen",
+          "edit": "Bearbeiten",
+          "delete": "Löschen",
+          "duplicate": "Duplizieren",
+          "publish": "Veröffentlichen",
+          "actions": "Aktionen"
         },
+        "snackBar": {
+          "datasetPublished": "Datensatz erfolgreich veröffentlicht",
+          "draftCreated": "Entwurf erfolgreich gespeichert",
+          "catalogPublished": "Katalog erfolgreich veröffentlicht",
+          "draftDeleted": "Entwurf erfolgreich gelöscht"
+        },
+        "createNewCatalogue": "Neuen Katalog erstellen",
+        "createNewDataset": "Neues Datensatz erstellen",
+        "createDataset": "Datensatz erstellen",
+        "defineDatasetProperties": "Datensatz-Eigenschaften definieren",
+        "createDistributions": "Verteilungen erstellen",
+        "generalInformation": "Allgemeine Informationen",
+        "additionalInformation": "Zusätzliche Informationen",
         "next": "Nächster Schritt",
         "createUniqueID": "Create a unique ID",
-        "saveasdraft": "Als Vorlage speichern",
+        "saveasdraft": "Als Entwurf speichern",
         "savedataset": "Datensatz speichern",
         "skipDistribution": "Skip Distributions",
         "noDistributions": "No Distributions available",
-        "savedraft": "Als Vorlage speichern",
+        "savedraft": "Als Entwurf speichern",
         "searchVocabulary": "Search Vocabulary",
         "publishdataset": "Datensatz veröffentlichen",
         "validationtitle": "Validierung",
-        "publishdraft": "Vorlage veröffentlichen",
+        "publishdraft": "Entwurf veröffentlichen",
         "publishcatalogue": "Katalog veröffentlichen",
         "preview": "Vorheriger Schritt",
         "clear": "Formular zurücksetzen",
@@ -1273,9 +942,13 @@
           "suggestionText": "Sie können sich Vorschläge auf Basis Ihrer Beschreibung generieren lassen",
           "tryIt": "Vorschläge generieren",
           "searchVocabulary": "Tippen Sie Buchstaben ein um das  Vokabular zu durchsuchen",
+          "matchesNothingFound": "Keinen Eintrag gefunden",
           "preferredInput": "Wählen Sie Ihre bevorzugte Input Methode",
           "newDistribution": "Distribution hinzufügen",
-          "deleteDistribution": "Alle Distributionen löschen"
+          "deleteDistribution": "Alle Distributionen löschen",
+          "urlFormat": "Bitte geben Sie eine valide URL ein",
+          "userCatalogues": "Meine Kataloge",
+          "userCatDescription": "Klicken Sie auf die individuellen Kataloge um zu deren Übersichtsseite weitergeleitet zu werden."
         },
         "steps": {
           "Mandatory": "Essentielle Properties",
@@ -1381,10 +1054,21 @@
             }
           },
           "conditional": {
+            "text": "Bitte tragen Sie einen Text ein",
             "URL": "Bitte tragen Sie eine URL ein",
             "vocabulary": "Durchsuchen Sie das Vokabular",
             "manually": "Bitte tragen Sie alle Informationen manuell ein",
-            "text": "Bitte tragen Sie einen Text ein"
+            "Text": "Bitte tragen Sie einen Text ein",
+            "fileupload": "Eine Datei hochladen"
+          },
+          "individual": {
+            "foaf:mbox": "Please provide a valid E-Mail adress",
+            "foaf:name": "Please Provide a name",
+            "foaf:homepage": "Please provide a valid homepage",
+            "text": "Please provide a text",
+            "dct:title": "Titel eingeben",
+            "skos:prefLabel": "Beschreibung eingeben",
+            "skos:exactMatch": "URL eingeben"
           },
           "titleLabel": {
             "add-label": "Titel in einer anderen Sprache hinzufügen",
@@ -1684,8 +1368,8 @@
           "landingPageUrl": {
             "label": "Url",
             "placeholder": "Die Url zur Landing Page",
-            "help": "Diese Eigenschaft bezieht sich auf eine Webseite, die Zugriff auf den Datensatz, seine Verteilungen und/oder zusätzliche Informationen bietet.",
-            "info": "Diese Eigenschaft bezieht sich auf eine Webseite, die Zugriff auf den Datensatz, seine Verteilungen und/oder zusätzliche Informationen bietet."
+            "help": "Diese Eigenschaft bezieht sich auf eine Webseite, die Zugriff auf den Datensatz, seine Distributionen und/oder zusätzliche Informationen bietet.",
+            "info": "Diese Eigenschaft bezieht sich auf eine Webseite, die Zugriff auf den Datensatz, seine Distributionen und/oder zusätzliche Informationen bietet."
           },
           "conformsToTitle": {
             "placeholder": "Geben Sie einen Titel an, dem der Datensatz entspricht",
@@ -1701,7 +1385,7 @@
           },
           "landingPage": {
             "help": "Diese Eigenschaft bezieht sich auf eine Webseite, die Zugriff auf den Datensatz bietet.",
-            "info": "Diese Eigenschaft bezieht sich auf eine Webseite, die Zugriff auf den Datensatz, seine Verteilungen und/oder zusätzliche Informationen bietet. Sie soll auf eine Landing Page beim ursprünglichen Datenanbieter verweisen, nicht auf eine Seite auf einer Drittanbieter-Website, wie z.B. einem Aggregator.",
+            "info": "Diese Eigenschaft bezieht sich auf eine Webseite, die Zugriff auf den Datensatz, seine Distributionen und/oder zusätzliche Informationen bietet. Sie soll auf eine Landing Page beim ursprünglichen Datenanbieter verweisen, nicht auf eine Seite auf einer Drittanbieter-Website, wie z.B. einem Aggregator.",
             "label": "Landing Page",
             "placeholder": "Platzhaltertext für die Landing Page des Datensatzes",
             "add-label": "Landing Page hinzufügen"
@@ -1995,7 +1679,7 @@
             },
             "overview": "Übersicht über den Datensatz",
             "distoverview": {
-              "name": "Übersicht über die Verteilung"
+              "name": "Übersicht über die Distribution"
             },
             "essential": {
               "name": "Wesentliche Eigenschaften"
@@ -2192,9 +1876,9 @@
           },
           "dctTitle": {
             "info": "Wählen Sie die Sprache der angegebenen Beschreibung",
-            "placeholder": "Wählen Sie die Sprache",
             "label": "Sprache",
-            "help": "Wählen Sie die Sprache der angegebenen Beschreibung"
+            "placeholder": "Sprache wählen",
+            "help": "Bitte geben Sie einen Titel in Ihrer gewählten Sprache an"
           },
           "pageTitlelang": {
             "placeholder": "Sprache wählen",
@@ -2218,7 +1902,379 @@
             "info": "Definiert den Bereich des Zeitraums",
             "label": "Zeitraum des Zeitraums"
           }
+        },
+        "distributions": {
+          "accessServiceEndpointDescription": {
+            "label": "Beschreibung",
+            "add-label": "Beschreibung in weiterer Sprache hinzufügen",
+            "help": "Eine Beschreibung des Endpunktes des Datenservices",
+            "info": "Eine Beschreibung des Endpunktes des Datenservices."
+          },
+          "licenseAttributionByText": {
+            "help": "Dieses Attribut speichert den verpflichtenden Namens-Text für Lizenzdetails.",
+            "info": "Dieses Attribut speichert den verpflichtenden Namens-Text für Lizenzdetails.",
+            "label": "Lizenzattribution durch Text",
+            "add-label": "Mehr hinzufügen"
+          },
+          "licenseAttributionByTextTitle": {
+            "placeholder": "Bitte geben Sie einen Titel an",
+            "help": "Titel der Lizenzattribution durch Text",
+            "info": "Titel der Lizenzattribution durch Text",
+            "label": "Titel"
+          },
+          "availabilityDisDE": {
+            "help": "Verfügbarkeit der Distribution eines Datensatzes, als Auswahl aus einer festen Liste von Werten über DCAT-AP URIs.",
+            "info": "Verfügbarkeit der Distribution eines Datensatzes, als Auswahl aus einer festen Liste von Werten über DCAT-AP URIs.",
+            "label": "Verfügbarkeit"
+          },
+          "accessServiceTitle": {
+            "label": "Titel des Datenservices",
+            "add-label": "Fügen Sie den Titel des Datenservices in einer anderen Sprache hinzu",
+            "help": "Der Titel des Datenzugriffsservices.",
+            "info": "Der Titel des Datenzugriffsservices."
+          },
+          "accessService": {
+            "label": "Datenservice",
+            "add-label": "Einen weiteren Datenservice hinzufügen",
+            "info": "Dieses Attribut bezieht sich auf einen Datenservice, der Zugriff auf die Distribution des Datensatzes gewährt.",
+            "help": "Ein Datenservice, der Zugriff auf die Distribution des Datensatzes gewährt."
+          },
+          "accessServiceDescription": {
+            "label": "Beschreibung des Datenservices",
+            "add-label": "Fügen Sie die Beschreibung des Datenservices in einer anderen Sprache hinzu",
+            "help": "Eine Beschreibung des Datenzugriffsservices.",
+            "info": "Dieses Attribut enthält einen Freitextbericht über die Distribution. Dieses Attribut kann für parallele Sprachversionen der Beschreibung wiederholt werden."
+          },
+          "licenceVocabulary": {
+            "label": "Lizenz",
+            "help": "",
+            "info": ""
+          },
+          "licenceDetails": {
+            "info": "",
+            "label": "Lizenz",
+            "help": ""
+          },
+          "licence": {
+            "info": "Dieses Attribut bezieht sich auf die Lizenz, unter der die Distribution verfügbar gemacht wird.",
+            "placeholder": "Platzhaltertext für Lizenz der Distribution",
+            "label": "Lizenz",
+            "help": "Die Lizenz, unter der die Distribution verfügbar gemacht wird."
+          },
+          "licenceURL": {
+            "label": "Lizenz-URL",
+            "placeholder": "Eine URL angeben",
+            "help": "Ein Link zur Lizenz."
+          },
+          "licenceTitle": {
+            "label": "Lizenz-Titel",
+            "placeholder": "Platzhaltertext für Kataloglizenztitel",
+            "help": "Der Name der Lizenz."
+          },
+          "licenceDescription": {
+            "placeholder": "Platzhaltertext für Kataloglizenzbeschreibung",
+            "label": "Lizenzbeschreibung",
+            "help": "Eine Lizenzbeschreibung"
+          },
+          "modified": {
+            "info": "Dieses Attribut enthält das letzte Datum, an dem die Distribution geändert oder modifiziert wurde.",
+            "help": "Datum, an dem die Distribution geändert oder modifiziert wurde.",
+            "placeholder": "Platzhaltertext für modifizierte Distribution",
+            "label": "Modifiziert"
+          },
+          "issued": {
+            "label": "Erstellt am",
+            "info": "Dieses Attribut enthält das Datum der offiziellen Ausgabe (z. B. Veröffentlichung) der Distribution.",
+            "help": "Das Datum der offiziellen Ausgabe (z. B. Veröffentlichung) der Distribution.",
+            "placeholder": "Bitte wählen Sie ein Datum"
+          },
+          "date": {
+            "label": "Datum",
+            "help": "Akzeptable Datumsformate: YYYY-MM-DD.",
+            "info": ""
+          },
+          "datetime": {
+            "label": "Datum und Uhrzeit",
+            "help": "Akzeptable Datumsformate: YYYY-MM-DD:HH:MM.",
+            "info": ""
+          },
+          "format": {
+            "label": "Format",
+            "info": "Dieses Attribut bezieht sich auf das Dateiformat der Distribution.",
+            "help": "Das Dateiformat der Distribution.",
+            "placeholder": "Bitte wählen Sie ein Datum"
+          },
+          "downloadUrl": {
+            "label": "Download-URL",
+            "info": "Dieses Attribut enthält eine URL, die einen direkten Link zu einer herunterladbaren Datei in einem bestimmten Format darstellt.",
+            "help": "Direkter Link zu einer herunterladbaren Datei in einem bestimmten Format.",
+            "placeholder": "Eine URL angeben",
+            "add-label": "Weitere Download-URLs hinzufügen"
+          },
+          "description": {
+            "label": "Beschreibung",
+            "placeholder": "Platzhaltertext für Distributionsbeschreibung",
+            "info": "Dieses Attribut enthält einen Freitextbericht über die Distribution.",
+            "help": "Dieses Attribut enthält einen Freitextbericht über die Distribution.",
+            "add-label": "Beschreibung in einer anderen Sprache hinzufügen"
+          },
+          "title": {
+            "label": "Titel",
+            "add-label": "Titel in einer anderen Sprache hinzufügen",
+            "info": "Dieses Attribut enthält einen Namen, der der Distribution gegeben wird. Dieses Attribut kann für parallele Sprachversionen der Beschreibung wiederholt werden.",
+            "help": "Dieses Attribut enthält einen Namen, der der Distribution gegeben wird.",
+            "placeholder": "Platzhaltertext für Distributionstitel"
+          },
+          "accessUrl": {
+            "add-label": "Zugangs-URL hinzufügen",
+            "placeholder": "Eine URL angeben",
+            "label": "Zugangs-URL",
+            "info": "Dieses Attribut enthält eine URL, die Zugang zu einer Distribution des Datensatzes gewährt. Die Ressource unter der Zugangs-URL kann Informationen darüber enthalten, wie der Datensatz beschafft werden kann.",
+            "help": "Dieses Attribut enthält eine URL, die Zugang zu einer Distribution des Datensatzes gewährt."
+          },
+          "accessUrlLink": {
+            "label": "URL",
+            "help": "",
+            "placeholder": "Zugangs-URL-Link",
+            "info": ""
+          },
+          "accessUrlFile": {
+            "info": "",
+            "label": "Datei",
+            "help": ""
+          },
+          "spatialResolutionInMeters": {
+            "label": "Räumliche Auflösung in Metern",
+            "placeholder": "Platzhaltertext für räumliche Auflösung in Metern",
+            "info": "Dieses Attribut bezieht sich auf die minimale räumliche Trennung, die in einem Datensatz aufgelöst werden kann, gemessen in Metern.",
+            "help": "Minimale räumliche Trennung, die in einem Datensatz aufgelöst werden kann."
+          },
+          "temporalResolutionSecond": {
+            "placeholder": "Platzhaltertext für zeitliche Auflösung in Sekunden",
+            "label": "Sekunde",
+            "help": "Die Anzahl der Sekunden.",
+            "info": "Die Anzahl der Sekunden."
+          },
+          "temporalResolutionHour": {
+            "label": "Stunde",
+            "placeholder": "Platzhaltertext für zeitliche Auflösung in Stunden",
+            "help": "Die Anzahl der Stunden.",
+            "info": "Die Anzahl der Stunden."
+          },
+          "temporalResolutionMinute": {
+            "placeholder": "Platzhaltertext für zeitliche Auflösung in Minuten",
+            "label": "Minute",
+            "help": "Die Anzahl der Minuten.",
+            "info": ""
+          },
+          "temporalResolutionMonth": {
+            "label": "Monat",
+            "placeholder": "Platzhaltertext für zeitliche Auflösung im Monat",
+            "help": "Der Monat der zeitlichen Auflösung.",
+            "info": "Die Anzahl der Minuten."
+          },
+          "temporalResolutionYear": {
+            "label": "Jahr",
+            "placeholder": "Platzhaltertext für zeitliche Auflösung im Jahr",
+            "help": "Jahr der zeitlichen Auflösung.",
+            "info": "Die Anzahl der Jahre."
+          },
+          "temporalResolutionDay": {
+            "label": "Tag",
+            "placeholder": "Platzhaltertext für zeitliche Auflösung im Tag",
+            "help": "Der Tag der zeitlichen Auflösung.",
+            "info": "Die Anzahl der Tage."
+          },
+          "temporalResolution": {
+            "add-label": "Zeitliche Auflösung hinzufügen",
+            "label": "Zeitliche Auflösung",
+            "placeholder": "Platzhaltertext für zeitliche Auflösung der Distribution",
+            "info": "Dieses Attribut bezieht sich auf den minimalen Zeitrahmen, der in der DatensatzDistribution aufgelöst werden kann.",
+            "help": "Der minimale Zeitrahmen, der in der DatensatzDistribution aufgelöst werden kann."
+          },
+          "status": {
+            "placeholder": "Platzhaltertext für Distributionsstatus",
+            "label": "Status",
+            "info": "Der Status der Distribution im Kontext des Reifezyklus. Er MUSS einen der Werte Abgeschlossen, Veraltet, In Entwicklung, Zurückgezogen annehmen.",
+            "help": "Der Status der Distribution im Kontext des Reifezyklus."
+          },
+          "language": {
+            "info": "Dieses Attribut bezieht sich auf eine Sprache, die in der Distribution verwendet wird. Dieses Attribut kann wiederholt werden, wenn die Metadaten in mehreren Sprachen bereitgestellt werden.",
+            "help": "Eine Sprache, die in der Distribution verwendet wird.",
+            "label": "Sprache",
+            "placeholder": "Platzhaltertext für Distributionssprache"
+          },
+          "packageFormat": {
+            "label": "Paketformat",
+            "info": "Dieses Attribut bezieht sich auf das Format der Datei, in der eine oder mehrere Datendateien zusammengefasst sind, z. B. um einen Satz verwandter Dateien gemeinsam herunterzuladen. Es SOLLTE mit einem Medientyp aus dem offiziellen Register der von IANA verwalteten Medientypen ausgedrückt werden.",
+            "help": "Das Format der Datei, in der eine oder mehrere Datendateien zusammengefasst sind.",
+            "placeholder": "Platzhaltertext für Distributions-Paketformat"
+          },
+          "compressFormat": {
+            "label": "Komprimierungsformat",
+            "info": "Dieses Attribut bezieht sich auf das Format der Datei, in der die Daten in komprimierter Form enthalten sind, z. B. um die Größe der herunterladbaren Datei zu reduzieren. Es SOLLTE mit einem Medientyp aus dem offiziellen Register der von IANA verwalteten Medientypen ausgedrückt werden.",
+            "help": "Das Format der Datei, in der die Daten in komprimierter Form enthalten sind.",
+            "placeholder": "Platzhaltertext für Distributions-Komprimierungsformat"
+          },
+          "checksum": {
+            "label": "Prüfziffer",
+            "placeholder": "Platzhaltertext für Distributions-Prüfziffer",
+            "info": "Dieses Attribut bietet einen Mechanismus, der verwendet werden kann, um zu überprüfen, ob die Inhalte einer Distribution unverändert geblieben sind. Die Prüfziffer steht im Zusammenhang mit der Download-URL.",
+            "help": "Die Prüfziffer steht im Zusammenhang mit der Download-URL."
+          },
+          "checksumAlgorithm": {
+            "label": "Prüfziffer-Algorithmus",
+            "help": "Algorithmus, der für die Prüfziffer verwendet wird.",
+            "info": "Algorithmus, der für die Prüfziffer verwendet wird.",
+            "placeholder": "Platzhaltertext für Distributions-Prüfziffer-Algorithmus"
+          },
+          "mediaType": {
+            "label": "Medientyp",
+            "info": "Dieses Attribut bezieht sich auf das Format der Datei, in der die Daten in komprimierter Form enthalten sind, z. B. um die Größe der herunterladbaren Datei zu reduzieren. Es SOLLTE mit einem Medientyp aus dem offiziellen Register der von IANA verwalteten Medientypen ausgedrückt werden.",
+            "help": "Das Format der Datei, in der die Daten in komprimierter Form enthalten sind.",
+            "placeholder": "Platzhaltertext für Distributions-Medientyp"
+          },
+          "availability": {
+            "label": "Verfügbarkeit",
+            "placeholder": "Platzhaltertext für Verfügbarkeit der Distribution",
+            "info": "Wie lange geplant ist, die Distribution des Datensatzes verfügbar zu halten.",
+            "help": "Wie lange geplant ist, die Distribution des Datensatzes verfügbar zu halten."
+          },
+          "byteSize": {
+            "label": "Byte-Größe",
+            "info": "Dieses Attribut enthält die Größe einer Distribution in Bytes.",
+            "help": "Die Größe einer Distribution in Bytes.",
+            "placeholder": "Platzhaltertext für Byte-Größe der Distribution"
+          },
+          "type": {
+            "info": "Dieses Attribut bezieht sich auf den Medientyp der Distribution, wie im offiziellen Register der von IANA verwalteten Medientypen definiert.",
+            "help": "Der Medientyp der Distribution.",
+            "label": "Typ",
+            "placeholder": "Platzhaltertext für Distributionstyp"
+          },
+          "accessServiceEndpointURL": {
+            "label": "Data Service Endpoint URL",
+            "placeholder": "Eine URL angeben",
+            "help": "Der Link zur Webseite des Datenservices.",
+            "info": "Der Link zur Webseite des Datenservices."
+          },
+          "rights": {
+            "info": "Dieses Attribut bezieht sich auf eine Erklärung, die die mit der Distribution verbundenen Rechte spezifiziert.",
+            "help": "Dieses Attribut bezieht sich auf eine Erklärung, die die mit der Distribution verbundenen Rechte spezifiziert.",
+            "placeholder": "Platzhaltertext für Distributionsrechte",
+            "label": "Rechte"
+          },
+          "rightsUrl": {
+            "label": "Rechte-URL",
+            "placeholder": "Platzhalter für Rechte-URL",
+            "help": "Ein Link zur Definition der Rechte.",
+            "info": "Ein Link zur Definition der Rechte."
+          },
+          "rightsString": {
+            "info": "Eine Erklärung, die die mit der Distribution verbundenen Rechte beschreibt",
+            "label": "Rechtsaussage",
+            "placeholder": "Platzhalter für Rechtsaussage",
+            "help": "Eine Aussage, die die mit der Distribution verbundenen Rechte beschreibt."
+          },
+          "conformsToUrl": {
+            "label": "URL",
+            "placeholder": "Eine URL angeben",
+            "help": "Link zur Eigenschaft.",
+            "info": "Der Link zur Eigenschaft."
+          },
+          "conformsTo": {
+            "add-label": "Mehr hinzufügen",
+            "label": "Entspricht",
+            "info": "Dieses Attribut bezieht sich auf ein etabliertes Schema, dem die beschriebene Distribution entspricht.",
+            "help": "Ein etabliertes Schema, dem die beschriebene Distribution entspricht.",
+            "placeholder": "Platzhaltertext für Distribution entspricht"
+          },
+          "conformsToTitle": {
+            "label": "Titel",
+            "placeholder": "Platzhaltertext für Titel, dem die Distribution entspricht",
+            "help": "Titel der Eigenschaft.",
+            "info": "Der Titel der Eigenschaft."
+          },
+          "hasPolicy": {
+            "label": "Hat Richtlinie",
+            "info": "Dieses Attribut bezieht sich auf die Richtlinie, die die mit der Distribution verbundenen Rechte im Falle der Verwendung des ODRL-Vokabulars ausdrückt.",
+            "help": "Die Richtlinie, die die Rechte ausdrückt.",
+            "add-label": "Hat Richtlinie hinzufügen"
+          },
+          "hasPolicyUrl": {
+            "placeholder": "Eine URL angeben",
+            "label": "URL",
+            "help": "Die Richtlinie, die die Rechte ausdrückt.",
+            "info": "Dieses Attribut bezieht sich auf die Richtlinie, die die mit der Distribution verbundenen Rechte im Falle der Verwendung des ODRL-Vokabulars ausdrückt."
+          },
+          "pageFormat": {
+            "placeholder": "Platzhaltertext für Seitenformat der Distribution",
+            "label": "Format",
+            "help": "Das Format der Seite.",
+            "info": "Das Format der Seite."
+          },
+          "pageUrl": {
+            "label": "URL",
+            "placeholder": "Die URL zur Distributionsseite",
+            "help": "Der Link zur Webseite der Seite.",
+            "info": "Der Link zur Webseite der Seite."
+          },
+          "pageDescription": {
+            "label": "Beschreibung",
+            "placeholder": "Platzhaltertext für Seitenbeschreibung der Distribution",
+            "help": "Die Beschreibung der Seite.",
+            "add-label": "Mehr hinzufügen",
+            "info": "Die Beschreibung der Seite."
+          },
+          "page": {
+            "info": "Dieses Attribut bezieht sich auf eine Seite oder ein Dokument über diese Distribution.",
+            "help": "Eine Seite oder ein Dokument über diese Distribution.",
+            "label": "Seite",
+            "add-label": "Seite hinzufügen",
+            "placeholder": "Platzhaltertext für Distributionsseite"
+          },
+          "pageTitle": {
+            "placeholder": "Platzhaltertext für Seiten-Titel der Distribution",
+            "label": "Seitentitel",
+            "help": "Ein beschreibender Titel für die Seite.",
+            "info": "Titel der Seite.",
+            "add-label": "Mehr hinzufügen"
+          },
+          "stepper": {
+            "distoverview": {
+              "name": "Distributionsübersicht"
+            },
+            "additional": {
+              "name": "@:message.dataupload.datasets.stepper.additional.name"
+            },
+            "advised": {
+              "name": "@:message.dataupload.datasets.stepper.advised.name"
+            },
+            "step3": {
+              "name": "@:message.dataupload.datasets.stepper.additional.name"
+            },
+            "step2": {
+              "name": "@:message.dataupload.datasets.stepper.advised.name"
+            },
+            "step1": {
+              "name": "@:message.dataupload.datasets.stepper.essential.name"
+            },
+            "step4": {
+              "name": "@:message.metadata.dataServices"
+            }
+          },
+          "disTitle": {
+            "help": "Titel der Distribution.",
+            "placeholder": "Sprache"
+          },
+          "descriptionLanguage": {
+            "placeholder": "Sprache wählen",
+            "label": "Sprache",
+            "info": "Dieses Attribut bezieht sich auf eine Sprache, die in der Beschreibung der Distribution verwendet wird. Dieses Attribut kann wiederholt werden, wenn die Metadaten in mehreren Sprachen bereitgestellt werden.",
+            "help": "Die Sprache, in der die Beschreibung der Distribution verfasst ist."
+          }
         }
       }
     }
   }
+  
