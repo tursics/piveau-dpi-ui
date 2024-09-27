@@ -91,7 +91,7 @@ const glueConfig = {
   },
   datasetDetails: {
     distributions: {
-      geoLink: 'https://geoportal.bayern.de/bayernatlas/?layers={type}||{accessUrl}',
+      geoLink: 'https://atlas.bayern.de/?l=atkis,{accessUrl}',
     }
   },
   content: {
