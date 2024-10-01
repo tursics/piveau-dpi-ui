@@ -1,11 +1,15 @@
 <template>
   <div class="bayern-landing-page p-0 text-white">
     <!-- Hero banner -->
-    <SectionLandingPageOne />
+    <SectionLandingPageOne
+    />
 
     <!-- "Datensätze zum loslegen" -->
     <KeepAlive>
-      <SectionLandingPageTwo />
+      <SectionLandingPageTwo
+        :loading="isLoading"
+        :interesting-datasets="interestingDatasets"
+      />
     </KeepAlive>
 
     <!-- "Daten bereitstellen" -->
@@ -18,11 +22,14 @@
 
 <script lang="ts">
 // Landing Page Section Imports
-import { defineComponent } from 'vue';
+import { defineComponent, nextTick, onMounted, ref } from 'vue';
 import SectionLandingPageOne from '@/components/landingPage/SectionLandingPageOne.vue';
 import SectionLandingPageTwo from '@/components/landingPage/SectionLandingPageTwo.vue';
 import SectionLandingPageThree from '@/components/landingPage/SectionLandingPageThree.vue';
 import SectionLandingPageFour from '@/components/landingPage/SectionLandingPageFour.vue';
+import { fetchThreeRandomDatsets } from '@/utils/fetchThreeRandomDatasets';
+import { useRuntimeEnv } from '@/composables/useRuntimeEnv';
+import { useAsyncState } from '@vueuse/core';
 
 export default defineComponent({
   name: 'BayernLandingPage',
@@ -31,6 +38,35 @@ export default defineComponent({
     SectionLandingPageTwo,
     SectionLandingPageThree,
     SectionLandingPageFour
+  },
+  setup() {
+    const { api } = useRuntimeEnv();
+    const { baseUrl } = api;
+
+    const {
+      isLoading,
+      isReady,
+      error: errorInterestingDatasets,
+      state: interestingDatasets,
+      execute
+    } = useAsyncState(() => fetchThreeRandomDatsets(baseUrl), [], { resetOnExecute: false })
+
+    // do execute every 1s
+    // onMounted(() => {
+    //   setInterval(async () => {
+    //     console.log('yy')
+    //     await nextTick()
+    //     await execute(1000)
+    //   }, 1000)
+    // })
+
+    return {
+      isLoading,
+      isReady,
+      interestingDatasets,
+      errorInterestingDatasets,
+      execute,
+    }
   }
 });
 </script>

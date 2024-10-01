@@ -47,7 +47,7 @@
 
       <router-view
           class="content"
-          :key="`${$route.fullPath}`"
+          :key="computedRouteKey"
       />
 
       <section v-if="catalogId" class="odp-ref-container">
@@ -75,13 +75,14 @@
       </div> -->
     </div>
     <dpi-menu v-if="isAuthenticated"></dpi-menu>
+    {{ computedRouteKey }}
   </div>
 
 </template>
 
 <script>
 /* eslint-disable no-underscore-dangle */
-import { computed } from 'vue';
+import { computed, nextTick, ref } from 'vue';
 import { mapGetters, mapActions } from 'vuex';
 import { isNumber } from 'lodash';
 import { getSubdomainCatalogIdFromUrl, patchAxiosDatasetSearchWithOpenDataPresenceFacet } from './utils/utils';
@@ -287,9 +288,14 @@ export default {
     // Patch axios instance to add openDataPresence facet to all dataset search requests
     patchAxiosDatasetSearchWithOpenDataPresenceFacet({ axiosInstance: axios, openDataPresence: `${catalogId.value}.bydata` ,  hubSearchApiBaseUrl: env.api.baseUrl });
 
+    const computedRouteKey = computed(() => {
+      return `${route.fullPath}`
+    })
+
     return {
       catalogId,
       catalogTitleLogoCased,
+      computedRouteKey,
     }
   }
 };
