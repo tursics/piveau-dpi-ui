@@ -3,7 +3,20 @@
     <template #title>
       Datensätze zum Loslegen
     </template>
-    <div class="fancy-card-container">
+    <div class="additional-datasets-cards">
+      <SuggestedDatasetCard
+        class="w-100"
+        v-for="(ds) in interestingDatasets"
+        :key="ds.id"
+        :id="ds.id"
+        :title="ds.title"
+        :description="ds.description"
+        :formats="ds.formats"
+        :catalog="ds.catalog"
+        dark
+      ></SuggestedDatasetCard>
+    </div>
+    <div v-if="false" class="fancy-card-container">
       <FancyCard v-for="(card, idx) in cardData" :key="idx">
         <template #icon>
           <img :src="card.icon" :alt="card.title"/>
@@ -78,27 +91,38 @@
 </template>
 
 <script lang="ts">
-import { defineComponent, getCurrentInstance, ref } from 'vue';
+import { defineComponent, getCurrentInstance, ref, type PropType } from 'vue';
 import SectionLandingPageBase from './SectionLandingPageBase.vue';
 import DataVizualisation from './DataVizualisation.vue';
 import FancyCard from '../FancyCard.vue';
 
 import { useStatsQuery } from '@/composables/landingPageQueries';
 import { DEFAULT_STATS, DEFAULT_VISUALIZATION_STATS } from '@/utils/constants';
+import type { InterestingDataset } from '@/utils/fetchThreeRandomDatasets';
+import { useRuntimeEnv } from '@/composables/useRuntimeEnv';
+import SuggestedDatasetCard from '../SuggestedDatasetCard.vue';
 
 export default defineComponent({
   components: {
     SectionLandingPageBase,
     FancyCard,
     DataVizualisation,
+    SuggestedDatasetCard,
   },
-  setup() {
-
-    const vm = getCurrentInstance()?.proxy;
-    if (!vm) {
-      throw new Error('Could not get Vue instance'); 
+  props: {
+    loading: {
+      type: Boolean,
+      default: false
+    },
+    interestingDatasets: {
+      type: Array as PropType<InterestingDataset[]>,
+      default: () => []
     }
-    const baseUrl = vm.$env.api.baseUrl;
+  },
+  setup(props) {
+
+    const env = useRuntimeEnv();
+    const baseUrl = env.api.baseUrl;
 
     // Use relative path for SPARQL queries to prevent CORS issues,
     // just make sure the proxy is configured correctly
@@ -161,6 +185,27 @@ export default defineComponent({
 @import 'node_modules/bootstrap/scss/functions';
 @import 'node_modules/bootstrap/scss/variables';
 @import 'node_modules/bootstrap/scss/mixins';
+
+.additional-datasets-cards {
+    display: flex;
+    max-width: 1280px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--Spacer-4, 24px);
+    align-self: stretch;
+    margin-bottom: 10rem;
+
+    @include media-breakpoint-up(lg) {
+      display: flex;
+      max-width: 1280px;
+      flex-direction: row;
+      align-items: flex-start;
+      align-content: flex-start;
+      gap: 24px var(--Spacer-4, 24px);
+      align-self: stretch;
+      flex-wrap: wrap;
+    }
+  }
 
 .bayern-landing-page__section--two {
   .fancy-card-container {

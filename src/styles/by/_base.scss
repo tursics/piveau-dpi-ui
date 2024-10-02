@@ -189,6 +189,15 @@
         opacity: 0.6;
       }
     }
+
+    &-dark {
+      &.by-chip {
+        &-static {
+          background-color: $by-blue-90!important;
+          color: white!important;
+        }
+      }
+    }
   }
 
   &-badge {
