@@ -45,10 +45,12 @@
         </template>
       </piveau-header>
 
-      <router-view
-          class="content"
-          :key="computedRouteKey"
-      />
+      <keep-alive include="BayernLandingPage,OdpLandingPage">
+        <router-view
+            class="content"
+            :key="computedRouteKey"
+        />
+      </keep-alive>
 
       <section v-if="catalogId" class="odp-ref-container">
         <div class="odp-ref-content">
