@@ -20,10 +20,11 @@
           <img class="avatar" src="../../assets/img/Bianca.png" alt="Bianca Sammer auf einem isometrischen Muster">
         </div>
         <div class="avatar-container avatar-byte d-flex flex-wrap justify-content-center w-100 mt-5 mb-8">
-          <img class="avatar" src="../../assets/img/Kai.png" alt="Kai Wanschura auf einem blauen Kreis">
+          <img class="d-none avatar" src="../../assets/img/Kai.png" alt="Kai Wanschura auf einem blauen Kreis">
           <img class="avatar" src="../../assets/img/Julia.png" alt="Julia Radermacher auf einem blauen Kreis">
           <img class="avatar" src="../../assets/img/Patryk.png" alt="Patryk Brzoza auf einem blauen Kreis">
-          <img class="avatar" src="../../assets/img/Julian.png" alt="Julian Grote auf einem blauen Kreis">
+          <img class="d-none avatar" src="../../assets/img/Julian.png" alt="Julian Grote auf einem blauen Kreis">
+          <img class="avatar" src="../../assets/img/Patrick.png" alt="Patrick Pöhner auf einem blauen Kreis">
         </div>
         <a class="by-btn-primary-large-dark" href="https://oc.bydata.de">Mehr zum Team</a>
       </div>
