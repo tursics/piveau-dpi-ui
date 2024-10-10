@@ -212,15 +212,6 @@ export default {
       }
     }
   },
-  created() {
-    window._paq = window._paq || [];
-    /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
-    window._paq.push(["setCookieDomain", ".bydata.de"]);
-    window._paq.push(["setDomains", [".bydata.de",".open.bydata.de",".opendata.bayern",".opendatabayern.de"]]);
-    window._paq.push(["enableCrossDomainLinking"]);
-    window._paq.push(["setExcludedQueryParams", ["mtm_medium","mtm_source","mtm_campaign","mtm_content"]]);
-    this.$piwik.init();
-  },
   methods: {
     ...mapActions('auth', [
       'authLogin',
