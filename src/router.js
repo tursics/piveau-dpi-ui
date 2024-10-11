@@ -19,7 +19,6 @@ import {
   SparqlSearch,
   // Imprint,
   // PrivacyPolicy,
-  DataProviderInterface,
   DataFetchingComponent,
   OverviewPage,
   InputPage,
@@ -29,6 +28,7 @@ import {
   UserCataloguesPage,
   decode,
 } from "@piveau/piveau-hub-ui-modules";
+import BayernDataProviderInterface from "./pages/BayernDataProviderInterface.vue";
 import Imprint from "./pages/Imprint.vue";
 import Accessibility from "./pages/Accessibility.vue";
 import PrivacyPolicy from "./pages/PrivacyPolicy.vue";
@@ -429,7 +429,7 @@ export async function createRouter(hubSearchApiBaseUrl) {
       router.addRoute({
         path: "/dpi",
         name: "DataProviderInterface",
-        component: DataProviderInterface,
+        component: BayernDataProviderInterface,
         meta: {
           requiresAuth: true,
         },
