@@ -38,6 +38,7 @@ import 'leaflet/dist/leaflet.css';
 
 import runtimeConfig from '../config/runtime-config';
 import { glueConfig as GLUE_CONFIG, i18n as messages } from '../config/user-config';
+const stickyLocale = helpers.createStickyLocale('de');
 
 import VueClickAway from "vue3-click-away";
 import { i18n } from "./setup/i18n";
@@ -65,7 +66,7 @@ const router = await createPvRouter({
   host,
   userConfig,
 });
-
+router.beforeEach(stickyLocale);
 app.use(router);
 setupFontawesome(app);
 setupProgressbar(app);
