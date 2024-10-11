@@ -8,6 +8,8 @@ const context = {
   specificationName: 'dcatapde-odb-patched',
 }
 
+dcatapdeOdb.inputDefinition.datasets.keyword.children[0].children[0].identifier = 'language'
+
 // process through the nested dcatapdeOdb object recursively
 // if object contains name === '@language' and '$formkit' === 'select', then set property value to 'de'
 // recursion occurs whenever the object contains children, which contains an array of objects
