@@ -1062,10 +1062,10 @@
             "fileupload": "Eine Datei hochladen"
           },
           "individual": {
-            "foaf:mbox": "Please provide a valid E-Mail adress",
-            "foaf:name": "Please Provide a name",
-            "foaf:homepage": "Please provide a valid homepage",
-            "text": "Please provide a text",
+            "foaf:mbox": "E-Mail",
+            "foaf:name": "Name",
+            "foaf:homepage": "Homepage",
+            "text": "Ihalt",
             "dct:title": "Titel eingeben",
             "skos:prefLabel": "Beschreibung eingeben",
             "skos:exactMatch": "URL eingeben"
@@ -1959,7 +1959,8 @@
             "info": "Dieses Attribut bezieht sich auf die Lizenz, unter der die Distribution verfügbar gemacht wird.",
             "placeholder": "Platzhaltertext für Lizenz der Distribution",
             "label": "Lizenz",
-            "help": "Die Lizenz, unter der die Distribution verfügbar gemacht wird."
+            "help": "Die Lizenz, unter der die Distribution verfügbar gemacht wird.",
+            "vocabulary": { "help": "" }
           },
           "licenceURL": {
             "label": "Lizenz-URL",

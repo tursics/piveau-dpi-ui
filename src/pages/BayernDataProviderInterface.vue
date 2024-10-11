@@ -7,6 +7,23 @@ const context = {
   specification: dcatapdeOdb,
   specificationName: 'dcatapde-odb-patched',
 }
+
+// process through the nested dcatapdeOdb object recursively
+// if object contains name === '@language' and '$formkit' === 'select', then set property value to 'de'
+// recursion occurs whenever the object contains children, which contains an array of objects
+
+function processObject(obj) {
+  for (const [key, value] of Object.entries(obj)) {
+    if (key === 'name' && value === '@language' && obj.$formkit === 'select') {
+      obj.value = 'de'
+    }
+    if (typeof value === 'object') {
+      processObject(value)
+    }
+  }
+}
+
+processObject(dcatapdeOdb)
 </script>
 
 <template>
