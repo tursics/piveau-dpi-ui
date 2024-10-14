@@ -77,7 +77,6 @@
       </div> -->
     </div>
     <dpi-menu v-if="isAuthenticated"></dpi-menu>
-    {{ computedRouteKey }}
   </div>
 
 </template>
