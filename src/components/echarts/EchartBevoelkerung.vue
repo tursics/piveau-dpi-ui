@@ -77,7 +77,7 @@ export default defineComponent({
           {
             text: data['Gesamt'].slice(-1).toLocaleString(),
             subtext: 'Gesamt',
-            top: 30, //header_size * 2,
+            top: header_size * 3,
             left: '3%',
             textStyle: { color: colors[0], fontSize: header_size },
             subtextStyle: { color: colors[0], fontSize: text_size }
@@ -85,7 +85,7 @@ export default defineComponent({
           {
             text: plus_minus(data['Entwicklung'].slice(-1).toLocaleString()),
             subtext: 'letztes Jahr',
-            top: 90, //header_size * 5,
+            top: header_size * 6,
             left: '3%',
             textStyle: { color: colors[1], fontSize: header_size },
             subtextStyle: { color: colors[1], fontSize: text_size }
@@ -95,9 +95,9 @@ export default defineComponent({
         grid: {
           show: true,
           backgroundColor: '#FAFAFB',
-          left: '20%',
+          left: 100,
           width: '80%',
-          top: 5,
+          top: 1,
           bottom: 0,
           containLabel: true
         },
@@ -139,10 +139,7 @@ export default defineComponent({
             },
             min: axis_min_gesamt,
             max: axis_max_gesamt,
-            interval: axis_interval,
-            axisTick: {
-              inside: true
-            },
+            interval: axis_interval
           },
           {
             type: 'value',
