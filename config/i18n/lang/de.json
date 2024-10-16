@@ -1,6 +1,16 @@
 {
     "message": {
       "metadata": {
+        "packageFormat": "@:message.dataupload.distributions.packageFormat.label",
+        "compressFormat": "@:message.dataupload.distributions.compressFormat.label",
+        "spatialResolutionInMeters": {
+          "label": "@:message.dataupload.datasets.spatialResolutionInMeters.label"
+        },
+        "hasPolicy": "@:message.dataupload.distributions.hasPolicy.label",
+        "noTitleAvailableInThisLanguage": "Kein Titel in dieser Sprache vorhanden",
+        "noFormatAvailable": "Kein Format angegeben",
+
+
         "politicalGeocodingLevelURI": "Ebene der geopolitischen Abdeckung",
         "politicalGeocodingURI": "Geopolitische Abdeckung",
         "contributorID": "Datenbereitsteller ID",
@@ -925,6 +935,7 @@
         "preview": "Vorheriger Schritt",
         "clear": "Formular zurücksetzen",
         "info": {
+          "actions": "Aktionen",
           "defaultdescription": "Klicken Sie auf das Informationssymbol, um eine detaillierte Erklärung des Feldes anzuzeigen.",
           "information": "Information",
           "advised": "Empfohlen",
@@ -966,6 +977,13 @@
           "DataServiceStep": "Daten Service"
         },
         "datasets": {
+          "distribution": {
+            "overview": {
+              "name": "Name",
+              "notitleinthislanguage": "Kein Titel in dieser Sprache",
+              "noformatprovided": "Kein Format angegeben"
+            }
+          },
           "step2": {
             "type": {
               "placeholder": "Text des Datensatzes Art des Platzhalters"
@@ -1059,7 +1077,13 @@
             "vocabulary": "Durchsuchen Sie das Vokabular",
             "manually": "Bitte tragen Sie alle Informationen manuell ein",
             "Text": "Bitte tragen Sie einen Text ein",
-            "fileupload": "Eine Datei hochladen"
+            "fileupload": "Eine Datei hochladen",
+            "Municipality Key": "Municipality Key",
+            "Regional Key": "Regional Key",
+            "Municipal Association Key": "Municipal Association Key",
+            "District Key": "District Key",
+            "Government District Key": "Government District Key",
+            "State Key": "State Key"
           },
           "individual": {
             "foaf:mbox": "E-Mail",
@@ -1601,9 +1625,9 @@
             "help": "Diese Eigenschaft enthält den Hauptidentifikator für den Datensatz.",
             "info": "Diese Eigenschaft enthält den Hauptidentifikator für den Datensatz, z.B. die URI oder einen anderen eindeutigen Identifikator im Kontext des Katalogs. BITTE BEACHTEN: wenn Sie die ID manuell ändern, erfolgt die Generierung der ID durch den eingegebenen Titel nicht mehr.",
             "label": "ID des Datensatzes",
-            "invalidFormat": "Dataset ID must only contain lower case letters, numbers and single dashes (-). Please choose a different ID.",
-            "duplicate": "This ID is already in use, please choose a different one.",
-            "required": "This property is required"
+            "invalidFormat": "Diese ID darf nur Kleinbuchstaben, Zahlen und einzelne Bindestriche (-) enthalten. Bitte wählen Sie eine andere ID.",
+            "duplicate": "Diese ID ist bereits in Verwendung, bitte wählen Sie eine andere ID.",
+            "required": "Diese Eigenschaft ist erforderlich"
           },
           "publisherName": {
             "placeholder": "Platzhaltertext für den Herausgebernamen des Datensatzes",
