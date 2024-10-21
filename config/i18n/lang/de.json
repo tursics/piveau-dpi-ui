@@ -35,7 +35,7 @@
         "relatedResources": "Zugehörige Resourcen",
         "pageDescriptionPublisher": "Fügen Sie Ihrem Datensatz Herausgebertyp, Name und Homepage hinzu!",
         "tooltipTitle": "Geben Sie hier den Titel Ihres Datensatzes ein!",
-        "linkedData": "Linked Data",
+        "linkedData": "Beschreibung speichern",
         "numSeries": "Anzahl der Datenreihen",
         "releaseDate": "Veröffentlichungsdatum",
         "yes": "Ja",
@@ -962,9 +962,9 @@
           "userCatDescription": "Klicken Sie auf die individuellen Kataloge um zu deren Übersichtsseite weitergeleitet zu werden."
         },
         "steps": {
-          "Mandatory": "Essentielle Properties",
-          "Advised": "Ratsame Properties",
-          "Recommended": "Empfohlene Properties",
+          "Mandatory": "Essentielle Eigenschaften",
+          "Advised": "Ratsame Eigenschaften",
+          "Recommended": "Empfohlene Eigenschaften",
           "Distributions": "Distribution(en)",
           "Overview": "Übersicht",
           "MandatoryStep": "Erforderlich",
@@ -1123,10 +1123,10 @@
             "label": "Wird referenziert von"
           },
           "contactPointAddressCity": {
-            "placeholder": "Stadt des Kontaktpunkts",
+            "placeholder": "Stadt des Kontakt",
             "label": "Stadt",
-            "help": "Die Stadt der Adresse des Kontaktpunkts",
-            "info": "Die Stadt der Adresse des Kontaktpunkts"
+            "help": "Die Stadt der Adresse des Kontakt",
+            "info": "Die Stadt der Adresse des Kontakt"
           },
           "source": {
             "label": "Quelle",
@@ -1192,8 +1192,8 @@
           "contactPointAddressStreet": {
             "label": "Straße der Adresse",
             "placeholder": "Name der Straße",
-            "help": "Die Straße der Adresse des Kontaktpunkts",
-            "info": "Die Straße der Adresse des Kontaktpunkts"
+            "help": "Die Straße der Adresse des Kontakts",
+            "info": "Die Straße der Adresse des Kontakts"
           },
           "relationUrl": {
             "label": "Url",
@@ -1319,10 +1319,10 @@
             "info": "Diese Eigenschaft enthält den Hauptidentifikator für den Datensatz, z.B. die URI oder einen anderen eindeutigen Identifikator im Kontext des Katalogs."
           },
           "creatorName": {
-            "placeholder": "Name des Erstellers",
+            "placeholder": "Name des Autors",
             "label": "Name",
-            "help": "Diese Eigenschaft bezieht sich auf den Namen des Erstellers.",
-            "info": "Diese Eigenschaft bezieht sich auf den Namen des Erstellers."
+            "help": "Diese Eigenschaft bezieht sich auf den Namen des Autors.",
+            "info": "Diese Eigenschaft bezieht sich auf den Namen des Autors."
           },
           "hasVersionUrl": {
             "label": "Url",
@@ -1417,20 +1417,20 @@
           "creatorType": {
             "label": "Typ",
             "placeholder": "Person oder Organisation?",
-            "help": "Diese Eigenschaft bezieht sich auf den Typ des Erstellers.",
-            "info": "Diese Eigenschaft bezieht sich auf den Typ des Erstellers."
+            "help": "Diese Eigenschaft bezieht sich auf den Typ des Autors.",
+            "info": "Diese Eigenschaft bezieht sich auf den Typ des Autors."
           },
           "contactPointAddressPostcode": {
             "label": "Postleitzahl der Adresse",
             "placeholder": "Postleitzahl",
-            "help": "Die Postleitzahl der Adresse des Kontaktpunkts",
-            "info": "Die Postleitzahl der Adresse des Kontaktpunkts"
+            "help": "Die Postleitzahl der Adresse des Kontakts",
+            "info": "Die Postleitzahl der Adresse des Kontakts"
           },
           "contactPointTelephone": {
             "label": "Telefon",
             "placeholder": "Telefonnummer",
-            "help": "Die Telefonnummer des Kontaktpunkts",
-            "info": "Die Telefonnummer des Kontaktpunkts"
+            "help": "Die Telefonnummer des Kontakts",
+            "info": "Die Telefonnummer des Kontakts"
           },
           "spatial": {
             "placeholder": "Bitte wählen Sie",
@@ -1465,14 +1465,14 @@
           "contactPointAddressCountry": {
             "label": "Land der Adresse",
             "placeholder": "Der Name des Landes",
-            "help": "Das Land der Adresse des Kontaktpunkts",
-            "info": "Das Land der Adresse des Kontaktpunkts"
+            "help": "Das Land der Adresse des Kontakts",
+            "info": "Das Land der Adresse des Kontakts"
           },
           "contactPointName": {
-            "placeholder": "Name des Kontaktpunkts",
+            "placeholder": "Name des Kontakts",
             "label": "Name",
-            "help": "Der Name des Kontaktpunkts",
-            "info": "Der Name des Kontaktpunkts"
+            "help": "Der Name des Kontakts",
+            "info": "Der Name des Kontakts"
           },
           "isUsedBy": {
             "help": "Diese Eigenschaft bezieht sich auf eine Anwendung oder ein anderes Werk, das den Datensatz in irgendeiner Form verwendet.",
@@ -1484,8 +1484,8 @@
           "contactPointType": {
             "label": "Typ",
             "placeholder": "Person oder Organisation?",
-            "help": "Der Typ des Kontaktpunkts",
-            "info": "Der Typ des Kontaktpunkts"
+            "help": "Der Typ des Kontakts",
+            "info": "Der Typ des Kontakts"
           },
           "temporalResolutionMinute": {
             "placeholder": "Platzhaltertext für die temporale Auflösung Minute des Datensatzes",
@@ -1507,20 +1507,20 @@
           },
           "creatorEmail": {
             "label": "Email",
-            "placeholder": "E-Mail des Erstellers",
-            "help": "Diese Eigenschaft bezieht sich auf die E-Mail des Erstellers.",
-            "info": "Diese Eigenschaft bezieht sich auf die E-Mail des Erstellers."
+            "placeholder": "E-Mail des Autors",
+            "help": "Diese Eigenschaft bezieht sich auf die E-Mail des Autors.",
+            "info": "Diese Eigenschaft bezieht sich auf die E-Mail des Autors."
           },
           "contactPointEmail": {
             "label": "Email",
-            "placeholder": "E-Mail-Adresse des Kontaktpunkts",
-            "help": "Die E-Mail-Adresse des Kontaktpunkts",
-            "info": "Die E-Mail-Adresse des Kontaktpunkts"
+            "placeholder": "E-Mail-Adresse des Kontakts",
+            "help": "Die E-Mail-Adresse des Kontakts",
+            "info": "Die E-Mail-Adresse des Kontakts"
           },
           "contactPointAddress": {
-            "label": "Adresse des Kontaktpunkts",
-            "help": "Die vollständige Adresse des Kontaktpunkts",
-            "info": "Die vollständige Adresse des Kontaktpunkts"
+            "label": "Adresse des Kontakts",
+            "help": "Die vollständige Adresse des Kontakts",
+            "info": "Die vollständige Adresse des Kontakts"
           },
           "admsIdentifierUrl": {
             "label": "Url",
@@ -1536,8 +1536,8 @@
           "contactPointOrganisationName": {
             "placeholder": "Name der Organisation",
             "label": "Name der Organisation",
-            "help": "Der Name der Organisation des Kontaktpunkts.",
-            "info": "Der Name der Organisation des Kontaktpunkts."
+            "help": "Der Name der Organisation des Kontakts.",
+            "info": "Der Name der Organisation des Kontakts."
           },
           "creator": {
             "help": "Diese Eigenschaft bezieht sich auf die Entität, die für die Erstellung des Datensatzes verantwortlich ist.",
@@ -1566,8 +1566,8 @@
           "contactPointUrl": {
             "label": "Url",
             "placeholder": "Bitte geben Sie eine URL an",
-            "help": "Die Webseite des Kontaktpunkts.",
-            "info": "Die Webseite des Kontaktpunkts"
+            "help": "Die Webseite des Kontakts.",
+            "info": "Die Webseite des Kontakts"
           },
           "temporalResolutionDay": {
             "label": "Tag",
@@ -1576,10 +1576,10 @@
             "info": "Die Anzahl der Tage."
           },
           "creatorHomepage": {
-            "placeholder": "Platzhaltertext für die Homepage des Erstellers",
+            "placeholder": "Platzhaltertext für die Homepage des Autors",
             "label": "Homepage",
-            "help": "Diese Eigenschaft bezieht sich auf die Homepage des Erstellers.",
-            "info": "Diese Eigenschaft bezieht sich auf die Homepage des Erstellers."
+            "help": "Diese Eigenschaft bezieht sich auf die Homepage des Autors.",
+            "info": "Diese Eigenschaft bezieht sich auf die Homepage des Autors."
           },
           "admsIdentifierType": {
             "label": "Typ",
@@ -1742,13 +1742,13 @@
           "politicalGeocodingLevelURI": {
             "help": "Für die codierte Angabe der jeweiligen Leitungs-Managementstufe, von der die Datenstruktur erhoben und festgelegt wurde.",
             "info": "Für die codierte Angabe der jeweiligen Leitungs-Managementstufe, von der die Datenstruktur erhoben und festgelegt wurde.",
-            "label": "Politische Geokodierungsstufen-URI",
+            "label": "Ebene der geopolitischen Abdeckung",
             "placeholder": "Durchsuchen Sie das Vokabular"
           },
           "politicalGeocodingURI": {
             "help": "Diese Eigenschaft verknüpft einen Datensatz mit dem Verwaltungsbereich der Bundesrepublik Deutschland, den er abdeckt, z.B. einem bestimmten Bundesland, einer Gemeinde oder einem Bezirk, der durch eine URI dargestellt wird.",
             "info": "Diese Eigenschaft verknüpft einen Datensatz mit dem Verwaltungsbereich der Bundesrepublik Deutschland, den er abdeckt, z.B. einem bestimmten Bundesland, einer Gemeinde oder einem Bezirk, der durch eine URI dargestellt wird.",
-            "label": "Politische Geokodierungs-URI",
+            "label": "Geopolitische Abdeckung",
             "placeholder": "Wählen Sie oder geben Sie eine URL zum Vokabular an",
             "add-label": "Weitere hinzufügen"
           },
@@ -1773,7 +1773,7 @@
           "contributorID": {
             "help": "Diese Eigenschaft überträgt die ID des Anbieters der Daten aus dem eigenen Zugangs- und Identitätsmanagement des Portals (sofern verfügbar). Ihre genaue Verwendung ist nur für die Lieferung an GovData definiert und wird im Handbuch der Konventionen detaillierter beschrieben.",
             "info": "Diese Eigenschaft überträgt die ID des Anbieters der Daten aus dem eigenen Zugangs- und Identitätsmanagement des Portals (sofern verfügbar). Ihre genaue Verwendung ist nur für die Lieferung an GovData definiert und wird im Handbuch der Konventionen detaillierter beschrieben.",
-            "label": "Beitrags-ID",
+            "label": "Datenbereitsteller ID",
             "placeholder": "Durchsuchen Sie das Vokabular"
           },
           "geocodingDescription": {
@@ -1859,31 +1859,31 @@
           "maintainer": {
             "help": "Diese Eigenschaft bezieht sich auf die Körperschaften oder Personen, die Verantwortung und Haftung für die Daten und deren angemessene Pflege übernehmen.",
             "info": "Diese Eigenschaft bezieht sich auf die Körperschaften oder Personen, die Verantwortung und Haftung für die Daten und deren angemessene Pflege übernehmen.",
-            "label": "Wartende",
+            "label": "Verwalter",
             "add-label": "Weitere hinzufügen"
           },
           "maintainerType": {
-            "help": "Typ des Wartenden",
-            "info": "Typ des Wartenden",
-            "label": "Typ des Wartenden",
+            "help": "Typ der verwaltenden Person",
+            "info": "Typ der verwaltenden Person",
+            "label": "Typ der verwaltenden Person",
             "placeholder": "Bitte einen Typ angeben"
           },
           "maintainerEmail": {
-            "help": "E-Mail-Adresse des Wartenden",
-            "info": "E-Mail-Adresse des Wartenden",
-            "label": "E-Mail-Adresse des Wartenden",
+            "help": "E-Mail-Adresse der verwaltenden Person",
+            "info": "E-Mail-Adresse der verwaltenden Person",
+            "label": "E-Mail-Adresse der verwaltenden Person",
             "placeholder": "Bitte eine E-Mail angeben"
           },
           "maintainerName": {
-            "help": "Name des Wartenden",
-            "info": "Name des Wartenden",
-            "label": "Name des Wartenden",
+            "help": "Name der verwaltenden Person",
+            "info": "Name der verwaltenden Person",
+            "label": "Name der verwaltenden Person",
             "placeholder": "Bitte einen Namen angeben"
           },
           "maintainerHomepage": {
-            "help": "Homepage des Wartenden",
-            "info": "Homepage des Wartenden",
-            "label": "Homepage des Wartenden",
+            "help": "Homepage der verwaltenden Person",
+            "info": "Homepage der verwaltenden Person",
+            "label": "Homepage der verwaltenden Person",
             "placeholder": "Bitte eine Homepage angeben"
           },
           "references": {
@@ -2027,7 +2027,7 @@
             "label": "Format",
             "info": "Dieses Attribut bezieht sich auf das Dateiformat der Distribution.",
             "help": "Das Dateiformat der Distribution.",
-            "placeholder": "Bitte wählen Sie ein Datum"
+            "placeholder": "Bitte wählen Sie ein Format"
           },
           "downloadUrl": {
             "label": "Download-URL",
