@@ -76,7 +76,7 @@ export async function createRouter(hubSearchApiBaseUrl) {
 
     // if there is catalog id, but it is not odp, redirect to landing page
     // check via regex if hostname is open.bydata.de or staging.bydata.de with no subdomain in front except www
-    const regexBydataDe = /^(www\.)?(open|staging|review)\.bydata\.de$/;
+    const regexBydataDe = /^(www\.)?(open|staging|review|twin|dpiv3)\.bydata\.de$/;
     const regexInternalHost = /^(www\.)?open-data-bayern.apps/;
     const isInvalidOdp =
       maybeCatalogId && !_isOdp
