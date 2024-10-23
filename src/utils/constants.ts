@@ -35,4 +35,5 @@ export const KNOWN_DISALLOWED_CATALOG_IDS = [
   'www',
   'staging',
   'review',
+  'dpiv3',
 ]
