@@ -75,7 +75,7 @@ deploy to gcp-staging:
   variables:
     TF_IMAGES: "vars/images.tfvars"
     TF_PROJECT: "gitlab.fokus.fraunhofer.de/open-data-bayern/misc/terraform.git"
-    TF_VAR_NAME: "dpi_v3_digest"
+    TF_VAR_NAME: "piveau_ui_dpi_v3_digest"
   stage: deploy
   dependencies:
     - register develop as latest
