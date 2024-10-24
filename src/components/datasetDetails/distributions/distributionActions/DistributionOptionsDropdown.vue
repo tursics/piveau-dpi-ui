@@ -66,6 +66,7 @@ export default {
           type: f,
           lang: this.$route.query.locale,
           accessUrl: this.distribution?.accessUrl[0],
+          title: this.distribution?.title[this.$route.query.locale],
         }
         // Inject variables into geo link
         for (let linkVariable in geoLinkVariables) {
