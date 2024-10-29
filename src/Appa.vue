@@ -75,8 +75,6 @@ import { getSubdomainCatalogIdFromUrl } from './utils/utils';
 import { useRoute } from 'vue-router';
 import { useCatalogId } from './composables/useCatalogId';
 
-// import CookieConsent from '@deu/deu-cookie-consent';
-import '@deu/deu-cookie-consent/dist/deu-cookie-consent.css';
 import {
   // DpiMenu,
   usePiwikSuspendFilter,

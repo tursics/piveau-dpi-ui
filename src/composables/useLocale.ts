@@ -1,7 +1,8 @@
-import { useRoute } from "vue-router/composables"
+import { useRoute } from "vue-router"
 import { useRuntimeEnv } from "./useRuntimeEnv"
 import { computed, getCurrentInstance } from "vue"
 import { toValue, type MaybeRefOrGetter } from "@vueuse/core"
+import { useI18n } from "vue-i18n"
 
 /**
  * A composable that returns the current locale.
@@ -19,14 +20,10 @@ import { toValue, type MaybeRefOrGetter } from "@vueuse/core"
  * @returns - The current locale
  */
 export function useLocale(fallback?: MaybeRefOrGetter<string>) {
-  // todo adjust vue3 import
   const route = useRoute()
   const env = useRuntimeEnv()
-
-  // todo adjust vue3
-  const vm = getCurrentInstance()
-  const i18n = (vm?.proxy?.$root as unknown as { $i18n: { locale: string, fallbackLocale: string }}).$i18n
-  const i18nLocale = computed(() => i18n.locale || i18n.fallbackLocale)
+  const { locale: l, fallbackLocale: fl } = useI18n()
+  const i18nLocale = computed(() => l || fl)
 
   const locale = computed(() => (route.query.locale as string) || i18nLocale || env.languages.locale || env.languages.locale || env.languages.fallbackLocale || toValue(fallback))
   return locale
