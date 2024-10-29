@@ -12,6 +12,8 @@ import { useAsyncState } from '@vueuse/core'
 import { z } from 'zod';
 import axios from 'axios';
 import { useCatalogId } from '@/composables/useCatalogId';
+import { helpers } from '@piveau/piveau-hub-ui-modules';
+import { useLocale } from '@/composables/useLocale';
 
 export default defineComponent({
   setup() {
@@ -30,6 +32,17 @@ export default defineComponent({
       isLoading: isLoadingCatalog,
       isError: errorCatalog,
     } = useSafeAxiosFetch(z.any(), `${baseUrl}${maybeTrailingSlash}catalogues/${catalogId}`)
+
+    const locale = useLocale('de');
+    const enhancedCatalog = computed(() => {
+      const translate = helpers.getTranslationFor
+
+      return {
+        ...catalog.value?.result,
+        title: translate(catalog.value?.result?.title, 'en' || locale.value, 'de'),
+        description: translate(catalog.value?.result?.description, 'en' || locale.value, 'de'),
+      }
+    })
 
     const interestingDatasetIds = computed(() => catalog?.value?.result?.catalogueInterestingDatasets || [])
 
@@ -53,7 +66,7 @@ export default defineComponent({
       immediate: false,
     })
 
-    watch(interestingDatasetIds, (value) => {
+    watch(interestingDatasetIds, (value: string[]) => {
       if (value.length > 0)
         fetchInterestingDatasets()
     }, { immediate: true })
@@ -96,6 +109,18 @@ export default defineComponent({
       return uniqueDatasets.splice(0, 3)
     })
 
+    const enhancedInterestingDatasets = computed(() => {
+      const translate = helpers.getTranslationFor
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      return resolvedInterestingDatasets.value?.map((dataset: any) => {
+        return {
+          ...dataset,
+          title: translate(dataset.title, 'en' || locale.value, 'de'),
+          description: translate(dataset.description, 'en' || locale.value, 'de'),
+        }
+      })
+    })
+
     const isReady = computed(() => !!catalog.value && !!resolvedInterestingDatasets.value)
 
     provide('presenceData', {
@@ -103,11 +128,15 @@ export default defineComponent({
       catalogId,
       catalog,
       interestingDatasets: resolvedInterestingDatasets,
+      enhancedCatalog,
+      enhancedInterestingDatasets,
       errorCatalog,
       errorInterestingDatasets,
     })
 
     return {
+      enhancedCatalog,
+      enhancedInterestingDatasets,
       interestingDatasetIds,
       interestingDatasets,
       interestingDatasetsFallback,

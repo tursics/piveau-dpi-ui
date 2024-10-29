@@ -162,15 +162,17 @@ export default defineComponent({
     const {
       isReady,
       catalogId,
-      catalog,
-      interestingDatasets,
+      // catalog,
+      enhancedCatalog,
+      // interestingDatasets,
+      enhancedInterestingDatasets,
       errorCatalog,
       errorInterestingDatasets,
     } = injectedPresenceData
 
 
     const catalogTitle = computed(() => {
-      return catalog?.value?.result?.title?.de || catalogId.split('-').map((word: string) => word.charAt(0).toUpperCase() + word.slice(1)).join(' ')
+      return enhancedCatalog?.value?.title?.de || catalogId.split('-').map((word: string) => word.charAt(0).toUpperCase() + word.slice(1)).join(' ')
     })
 
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -180,11 +182,11 @@ export default defineComponent({
       description: string;
       formats: string[];
       catalog: string;
-    }[]> = computed(() => interestingDatasets?.value?.map((ds: any) => {
+    }[]> = computed(() => enhancedInterestingDatasets?.value?.map((ds: any) => {
       return {
         id: ds.id || '',
-        title: ds.title?.de || '',
-        description: ds.description?.de || '',
+        title: ds.title || '',
+        description: ds.description || '',
         catalog: typeof ds.publisher === 'string'
           ? ds.publisher
           : ds.publisher?.name?.de || ds.publisher?.name || '',
@@ -195,8 +197,8 @@ export default defineComponent({
 
     // Image data
     const assets = computed(() => ({
-      icon: catalog?.value?.result?.catalogueFavIcon?.[0] || undefined,
-      hero: catalog?.value?.result?.catalogueBackground?.[0] || undefined,
+      icon: enhancedCatalog?.value?.catalogueFavIcon?.[0] || undefined,
+      hero: enhancedCatalog?.value?.catalogueBackground?.[0] || undefined,
     }))
 
     // Data visualization
@@ -205,7 +207,7 @@ export default defineComponent({
     const visualisationSelection = computed(() =>
       forceMockViz
         ? ['Mobilfunk', 'Energie']
-        : (catalog?.value?.result?.visualisation_selection?.filter(byChartTypeOnly).sort((a: any, b: any) => {
+        : (enhancedCatalog?.value?.visualisation_selection?.filter(byChartTypeOnly).sort((a: any, b: any) => {
           const order = ['KFZ', 'Mobilfunk', 'Energie', 'Bevoelkerung']
           return order.indexOf(a) - order.indexOf(b)
         }) || [])
@@ -319,7 +321,7 @@ export default defineComponent({
           "link": "https://open.bydata.de/datasets/6b0b713d-1a68-4a78-8730-83823d4407bf~~1?locale=de"
         }
       }
-      : JSON.parse(catalog?.value?.result?.visualisation_data) || {}
+      : JSON.parse(enhancedCatalog?.value?.visualisation_data) || {}
     )
 
     // Error handling/states
@@ -349,7 +351,6 @@ export default defineComponent({
     const debouncedWindowWidth = useDebounce(width, 300)
 
     return {
-      catalog,
       catalogTitle,
       catalogId,
       interestingDatasetsView,
@@ -363,7 +364,7 @@ export default defineComponent({
       visualisationData,
       catalogTitleLogoCased,
       debouncedWindowWidth,
-      interestingDatasets,
+      enhancedInterestingDatasets,
     }
   }
 });
