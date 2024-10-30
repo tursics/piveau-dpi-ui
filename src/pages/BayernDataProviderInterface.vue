@@ -10,10 +10,12 @@ const context = {
 
 dcatapdeOdb.inputDefinition.datasets.keyword.children[0].children[0].identifier = 'language'
 
+// remove dct:subject
+dcatapdeOdb.pageConent.datasets.Advised = (dcatapdeOdb.pageConent.datasets.Advised as string[]).filter((prop: string) => prop !== 'dct:subject')
+
 // process through the nested dcatapdeOdb object recursively
 // recursion occurs whenever the object contains children, which contains an array of objects
-
-function processObject(obj) {
+function processObject(obj: any) {
   for (const [key, value] of Object.entries(obj)) {
     // if object contains name === '@language' and '$formkit' === 'select', then set property value to 'de'
     if (key === 'name' && value === '@language' && obj.$formkit === 'select') {
