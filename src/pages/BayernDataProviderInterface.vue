@@ -40,6 +40,6 @@ processObject(dcatapdeOdb)
 
 <template>
   <div>
-    <DataProviderInterface :dpi-context="context" />
+    <DataProviderInterface id="bayern-data-provider-interface" :dpi-context="context" />
   </div>
 </template>

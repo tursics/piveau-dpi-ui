@@ -255,6 +255,20 @@
   }
 }
 
+#bayern-data-provider-interface {
+  section h1 {
+    @extend .by-heading-2;
+  }
+
+  section h2 {
+    @extend .by-heading-4;
+  }
+
+  section h4 {
+    @extend .by-heading-5;
+  }
+}
+
 @import './_bayern-buttons.scss';
 @import './_bayern-continuous-text.scss';
 @import './_bayern-partner-logos.scss';
