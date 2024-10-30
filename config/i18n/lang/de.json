@@ -9,6 +9,7 @@
         "hasPolicy": "@:message.dataupload.distributions.hasPolicy.label",
         "noTitleAvailableInThisLanguage": "Kein Titel in dieser Sprache vorhanden",
         "noFormatAvailable": "Kein Format angegeben",
+        "issued": "Erstellt",
 
 
         "politicalGeocodingLevelURI": "Ebene der geopolitischen Abdeckung",
@@ -1078,12 +1079,12 @@
             "manually": "Bitte tragen Sie alle Informationen manuell ein",
             "Text": "Bitte tragen Sie einen Text ein",
             "fileupload": "Eine Datei hochladen",
-            "Municipality Key": "Municipality Key",
-            "Regional Key": "Regional Key",
-            "Municipal Association Key": "Municipal Association Key",
-            "District Key": "District Key",
-            "Government District Key": "Government District Key",
-            "State Key": "State Key"
+            "Municipality Key": "Gemeinde",
+            "Regional Key": "Regional",
+            "Municipal Association Key": "Kommunalverband",
+            "District Key": "Bezirk",
+            "Government District Key": "Regierungsbezirk",
+            "State Key": "Bundesland"
           },
           "individual": {
             "foaf:mbox": "E-Mail",
