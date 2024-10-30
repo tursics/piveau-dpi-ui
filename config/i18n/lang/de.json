@@ -963,7 +963,7 @@
           "userCatDescription": "Klicken Sie auf die individuellen Kataloge um zu deren Übersichtsseite weitergeleitet zu werden."
         },
         "steps": {
-          "Mandatory": "Essentielle Eigenschaften",
+          "Mandatory": "Erforderliche Eigenschaften",
           "Advised": "Ratsame Eigenschaften",
           "Recommended": "Empfohlene Eigenschaften",
           "Distributions": "Distribution(en)",
@@ -1542,14 +1542,14 @@
           },
           "creator": {
             "help": "Diese Eigenschaft bezieht sich auf die Entität, die für die Erstellung des Datensatzes verantwortlich ist.",
-            "add-label": "Ersteller hinzufügen",
+            "add-label": "Autor hinzufügen",
             "info": "Diese Eigenschaft bezieht sich auf die Entität, die für die Erstellung des Datensatzes verantwortlich ist.",
-            "label": "Ersteller"
+            "label": "Autor"
           },
           "contactPoint": {
-            "label": "Kontaktpunkt",
-            "placeholder": "Platzhaltertext für den Kontaktpunkt des Datensatzes",
-            "add-label": "Kontaktpunkt hinzufügen",
+            "label": "Kontakt",
+            "placeholder": "Platzhaltertext für den Kontakt des Datensatzes",
+            "add-label": "Kontakt hinzufügen",
             "help": "Diese Eigenschaft enthält Kontaktinformationen.",
             "info": "Diese Eigenschaft enthält Kontaktinformationen, die verwendet werden können, um Kommentare zum Datensatz zu senden."
           },
@@ -1668,7 +1668,7 @@
           "issued": {
             "placeholder": "Platzhaltertext für das Erstellungsdatum des Datensatzes",
             "label": "Erstellungsdatum",
-            "help": "Datum der formalen Veröffentlichung (z.B. Veröffentlichung) des Datensatzes. Akzeptable Datumsformate: YYYY-MM-DD, YYYY-MM, YYYY.",
+            "help": "Datum der formalen Veröffentlichung (z.B. Veröffentlichung) des Datensatzes.",
             "info": "Diese Eigenschaft enthält das Datum der formalen Veröffentlichung (z.B. Veröffentlichung) des Datensatzes."
           },
           "publisherEmail": {
