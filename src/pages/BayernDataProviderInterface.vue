@@ -9,9 +9,32 @@ const context = {
 }
 
 dcatapdeOdb.inputDefinition.datasets.keyword.children[0].children[0].identifier = 'language'
+dcatapdeOdb.inputDefinition.distributions.licence = {
+  $formkit: 'auto',
+  name: 'dct:license',
+  identifier: 'licence',
+  voc: 'licence',
+  class: 'property inDistribution',
+}
+dcatapdeOdb.inputDefinition.datasets.politicalGeocodingURI = {
+  identifier: 'politicalGeocodingURI',
+  $formkit: 'repeatable',
+  name: 'dcatde:politicalGeocodingURI',
+  vocabularyOnly: true,
+  props: {
+    vocabularyOnly: true,
+  },
+  children: [
+    {
+      $formkit: 'spatialinput',
+      name: 'dcatde:politicalGeocodingURI',
+      identifier: 'politicalGeocodingURI',
+      vocabularyOnly: true,
+    }]
+},
 
 // remove dct:subject
-dcatapdeOdb.pageConent.datasets.Advised = (dcatapdeOdb.pageConent.datasets.Advised as string[]).filter((prop: string) => prop !== 'dct:subject')
+dcatapdeOdb.pageConent.datasets.Advised = (dcatapdeOdb.pageConent.datasets.Advised as string[]).filter((prop: string) => prop !== 'subject')
 
 // process through the nested dcatapdeOdb object recursively
 // recursion occurs whenever the object contains children, which contains an array of objects

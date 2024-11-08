@@ -941,7 +941,7 @@
           "information": "Information",
           "advised": "Empfohlen",
           "mandatory": "Pflichtfeld",
-          "recommended": "Empfohlen",
+          "recommended": "Optional",
           "overview": "Übersicht",
           "distributions": "Distributionen",
           "add": "eine weitere hinzufügen",
@@ -964,13 +964,13 @@
         },
         "steps": {
           "Mandatory": "Erforderliche Eigenschaften",
-          "Advised": "Ratsame Eigenschaften",
-          "Recommended": "Empfohlene Eigenschaften",
+          "Advised": "Empfohlene Eigenschaften",
+          "Recommended": "Optionale Eigenschaften",
           "Distributions": "Distribution(en)",
           "Overview": "Übersicht",
           "MandatoryStep": "Erforderlich",
-          "AdvisedStep": "Ratsam",
-          "RecommendedStep": "Empfohlen",
+          "AdvisedStep": "Empfohlen",
+          "RecommendedStep": "Optional",
           "DistributionsStep": "Distribution(en)",
           "OverviewStep": "Übersicht",
           "nextDisStep": "Nächster Distributions Schritt",
@@ -1082,9 +1082,12 @@
             "Municipality Key": "Gemeinde",
             "Regional Key": "Regional",
             "Municipal Association Key": "Kommunalverband",
-            "District Key": "Bezirk",
+            "District Key": "(Land)Kreis",
             "Government District Key": "Regierungsbezirk",
-            "State Key": "Bundesland"
+            "State Key": "Bundesland",
+            "Country": "Land",
+            "Place": "Ort",
+            "Continent": "Kontinent"
           },
           "individual": {
             "foaf:mbox": "E-Mail",
@@ -1242,18 +1245,18 @@
             "label": "Beziehung"
           },
           "provenance": {
-            "label": "Provenanztext",
+            "label": "Provenienztext",
             "help": "Diese Eigenschaft enthält eine Aussage über die Herkunft eines Datensatzes.",
-            "add-label": "Provenanz hinzufügen",
+            "add-label": "Provenienz hinzufügen",
             "info": "Diese Eigenschaft enthält eine Aussage über die Herkunft eines Datensatzes.",
-            "placeholder": "Bitte geben Sie eine Provenanz an"
+            "placeholder": "Bitte geben Sie eine Provenienz an"
           },
           "provenanceGroup": {
-            "label": "Provenanz",
+            "label": "Provenienz",
             "help": "Diese Eigenschaft enthält eine Aussage über die Herkunft eines Datensatzes.",
-            "add-label": "Provenanz hinzufügen",
+            "add-label": "Provenienz hinzufügen",
             "info": "Diese Eigenschaft enthält eine Aussage über die Herkunft eines Datensatzes.",
-            "placeholder": "Platzhaltertext für die Provenanz des Datensatzes"
+            "placeholder": "Platzhaltertext für die Provenienz des Datensatzes"
           },
           "language": {
             "help": "Wählen Sie die Sprache der angegebenen Eigenschaft",
@@ -1599,7 +1602,7 @@
           },
           "provenanceText": {
             "label": "Text",
-            "placeholder": "Platzhaltertext für den Provenanztext des Datensatzes"
+            "placeholder": "Platzhaltertext für den Provenienz des Datensatzes"
           },
           "schemeIdentifier": {
             "label": "Schema-Identifikator"
@@ -1639,7 +1642,7 @@
             "help": "Begriffe, die diesen Datensatz mit ähnlichen verbinden können.",
             "placeholder": "Geben Sie beschreibende Stichwörter an",
             "info": "Begriffe, die diesen Datensatz mit ähnlichen verbinden können.",
-            "label": "Stichworttext"
+            "label": "Schlagworte"
           },
           "modified": {
             "label": "Änderungsdatum",
@@ -1800,7 +1803,7 @@
           "contributor": {
             "help": "Diese Eigenschaft bezieht sich auf Körperschaften oder Personen, die die Daten bearbeitet haben (z.B. durch Formatierung). Ihre Verwendung wird im Handbuch der Konventionen detaillierter beschrieben.",
             "info": "Diese Eigenschaft überträgt die ID des Anbieters der Daten aus dem eigenen Zugangs- und Identitätsmanagement des Portals (sofern verfügbar). Ihre genaue Verwendung ist nur für die Lieferung an GovData definiert.",
-            "label": "Beitragende Person/ Organisation",
+            "label": "Bearbeiter",
             "add-label": "Weitere hinzufügen"
           },
           "contributorType": {
@@ -1938,13 +1941,13 @@
           "licenseAttributionByText": {
             "help": "Dieses Attribut speichert den verpflichtenden Namens-Text für Lizenzdetails.",
             "info": "Dieses Attribut speichert den verpflichtenden Namens-Text für Lizenzdetails.",
-            "label": "Lizenzattribution durch Text",
+            "label": "Namensnennungstext für By-Clauses",
             "add-label": "Mehr hinzufügen"
           },
           "licenseAttributionByTextTitle": {
             "placeholder": "Bitte geben Sie einen Titel an",
-            "help": "Titel der Lizenzattribution durch Text",
-            "info": "Titel der Lizenzattribution durch Text",
+            "help": "Titel der Namensnennungstext für By-Clauses",
+            "info": "Titel der Namensnennungstext für By-Clauses",
             "label": "Titel"
           },
           "availabilityDisDE": {
