@@ -26,7 +26,7 @@
     "@fortawesome/free-solid-svg-icons": "^5.3.1",
     "@fortawesome/vue-fontawesome": "^0.1.1",
     "@open-data-bayern/piveau-header-footer": "^3.19.3",
-    "@piveau/piveau-hub-ui-modules": "^3.18.1",
+    "@piveau/piveau-hub-ui-modules": "^3.18.2",
     "@piveau/piveau-universal-piwik": "^3.3.0",
     "@rdfjs/dataset": "^2.0.1",
     "@triply/yasgui": "^4.2.25",
