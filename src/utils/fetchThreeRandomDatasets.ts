@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import { from, of } from 'rxjs'
 import { catchError, filter, map, mergeMap, switchMap, take, tap, toArray } from 'rxjs/operators'
 import axios, { type AxiosInstance } from 'axios'
@@ -108,11 +109,10 @@ function fetchRandomDatasetFromCatalog(catalogId: string, api: AxiosInstance) {
   return from(
     api.get(`/search?filter=dataset&facets={"catalog": ["${catalogId}"],"license":${JSON.stringify(allLicenses)},"format":${JSON.stringify(allFormats)}}&page=0&limit=${limit}&includes=id,title.de,description.de,publisher,distributions.format.label`),
   ).pipe(
-    tap(() => console.log(`Fetched datasets count from catalog ${catalogId}`)),
+    // tap(() => console.log(`Fetched datasets count from catalog ${catalogId}`)),
     filter(response => response.data.result.count > 0), // Filter catalogs with datasets
     mergeMap((response) => {
       const totalDatasets = response.data.result.count
-      const facets = response.data.facets
       // Select a random dataset index
       const randomDatasetIndex = Math.floor(Math.random() * totalDatasets)
 
@@ -156,8 +156,12 @@ function selectRandomDatasets(baseUrl: string) {
 
   return fetchCatalogs(api).pipe(
     mergeMap((catalogIds: string[]) => {
+      const blacklist = ['wendelstein', 'wendelstein-subcatalog']
+
+      // Use filter to exclude catalogId 'wendelstein'
+      const resolvedCatalogIds = catalogIds.filter(catalogId => !blacklist.includes(catalogId.trim().toLowerCase()))
       // Shuffle catalog IDs for randomness
-      const shuffledCatalogIds = catalogIds.sort(() => 0.5 - Math.random())
+      const shuffledCatalogIds = resolvedCatalogIds.sort(() => 0.5 - Math.random())
 
       return from(shuffledCatalogIds).pipe(
         mergeMap(catalogId =>
