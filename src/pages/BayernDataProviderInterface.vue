@@ -32,6 +32,14 @@ dcatapdeOdb.inputDefinition.datasets.politicalGeocodingURI = {
       vocabularyOnly: true,
     }]
 },
+dcatapdeOdb.inputDefinition.datasets.admsIdentifier.children[0].children[0].validation = 'admsIdentifierUriRequiredIfSibling|url'
+dcatapdeOdb.inputDefinition.datasets.admsIdentifier.children[0].children[0].validationMessages = {
+  admsIdentifierUriRequiredIfSibling: 'Eine URL ist erforderlich'
+}
+dcatapdeOdb.inputDefinition.datasets.admsIdentifier.children[0].children[0].validationVisibility = 'live'
+dcatapdeOdb.inputDefinition.datasets.admsIdentifier.children[0].validationVisibility = 'live'
+
+// dcatapdeOdb.inputDefinition.datasets.admsIdentifier.children[0].validation = '+admsIdentifierUriRequiredIfSibling'
 
 // remove dct:subject
 dcatapdeOdb.pageConent.datasets.Advised = (dcatapdeOdb.pageConent.datasets.Advised as string[]).filter((prop: string) => prop !== 'subject')
