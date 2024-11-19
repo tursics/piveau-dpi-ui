@@ -41,32 +41,35 @@ export default defineComponent({
         }
       }
 
-      if (Math.max(...data['Gesamt']) < 5000) {
-        var axis_max_trend = Math.ceil(Math.max(...data['Entwicklung']) / 50) * 1000
-        var axis_max_gesamt = Math.ceil(Math.max(...data['Gesamt']) / 50) * 60
+      const gesamtMax = Math.max(...data['Gesamt']);
+      const entwicklungMax = Math.max(...data['Entwicklung']);
+      const entwicklungMin = Math.min(...data['Entwicklung']);
+      const year_diff = Math.max(...data['Jahr']) - Math.min(...data['Jahr']);
+
+      if (gesamtMax < 5000) {
+        var axis_max_trend = Math.ceil(entwicklungMax / 100) * 1000;
+        var axis_max_gesamt = Math.ceil(gesamtMax / 1000) * 1000;
+        var axis_min_trend = Math.floor(entwicklungMin / 100) * 100
       }
-      else if (Math.max(...data['Gesamt']) < 20000) {
-        var axis_max_trend = Math.ceil(Math.max(...data['Entwicklung']) / 500) * 1000
-        var axis_max_gesamt = Math.ceil(Math.max(...data['Gesamt']) / 5000) * 5000
+      else if (gesamtMax < 20000) {
+        var axis_max_trend = Math.ceil(entwicklungMax / 500) * 5000;
+        var axis_max_gesamt = Math.ceil(gesamtMax / 5000) * 5000;
+        var axis_min_trend = Math.floor(entwicklungMin / 1000) * 1000
       } else {
-        var axis_max_trend = Math.ceil(Math.max(...data['Entwicklung']) / 5000) * 10000
-        var axis_max_gesamt = Math.ceil(Math.max(...data['Gesamt']) / 50000) * 50000
+        var axis_max_trend = Math.ceil(entwicklungMax / 5000) * 50000;
+        var axis_max_gesamt = Math.ceil(gesamtMax / 50000) * 50000;
+        var axis_min_trend = Math.floor(entwicklungMin / 5000) * 5000
       }
 
-      if (Math.min(...data['Entwicklung']) < 500) {
-        var axis_min_trend = Math.floor(Math.min(...data['Entwicklung']) / 200) * 200
-      } else {
-        var axis_min_trend = Math.floor(Math.min(...data['Entwicklung']) / 2000) * 2000
-      }
-
-      if (axis_min_trend < 0) {
+      if (entwicklungMin < 0) {
         var axis_min_gesamt = axis_min_trend * axis_max_gesamt / axis_max_trend;
         var axis_interval = Math.abs(axis_min_gesamt);
         var zero_label = 1;
-        var max_label = Math.floor(axis_max_gesamt / axis_interval) + 1
+        var max_label = Math.round(axis_max_gesamt / axis_interval) + 1;
       } else {
+        var axis_min_trend = 0;
         var axis_min_gesamt = 0;
-        var axis_interval = axis_max_gesamt / 10
+        var axis_interval = axis_max_gesamt / 10;
         var zero_label = 0;
         var max_label = 10
       }
@@ -77,7 +80,7 @@ export default defineComponent({
           {
             text: data['Gesamt'].slice(-1).toLocaleString(),
             subtext: 'Gesamt',
-            top: 30, //header_size * 2,
+            top: 30,
             left: '3%',
             textStyle: { color: colors[0], fontSize: header_size },
             subtextStyle: { color: colors[0], fontSize: text_size }
@@ -85,7 +88,7 @@ export default defineComponent({
           {
             text: plus_minus(data['Entwicklung'].slice(-1).toLocaleString()),
             subtext: 'letztes Jahr',
-            top: 90, //header_size * 5,
+            top: 90,
             left: '3%',
             textStyle: { color: colors[1], fontSize: header_size },
             subtextStyle: { color: colors[1], fontSize: text_size }
@@ -97,7 +100,7 @@ export default defineComponent({
           backgroundColor: '#FAFAFB',
           left: '20%',
           width: '80%',
-          top: 5,
+          top: 6,
           bottom: 0,
           containLabel: true
         },
@@ -112,7 +115,7 @@ export default defineComponent({
             boundaryGap: false,
             axisLabel: {
               formatter: function (value, index) {
-                if (index === 0 || index === 10) { // Display only first and last labels
+                if (index === 0 || index === year_diff) { // Display only first and last labels
                   return value;
                 } else {
                   return '';

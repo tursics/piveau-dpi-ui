@@ -680,6 +680,8 @@
                           <td>
                             <div v-for="(temporal, i) of getTemporal" :key="i">
                               <div v-if="has(temporal, 'gte') && !isNil(temporal.gte) && has(temporal, 'lte') && !isNil(temporal.lte)">{{ formatDatetime(temporal.gte) }} - {{ formatDatetime(temporal.lte) }}</div>
+                              <div v-if="!(has(temporal, 'gte') && !isNil(temporal.gte)) && has(temporal, 'lte') && !isNil(temporal.lte)"><em>Unbekannt</em> - {{ formatDatetime(temporal.lte) }}</div>
+                              <div v-if="has(temporal, 'gte') && !isNil(temporal.gte) && !(has(temporal, 'lte') && !isNil(temporal.lte))">{{ formatDatetime(temporal.gte) }} - <em>Unbekannt</em></div>
                             </div>
                           </td>
                         </tr>

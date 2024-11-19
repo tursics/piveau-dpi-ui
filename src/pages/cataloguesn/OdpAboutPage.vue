@@ -63,14 +63,13 @@ import { useLogoCase } from '@/composables/useLogoCase';
       const {
       isReady,
       catalogId,
-      catalog,
-      interestingDatasets,
+      enhancedCatalog,
     } = injectedPresenceData
 
-    const pageTitle = computed(() => `${catalog?.value?.result?.publisher?.name || catalog?.value?.result?.title?.de || catalogId}`)
-    const imageUrl = computed(() => catalog?.value?.result?.catalogueProfile?.[0] || undefined)
-    const description = computed(() => catalog?.value?.result?.description?.de || catalog?.value?.result?.description?.en || undefined)
-    const publisher = computed(() => catalog?.value?.result?.publisher || undefined)
+    const pageTitle = computed(() => `${enhancedCatalog.value?.publisher?.name || enhancedCatalog.value?.title || catalogId}`)
+    const imageUrl = computed(() => enhancedCatalog.value?.catalogueProfile?.[0] || undefined)
+    const description = computed(() => enhancedCatalog.value?.description || enhancedCatalog.value?.description || undefined)
+    const publisher = computed(() => enhancedCatalog.value?.publisher || undefined)
     const contact = computed(() => ({
       name: pageTitle.value,
       address: {
@@ -81,7 +80,7 @@ import { useLogoCase } from '@/composables/useLogoCase';
           ? publisher.value.email.slice(7)
           : publisher.value.email
       },
-      homepage: catalog?.value?.result?.publisher?.homepage || undefined,
+      homepage: enhancedCatalog?.value?.publisher?.homepage || undefined,
     }))
 
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -94,8 +93,7 @@ import { useLogoCase } from '@/composables/useLogoCase';
     return {
       isReady,
       catalogId,
-      catalog,
-      interestingDatasets,
+      enhancedCatalog,
       pageTitle,
       imageUrl,
       description,

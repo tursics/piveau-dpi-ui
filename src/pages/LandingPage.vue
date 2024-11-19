@@ -22,7 +22,7 @@
 
 <script lang="ts">
 // Landing Page Section Imports
-import { defineComponent, nextTick, onMounted, ref } from 'vue';
+import { defineComponent, nextTick, onMounted, ref, watch } from 'vue';
 import SectionLandingPageOne from '@/components/landingPage/SectionLandingPageOne.vue';
 import SectionLandingPageTwo from '@/components/landingPage/SectionLandingPageTwo.vue';
 import SectionLandingPageThree from '@/components/landingPage/SectionLandingPageThree.vue';
@@ -53,11 +53,16 @@ export default defineComponent({
 
     // do execute every 1s
     // onMounted(() => {
-    //   setInterval(async () => {
+    //   const a = setInterval(async () => {
     //     console.log('yy')
     //     await nextTick()
     //     await execute(1000)
     //   }, 1000)
+    // })
+
+    // watch(interestingDatasets, () => {
+    //   console.log(interestingDatasets.value)
+    //   console.log(interestingDatasets.value.map((i) => i.catalog))
     // })
 
     return {
