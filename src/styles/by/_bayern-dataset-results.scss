@@ -146,7 +146,10 @@ $description-line-clamp: 6;
 
     .dataset-info-box-description {
       @extend .by-copy-small-regular;
+      word-break: normal;
+      overflow-wrap: anywhere;
       -webkit-line-clamp: $description-line-clamp;
+      line-clamp: $description-line-clamp;
     }
 
     .dataset-info-box-badge-container {
