@@ -11,7 +11,7 @@
         </span>
         <img class="by-dropdown-icon" src="../../assets/icon/icon-caretdown.svg" alt="Icon Caret down"/>
       </button>
-    <div v-if="open" v-on-clickaway="away" class="by-dropdown-menu dropdownMenu" :class="{ bglight: bgLight }">
+    <div v-if="open" v-click-away="away" class="by-dropdown-menu dropdownMenu" :class="{ bglight: bgLight }">
      <slot></slot>
     </div>
   </div>
@@ -19,7 +19,7 @@
 
 <script>
 /* eslint-disable */
-import { mixin as clickaway } from 'vue-clickaway';
+import { mixin as clickaway } from 'vue3-click-away';
 
 export default {
   mixins: [clickaway],

@@ -1,4 +1,4 @@
-import vue from '@vitejs/plugin-vue2';
+import vue from '@vitejs/plugin-vue';
 import { defineConfig } from 'vite';
 import { lstatSync } from 'node:fs';
 import path from 'node:path';
@@ -79,6 +79,8 @@ export default defineConfig({
   },
 
   build: {
+    target: 'esnext',
+    sourcemap: false,
     // Disable css code splitting because it causes
     // flashing-of-unstyled-content (FOUC) issues on production build
     cssCodeSplit: false,

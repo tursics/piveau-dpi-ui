@@ -1,6 +1,6 @@
-import { getSubdomainCatalogIdFromUrl } from "@/utils/utils";
+import { getSubdomainCatalogIdFromUrl } from "../utils/utils";
 import { computed } from "vue";
-import { useRoute } from "vue-router/composables";
+import { useRoute } from "vue-router";
 
 export function useCatalogId() {
   return computed(() => {

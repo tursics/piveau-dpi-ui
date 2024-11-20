@@ -5,6 +5,7 @@ storage
 
 config/*.env.js
 config/user-config.js
+config/user-config.ts
 
 tests/unit/coverage
 tests/e2e/reports

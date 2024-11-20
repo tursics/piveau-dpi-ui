@@ -1,5 +1,14 @@
 // @ts-nocheck
 /* eslint-disable */
+
+// Allow usage of this.$keycloak in components
+declare module '@vue/runtime-core' {
+  interface ComponentCustomProperties  {
+    $keycloak: VueKeycloakInstance
+  }
+}
+
+import { reactive } from 'vue';
 import Keycloak from 'keycloak-js';
 import qs from 'qs';
 import axios from 'axios';
@@ -11,7 +20,7 @@ let installed = false;
 let rtpToken = null;
 
 export default {
-  install(Vue, params = {}) {
+  install(app, params = {}) {
     if (installed) return;
     installed = true;
 
@@ -22,56 +31,52 @@ export default {
     const options = Object.assign({}, defaultParams, params);
     if (assertOptions(options).hasError) throw new Error(`Invalid options given: ${assertOptions(options).error}`);
 
-    const watch = new Vue({
-      data() {
-        return {
-          ready: false,
-          authenticated: false,
-          userName: null,
-          fullName: null,
-          token: null,
-          rtpToken: null,
-          tokenParsed: null,
-          logoutFn: null,
-          loginFn: null,
-          login: null,
-          createLoginUrl: null,
-          createLogoutUrl: null,
-          createRegisterUrl: null,
-          register: null,
-          accountManagement: null,
-          createAccountUrl: null,
-          loadUserProfile: null,
-          loadUserInfo: null,
-          subject: null,
-          idToken: null,
-          idTokenParsed: null,
-          realmAccess: null,
-          resourceAccess: null,
-          refreshToken: null,
-          refreshTokenParsed: null,
-          timeSkew: null,
-          responseMode: null,
-          responseType: null,
-          hasRealmRole: null,
-          hasResourceRole: null,
-          getRtpToken: null,
-        };
-      },
+    const watch = reactive({
+      ready: false,
+      authenticated: false,
+      userName: null,
+      fullName: null,
+      token: null,
+      rtpToken: null,
+      tokenParsed: null,
+      logoutFn: null,
+      loginFn: null,
+      login: null,
+      createLoginUrl: null,
+      createLogoutUrl: null,
+      createRegisterUrl: null,
+      register: null,
+      accountManagement: null,
+      createAccountUrl: null,
+      loadUserProfile: null,
+      loadUserInfo: null,
+      subject: null,
+      idToken: null,
+      idTokenParsed: null,
+      realmAccess: null,
+      resourceAccess: null,
+      refreshToken: null,
+      refreshTokenParsed: null,
+      timeSkew: null,
+      responseMode: null,
+      responseType: null,
+      hasRealmRole: null,
+      hasResourceRole: null,
+      getRtpToken: null,
     });
 
     getConfig(options.config)
-      .then((config) => {
-        init(config, watch, options);
-        Object.defineProperty(Vue.prototype, '$keycloak', {
-          get() {
-            return watch;
-          },
-        });
-      })
-      .catch((err) => {
-        console.error(err);
+    .then((config) => {
+      init(config, watch, options);
+      Object.defineProperty(app.config.globalProperties, '$keycloak', {
+        get() {
+          return watch;
+        },
       });
+    })
+    .catch((err) => {
+      console.error(err);
+    });
   },
 };
 
@@ -79,31 +84,27 @@ function init(config, watch, options) {
   const ctor = sanitizeConfig(config);
   const keycloak = new Keycloak(ctor);
 
-  watch.$once('ready', (cb) => {
-    cb && cb();
-  });
-
   keycloak.onReady = function (authenticated) {
     updateWatchVariables(authenticated);
     watch.ready = true;
-    typeof options.onReady === 'function' && watch.$emit('ready', options.onReady.bind(this, keycloak));
+    typeof options.onReady === 'function' && options.onReady(keycloak, watch);
   };
 
   keycloak.onAuthSuccess = function () {
     // Check token validity every 10 seconds (10 000 ms) and, if necessary, update the token.
     // Refresh token if it's valid for less then 60 seconds
     const updateTokenInterval = setInterval(() => keycloak.updateToken(60)
-      .then((hasRefreshed) => {
-        if (hasRefreshed) {
-          // When the auth token refreshes, 'invalidate' the stored rtpToken
-          // to force getting a new rtpToken the next time
-          rtpToken = null;
-        }
-      })
-      .catch(() => {
+    .then((hasRefreshed) => {
+      if (hasRefreshed) {
+        // When the auth token refreshes, 'invalidate' the stored rtpToken
+        // to force getting a new rtpToken the next time
         rtpToken = null;
-        keycloak.clearToken();
-      }), 10000);
+      }
+    })
+    .catch(() => {
+      rtpToken = null;
+      keycloak.clearToken();
+    }), 10000);
 
     watch.logoutFn = () => {
       clearInterval(updateTokenInterval);
@@ -115,9 +116,9 @@ function init(config, watch, options) {
   };
 
   keycloak.init(options.init)
-    .catch((err) => {
-      typeof options.onInitError === 'function' && options.onInitError(err);
-    });
+  .catch((err) => {
+    typeof options.onInitError === 'function' && options.onInitError(err);
+  });
 
   let updateTokenTimeout = null;
 
@@ -138,7 +139,7 @@ function init(config, watch, options) {
         resolve(rtpToken)
         return;
       }
-      console.log(`Token: ${token}`)
+
       axios.post(endpoint, qs.stringify(requestBody), {
         headers: {
           Authorization: `Bearer ${token}`,
@@ -164,13 +165,13 @@ function init(config, watch, options) {
 
   function loginFn(options) {
     keycloak.login(options)
-      .then(() => {
-        store.dispatch('auth/setKeycloak', keycloak);
-        store.dispatch('auth/authLogin', keycloak.authenticated);
-      })
-      .catch((err) => {
-        console.error(`Error keycloak login: ${JSON.stringify(err)}`);
-      });
+    .then(() => {
+      store.dispatch('auth/setKeycloak', keycloak);
+      store.dispatch('auth/authLogin', keycloak.authenticated);
+    })
+    .catch((err) => {
+      console.error(`Error keycloak login: ${JSON.stringify(err)}`);
+    });
   }
 
   function logoutFn(options) {
