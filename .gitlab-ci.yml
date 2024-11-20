@@ -48,39 +48,6 @@ register develop as latest:
     reports:
       dotenv: digest.env
 
-register tag as release:
-  stage: register
-  tags:
-    - dind
-  image: docker:latest
-  variables:
-    DOCKER_DRIVER: overlay2
-    GITLAB_COM_REGISTRY_IMAGE: $GITLAB_COM_REGISTRY/piveau/hub/$CI_PROJECT_NAME
-  services:
-    - docker:dind
-  only:
-    - tags
-  script:
-    - docker login -u "gitlab-ci-token" -p "$CI_JOB_TOKEN" $CI_REGISTRY
-    - docker build --pull -t "$CI_REGISTRY_IMAGE":$CI_COMMIT_TAG .
-    - docker push "$CI_REGISTRY_IMAGE":$CI_COMMIT_TAG
-    - docker login -u "$GITLAB_COM_USERNAME" -p "$GITLAB_COM_TOKEN" $GITLAB_COM_REGISTRY
-    - docker tag $CI_REGISTRY_IMAGE:$CI_COMMIT_TAG $GITLAB_COM_REGISTRY_IMAGE:$CI_COMMIT_TAG
-    - docker push $GITLAB_COM_REGISTRY_IMAGE:$CI_COMMIT_TAG
-    - docker tag $GITLAB_COM_REGISTRY_IMAGE:$CI_COMMIT_TAG $GITLAB_COM_REGISTRY_IMAGE:latest
-    - docker push $GITLAB_COM_REGISTRY_IMAGE:latest
-
-downstream triggers:
-  stage: deploy
-  image: appropriate/curl
-  only:
-    - develop
-    - master
-    - tags
-  allow_failure: true
-  script:
-    - export FINAL_REF=$( [[ -z $CI_COMMIT_TAG ]] && echo $CI_COMMIT_REF_NAME || echo "master" )
-
 deploy to gcp-staging:
   variables:
     TF_IMAGES: "vars/images.tfvars"
