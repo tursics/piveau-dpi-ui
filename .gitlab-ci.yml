@@ -48,43 +48,6 @@ register develop as latest:
     reports:
       dotenv: digest.env
 
-register review as review:
-  stage: register
-  tags:
-    - dind
-  image: docker:latest
-  variables:
-    DOCKER_DRIVER: overlay2
-  services:
-    - docker:dind
-  only:
-    - review
-  script:
-    - docker login -u "gitlab-ci-token" -p "$CI_JOB_TOKEN" $CI_REGISTRY
-    - docker build --pull -t "$CI_REGISTRY_IMAGE":review .
-    - docker push "$CI_REGISTRY_IMAGE":review
-    - echo IMAGE_DIGEST=$(docker inspect --format="{{index .RepoDigests 0}}" "$CI_REGISTRY_IMAGE":review | rev | cut -d":" -f1 | rev) >> digest.env
-  artifacts:
-    reports:
-      dotenv: digest.env
-
-register master as prerelease:
-  stage: register
-  tags:
-    - dind
-  image: docker:latest
-  variables:
-    DOCKER_DRIVER: overlay2
-  services:
-    - docker:dind
-  only:
-    - master
-  script:
-    - docker login -u "gitlab-ci-token" -p "$CI_JOB_TOKEN" $CI_REGISTRY
-    - docker build --pull -t "$CI_REGISTRY_IMAGE":prerelease .
-    - docker push "$CI_REGISTRY_IMAGE":prerelease
-
-
 register tag as release:
   stage: register
   tags:
@@ -107,16 +70,6 @@ register tag as release:
     - docker tag $GITLAB_COM_REGISTRY_IMAGE:$CI_COMMIT_TAG $GITLAB_COM_REGISTRY_IMAGE:latest
     - docker push $GITLAB_COM_REGISTRY_IMAGE:latest
 
-deploy to openshift:
-  stage: deploy
-  image: appropriate/curl
-  only:
-    - develop
-  script:
-    # odb triggers (2x für 2 frontends)
-    - curl -X POST -F token=$PIVEAU_PUBLISH_TOKEN -F ref=develop -F "variables[OSC_DEPLOYMENT]=piveau-piveau-hub-ui"  https://gitlab.fokus.fraunhofer.de/api/v4/projects/9457/trigger/pipeline
-    - curl -X POST -F token=$PIVEAU_PUBLISH_TOKEN -F ref=develop -F "variables[OSC_DEPLOYMENT]=piveau-piveau-hub-ui-internal"  https://gitlab.fokus.fraunhofer.de/api/v4/projects/9457/trigger/pipeline
-
 downstream triggers:
   stage: deploy
   image: appropriate/curl
@@ -132,7 +85,7 @@ deploy to gcp-staging:
   variables:
     TF_IMAGES: "vars/images.tfvars"
     TF_PROJECT: "gitlab.fokus.fraunhofer.de/open-data-bayern/misc/terraform.git"
-    TF_VAR_NAME: "piveau_hub_ui_digest"
+    TF_VAR_NAME: "piveau_ui_dpi_v3_digest"
   stage: deploy
   dependencies:
     - register develop as latest
@@ -149,25 +102,3 @@ deploy to gcp-staging:
     - git add $TF_IMAGES
     - git commit -m "CI Update \"$CI_PROJECT_NAME\" image to sha256:${IMAGE_DIGEST:0:6}"
     - git push origin HEAD:main
-
-deploy to staging-review:
-  variables:
-    TF_IMAGES: "vars/images.tfvars"
-    TF_PROJECT: "gitlab.fokus.fraunhofer.de/open-data-bayern/misc/terraform.git"
-    TF_VAR_NAME: "piveau_hub_review_digest"
-  stage: deploy
-  dependencies:
-    - register review as review
-  image: alpine/git-tag
-  rules:
-    - if: $CI_COMMIT_BRANCH == "review" && $IMAGE_DIGEST != ""
-  before_script:
-    - git config --global user.name "$GITLAB_USER_NAME"
-    - git config --global user.email "$GITLAB_USER_EMAIL"
-    - git remote set-url origin "https://gitlab-token:$TERRAFORM_PUBLISH_TOKEN@$TF_PROJECT"
-    - git fetch origin main && git reset --hard FETCH_HEAD
-  script:
-    - sed -i -e "s/^$TF_VAR_NAME = .*/$TF_VAR_NAME = \"$IMAGE_DIGEST\"/g" $TF_IMAGES
-    - git add $TF_IMAGES
-    - git commit -m "CI Update \"$CI_PROJECT_NAME:review\" image to sha256:${IMAGE_DIGEST:0:6}"
-    - git push origin -o ci.variable="TF_VAR_piveau_hub_review_install=1" HEAD:main
