@@ -2,6 +2,7 @@
 import Vue from "vue";
 import { h } from 'vue';
 import Router from "vue-router";
+import {DPIHome} from "@piveau/piveau-hub-ui-modules"
 import { glueConfig as GLUE_CONFIG } from "../config/user-config";
 import {
   Auth,
@@ -425,6 +426,12 @@ export async function createRouter(hubSearchApiBaseUrl) {
         name: "DataProviderInterface-Edit",
         component: DataFetchingComponent,
         props: true,
+      }),
+      router.addRoute({
+        path: '/dpi/home',
+        name: "DPI-Home-HappyFlow",
+        component: DPIHome,
+        props: true
       }),
       router.addRoute({
         path: "/dpi",
