@@ -31,7 +31,7 @@
     "@fortawesome/vue-fontawesome": "^3.0.5",
     "@open-data-bayern/piveau-header-footer": "^4.0.0-vue3.1",
     "@phosphor-icons/vue": "^2.2.1",
-    "@piveau/piveau-hub-ui-modules": "^80.0.0-alpha.28",
+    "@piveau/piveau-hub-ui-modules": "^80.0.0-alpha.30",
     "@piveau/piveau-universal-piwik": "^3.2.0",
     "@rdfjs/dataset": "^2.0.1",
     "@triply/yasgui": "^4.2.25",
