@@ -9,11 +9,12 @@ import i18n from './i18n';
 
 const glueConfig = {
   api: {
-    baseUrl: 'https://opendata.bayern/api/hub/search/',
+    baseUrl: 'https://staging.bydata.de/api/hub/search/',
     // baseUrl: 'https://ppe.data.europa.eu/api/hub/search/',
     // baseUrl: 'https://piveau-hub-search-data-europa-eu.apps.osc.fokus.fraunhofer.de/',
 
-    hubUrl: 'https://data.europa.eu/api/hub/repo/',
+    hubUrl: 'https://staging.bydata.de/api/hub/repo/',
+    // hubUrl: 'https://data.europa.eu/api/hub/repo/',
     // hubUrl: 'https://ppe.data.europa.eu/api/hub/repo/',
     // hubUrl: 'https://piveau-hub-repo-data-europa-eu.apps.osc.fokus.fraunhofer.de/',
 
@@ -53,7 +54,7 @@ const glueConfig = {
     keycloak: {
       realm: 'piveau',
       clientId: 'piveau-hub-ui',
-      url: 'https://keycloak.opendata.bayern',
+      url: 'https://keycloak.staging.bydata.de',
 
       // TODO: Do we need to include these properties? They seem to be default values that never change #2763
       'ssl-required': 'external',
