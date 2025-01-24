@@ -910,7 +910,10 @@
                 "hvdPage": "HVD",
                 "discoverabilityPage": "Kategorien",
                 "dct:title": "Titel",
-                "dct:description": "Beschreibung"
+                "dct:description": "Beschreibung",
+                "dct:modified": "Aktualisierungsdatum",
+                "dct:contactpage": "Kontakt",
+                "dct:publisher": "Datenbereitsteller"
             },
             "datasets": {
                 "dct:description": {
@@ -1283,7 +1286,32 @@
                 },
                 "dct:title": {
                     "title": "Geben Sie den Titel Ihres Datensatzes ein",
-                    "title-description": "Ein aussagekräftiger Titel bildet den ersten Grundstein zur ansprechenden Präsentation Ihrer Daten. Halten Sie ihn knapp und klar."
+                    "description": "Ein aussagekräftiger Titel bildet den ersten Grundstein zur ansprechenden Präsentation Ihrer Daten. Halten Sie ihn knapp und klar."
+                },
+                "dct:modified": {
+                    "title": "Geben Sie Informationen zum Aktualisierungsdatum ein",
+                    "description": "Das Aktualisierungsdatum gibt an, wann der Datensatz zuletzt geändert oder aktualisiert wurde. Diese Information ist wichtig, um die Aktualität und Verlässlichkeit des Datensatzes sicherzustellen."
+                },
+                "dct:publisher": {
+                    "title": "Geben Sie Datenbereitstellerinformationen ein",
+                    "description": "Ein gut dokumentierter Datensatz sollte den Datenbereitsteller deutlich ausweisen, um die Quelle nachvollziehbar zu machen. Die Informationen zum Datenbereitsteller erleichtern es Nutzenden, den Datensatz richtig einzuordnen und gegebenenfalls weitere Informationen zu finden.",
+                    "nameInput":{
+                        "title":"Organisationsname",
+                        "placeholder":"Geben Sie den Namen Ihrer Organisation an..."
+                    } ,
+                    "mailInput": {
+                        "title":"E-Mail-Adresse",
+                        "placeholder":"Geben Sie die E-Mail-Adresse Ihrer Organisation an..."
+                    },
+                    "websiteInput": {
+                        "title":"Webseite",
+                        "placeholder":"www.URL.com"
+                    },
+                    "descriptionBottom": "Die Angabe des Datenbereitstellers trägt zur Transparenz bei und stärkt die Glaubwürdigkeit des Datensatzes, was dessen Nutzung und Zitierung vereinfacht."
+                },
+                "dct:contactpage": {
+                    "title": "Geben Sie Informationen zum Aktualisierungsdatum ein",
+                    "description": "Das Aktualisierungsdatum gibt an, wann der Datensatz zuletzt geändert oder aktualisiert wurde. Diese Information ist wichtig, um die Aktualität und Verlässlichkeit des Datensatzes sicherzustellen."
                 },
                 "creatorType": {
                     "label": "Typ",
