@@ -27,6 +27,8 @@ import {
   UserProfilePage,
   UserCataloguesPage,
   decode,
+  ComponentLibrary,
+  DPIHome
 } from "@piveau/piveau-hub-ui-modules";
 import BayernDataProviderInterface from "./pages/BayernDataProviderInterface.vue";
 import Imprint from "./pages/Imprint.vue";
@@ -404,6 +406,11 @@ export async function createRouter(hubSearchApiBaseUrl) {
         meta: {
           requiresAuth: true,
         },
+      }),  router.addRoute({
+        path: '/dpi/CompLib',
+        name: "DPI-Comp-Lib",
+        component: ComponentLibrary,
+        props: true
       }),
       router.addRoute({
         path: "/dpi/user/",
