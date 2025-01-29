@@ -882,6 +882,9 @@
               "vocType": "Wählen Sie den Typen des Vokabulars"
           },
           "steps": {
+              "distributionsimplePage":"Daten & Format",
+              "dct:license":"Lizenz",
+              "dcat:contactPoint": "Kontakt",
               "dcatde:politicalGeocodingURI": "Geopolitische",
               "dcat:temporalResolution": "Zeitliche",
               "dct:contactpage": "Kontakt",
@@ -973,6 +976,26 @@
               "dct:modified": {
                   "title": "Geben Sie Informationen zum Aktualisierungsdatum ein",
                   "description": "Das Aktualisierungsdatum gibt an, wann der Datensatz zuletzt geändert oder aktualisiert wurde. Diese Information ist wichtig, um die Aktualität und Verlässlichkeit des Datensatzes sicherzustellen."
+              },
+            "dcat:contactPoint": {
+                  "title": "Geben Sie Kontaktdaten ein",
+                  "description": "Jeder Datensatz sollte zugehörige Ansprechpartner aufweisen. Nutzende können diese Kontaktinformationen etwa für Rückfragen verwenden.",
+                  "account": "Konto",
+                  "useAccountButton": "Diese Details verwenden",
+                  "usePublisherButton": "Diese Details verwenden",
+                  "nameInput":{
+                      "title":"Organisationsname",
+                      "placeholder":"Geben Sie den Namen Ihrer Organisation an..."
+                  } ,
+                  "mailInput": {
+                      "title":"E-Mail-Adresse",
+                      "placeholder":"Geben Sie die E-Mail-Adresse Ihrer Organisation an..."
+                  },
+                  "telInput": {
+                      "title":"Telefonnummer (optional)",
+                      "placeholder":"Geben Sie die Telefonnummer Ihrer Organisation ein..."
+                  },
+                  "descriptionBottom": "Die hier von Ihnen bereitgestellten Kontaktdaten erhöhen nicht nur die Glaubwürdigkeit Ihres Datensatzes, sondern erleichtern es Ihnen auch, Feedback zu erhalten."
               },
               "dct:contactpage": {
                   "title": "Geben Sie Informationen zum Aktualisierungsdatum ein",
