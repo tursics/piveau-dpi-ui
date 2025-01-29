@@ -1,5 +1,5 @@
 import { createRouter, createWebHistory, type Router, type RouteRecordRaw } from 'vue-router';
-import {DPIHome} from "@piveau/piveau-hub-ui-modules";
+import {DPIHome, ComponentLibrary} from "@piveau/piveau-hub-ui-modules";
 import {
   Auth,
   DatasetDetailsCategories,
@@ -424,6 +424,12 @@ export async function createPvRouter({ userConfig, host, hubSearchApiBaseUrl }: 
       path: '/dpi/home',
       name: "DPI-Home-HappyFlow",
       component: DPIHome,
+      props: true
+    }),
+    router.addRoute({
+      path: '/dpi/CompLib',
+      name: "DPI-Comp-Lib",
+      component: ComponentLibrary,
       props: true
     }),
     router.addRoute({
