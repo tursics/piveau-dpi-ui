@@ -919,8 +919,7 @@
               "DataServiceStep": "Daten Service",
               "hvdPage": "HVD",
               "discoverabilityPage": "Kategorien",
-              "titelPage": "Titel",
-              "dcat:contactPoint": "Kontakt"
+              "titelPage": "Titel"
           },
           "datasets": {
               "dct:description": {
@@ -1001,11 +1000,6 @@
                   "title": "Geben Sie Informationen zum Aktualisierungsdatum ein",
                   "description": "Das Aktualisierungsdatum gibt an, wann der Datensatz zuletzt geändert oder aktualisiert wurde. Diese Information ist wichtig, um die Aktualität und Verlässlichkeit des Datensatzes sicherzustellen."
               },
-              "dcat:contactPoint": {
-                    "title": "Geben Sie Kontaktdaten ein",
-                    "description": "Jeder Datensatz sollte zugehörige Ansprechpartner aufweisen. Nutzende können diese Kontaktinformationen etwa für Rückfragen verwenden.",
-                    "account": "Konto"
-                },
               "conditional": {
                   "URL": "Bitte tragen Sie eine URL ein",
                   "vocabulary": "Durchsuchen Sie das Vokabular",
