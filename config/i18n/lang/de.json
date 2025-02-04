@@ -892,6 +892,7 @@
               "dct:publisher": "Datenbereitsteller",
               "dct:title": "Titel",
               "dct:description": "Beschreibung",
+              "dcat:distribution": "Daten & Format",
               "Landing": "Startseite",
               "LandingStep": "Start",
               "Discoverability": "Auffindbarkeit",
@@ -972,6 +973,22 @@
                   },
                   "descriptionBottom": "Die Angabe des Datenbereitstellers trägt zur Transparenz bei und stärkt die Glaubwürdigkeit des Datensatzes, was dessen Nutzung und Zitierung vereinfacht."
               },
+              "dcat:distribution":{
+                    "title": "Stellen Sie Link(s) zu Daten bereit",
+                    "description":"Machen wir Ihre Daten bereit für die Community: Sie können Links zu deren Speicherort bzw. Schnittstellen bereitstellen.",
+                    "download-link":{
+                        "placeholder":"Fügen Sie den Link zu Ihrem Datensatz ein...",
+                        "label":"Link zu den Daten"
+                    },
+                    "format":{
+                        "placeholder":"Format wählen...",
+                        "label":"Format"
+                    },
+                    "distribution-title":{
+                        "placeholder":"Geben Sie Ihrem Link einen Titel...",
+                        "label":"Titel (optional)"
+                    }
+                },
               "dct:modified": {
                   "title": "Geben Sie Informationen zum Aktualisierungsdatum ein",
                   "description": "Das Aktualisierungsdatum gibt an, wann der Datensatz zuletzt geändert oder aktualisiert wurde. Diese Information ist wichtig, um die Aktualität und Verlässlichkeit des Datensatzes sicherzustellen."
