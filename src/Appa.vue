@@ -51,12 +51,14 @@
       />
 
       <piveau-footer
+        v-if="!isAuthenticated"
         :enable-authentication="authEnabled"
         :authenticated="isAuthenticated"
         @login="login"
         @logout="logout"
       >
       </piveau-footer>
+     
       <!-- <div class="bg-primary text-light p-3">
         Put a footer here. Made with <span class="text-danger">♥</span> by <a href="https://www.piveau.eu" class="text-light">piveau</a>.
       </div> -->
