@@ -825,7 +825,8 @@
               "delete": "Löschen",
               "duplicate": "Duplizieren",
               "publish": "Veröffentlichen",
-              "actions": "Aktionen"
+              "actions": "Aktionen",
+              "reset": "Zurücksetzen"
           },
           "snackBar": {
               "datasetPublished": "Datensatz erfolgreich veröffentlicht",
@@ -974,6 +975,30 @@
                   "descriptionBottom": "Die Angabe des Datenbereitstellers trägt zur Transparenz bei und stärkt die Glaubwürdigkeit des Datensatzes, was dessen Nutzung und Zitierung vereinfacht."
               },
               "dcat:distribution":{
+                    "recommended":{
+                        "title":"Empfohlen",
+                        "dct:modified": "Aktualisierungsdatum",
+                        "dct:description": "Beschreibung"
+                    },
+                    "advanced":{
+                        "title":"Fortgeschrittene",
+                        "dcatde:licenseAttributionByText": "Namensnennungstext für By-Clauses",
+                        "dcatap:availability": "Verfügbarkeit",
+                        "dcat:byteSize": "Größe in Bytes",
+                        "dct:issued": "Veröffentlichungsdatum",
+                        "dct:language": "Sprache",
+                        "foaf:page": "Dokumentation",
+                        "dct:accessRights": "Grad der Zugänglichkeit",
+                        "dct:conformsTo": "Konform zu Standard",
+                        "dcat:mediaType": "Medientyp",
+                        "dcat:compressFormat": "Kompressionsformat",
+                        "dcat:packageFormat": "Paketformat",
+                        "odrl:hasPolicy": "Regelwerk",
+                        "adms:status": "Status",
+                        "dcat:accessService": "Ausliefernder Datenservice",
+                        "spdx:checksum": "Prüfsumme",
+                        "dcterms:license": "Lizenz ändern"
+                    },
                     "title": "Stellen Sie Link(s) zu Daten bereit",
                     "description":"Machen wir Ihre Daten bereit für die Community: Sie können Links zu deren Speicherort bzw. Schnittstellen bereitstellen.",
                     "download-link":{
@@ -987,7 +1012,22 @@
                     "distribution-title":{
                         "placeholder":"Geben Sie Ihrem Link einen Titel...",
                         "label":"Titel (optional)"
-                    }
+                    },
+                    "modal":{
+                        "cancel":"Abbrechen",
+                        "add":"Hinzufügen",
+                        "add_small":"hinzufügen",
+                        "availability_paragraph":"Um die Verfügbarkeit Ihres Datensatzes zu maximieren, können Sie hier weitere Informationen zur Verfügbarkeit hinzufügen. Dies könnte beispielsweise Angaben darüber umfassen, ob der Datensatz öffentlich zugänglich ist, eingeschränkten Zugriff erfordert oder zu einem späteren Zeitpunkt verfügbar sein wird.",
+                        "byte-size-paragraph":"Dieser Wert gibt die Größe der Datei oder des Datensatzes in Bytes an.",
+                        "documentation-paragraph":"Eine Webseite oder ein Dokument mit Informationen zur Distribution. Eine URL ist erforderlich."
+                    },
+                    "delete-distribution":{
+                        "header": "Link löschen",
+                        "text": "Sind Sie sicher, dass Sie den Link aus den Distributionen löschen wollen?"
+                    },
+                    "add-more-info":"Weitere Infos hinzufügen",
+                    "delete":"Löschen",
+                    "add-more-links":"Weitere Links hinzufügen"
                 },
               "dct:modified": {
                   "title": "Geben Sie Informationen zum Aktualisierungsdatum ein",
