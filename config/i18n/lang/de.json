@@ -997,7 +997,13 @@
                         "adms:status": "Status",
                         "dcat:accessService": "Ausliefernder Datenservice",
                         "spdx:checksum": "Prüfsumme",
-                        "dcterms:license": "Lizenz ändern"
+                        "dcterms:license": "Lizenz ändern",
+                        "documentation": {
+                            "add-another": "Weitere Dokumentation hinzufügen",
+                            "delete": "Löschen",
+                            "description":"Beschreibung (optional)",
+                            "placeholder":"Bitte Beschreibung eingeben..."
+                        }
                     },
                     "title": "Stellen Sie Link(s) zu Daten bereit",
                     "description":"Machen wir Ihre Daten bereit für die Community: Sie können Links zu deren Speicherort bzw. Schnittstellen bereitstellen.",
