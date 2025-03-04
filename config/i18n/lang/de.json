@@ -978,13 +978,17 @@
                     "recommended":{
                         "title":"Empfohlen",
                         "dct:modified": "Aktualisierungsdatum",
-                        "dct:description": "Beschreibung"
+                        "dct:description": "Beschreibung",
+                        "description-placeholder": "Bitte Beschreibung eingeben..."
                     },
                     "advanced":{
                         "title":"Fortgeschrittene",
                         "dcatde:licenseAttributionByText": "Namensnennungstext für By-Clauses",
+                        "licenseAttrByText-placeholder":"Bitte Namensnennungstext für By-Clauses eingeben...",
                         "dcatap:availability": "Verfügbarkeit",
+                        "availability-placeholder": "Geben Sie die Verfügbarkeit ein...",
                         "dcat:byteSize": "Größe in Bytes",
+                        "byteSize-placeholder":"Geben Sie die Größe in Bytes ein...",
                         "dct:issued": "Veröffentlichungsdatum",
                         "dct:language": "Sprache",
                         "foaf:page": "Dokumentation",
