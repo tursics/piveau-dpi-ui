@@ -991,6 +991,7 @@
                         "byteSize-placeholder":"Geben Sie die Größe in Bytes ein...",
                         "dct:issued": "Veröffentlichungsdatum",
                         "dct:language": "Sprache",
+                        "language-placeholder":"Geben Sie die Sprache ein...",
                         "foaf:page": "Dokumentation",
                         "dct:accessRights": "Grad der Zugänglichkeit",
                         "dct:conformsTo": "Konform zu Standard",
@@ -1006,7 +1007,11 @@
                             "add-another": "Weitere Dokumentation hinzufügen",
                             "delete": "Löschen",
                             "description":"Beschreibung (optional)",
-                            "placeholder":"Bitte Beschreibung eingeben..."
+                            "placeholder":"Bitte Beschreibung eingeben...",
+                            "dcat:downloadURL-label":"URL",
+                            "URL-label-placeholder":"Bitte URL eingeben...",
+                            "title-placeholder":"Bitte Titel eingeben...",
+                            "error-message":"Mindestens eine URL muss vorhanden sein."
                         }
                     },
                     "title": "Stellen Sie Link(s) zu Daten bereit",
