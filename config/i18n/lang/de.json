@@ -1044,6 +1044,22 @@
                     "delete":"Löschen",
                     "add-more-links":"Weitere Links hinzufügen"
                 },
+                "dct:license": {
+                    "title":"Wählen Sie eine Lizenz für Ihren Datensatz aus",
+                    "description": "Die von Ihnen gewählte Lizenz bestimmt, wie andere Ihre Daten verwenden und teilen können. Je einfacher die Lizenz, desto besser. Um eine Wiederverwendung zu erleichtern, ist die Auswahl eines bereits verbreiteten Lizenzstandards zu empfehlen.",
+                    "advices":{
+                        "title":"Tipps zur Lizenzwahl",
+                        "description":"Im Dropdown-Menü finden Sie alle offenen Lizenzen in ihrer aktuellen Version. Wir empfehlen die CC-Lizenzen:",
+                        "licenseName1":"CC 0 / dl-zero-de:",
+                        "licenseName1_desc": "Uneingeschränkte Nutzung für alle.",
+                        "licenseName2":"CC BY / dl-by-de:",
+                        "licenseName2_desc":"Nutzung für alle, solange der Datenbereitsteller korrekt genannt wird.",
+                        "licenseName3":"CC BY-SA:",
+                        "licenseName3_desc":"Nutzung für alle, solange der Datenbereitsteller korrekt genannt wird und neue Beiträge, die aus dem veränderten Material entstehen, unter der gleichen Lizenz verfügbar gemacht werden.",
+                        "linkToLicenses":"Welche Lizenzen sollte ich vergeben?"
+                    },
+                    "bottomText": "Die Wahl der Lizenz spielt eine wichtige Rolle für den korrekten Umgang mit Ihrem Datensatz."
+                },
               "dct:modified": {
                   "title": "Geben Sie Informationen zum Aktualisierungsdatum ein",
                   "description": "Das Aktualisierungsdatum gibt an, wann der Datensatz zuletzt geändert oder aktualisiert wurde. Diese Information ist wichtig, um die Aktualität und Verlässlichkeit des Datensatzes sicherzustellen."
