@@ -974,7 +974,7 @@
         },
         "dct:description": {
           "title": "Beschreiben Sie Ihren Datensatz",
-          "description": "Geben Sie eine detaillierte Übersicht über den Inhalt und den Aufbau des Datensatzes.",
+          "description": "Beschreiben Sie den Inhalt und Aufbau des Datensatzes genauer.",
           "input": {
             "title": "Beschreibung",
             "placeholder": "Beschreiben Sie Ihren Datensatz in ein paar Sätzen..."
