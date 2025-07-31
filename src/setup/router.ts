@@ -1,102 +1,107 @@
-import { createRouter, createWebHistory, type Router, type RouteRecordRaw } from 'vue-router';
-import {DPIHome, ComponentLibrary} from "@piveau/piveau-hub-ui-modules";
+import type { ResolvedConfig } from '@piveau/piveau-hub-ui-modules'
+
+import type { Router, RouteRecordRaw } from 'vue-router'
+
+import {
+  ComponentLibrary,
+  DataFetchingComponent,
+  DataProviderInterface,
+  DPIHome,
+  DraftsPage,
+  InputPage,
+  LinkedDataViewer,
+  UserCataloguesPage,
+  UserProfilePage,
+} from '@piveau/dpi'
 import {
   Auth,
+  CatalogPage,
+  Catalogues,
   DatasetDetailsCategories,
+  DatasetDetailsDataset,
   DatasetDetailsQuality,
   DatasetDetailsSimilarDatasets,
-  DatasetDetailsDataset,
-  //DatasetDetails,
-  MapBasic,
-  MapBoundsReceiver,
   Datasets,
-  Catalogues,
-  CatalogPage,
-  NotFound,
-  SparqlSearch,
   // Imprint,
   // PrivacyPolicy,
-  DataFetchingComponent,
-  OverviewPage,
-  InputPage,
-  DraftsPage,
-  LinkedDataViewer,
-  UserProfilePage,
-  UserCataloguesPage,
   decode,
-} from "@piveau/piveau-hub-ui-modules";
-import BayernDataProviderInterface from '@/pages/BayernDataProviderInterface.vue';
-import Imprint from "../pages/Imprint.vue"
-import Accessibility from "../pages/Accessibility.vue"
-import PrivacyPolicy from "../pages/PrivacyPolicy.vue"
-import LandingPage from "../pages/LandingPage.vue"
-import DataProvider from "../pages/DataProvider.vue"
-import DatasetDetails from "../components/DatasetDetails.vue"
-import BayernDatasetsPage from "../pages/BayernDatasetsPage.vue"
-import Definition from "../pages/Definition.vue"
-import Licenses from "../pages/Licenses.vue"
-import Metadata from "../pages/Metadata.vue"
-import Provisioning from "../pages/Provisioning.vue"
-import BayernCatalogPage from "../pages/BayernCatalogPage.vue"
-import Partners from "../pages/Partners.vue";
+  // DatasetDetails,
+  MapBasic,
+  MapBoundsReceiver,
+  NotFound,
+  SparqlSearch,
+} from '@piveau/piveau-hub-ui-modules'
+import { createRouter, createWebHistory } from 'vue-router'
+import BayernDataProviderInterface from '@/pages/BayernDataProviderInterface.vue'
+import { getLeftmostSubdomain, isOdp } from '@/utils/utils'
+import { glueConfig as GLUE_CONFIG } from '../../config/user-config'
+import DatasetDetails from '../components/DatasetDetails.vue'
 import BayernDatasetDetailsDataset from '../components/datasetDetails/BayernDatasetDetailsDataset.vue'
-import Info from "../pages/Info.vue";
-import Usage from "../pages/Usage.vue";
-import TermsOfUse from "../pages/TermsOfUse.vue";
-import Hvd from "../pages/Hvd.vue";
-import Odd24 from "../pages/Odd24.vue";
-import Inventory from "../pages/Inventory.vue";
+import Accessibility from '../pages/Accessibility.vue'
+import API from '../pages/API.vue'
+import BayernCatalogPage from '../pages/BayernCatalogPage.vue'
+import BayernDatasetsPage from '../pages/BayernDatasetsPage.vue'
+import OdpPresencePage from '../pages/cataloguesn/OdpAboutPage.vue'
+import OdpDatasetSearchPage from '../pages/cataloguesn/OdpDatasetSearchPage.vue'
+import OdpLandingPage from '../pages/cataloguesn/OdpLandingPage.vue'
+import DataProvider from '../pages/DataProvider.vue'
+import Definition from '../pages/Definition.vue'
+import Hvd from '../pages/Hvd.vue'
+import Imprint from '../pages/Imprint.vue'
+import Info from '../pages/Info.vue'
+import Inventory from '../pages/Inventory.vue'
+import LandingPage from '../pages/LandingPage.vue'
+import Licenses from '../pages/Licenses.vue'
+
+import Metadata from '../pages/Metadata.vue'
+import More from '../pages/More.vue'
+import Odd24 from '../pages/Odd24.vue'
+import Partners from '../pages/Partners.vue'
 
 // ODPv2
-import PresencePage from "../pages/PresencePage.vue";
-import OdpLandingPage from "../pages/cataloguesn/OdpLandingPage.vue";
-import OdpDatasetSearchPage from "../pages/cataloguesn/OdpDatasetSearchPage.vue";
-import OdpPresencePage from "../pages/cataloguesn/OdpAboutPage.vue";
+import PresencePage from '../pages/PresencePage.vue'
+import PrivacyPolicy from '../pages/PrivacyPolicy.vue'
 
-import API from "../pages/API.vue";
-import More from "../pages/More.vue";
+import Provisioning from '../pages/Provisioning.vue'
+import TermsOfUse from '../pages/TermsOfUse.vue'
+import Usage from '../pages/Usage.vue'
 
-import type { ResolvedConfig } from '@piveau/piveau-hub-ui-modules';
-import { getLeftmostSubdomain, isOdp } from '@/utils/utils';
-import { glueConfig as GLUE_CONFIG } from '../../config/user-config';
-
-
-const title = GLUE_CONFIG.metadata?.title;
+const title = GLUE_CONFIG.metadata?.title
 
 function generateRoutes({ isOdp = true }) {
-  let routes = [];
+  let routes = []
   const defaultMeta = {
     title,
-  };
+  }
 
   const datasetDetailsChildren = [
     {
-      path: "",
-      name: "DatasetDetailsDataset",
+      path: '',
+      name: 'DatasetDetailsDataset',
       components: {
         datasetDetailsSubpages: BayernDatasetDetailsDataset,
       },
       meta: defaultMeta,
     },
     {
-      path: "categories",
-      name: "DatasetDetailsCategories",
+      path: 'categories',
+      name: 'DatasetDetailsCategories',
       components: {
         datasetDetailsSubpages: DatasetDetailsCategories,
       },
       meta: defaultMeta,
     },
     {
-      path: "similarDatasets",
-      name: "DatasetDetailsSimilarDatasets",
+      path: 'similarDatasets',
+      name: 'DatasetDetailsSimilarDatasets',
       components: {
         datasetDetailsSubpages: DatasetDetailsSimilarDatasets,
       },
       meta: defaultMeta,
     },
     {
-      path: "quality",
-      name: "DatasetDetailsQuality",
+      path: 'quality',
+      name: 'DatasetDetailsQuality',
       components: {
         datasetDetailsSubpages: DatasetDetailsQuality,
       },
@@ -117,243 +122,239 @@ function generateRoutes({ isOdp = true }) {
     //   component: DistributionDetails,
     //   meta: defaultMeta,
     // },
-  ];
+  ]
 
-  const defaultRoutes : RouteRecordRaw[] = [
+  const defaultRoutes: RouteRecordRaw[] = [
     {
-      path: "/datasets/:ds_id",
+      path: '/datasets/:ds_id',
       component: DatasetDetails,
       children: datasetDetailsChildren,
       meta: defaultMeta,
     },
-  ];
+  ]
 
   if (!isOdp) {
     routes = [
       {
-        path: "/",
-        redirect: { name: "LandingPage" },
+        path: '/',
+        redirect: { name: 'LandingPage' },
         meta: defaultMeta,
       },
       {
-        path: "/home",
-        name: "LandingPage",
+        path: '/home',
+        name: 'LandingPage',
         component: LandingPage,
         meta: defaultMeta,
       },
       {
-        path: "/dataprovider", // Relic from MVP, therefore redirect
-        redirect: { name: "Info" },
+        path: '/dataprovider', // Relic from MVP, therefore redirect
+        redirect: { name: 'Info' },
         meta: defaultMeta,
       },
       {
-        path: "/datasets",
-        name: "Datasets",
+        path: '/datasets',
+        name: 'Datasets',
         component: BayernDatasetsPage,
         meta: defaultMeta,
       },
       {
-        path: "/catalogues",
-        name: "Catalogues",
+        path: '/catalogues',
+        name: 'Catalogues',
         component: Catalogues,
         meta: defaultMeta,
       },
       {
-        path: "/catalogues/:ctlg_id",
-        name: "CatalogueDetails",
+        path: '/catalogues/:ctlg_id',
+        name: 'CatalogueDetails',
         component: BayernCatalogPage,
         meta: defaultMeta,
       },
       {
-        path: "/cataloguesn/:ctlg_id",
+        path: '/cataloguesn/:ctlg_id',
         component: PresencePage,
         children: [
           {
-            path: "",
-            name: "CatalogueNDetails",
+            path: '',
+            name: 'CatalogueNDetails',
             component: OdpLandingPage,
             meta: { ...defaultMeta, key: 'catalog' },
           },
           {
-            path: "datasets",
-            name: "CatalogueNDetailsDatasetsSearch",
+            path: 'datasets',
+            name: 'CatalogueNDetailsDatasetsSearch',
             component: OdpDatasetSearchPage,
             meta: { ...defaultMeta, key: 'catalog' },
           },
           {
-            path: "presence",
-            name: "CatalogueNDetailsPresence",
+            path: 'presence',
+            name: 'CatalogueNDetailsPresence',
             component: OdpPresencePage,
             meta: { ...defaultMeta, key: 'catalog' },
           },
         ],
       },
       {
-        path: "/imprint",
-        name: "Imprint",
+        path: '/imprint',
+        name: 'Imprint',
         component: Imprint,
         meta: defaultMeta,
       },
       {
-        path: "/privacypolicy",
-        name: "PrivacyPolicy",
+        path: '/privacypolicy',
+        name: 'PrivacyPolicy',
         component: PrivacyPolicy,
         meta: defaultMeta,
       },
       {
-        path: "/de/legal-notice",
-        redirect: { name: "PrivacyPolicy" },
+        path: '/de/legal-notice',
+        redirect: { name: 'PrivacyPolicy' },
         meta: defaultMeta,
       },
       {
-        path: "/accessibility",
-        name: "Accessibility",
+        path: '/accessibility',
+        name: 'Accessibility',
         component: Accessibility,
         meta: defaultMeta,
       },
       {
-        path: "/info/definition",
-        name: "Definition",
+        path: '/info/definition',
+        name: 'Definition',
         component: Definition,
         meta: defaultMeta,
       },
       {
-        path: "/info/licenses",
-        name: "Licenses",
+        path: '/info/licenses',
+        name: 'Licenses',
         component: Licenses,
         meta: defaultMeta,
       },
       {
-        path: "/info/metadata",
-        name: "Metadata",
+        path: '/info/metadata',
+        name: 'Metadata',
         component: Metadata,
         meta: defaultMeta,
       },
       {
-        path: "/info/provisioning",
-        name: "Provisioning",
+        path: '/info/provisioning',
+        name: 'Provisioning',
         component: Provisioning,
         meta: defaultMeta,
       },
       {
-        path: "/usage",
-        name: "API",
+        path: '/usage',
+        name: 'API',
         component: Usage,
         meta: defaultMeta,
       },
       {
-        path: "/info",
-        name: "Info",
+        path: '/info',
+        name: 'Info',
         component: Info,
         meta: defaultMeta,
       },
       {
-        path: "/termsofuse",
-        name: "TermsOfUse",
+        path: '/termsofuse',
+        name: 'TermsOfUse',
         component: TermsOfUse,
         meta: defaultMeta,
       },
       {
-        path: "/maps",
-        name: "MapBasic",
+        path: '/maps',
+        name: 'MapBasic',
         component: MapBasic,
         meta: defaultMeta,
       },
       {
-        path: "/mapsBoundsReceiver",
-        name: "MapBoundsReceiver",
+        path: '/mapsBoundsReceiver',
+        name: 'MapBoundsReceiver',
         component: MapBoundsReceiver,
         meta: defaultMeta,
       },
       {
-        path: "/logout",
-        name: "Logout",
+        path: '/logout',
+        name: 'Logout',
         component: Auth,
         meta: defaultMeta,
       },
       {
-        path: "/404",
-        alias: "/:pathMatch(.*)*",
-        name: "NotFound",
+        path: '/404',
+        alias: '/:pathMatch(.*)*',
+        name: 'NotFound',
         component: NotFound,
         meta: defaultMeta,
       },
       {
-        path: "/sparql",
-        name: "SparqlSearch",
+        path: '/sparql',
+        name: 'SparqlSearch',
         component: SparqlSearch,
       },
       {
-        path: "/partners",
+        path: '/partners',
         component: Partners,
         meta: defaultMeta,
       },
       {
-        path: "/info/hvd",
+        path: '/info/hvd',
         component: Hvd,
       },
       {
-        path: "/events/open-data-day-muenchen-2024",
+        path: '/events/open-data-day-muenchen-2024',
         component: Odd24,
       },
       {
-        path: "/events/odd24",
-        redirect: { name: "Odd24" },
+        path: '/events/odd24',
+        redirect: { name: 'Odd24' },
         meta: defaultMeta,
       },
       {
-        path: "/info/inventory",
+        path: '/info/inventory',
         component: Inventory,
       },
       {
-        path: "/api",
+        path: '/api',
         component: API,
       },
       {
-        path: "/more",
+        path: '/more',
         component: More,
       },
       ...defaultRoutes,
-    ];
-  } else {
+    ]
+  }
+  else {
     routes = [
       {
-        path: "/",
+        path: '/',
         component: PresencePage,
         children: [
           {
-            path: "",
-            name: "CatalogueNDetails",
+            path: '',
+            name: 'CatalogueNDetails',
             component: OdpLandingPage,
             meta: { ...defaultMeta, key: 'catalog' },
           },
           {
-            path: "datasets",
-            name: "CatalogueNDetailsDatasetsSearch",
+            path: 'datasets',
+            name: 'CatalogueNDetailsDatasetsSearch',
             component: OdpDatasetSearchPage,
             meta: { ...defaultMeta, key: 'catalog' },
           },
           {
-            path: "presence",
-            name: "CatalogueNDetailsPresence",
+            path: 'presence',
+            name: 'CatalogueNDetailsPresence',
             component: OdpPresencePage,
             meta: { ...defaultMeta, key: 'catalog' },
           },
         ],
       },
       ...defaultRoutes,
-    ];
+    ]
   }
 
-  return routes;
+  return routes
 }
 
-export async function createPvRouter({ userConfig, host, hubSearchApiBaseUrl }: { userConfig: ResolvedConfig; host: string; hubSearchApiBaseUrl: string }) : Promise<Router> {
-  const maybeCatalogId = getLeftmostSubdomain(host);
-  const _isOdp = maybeCatalogId
-    ? await isOdp(maybeCatalogId, hubSearchApiBaseUrl)
-    : false;
-  const routes = generateRoutes({ isOdp: _isOdp });
+export async function createPvRouter({ userConfig }: { userConfig: ResolvedConfig }): Promise<Router> {
   const router = createRouter({
     history: createWebHistory('/'),
     linkActiveClass: 'active',
@@ -368,17 +369,30 @@ export async function createPvRouter({ userConfig, host, hubSearchApiBaseUrl }: 
         return {
           el: to.hash,
           behavior: 'smooth',
-        };
-      } else if (to.matched.some(route => route.meta.scrollTop)) {
-        return { left: 0, top: 0 };
-      } else if (savedPosition) {
-        return savedPosition;
-      } else {
-        return { left: 0, top: 0 };
+        }
+      }
+      else if (to.matched.some(route => route.meta.scrollTop)) {
+        return { left: 0, top: 0 }
+      }
+      else if (savedPosition) {
+        return savedPosition
+      }
+      else {
+        return { left: 0, top: 0 }
       }
     },
-    routes,
-  });
+    routes: [
+    {
+      path: '/',
+      redirect: { name: 'DPI-Home-HappyFlow' },
+    },
+    {
+      path: '/logout',
+      name: 'Logout',
+      component: Auth,
+    },
+  ]
+})
 
   if (userConfig.content.dataProviderInterface.useService) {
     router.addRoute({
@@ -387,7 +401,7 @@ export async function createPvRouter({ userConfig, host, hubSearchApiBaseUrl }: 
       component: DraftsPage,
       meta: {
         requiresAuth: true,
-      }
+      },
     }),
     router.addRoute({
       path: '/dpi/draft/:name.:format',
@@ -396,7 +410,7 @@ export async function createPvRouter({ userConfig, host, hubSearchApiBaseUrl }: 
       props: true,
       meta: {
         requiresAuth: true,
-      }
+      },
     }),
     router.addRoute({
       path: '/dpi/user/',
@@ -404,7 +418,7 @@ export async function createPvRouter({ userConfig, host, hubSearchApiBaseUrl }: 
       component: UserProfilePage,
       meta: {
         requiresAuth: true,
-      }
+      },
     }),
     router.addRoute({
       path: '/dpi/user-catalogues',
@@ -412,39 +426,39 @@ export async function createPvRouter({ userConfig, host, hubSearchApiBaseUrl }: 
       component: UserCataloguesPage,
       meta: {
         requiresAuth: true,
-      }
+      },
     }),
     router.addRoute({
       path: '/dpi/edit/:catalog/:property/:id',
-      name: "DataProviderInterface-Edit",
+      name: 'DataProviderInterface-Edit',
       component: DataFetchingComponent,
-      props: true
+      props: true,
     }),
     router.addRoute({
       path: '/dpi/home',
-      name: "DPI-Home-HappyFlow",
+      name: 'DPI-Home-HappyFlow',
       component: DPIHome,
-      props: true
+      props: true,
     }),
     router.addRoute({
       path: '/dpi/CompLib',
-      name: "DPI-Comp-Lib",
+      name: 'DPI-Comp-Lib',
       component: ComponentLibrary,
-      props: true
+      props: true,
     }),
     router.addRoute({
-      path: "/dpi",
-      name: "DataProviderInterface",
+      path: '/dpi',
+      name: 'DataProviderInterface',
       component: BayernDataProviderInterface,
       meta: {
         requiresAuth: true,
       },
       children: [
         {
-          path: ":property",
-          name: "DataProviderInterface-Input",
+          path: ':property',
+          name: 'DataProviderInterface-Input',
           component: InputPage,
-          props: true
+          props: true,
         },
         // {
         //   path: ":property/overview",
@@ -466,10 +480,9 @@ export async function createPvRouter({ userConfig, host, hubSearchApiBaseUrl }: 
         //     },
         //   ],
         // },
-      ]
-    });
+      ],
+    })
   }
-
 
   // router.beforeEach((to, from, next) => {
   //   // Hash mode backward-compatibility
@@ -541,6 +554,5 @@ export async function createPvRouter({ userConfig, host, hubSearchApiBaseUrl }: 
   //   }
   // });
 
-  return router;
-
+  return router
 }

@@ -59,6 +59,16 @@ export default defineConfig({
       //   replacement: '$1',
       // },
       {
+        find: '#dpi-css',
+        replacement: '@piveau/dpi/css',
+
+        // from @piveau/dpi source code below.
+        // in dev mode, we need to import the css from package
+        // replacement: command === 'build'
+        //   ? '@piveau/dpi/css'
+        //   : 'virtual:empty-css',
+      },
+      {
         find: 'lodash',
         replacement: 'lodash-es',
       },

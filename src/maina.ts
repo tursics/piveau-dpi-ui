@@ -2,7 +2,7 @@ import '@formkit/themes/genesis'
 
 import { createApp } from "vue";
 import Appa from './Appa.vue';
-
+import { createStore } from 'vuex'
 import {
   // dateFilters,
   AppSnackbar,
@@ -10,7 +10,7 @@ import {
   bulkDownloadCorsProxyService ,
   corsProxyService,
   runtimeConfigurationService,
-  store,
+  // store,
   // InfoSlot,
   // ConditionalInput,
   // AutocompleteInput,
@@ -27,6 +27,9 @@ import {
 } from '@piveau/piveau-hub-ui-modules';
 import '@piveau/piveau-hub-ui-modules/styles';
 
+import { userConfigShimPlugin, store } from '@piveau/dpi'
+
+import '#dpi-css';
 import '@fontsource-variable/inter';
 import '@fontsource-variable/space-grotesk';
 import './styles/styles.scss';
@@ -34,6 +37,7 @@ import './styles/styles.scss';
 import 'popper.js';
 import 'bootstrap';
 import 'leaflet/dist/leaflet.css';
+
 
 
 import runtimeConfig from '../config/runtime-config';
@@ -48,7 +52,7 @@ import { setupMeta } from "./setup/meta";
 import { setupPiwik } from "./setup/piwik";
 import { setupSkeletor } from "./setup/vue-skeletor";
 import { setupHeaderFooter } from "./setup/setupHeaderFooter";
-import { setupPiveauHubUiModules } from "./setup/setupPiveauHubUiModules";
+// import { setupPiveauHubUiModules } from "./setup/setupPiveauHubUiModules";
 import { setupFormKit } from "./setup/formkit";
 import keycloakPlugin from './services/keycloakService';
 import { createPvRouter } from './setup/router';
@@ -57,7 +61,9 @@ import { createPvRouter } from './setup/router';
 const app = createApp(Appa)
 
 app.use(runtimeConfigurationService, runtimeConfig, { baseConfig: GLUE_CONFIG, debug: true, useExperimentalRuntimeParser: true });
+
 const userConfig = app.config.globalProperties.$env;
+app.use(userConfigShimPlugin, userConfig)
 
 const hubSearchApiBaseUrl = userConfig.api.baseUrl;
 const host = window.location.host;
@@ -73,7 +79,7 @@ setupProgressbar(app);
 setupSkeletor(app);
 setupMeta(app);
 setupHeaderFooter(app);
-setupPiveauHubUiModules(app, userConfig);
+// setupPiveauHubUiModules(app, userConfig);
 setupFormKit(app);
 setupPiwik(app, router, userConfig)
 
@@ -83,6 +89,7 @@ app.use(VueClickAway);
 app.use(corsProxyService, userConfig.api.corsproxyApiUrl)
 app.use(bulkDownloadCorsProxyService, userConfig, userConfig.api.corsproxyApiUrl);
 
+console.log('store', store)
 app.use(store);
 
 const i18nInstance = i18n({
@@ -93,9 +100,9 @@ const i18nInstance = i18n({
 app.use(i18nInstance);
 
 
-app.component('AppSnackbar', AppSnackbar);
-app.component('AppConfirmationDialog', AppConfirmationDialog);
-app.component('SelectedFacetsOverview', SelectedFacetsOverview);
+// app.component('AppSnackbar', AppSnackbar);
+// app.component('AppConfirmationDialog', AppConfirmationDialog);
+// app.component('SelectedFacetsOverview', SelectedFacetsOverview);
 
 app.config.globalProperties.i18n = i18nInstance;
 
@@ -107,19 +114,19 @@ if (userConfig.authentication.useService) {
     },
     init: {
       ...userConfig.authentication.keycloakInit,
-      onLoad: 'check-sso',
-      pkceMethod: '',
+      onLoad: 'login-required',
+      pkceMethod: 'S256',
       flow: 'standard',
-      silentCheckSsoRedirectUri: `${location.origin}/silent-check-sso.html`,
+      silentCheckSsoRedirectUri: undefined,
       responseMode: 'fragment',
-      checkLoginIframe: true,
+      checkLoginIframe: false,
     },
     onReady: async () => {
       console.log("Keycloak uloaded");
       app.mount('#app');
     },
     onInitError: async (error: Error) => {
-      console.log("Keycloak dloaded");
+      console.log("Keycloak dloaded", error);
       app.mount('#app');
     }
   });

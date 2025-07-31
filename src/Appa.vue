@@ -58,12 +58,12 @@
         @logout="logout"
       >
       </piveau-footer>
-     
+
       <!-- <div class="bg-primary text-light p-3">
         Put a footer here. Made with <span class="text-danger">♥</span> by <a href="https://www.piveau.eu" class="text-light">piveau</a>.
       </div> -->
     </div>
-    <DpiMenu v-if="isAuthenticated"></DpiMenu>
+    <!-- <DpiMenu v-if="isAuthenticated"></DpiMenu> -->
   </div>
 
 </template>
@@ -179,6 +179,9 @@ export default defineComponent({
   //     }
   //   }
   // },
+  created() {
+    this.setupKeycloakWatcher();
+  },
   methods: {
     ...mapActions('auth', [
       'authLogin',
@@ -186,6 +189,46 @@ export default defineComponent({
       'rtpToken',
       'setKeycloak',
     ]),
+    ...mapActions("auth", ["updateUserData"]),
+    ...mapActions("snackbar", ["showSnackbar"]),
+    setupKeycloakWatcher() {
+      if (this.$keycloak && this.$keycloak.authenticated) {
+        // Set up watcher here since we this.$keycloak might not be available.
+        // If this.$keycloak is ensured, move this watcher out of this created hook.
+        this.$watch(
+          "$keycloak.token",
+          async (newToken) => {
+            if (!newToken) return;
+
+            let rtpToken = this.$keycloak.rtpToken;
+            if (!rtpToken) {
+              const rtpTokenFn = this.$keycloak.getRtpToken;
+              if (rtpTokenFn) {
+                const res = await rtpTokenFn({ autoRefresh: true });
+                rtpToken = res;
+              }
+            }
+
+            this.updateUserData({
+              authToken: newToken,
+              rtpToken: rtpToken,
+              hubUrl: this.$env.api.hubUrl,
+            });
+          },
+          { immediate: true }
+        );
+
+        this.$watch("$keycloak.rtpToken", (newRtpToken) => {
+          if (!newRtpToken) return;
+
+          this.updateUserData({
+            authToken: this.$keycloak.token,
+            rtpToken: newRtpToken,
+            hubUrl: this.$env.api.hubUrl,
+          });
+        });
+      }
+    },
     resume() {
       if (typeof this.$piwik?.resume === "function") this.$piwik.resume();
     },
@@ -200,7 +243,7 @@ export default defineComponent({
       if (typeof this.$piwik?.resume === "function") this.$piwik.trackOutlink(url);
     },
     menuItems(items) {
-      return this.catalogId
+      return false /* this.catalogId */
         ? [
           // Replace nav items with OC items
           // see https://gitlab.fokus.fraunhofer.de/open-data-bayern/utilities/piveau-header-footer/-/blob/master/src/components/Header.vue?ref_type=heads
