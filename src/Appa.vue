@@ -63,7 +63,7 @@
         Put a footer here. Made with <span class="text-danger">♥</span> by <a href="https://www.piveau.eu" class="text-light">piveau</a>.
       </div> -->
     </div>
-    <!-- <DpiMenu v-if="isAuthenticated"></DpiMenu> -->
+    <DpiMenu v-if="isAuthenticated"></DpiMenu>
   </div>
 
 </template>
@@ -180,7 +180,7 @@ export default defineComponent({
   //   }
   // },
   created() {
-    this.setupKeycloakWatcher();
+    // this.setupKeycloakWatcher();
   },
   methods: {
     ...mapActions('auth', [

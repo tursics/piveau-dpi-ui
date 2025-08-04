@@ -1,6 +1,6 @@
 <script setup lang="ts">
 
-import { DataProviderInterface } from '@piveau/piveau-hub-ui-modules';
+import { DataProviderInterface } from '@piveau/dpi';
 // const dcatapdeOdb = JSON.parse(JSON.stringify(dpi.dpiSpecConfig?.dcatapdeODB))
 // dcatapdeOdb.inputDefinition.distributions.accessService.$formkit = 'repeatableDataService'
 // const context = {

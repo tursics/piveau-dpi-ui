@@ -1,6 +1,6 @@
 import RepeatableDataService from './src/components/RepeatableDataService.vue';
 import { DefaultConfigOptions } from '@formkit/vue';
-import { inputDefinitions } from '@piveau/piveau-hub-ui-modules';
+import { inputDefinitions } from '@piveau/dpi';
 import { empty } from '@formkit/utils';
 
 import { FormKitValidationRule } from '@formkit/validation'
