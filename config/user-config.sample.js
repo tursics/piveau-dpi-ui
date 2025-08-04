@@ -1,9 +1,4 @@
-import {
-  uploadService,
-  datasetService,
-  catalogService,
-  gazetteerService
-} from '@piveau/piveau-hub-ui-modules';
+
 
 import i18n from './i18n';
 
@@ -299,7 +294,7 @@ const glueConfig = {
     },
     dataProviderInterface: {
       useService: true,
-      specification: "dcatapdeODB",
+      specification: "dcatapdeHappyFlow",
       basePath: '/dpi',
       buttons: {
         Dataset: true,
@@ -314,12 +309,6 @@ const glueConfig = {
   useLanguageSelector: false, // TODO: Make use of this property by passing it to the Header-Footer in App.vue #2766
     locale: 'de',
     fallbackLocale: 'en',
-  },
-  services: {
-    datasetService,
-    catalogService,
-    uploadService,
-    gazetteerService,
   },
   themes: {
     header: 'dark',
