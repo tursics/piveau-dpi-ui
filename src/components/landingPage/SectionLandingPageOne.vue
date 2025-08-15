@@ -60,14 +60,14 @@ export default defineComponent({
 </script>
 
 <style lang="scss">
-@import 'node_modules/bootstrap/scss/functions';
-@import 'node_modules/bootstrap/scss/variables';
-@import 'node_modules/bootstrap/scss/mixins';
+@import 'bootstrap/scss/functions';
+@import 'bootstrap/scss/variables';
+@import 'bootstrap/scss/mixins';
 
 .bayern-landing-page__section--one {
   .bayern-landing-page-section-content {
     position: relative;
-    
+
     &> * {
       position: relative;
       z-index: 1;
