@@ -11,7 +11,7 @@ stages:
 
 build-asset:
   stage: build
-  image: node:22-alpine3.16
+  image: node:22-alpine
   only:
     - master
     - develop
