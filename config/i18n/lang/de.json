@@ -18,7 +18,7 @@
       "versionInfo": "Versionsinfo",
       "chooseCategory": "Wähle eine Kategorie",
       "chooseFile": "Wähle eine Datei",
-      "versionNotes": "Versionshinweise",
+      "versionNotes": "Versionserläuterung",
       "review": "Rezension",
       "tooltipKeywords": "Geben Sie hier Schlüsselwörter Ihres Datensatzes ein!",
       "pageDescriptionDataset": "Fügen Sie Ihrem Datensatz Titel, Beschreibung, Katalog, Schlüsselwörter und Kategorien hinzu!",
@@ -75,7 +75,7 @@
       "spatial": "Gebiet",
       "readLess": "Weniger lesen",
       "tooltipPublisherType": "Wählen Sie hier den Herausgebertyp Ihres Datensatzes aus!",
-      "accessRights": "Zugangsrechte",
+      "accessRights": "Grad der Zugänglichkeit",
       "tooltipDistributionDownloadUrl": "Geben Sie hier die Download-URL Ihrer Distribution ein!",
       "attributes": "Attribute",
       "mediaType": "Medientyp",
@@ -92,7 +92,7 @@
       "byteSize": "Bytegröße",
       "tooltipCatalog": "Wählen Sie hier den Katalog Ihres Datensatzes!",
       "methodologyPage": "mqa-Methodik-Seite",
-      "hasVersion": "Hat Version",
+      "hasVersion": "Weitere Version",
       "useDownloadUrl": "Ich möchte eine Download-URL eingeben, anstatt eine Datei hochzuladen!",
       "created": "Erstellt",
       "themeTaxonomy": "Themataxonomie",
@@ -285,7 +285,7 @@
         "originator": "Diese Eigenschaft verweist auf die Personen, die Urheberrechte am Datensatz haben. Geschützt ist laut Urheberrecht ein Werk, das einer persönlichen geistigen Schöpfung seines Urhebers entspringt.",
         "references": "Diese Eigenschaft kann verwendet werden, um auf Referenzdatensätze wie ein High Value Dataset (HVD) oder einen Musterdatensatz des Musterdatenkatalogs zu verweisen.",
         "maintainer": "Diese Eigenschaft verweist auf die Stellen oder Personen, die Verantwortung und Rechenschaftspflicht für die Daten und ihre angemessene Pflege übernehmen.",
-        "frequency": "Häufigkeit der Aktualisierung des Datensatzes.",
+        "frequency": "Aktualisierungsfrequenz des Datensatzes.",
         "dataset": "Angaben zum Datensatz oder zum Dienst.",
         "updated": "Das letzte Datum, an dem der Datensatz oder der Dienst geändert oder geändert wurde.",
         "versionInfo": "Versionsnummer oder andere Versionsbezeichnung des Datensatzes.",
@@ -782,31 +782,38 @@
     },
     "dataupload": {
       "additionals": {
-        "dcatde:contributorID": "Beitrags-ID",
-        "dcatde:geocodingDescription": "Geocodierungsbeschreibung",
+        "dct:issued":"Veröffentlichungsdatum",
+        "dcat:qualifiedRelation":"Qualifizierte Beziehung",
+        "dct:references":"Referenziert",
+        "foaf:page":"Webpage",
+        "dct:spatial":"Räumliche Abdeckung",
+        "dcat:keyword":"Stichworttext", 
+        "dct:accrualPeriodicity": "Aktualisierungsfrequenz",
+        "dcatde:contributorID": "Datenbereitsteller ID",
+        "dcatde:geocodingDescription": "Beschreibung der Abdeckung",
         "dct:identifier": "Identifikator",
         "adms:identifier": "Anderer Identifikator",
-        "owl:versionInfo": "Versionsinfo",
+        "owl:versionInfo": "Versionserläuterung",
         "adms:versionNotes": "Versionshinweise",
         "dcatde:legalBasis": "Rechtsgrundlage",
         "dct:relation": "Beziehung",
-        "dcat:landingPage": "Landing Page",
+        "dcat:landingPage": "Landingpage",
         "dct:language": "Sprache",
-        "dct:conformsTo": "Entspricht",
-        "dct:accessRights": "Zugangsrechte",
-        "dct:provenance": "Provenanz",
-        "dct:type": "Typ",
-        "prov:wasGeneratedBy": "Wurde generiert von",
+        "dct:conformsTo": "Konform zu Standard",
+        "dct:accessRights": "Grad der Zugänglichkeit",
+        "dct:provenance": "Provenienz",
+        "dct:type": "Typ des Datensatzes",
+        "prov:wasGeneratedBy": "Wurde erzeugt von",
         "dcat:spatialResolutionInMeters": "Räumliche Auflösung in Metern",
-        "prov:qualifiedAttribution": "Qualifizierte Attribution",
-        "dct:isReferencedBy": "Wird referenziert von",
+        "prov:qualifiedAttribution": "Rollenzuordnung",
+        "dct:isReferencedBy": "Wird Referenziert",
         "dct:source": "Quelle",
-        "dct:hasVersion": "Hat Version",
+        "dct:hasVersion": "Weitere Version",
         "dct:isVersionOf": "Ist Version von",
-        "dct:publisher": "Ersteller",
-        "dct:contributor": "Beitragende Person/ Organisation",
-        "dct:creator": "Ersteller",
-        "dcat:temporalResolution": "Temporale Auflösung"
+        "dct:publisher": "Autor",
+        "dct:contributor": "Bearbeiter",
+        "dct:creator": "Autor",
+        "dcat:temporalResolution": "Zeitliche Auflösung"
       },
       "drafts": {
         "intro": "<b>Diese Seite bietet eine umfassende Schnittstelle zur effektiven Verwaltung Ihrer Datensatzentwürfe.</b><br><br>Sie können Ihre Datensätze in <b>verschiedenen Formaten</b> herunterladen, um die Kompatibilität mit verschiedenen Datenanalysetools und -plattformen sicherzustellen. Egal, ob Sie JSON-LD, RDF/XML, Turtle, NOTATION3 oder N-Triples benötigen, diese Seite ermöglicht es Ihnen, Ihre Daten einfach zuzugreifen und herunterzuladen.<br><br><b>Das Bearbeiten von Entwürfen</b> ist unkompliziert; wählen Sie einfach einen Entwurf aus, um dessen Inhalte zu ändern. Diese Funktion ermöglicht es Ihnen, Ihre Datensätze zu aktualisieren und zu verfeinern, um sicherzustellen, dass sie Ihren Anforderungen und Standards entsprechen.<br><br> Wenn Sie Variationen oder Sicherungskopien Ihrer Datensatzentwürfe erstellen müssen, ermöglicht die <b>Duplizierungsfunktion</b> das mühelose Erstellen von Kopien. Dies kann nützlich sein, um verschiedene Datenszenarien zu testen oder Originalversionen vor größeren Änderungen zu bewahren.<br><br> Für Entwürfe, die nicht mehr benötigt oder relevant sind, hilft die <b>Löschoption</b>, Ihren Arbeitsbereich organisiert zu halten, indem unnötige Entwürfe entfernt werden. Verwalten Sie Ihre Datensatzentwürfe effizient und halten Sie Ihren Datenverwaltungsprozess mit den auf dieser Seite bereitgestellten Werkzeugen reibungslos."
@@ -994,7 +1001,7 @@
             "municipal-association-key": "Gemeindeverbände",
             "state-key": "Bundesland",
             "regional-key": "Regionalschlüssel"
-        }
+          }
         },
         "dcat:temporalResolution": {
           "title": "Legen Sie den Zeitraum für Ihren Datensatz fest (optional)",
@@ -1025,7 +1032,7 @@
             "placeholder": "Geben Sie die E-Mail-Adresse Ihrer Organisation an..."
           },
           "websiteInput": {
-            "title": "Webseite",
+            "title": "Website",
             "placeholder": "www.URL.com"
           },
           "descriptionBottom": "Die Angabe des Datenbereitstellers trägt zur Transparenz bei und stärkt die Glaubwürdigkeit des Datensatzes, was dessen Nutzung und Zitierung vereinfacht."
@@ -1048,7 +1055,7 @@
             "dct:issued": "Veröffentlichungsdatum",
             "dct:language": "Sprache",
             "language-placeholder": "Geben Sie die Sprache ein...",
-            "foaf:page": "Dokumentation",
+            "foaf:page": "Webpage",
             "dct:accessRights": "Grad der Zugänglichkeit",
             "dct:conformsTo": "Konform zu Standard",
             "dcat:mediaType": "Medientyp",
@@ -1182,11 +1189,11 @@
           "add-label": "Weitere Stichwörter hinzufügen"
         },
         "isReferencedBy": {
-          "add-label": "Wird referenziert von hinzufügen",
+          "add-label": "Wird Referenziert hinzufügen",
           "placeholder": "Dieser Datensatz wird referenziert von",
           "help": "Diese Eigenschaft bezieht sich auf eine verwandte Ressource.",
           "info": "Diese Eigenschaft bezieht sich auf eine verwandte Ressource, wie eine Veröffentlichung, die den Datensatz referenziert, zitiert oder anderweitig darauf hinweist.",
-          "label": "Wird referenziert von"
+          "label": "Wird Referenziert"
         },
         "contactPointAddressCity": {
           "placeholder": "Stadt des Kontaktpunkts",
@@ -1195,14 +1202,14 @@
           "info": "Die Stadt der Adresse des Kontaktpunkts"
         },
         "source": {
-          "label": "Quelle",
+          "label": "Quelle des Datensatzes",
           "help": "Datensatz, aus dem der beschriebene Datensatz abgeleitet ist.",
           "info": "Diese Eigenschaft bezieht sich auf einen verwandten Datensatz, aus dem der beschriebene Datensatz abgeleitet ist.",
           "placeholder": "Eine Quelle hinzufügen",
           "add-label": "Quelle hinzufügen"
         },
         "type": {
-          "label": "Typ",
+          "label": "Typ des Datensatzes",
           "help": "Diese Eigenschaft bezieht sich auf den Typ des Datensatzes.",
           "info": "Diese Eigenschaft bezieht sich auf den Typ des Datensatzes.",
           "placeholder": "Einen Typ hinzufügen"
@@ -1237,8 +1244,8 @@
         },
         "accrualPeriodicity": {
           "info": "Diese Eigenschaft bezieht sich auf die Häufigkeit, mit der der Datensatz aktualisiert wird.",
-          "label": "Häufigkeit der Aktualisierung",
-          "placeholder": "Platzhaltertext zur Häufigkeit der Aktualisierung des Datensatzes",
+          "label": "Aktualisierungsfrequenz",
+          "placeholder": "Platzhaltertext zur Aktualisierungsfrequenz des Datensatzes",
           "help": "Diese Eigenschaft bezieht sich auf die Häufigkeit, mit der der Datensatz aktualisiert wird."
         },
         "isReferencedByUrl": {
@@ -1248,8 +1255,8 @@
           "info": "Der Link zur Webseite der Eigenschaft."
         },
         "versionNotes": {
-          "placeholder": "Bitte geben Sie Versionshinweise an.",
-          "label": "Versionshinweise",
+          "placeholder": "Bitte geben Sie eine Versionserläuterung an.",
+          "label": "Versionserläuterung",
           "help": "Beschreibung der Änderungen zwischen dieser Version und der vorherigen Version des Datensatzes.",
           "info": "Diese Eigenschaft enthält eine Beschreibung der Unterschiede zwischen dieser Version und einer vorherigen Version des Datensatzes. Diese Eigenschaft kann für parallele Sprachversionen der Versionshinweise wiederholt werden.",
           "add-label": "Versionshinweise in einer anderen Sprache hinzufügen"
@@ -1273,11 +1280,11 @@
           "info": "Der Link zur Webseite der Eigenschaft."
         },
         "conformsTo": {
-          "label": "Entspricht",
+          "label": "Konform zu Standard",
           "help": "Diese Eigenschaft bezieht sich auf eine umsetzende Regel oder andere Spezifikation.",
           "info": "Diese Eigenschaft bezieht sich auf eine umsetzende Regel oder andere Spezifikation.",
           "placeholder": "Platzhaltertext für den Datensatz, der entspricht",
-          "add-label": "Entspricht hinzufügen"
+          "add-label": "Konform zu Standard hinzufügen"
         },
         "pageFormat": {
           "placeholder": "Das Seitenformat",
@@ -1300,24 +1307,24 @@
         },
         "relation": {
           "placeholder": "Platzhaltertext für die Datensatzbeziehung",
-          "add-label": "Beziehung hinzufügen",
+          "add-label": "Verwandte Ressource hinzufügen",
           "help": "Diese Eigenschaft bezieht sich auf eine verwandte Ressource.",
           "info": "Diese Eigenschaft bezieht sich auf eine verwandte Ressource.",
-          "label": "Beziehung"
+          "label": "Verwandte Ressource"
         },
         "provenance": {
           "label": "Provenanztext",
           "help": "Diese Eigenschaft enthält eine Aussage über die Herkunft eines Datensatzes.",
-          "add-label": "Provenanz hinzufügen",
+          "add-label": "Provenienz hinzufügen",
           "info": "Diese Eigenschaft enthält eine Aussage über die Herkunft eines Datensatzes.",
-          "placeholder": "Bitte geben Sie eine Provenanz an"
+          "placeholder": "Bitte geben Sie eine Provenienz an"
         },
         "provenanceGroup": {
-          "label": "Provenanz",
+          "label": "Provenienz",
           "help": "Diese Eigenschaft enthält eine Aussage über die Herkunft eines Datensatzes.",
-          "add-label": "Provenanz hinzufügen",
+          "add-label": "Provenienz hinzufügen",
           "info": "Diese Eigenschaft enthält eine Aussage über die Herkunft eines Datensatzes.",
-          "placeholder": "Platzhaltertext für die Provenanz des Datensatzes"
+          "placeholder": "Platzhaltertext für die Provenienz des Datensatzes"
         },
         "language": {
           "help": "Wählen Sie die Sprache der angegebenen Eigenschaft",
@@ -1341,7 +1348,7 @@
           "add-label": "Hinzufügen von qualifizierter Attribution",
           "help": "Link zu einem Agenten, der eine Form von Verantwortung für die Ressource hat",
           "info": "Diese Eigenschaft bezieht sich auf einen Link zu einem Agenten, der eine Form von Verantwortung für die Ressource hat",
-          "label": "Qualifizierte Attribution",
+          "label": "Rollenzuordnung",
           "placeholder": "Platzhaltertext für die qualifizierte Attribution des Datensatzes"
         },
         "temporal": {
@@ -1359,14 +1366,14 @@
         },
         "admsIdentifier": {
           "add-label": "Ein weiteres adms:Identifier hinzufügen",
-          "label": "Anderer Identifikator",
+          "label": "Andere ID",
           "help": "Ein Identifikator in einem bestimmten Kontext, bestehend aus der Zeichenfolge, die der Identifikator ist.",
           "info": "Ein Identifikator in einem bestimmten Kontext, bestehend aus der Zeichenfolge, die der Identifikator ist; ein optionaler Identifikator für das Identifikatorschema; ein optionaler Identifikator für die Version des Identifikatorschemas; ein optionaler Identifikator für die Agentur, die das Identifikatorschema verwaltet"
         },
         "accessRights": {
-          "help": "Zugangsrechte zum Datensatz.",
+          "help": "Grad der Zugänglichkeit zum Datensatz.",
           "info": "Diese Eigenschaft bezieht sich auf Informationen, die angeben, ob der Datensatz offene Daten hat, Zugangsbeschränkungen hat oder nicht öffentlich ist.",
-          "label": "Zugangsrechte",
+          "label": "Grad der Zugänglichkeit",
           "placeholder": "Durchsuchen Sie das Vokabular"
         },
         "pageDescription": {
@@ -1379,7 +1386,7 @@
         "identifier": {
           "add-label": "Identifikator hinzufügen",
           "placeholder": "Hauptidentifikator des Datensatzes",
-          "label": "Identifikator",
+          "label": "ID",
           "help": "Diese Eigenschaft enthält den Hauptidentifikator für den Datensatz.",
           "info": "Diese Eigenschaft enthält den Hauptidentifikator für den Datensatz, z.B. die URI oder einen anderen eindeutigen Identifikator im Kontext des Katalogs."
         },
@@ -1396,8 +1403,8 @@
           "info": "Der Link zur Webseite der Eigenschaft."
         },
         "versionInfo": {
-          "label": "Versionsinfo",
-          "placeholder": "Platzhaltertext zur Versionsinfo des Datensatzes",
+          "label": "Versionsbezeichnung",
+          "placeholder": "Platzhaltertext zur Versionsbezeichnung des Datensatzes",
           "help": "Versionsnummer des Datensatzes.",
           "info": "Diese Eigenschaft enthält eine Versionsnummer oder eine andere Versionsbezeichnung des Datensatzes."
         },
@@ -1412,17 +1419,17 @@
           "help": "Das ist eine Version, Ausgabe oder Adaption des beschriebenen Datensatzes.",
           "info": "Diese Eigenschaft bezieht sich auf einen verwandten Datensatz, der eine Version, Ausgabe oder Adaption des beschriebenen Datensatzes ist.",
           "add-label": "Version hat hinzufügen",
-          "label": "Hat Version"
+          "label": "Weitere Version"
         },
         "temporalResolution": {
-          "label": "Temporale Auflösung",
+          "label": "Zeitliche Auflösung",
           "help": "Der minimal auflösbare Zeitraum im Datensatz.",
           "info": "Diese Eigenschaft bezieht sich auf den minimal auflösbaren Zeitraum im Datensatz.",
           "placeholder": "Platzhaltertext für die temporale Auflösung des Datensatzes"
         },
         "wasGeneratedBy": {
-          "label": "Wurde generiert von",
-          "add-label": "Wurde generiert von hinzufügen",
+          "label": "Wurde erzeugt von",
+          "add-label": "Wurde erzeugt von hinzufügen",
           "placeholder": "Platzhaltertext für den Datensatz, der generiert wurde von",
           "help": "Diese Eigenschaft bezieht sich auf eine Aktivität, die generiert hat.",
           "info": "Diese Eigenschaft bezieht sich auf eine Aktivität, die generiert hat oder den geschäftlichen Kontext für die Erstellung des Datensatzes bereitstellt."
@@ -1456,7 +1463,7 @@
         },
         "landingPageUrl": {
           "label": "Url",
-          "placeholder": "Die Url zur Landing Page",
+          "placeholder": "Die Url zur Landingpage",
           "help": "Diese Eigenschaft bezieht sich auf eine Webseite, die Zugriff auf den Datensatz, seine Distributionen und/oder zusätzliche Informationen bietet.",
           "info": "Diese Eigenschaft bezieht sich auf eine Webseite, die Zugriff auf den Datensatz, seine Distributionen und/oder zusätzliche Informationen bietet."
         },
@@ -1474,10 +1481,10 @@
         },
         "landingPage": {
           "help": "Diese Eigenschaft bezieht sich auf eine Webseite, die Zugriff auf den Datensatz bietet.",
-          "info": "Diese Eigenschaft bezieht sich auf eine Webseite, die Zugriff auf den Datensatz, seine Distributionen und/oder zusätzliche Informationen bietet. Sie soll auf eine Landing Page beim ursprünglichen Datenanbieter verweisen, nicht auf eine Seite auf einer Drittanbieter-Website, wie z.B. einem Aggregator.",
-          "label": "Landing Page",
-          "placeholder": "Platzhaltertext für die Landing Page des Datensatzes",
-          "add-label": "Landing Page hinzufügen",
+          "info": "Diese Eigenschaft bezieht sich auf eine Webseite, die Zugriff auf den Datensatz, seine Distributionen und/oder zusätzliche Informationen bietet. Sie soll auf eine Landingpage beim ursprünglichen Datenanbieter verweisen, nicht auf eine Seite auf einer Drittanbieter-Website, wie z.B. einem Aggregator.",
+          "label": "Landingpage",
+          "placeholder": "Platzhaltertext für die Landingpage des Datensatzes",
+          "add-label": "Landingpage hinzufügen",
           "title": "Beginnen Sie Ihre Reise zur Datenbereitstellung!",
           "intro-text": "Willkommen! Sie sind nur wenige Schritte davon entfernt, der Gesellschaft wertvolle Daten zugänglich zu machen. Dieser Assistent führt Sie schnell und effektiv durch die notwendigen Schritte. Der Vorgang dauert etwa 5–10 Minuten. Weitere Informationen können Sie später jederzeit hinzufügen oder bearbeiten.",
           "requirements-title": "Zum Start benötigen Sie Folgendes",
@@ -1530,18 +1537,18 @@
           "info": "Die Telefonnummer des Kontaktpunkts"
         },
         "spatial": {
-          "placeholder": "Bitte wählen Sie",
-          "help": "Eine geografische Region, die durch den Datensatz abgedeckt wird.",
+          "placeholder": "Bitte fügen Sie eine URL ein.",
+          "help": "Eine geografische Region, die durch den Datensatz abgedeckt wird. Diese wird durch eine URL angegeben, welche auf Koordinaten basiert die hier (URL einfügen) generiert werden können",
           "info": "Diese Eigenschaft bezieht sich auf eine geografische Region, die durch den Datensatz abgedeckt wird.",
-          "label": "Räumlich",
+          "label": "Räumliche Abdeckung",
           "add-label": "Räumlich hinzufügen"
         },
         "page": {
-          "label": "Seite",
-          "help": "Seite oder Dokument über diesen Datensatz.",
+          "label": "Webpage",
+          "help": "Webpage oder Dokument über diesen Datensatz.",
           "placeholder": "Platzhaltertext für die Datensatzseite",
-          "info": "Diese Eigenschaft bezieht sich auf eine Seite oder ein Dokument über diesen Datensatz.",
-          "add-label": "Seite hinzufügen"
+          "info": "Diese Eigenschaft bezieht sich auf eine Webpage oder ein Dokument über diesen Datensatz.",
+          "add-label": "Webpage hinzufügen"
         },
         "temporalResolutionMonth": {
           "placeholder": "Platzhaltertext für die temporale Auflösung Monat des Datensatzes",
@@ -1637,9 +1644,9 @@
         },
         "creator": {
           "help": "Diese Eigenschaft bezieht sich auf die Entität, die für die Erstellung des Datensatzes verantwortlich ist.",
-          "add-label": "Ersteller hinzufügen",
+          "add-label": "Autor hinzufügen",
           "info": "Diese Eigenschaft bezieht sich auf die Entität, die für die Erstellung des Datensatzes verantwortlich ist.",
-          "label": "Ersteller"
+          "label": "Autor"
         },
         "contactPoint": {
           "label": "Kontaktpunkt",
@@ -1734,7 +1741,7 @@
           "help": "Begriffe, die diesen Datensatz mit ähnlichen verbinden können.",
           "placeholder": "Geben Sie beschreibende Stichwörter an",
           "info": "Begriffe, die diesen Datensatz mit ähnlichen verbinden können.",
-          "label": "Stichworttext"
+          "label": "Schlagwort"
         },
         "modified": {
           "label": "Änderungsdatum",
@@ -1761,8 +1768,8 @@
           "info": "Der Katalog des Datensatzes."
         },
         "issued": {
-          "placeholder": "Platzhaltertext für das Erstellungsdatum des Datensatzes",
-          "label": "Erstellungsdatum",
+          "placeholder": "Platzhaltertext für das Veröffentlichungsdatum des Datensatzes",
+          "label": "Veröffentlichungsdatum",
           "help": "Datum der formalen Veröffentlichung (z.B. Veröffentlichung) des Datensatzes. Akzeptable Datumsformate: YYYY-MM-DD, YYYY-MM, YYYY.",
           "info": "Diese Eigenschaft enthält das Datum der formalen Veröffentlichung (z.B. Veröffentlichung) des Datensatzes."
         },
@@ -1869,22 +1876,22 @@
         "contributorID": {
           "help": "Diese Eigenschaft überträgt die ID des Anbieters der Daten aus dem eigenen Zugangs- und Identitätsmanagement des Portals (sofern verfügbar). Ihre genaue Verwendung ist nur für die Lieferung an GovData definiert und wird im Handbuch der Konventionen detaillierter beschrieben.",
           "info": "Diese Eigenschaft überträgt die ID des Anbieters der Daten aus dem eigenen Zugangs- und Identitätsmanagement des Portals (sofern verfügbar). Ihre genaue Verwendung ist nur für die Lieferung an GovData definiert und wird im Handbuch der Konventionen detaillierter beschrieben.",
-          "label": "Beitrags-ID",
+          "label": "Datenbereitsteller ID",
           "placeholder": "Durchsuchen Sie das Vokabular"
         },
         "geocodingDescription": {
           "help": "Diese Eigenschaft enthält die geografische Abdeckung eines Datensatzes, dargestellt durch den Namen eines Verwaltungsgebiets oder eine thematische Referenz als Freitext.",
           "info": "Diese Eigenschaft enthält die geografische Abdeckung eines Datensatzes, dargestellt durch den Namen eines Verwaltungsgebiets oder eine thematische Referenz als Freitext.",
-          "label": "Geokodierungsbeschreibung",
+          "label": "Beschreibung der Abdeckung",
           "add-label": "Weitere hinzufügen",
-          "placeholder": "Geokodierungsbeschreibung"
+          "placeholder": "Beschreibung der Abdeckung"
         },
         "legalBasis": {
           "help": "Dieses Feld dokumentiert optional als Freitext die rechtliche Grundlage für den Zugang zu den Informationen (die Zugangsöffnung), d.h. die ursprüngliche rechtliche Grundlage für den Zugang zu Daten der Verwaltung.",
           "info": "Dieses Feld dokumentiert optional als Freitext die rechtliche Grundlage für den Zugang zu den Informationen (die Zugangsöffnung), d.h. die ursprüngliche rechtliche Grundlage für den Zugang zu Daten der Verwaltung.",
-          "label": "Rechtsgrundlage",
+          "label": "Rechtsgrundlage für die Zugangseröffnung",
           "add-label": "Weitere hinzufügen",
-          "placeholder": "Rechtsgrundlage"
+          "placeholder": "Rechtsgrundlage für die Zugangseröffnung"
         },
         "qualityProcessURI": {
           "help": "Eine URI, die auf den Prozess zur Qualitätssicherung des Datensatzes verweist. Dies ist idealerweise die URL einer Webseite.",
@@ -1895,7 +1902,7 @@
         "contributor": {
           "help": "Diese Eigenschaft bezieht sich auf Körperschaften oder Personen, die die Daten bearbeitet haben (z.B. durch Formatierung). Ihre Verwendung wird im Handbuch der Konventionen detaillierter beschrieben.",
           "info": "Diese Eigenschaft überträgt die ID des Anbieters der Daten aus dem eigenen Zugangs- und Identitätsmanagement des Portals (sofern verfügbar). Ihre genaue Verwendung ist nur für die Lieferung an GovData definiert.",
-          "label": "Beitragende Person/ Organisation",
+          "label": "Bearbeiter",
           "add-label": "Weitere hinzufügen"
         },
         "contributorType": {
@@ -1985,7 +1992,7 @@
         "references": {
           "help": "Diese Eigenschaft kann verwendet werden, um auf Referenzdatensätze wie ein Hochwertiger Datensatz (HVD) oder einen Beispieldatensatz des Beispiel-Datenkatalogs zu verweisen.",
           "info": "Diese Eigenschaft kann verwendet werden, um auf Referenzdatensätze wie ein Hochwertiger Datensatz (HVD) oder einen Beispieldatensatz des Beispiel-Datenkatalogs zu verweisen.",
-          "label": "Referenzen",
+          "label": "Referenziert",
           "placeholder": "Fügen Sie eine URL hinzu"
         },
         "descriptionLanguage": {
@@ -2257,7 +2264,7 @@
         "type": {
           "info": "Dieses Attribut bezieht sich auf den Medientyp der Distribution, wie im offiziellen Register der von IANA verwalteten Medientypen definiert.",
           "help": "Der Medientyp der Distribution.",
-          "label": "Typ",
+          "label": "Typ der Distribution",
           "placeholder": "Platzhaltertext für Distributionstyp"
         },
         "accessServiceEndpointURL": {
@@ -2291,7 +2298,7 @@
         },
         "conformsTo": {
           "add-label": "Mehr hinzufügen",
-          "label": "Entspricht",
+          "label": "Konform zu Standard",
           "info": "Dieses Attribut bezieht sich auf ein etabliertes Schema, dem die beschriebene Distribution entspricht.",
           "help": "Ein etabliertes Schema, dem die beschriebene Distribution entspricht.",
           "placeholder": "Platzhaltertext für Distribution entspricht"
@@ -2334,10 +2341,10 @@
           "info": "Die Beschreibung der Seite."
         },
         "page": {
-          "info": "Dieses Attribut bezieht sich auf eine Seite oder ein Dokument über diese Distribution.",
-          "help": "Eine Seite oder ein Dokument über diese Distribution.",
-          "label": "Seite",
-          "add-label": "Seite hinzufügen",
+          "info": "Dieses Attribut bezieht sich auf eine Webpage oder ein Dokument über diese Distribution.",
+          "help": "Eine Webpage oder ein Dokument über diese Distribution.",
+          "label": "Webpage",
+          "add-label": "Webpage hinzufügen",
           "placeholder": "Platzhaltertext für Distributionsseite"
         },
         "pageTitle": {
