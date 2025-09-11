@@ -32,7 +32,7 @@
     "@open-data-bayern/piveau-header-footer": "^4.0.0-vue3.1",
     "@phosphor-icons/vue": "^2.2.1",
     "@piveau/dpi": "^0.1.0-beta.23",
-    "@piveau/jsonld": "file:piveau-jsonld-1.0.0-beta.12.tgz",
+    "@piveau/jsonld": "file:piveau-jsonld-1.0.0-beta.16.tgz",
     "@piveau/piveau-hub-ui-modules": "^80.0.0-alpha.72",
     "@piveau/piveau-universal-piwik": "^3.2.0",
     "@rdfjs/dataset": "^2.0.1",
@@ -118,6 +118,6 @@
     "webpack-merge": "^4.2.2"
   },
   "volta": {
-    "node": "18.18.2"
+    "node": "22.19.0"
   }
 }
