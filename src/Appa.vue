@@ -51,7 +51,7 @@
       />
 
       <piveau-footer
-        v-if="!isAuthenticated"
+       
         :enable-authentication="authEnabled"
         :authenticated="isAuthenticated"
         @login="login"
