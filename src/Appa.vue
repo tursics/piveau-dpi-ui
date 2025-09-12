@@ -433,4 +433,8 @@ export default defineComponent({
     line-height: 1.25
   }
 }
+#navWrapper{
+  // bye old DPI Menu
+  display:none
+}
 </style>
