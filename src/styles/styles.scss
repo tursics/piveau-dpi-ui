@@ -7,6 +7,8 @@
 // import full bootstrap framework
 @import "../../node_modules/bootstrap/scss/bootstrap.scss";
 
+// disabled the debugging stuff for testing
+details{display: none;}
 
 // Overwriting Modules styles
 
