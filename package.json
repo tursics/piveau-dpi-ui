@@ -32,7 +32,7 @@
     "@open-data-bayern/piveau-header-footer": "^4.0.0-vue3.1",
     "@phosphor-icons/vue": "^2.2.1",
     "@piveau/dpi": "^0.1.0-beta.26",
-    "@piveau/jsonld": "file:piveau-jsonld-1.0.0-beta.16.tgz",
+    "@piveau/jsonld": "file:piveau-jsonld-1.0.0-beta.18.tgz",
     "@piveau/piveau-hub-ui-modules": "^80.0.0-alpha.72",
     "@piveau/piveau-universal-piwik": "^3.2.0",
     "@rdfjs/dataset": "^2.0.1",
