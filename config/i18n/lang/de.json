@@ -782,6 +782,7 @@
     },
     "dataupload": {
       "additionals": {
+        "dcatap:availability":"Verfügbarkeit",
         "dct:issued":"Veröffentlichungsdatum",
         "dcat:qualifiedRelation":"Qualifizierte Beziehung",
         "dct:references":"Referenziert",
@@ -937,7 +938,7 @@
         "BasicInfos": "Grundlegende Informationen",
         "BasicInfosStep": "Grundlegende Informationen",
         "Covering": "Abdeckung",
-        "CoveringStep": "Abdeckung",
+        "CoveringStep": "Abdeckung (optional)",
         "DistributionSimple": "Distributionen",
         "DistributionSimpleStep": "Distributionen",
         "ReviewAndPublish": "Überprüfen & Veröffentlichen",
@@ -1046,7 +1047,7 @@
           },
           "advanced": {
             "title": "Fortgeschrittene",
-            "dcatde:licenseAttributionByText": "Namensnennungstext für By-Clauses",
+            "dcatde:licenseAttributionByText": "Namensnennungstext für BY-Clauses",
             "licenseAttrByText-placeholder": "Bitte Namensnennungstext für By-Clauses eingeben...",
             "dcatap:availability": "Verfügbarkeit",
             "availability-placeholder": "Geben Sie die Verfügbarkeit ein...",
