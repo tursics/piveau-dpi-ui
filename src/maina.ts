@@ -34,7 +34,9 @@ import '@fontsource-variable/inter';
 import '@fontsource-variable/space-grotesk';
 import './styles/styles.scss';
 
-import 'popper.js';
+// import 'popper.js';
+import '@popperjs/core'
+import 'jquery'
 import 'bootstrap';
 import 'leaflet/dist/leaflet.css';
 
