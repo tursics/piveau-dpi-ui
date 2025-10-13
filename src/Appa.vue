@@ -1,5 +1,5 @@
 <template>
-  <div id="odp-bayern" class="app">
+  <div id="odp-bayern" class="app bootstrap-deprecations">
     <div class="app-snackbar position-fixed fixed-bottom m-3 m-md-5 py-5 d-flex justify-content-center w-100">
       <app-snackbar />
     </div>
@@ -51,7 +51,7 @@
       />
 
       <piveau-footer
-       
+
         :enable-authentication="authEnabled"
         :authenticated="isAuthenticated"
         @login="login"
