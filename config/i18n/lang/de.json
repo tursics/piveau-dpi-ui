@@ -782,6 +782,7 @@
     },
     "dataupload": {
       "additionals": {
+        "dcatde:politicalGeocodingLevelURI":"Ebene der geopolitischen Abdeckung",
         "dcatap:availability":"Verfügbarkeit",
         "dct:issued":"Veröffentlichungsdatum",
         "dcat:qualifiedRelation":"Qualifizierte Beziehung",
@@ -794,7 +795,7 @@
         "dcatde:geocodingDescription": "Beschreibung der Abdeckung",
         "dct:identifier": "Identifikator",
         "adms:identifier": "Anderer Identifikator",
-        "owl:versionInfo": "Versionserläuterung",
+        "owl:versionInfo": "Versionsbezeichnung",
         "adms:versionNotes": "Versionshinweise",
         "dcatde:legalBasis": "Rechtsgrundlage",
         "dct:relation": "Beziehung",
@@ -1046,8 +1047,9 @@
             "description-placeholder": "Bitte Beschreibung eingeben..."
           },
           "advanced": {
+            "downloadUrl":"Download URL",
             "title": "Fortgeschrittene",
-            "dcatde:licenseAttributionByText": "Namensnennungstext für BY-Clauses",
+            "dcatde:licenseAttributionByText": "Nennung des Datenbereitstellers",
             "licenseAttrByText-placeholder": "Bitte Namensnennungstext für By-Clauses eingeben...",
             "dcatap:availability": "Verfügbarkeit",
             "availability-placeholder": "Geben Sie die Verfügbarkeit ein...",
@@ -1120,7 +1122,7 @@
             "licenseName2_desc": "Nutzung für alle, solange der Datenbereitsteller korrekt genannt wird.",
             "licenseName3": "CC BY-SA:",
             "licenseName3_desc": "Nutzung für alle, solange der Datenbereitsteller korrekt genannt wird und neue Beiträge, die aus dem veränderten Material entstehen, unter der gleichen Lizenz verfügbar gemacht werden.",
-            "linkToLicenses": "Welche Lizenzen sollte ich vergeben?"
+            "linkToLicenses": "Welche Lizenz ist die richtige für meine offene Daten?"
           },
           "bottomText": "Die Wahl der Lizenz spielt eine wichtige Rolle für den korrekten Umgang mit Ihrem Datensatz."
         },
@@ -1489,7 +1491,7 @@
           "title": "Beginnen Sie Ihre Reise zur Datenbereitstellung!",
           "intro-text": "Willkommen! Sie sind nur wenige Schritte davon entfernt, der Gesellschaft wertvolle Daten zugänglich zu machen. Dieser Assistent führt Sie schnell und effektiv durch die notwendigen Schritte. Der Vorgang dauert etwa 5–10 Minuten. Weitere Informationen können Sie später jederzeit hinzufügen oder bearbeiten.",
           "requirements-title": "Zum Start benötigen Sie Folgendes",
-          "requirements-text": "URL(s), unter denen Ihr Datensatz online gehostet wird oder über eine Schnittstelle abgerufen werden kann.",
+          "requirements-text": " URL(s), unter denen Ihr Datensatz online gehostet wird oder über eine Schnittstelle abgerufen werden kann.",
           "requirements-link": "Datenlink(s):",
           "start-message": "Lassen Sie uns beginnen!",
           "button-back": "Zurück",
@@ -1513,7 +1515,7 @@
           "tips-question-3": "Unterstützt Ihr Datensatz öffentliche Dienstleistungen oder Entscheidungsprozesse?",
           "tips-question-4": "Erfordert der Datensatz regelmäßige Aktualisierungen, um nützlich zu bleiben?",
           "tips-example-2": "Zum Beispiel Daten zu Verkehr, Umweltinformationen, Gesundheitsstatistiken oder Bildungsressourcen.",
-          "tips-example-3": "Zum Beispiel Daten, die Behörden, Organisationen oder Bürger dabei helfen, fundierte Entscheidungen zu treffen.",
+          "tips-example-3": "Zum Beispiel Daten, die Behörden, Organisationen oder Bürgen dabei helfen, fundierte Entscheidungen zu treffen.",
           "tips-example-4": "Dies umfasst Daten, die kontinuierlich gepflegt werden müssen, um relevant und korrekt zu bleiben, z. B. Echtzeit-Verkehrsinformationen oder Luftqualitätsmessungen."
         },
         "titelPage": {
@@ -1844,9 +1846,9 @@
           "label": "Hatte Rolle"
         },
         "politicalGeocodingLevelURI": {
-          "help": "Für die codierte Angabe der jeweiligen Leitungs-Managementstufe, von der die Datenstruktur erhoben und festgelegt wurde.",
-          "info": "Für die codierte Angabe der jeweiligen Leitungs-Managementstufe, von der die Datenstruktur erhoben und festgelegt wurde.",
-          "label": "Politische Geokodierungsstufen-URI",
+          "help": "Geopolitische Abdeckung des Datensatzes, etwa durch Kennzeichnung der Verwaltungsebene Bund, Bundesland, Kreis oder Kommune",
+          "info": "Geopolitische Abdeckung des Datensatzes, etwa durch Kennzeichnung der Verwaltungsebene Bund, Bundesland, Kreis oder Kommune",
+          "label": "Ebene der geopolitischen Abdeckung",
           "placeholder": "Durchsuchen Sie das Vokabular"
         },
         "politicalGeocodingURI": {
