@@ -782,6 +782,7 @@
     },
     "dataupload": {
       "additionals": {
+        "dcatapde:politicalGeocodingLevelURI":"Ebene der geopolitischen Abdeckung",
         "dcatde:politicalGeocodingLevelURI":"Ebene der geopolitischen Abdeckung",
         "dcatap:availability":"Verfügbarkeit",
         "dct:issued":"Veröffentlichungsdatum",
@@ -1773,7 +1774,7 @@
         "issued": {
           "placeholder": "Platzhaltertext für das Veröffentlichungsdatum des Datensatzes",
           "label": "Veröffentlichungsdatum",
-          "help": "Datum der formalen Veröffentlichung (z.B. Veröffentlichung) des Datensatzes. Akzeptable Datumsformate: YYYY-MM-DD, YYYY-MM, YYYY.",
+          "help": "Datum der formalen Veröffentlichung",
           "info": "Diese Eigenschaft enthält das Datum der formalen Veröffentlichung (z.B. Veröffentlichung) des Datensatzes."
         },
         "publisherEmail": {
