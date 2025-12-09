@@ -1006,9 +1006,9 @@
             "regional-key": "Regionalschlüssel"
           }
         },
-        "dcat:temporalResolution": {
+         "dcat:temporalResolution": {
           "title": "Legen Sie den Zeitraum für Ihren Datensatz fest (optional)",
-          "description": "Zu sehen, wann ihre Daten erhoben wurden, hilft den Benutzern, den Kontext zu verstehen. Sie können auch spezifische Zeiten angeben, wenn dies für Ihren Datensatz wichtig ist.",
+          "description": "Zu sehen, wann Ihre Daten erhoben wurden, hilft den Benutzern, den Kontext zu verstehen. Sie können auch spezifische Zeiten angeben, wenn dies für Ihren Datensatz wichtig ist.",
           "input": {
             "title": "Beschreibung",
             "placeholder": "Beschreiben Sie Ihren Datensatz in ein paar Sätzen...",
