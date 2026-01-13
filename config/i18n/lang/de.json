@@ -788,9 +788,9 @@
         "dct:issued":"Veröffentlichungsdatum",
         "dcat:qualifiedRelation":"Qualifizierte Beziehung",
         "dct:references":"Referenziert",
-        "foaf:page":"Webpage",
+        "foaf:page":"Dokumentation",
         "dct:spatial":"Räumliche Abdeckung",
-        "dcat:keyword":"Stichworttext", 
+        "dcat:keyword":"Schlagwort", 
         "dct:accrualPeriodicity": "Aktualisierungsfrequenz",
         "dcatde:contributorID": "Datenbereitsteller ID",
         "dcatde:geocodingDescription": "Beschreibung der Abdeckung",
@@ -1006,7 +1006,7 @@
             "regional-key": "Regionalschlüssel"
           }
         },
-         "dcat:temporalResolution": {
+        "dcat:temporalResolution": {
           "title": "Legen Sie den Zeitraum für Ihren Datensatz fest (optional)",
           "description": "Zu sehen, wann Ihre Daten erhoben wurden, hilft den Benutzern, den Kontext zu verstehen. Sie können auch spezifische Zeiten angeben, wenn dies für Ihren Datensatz wichtig ist.",
           "input": {
@@ -1059,7 +1059,7 @@
             "dct:issued": "Veröffentlichungsdatum",
             "dct:language": "Sprache",
             "language-placeholder": "Geben Sie die Sprache ein...",
-            "foaf:page": "Webpage",
+            "foaf:page": "Dokumentation",
             "dct:accessRights": "Grad der Zugänglichkeit",
             "dct:conformsTo": "Konform zu Standard",
             "dcat:mediaType": "Medientyp",
@@ -1542,13 +1542,13 @@
         },
         "spatial": {
           "placeholder": "Bitte fügen Sie eine URL ein.",
-          "help": "Eine geografische Region, die durch den Datensatz abgedeckt wird. Diese wird durch eine URL angegeben, welche auf Koordinaten basiert die hier (URL einfügen) generiert werden können",
+          "help": "Eine geografische Region, die durch den Datensatz abgedeckt wird. Diese wird durch eine URL angegeben, welche auf Koordinaten basiert die hier (https://sws.geonames.org/) generiert werden können",
           "info": "Diese Eigenschaft bezieht sich auf eine geografische Region, die durch den Datensatz abgedeckt wird.",
           "label": "Räumliche Abdeckung",
           "add-label": "Räumlich hinzufügen"
         },
         "page": {
-          "label": "Webpage",
+          "label": "Dokumentation",
           "help": "Webpage oder Dokument über diesen Datensatz.",
           "placeholder": "Platzhaltertext für die Datensatzseite",
           "info": "Diese Eigenschaft bezieht sich auf eine Webpage oder ein Dokument über diesen Datensatz.",
@@ -1741,7 +1741,7 @@
           "label": "Name"
         },
         "keyword": {
-          "add-label": "Stichwort hinzufügen",
+          "add-label": "Schlagwort hinzufügen",
           "help": "Begriffe, die diesen Datensatz mit ähnlichen verbinden können.",
           "placeholder": "Geben Sie beschreibende Stichwörter an",
           "info": "Begriffe, die diesen Datensatz mit ähnlichen verbinden können.",
@@ -2347,7 +2347,7 @@
         "page": {
           "info": "Dieses Attribut bezieht sich auf eine Webpage oder ein Dokument über diese Distribution.",
           "help": "Eine Webpage oder ein Dokument über diese Distribution.",
-          "label": "Webpage",
+          "label": "Dokumentation",
           "add-label": "Webpage hinzufügen",
           "placeholder": "Platzhaltertext für Distributionsseite"
         },
