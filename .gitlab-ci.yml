@@ -27,7 +27,40 @@ build-asset:
   tags:
     - fokus-runner # use fokus-runner
 
+# =============================================================================
+# BUILD STAGE
+# =============================================================================
+# This stage compiles the Vue.js application and builds a Docker image
+build-and-push:
+  stage: build
+  image: docker:latest
+  services:
+    - docker:dind # Docker-in-Docker service for building images
+  variables:
+    # Docker image tags for versioning
+    IMAGE_LATEST: $CI_REGISTRY_IMAGE:latest
+    IMAGE_TAG: $CI_REGISTRY_IMAGE:$CI_COMMIT_SHA
 
+  before_script:
+    # Authenticate with GitLab Container Registry
+    - echo "Logging into GitLab Container Registry..."
+    - docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD $CI_REGISTRY
+
+  script:
+    # Build the Docker image using the Dockerfile in the project root
+    - echo "Building Docker image with tags:" $IMAGE_TAG and $IMAGE_LATEST
+    - docker build -t $IMAGE_TAG -t $IMAGE_LATEST .
+
+    # Push both tagged versions to the registry
+    - echo "Pushing Docker images to registry..."
+    - docker push $IMAGE_TAG # Push commit-specific tag for traceability
+    - docker push $IMAGE_LATEST # Push latest tag for easy deployment reference
+
+  tags:
+    - fokus-runner # Use specific GitLab runner with this tag
+
+  only:
+    - develop # Only run this job on develop branch commits
 # =============================================================================
 # DEPLOYMENT STAGE
 # =============================================================================
