@@ -29,6 +29,8 @@ build-asset:
 deploy to openshift:
   stage: deploy-openshift
   image: openshift/origin-cli:latest
+  tags:
+    - fokus-runner # Use the fokus runner to deploy
   only:
     - develop
   script:
