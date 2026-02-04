@@ -5,7 +5,10 @@ cache:
 stages:
   - build
   - register
+  - deploy
   - deploy-openshift
+  - publish
+
 
 build-asset:
   stage: build
@@ -66,7 +69,7 @@ deploy to gcp-staging:
     - register develop as latest
   image: alpine/git-tag
   rules:
-    - if: $CI_COMMIT_BRANCH == "develop" && $IMAGE_DIGEST != ""
+    - if: $CI_COMMIT_BRANCH == "develop" && $IMAGE_DIGEST != "" && $GCP_STAGING == "true"
   before_script:
     - git config --global user.name "$GITLAB_USER_NAME"
     - git config --global user.email "$GITLAB_USER_EMAIL"
