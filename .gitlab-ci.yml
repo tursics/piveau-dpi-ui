@@ -106,6 +106,16 @@ deploy-to-openshift:
     # Switch to the target project/namespace
     - oc project $OPENSHIFT_PROJECT
 
+    # Create or update a pull secret for GitLab registry access
+    - |
+      oc create secret docker-registry gitlab-regcred \
+        --docker-server="$CI_REGISTRY" \
+        --docker-username=gitlab-ci-token \
+        --docker-password="$CI_JOB_TOKEN" \
+        --docker-email=ci@piveau.com \
+        --dry-run=client -o yaml | oc apply -f -
+    - oc secrets link default gitlab-regcred --for=pull || true
+
     # Import the new Docker image into OpenShift's internal registry
     # This creates an ImageStream that references our GitLab registry image
     - oc import-image $APP_NAME:latest --from=$IMAGE_LATEST --confirm
