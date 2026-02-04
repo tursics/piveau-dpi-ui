@@ -1,46 +1,30 @@
-# Stage 1: Build the application
-FROM node:22.19.0-alpine as builder
-
-WORKDIR /app
-
-# Copy package configuration files
-COPY package.json package-lock.json .npmrc piveau-jsonld-1.0.0-beta.22.tgz ./
-
-# Install dependencies
-RUN npm install
-
-# Copy the rest of the application source code
-COPY . .
-
-# Build the application
-RUN npm run build
-
-# Stage 2: Create the production image
 FROM nginx:alpine
 
-# Install necessary packages for runtime configuration
-RUN apk --no-cache add gettext
+MAINTAINER majid.salehi.ghamsari@fokus.fraunhofer.de
 
-# Copy nginx configuration
+EXPOSE 8080
+ADD dist /usr/share/nginx/html/
 COPY nginx.vh.default.conf /etc/nginx/conf.d/default.conf
 
-# Remove default nginx welcome page
-RUN rm -rf /usr/share/nginx/html/*
+RUN apk add --no-cache dos2unix
 
-# Copy built assets from the builder stage
-COPY --from=builder /app/dist /usr/share/nginx/html
+# The following steps are needed because of the OpenShift security constraints
+# Create some temp folders for later permission granting
+RUN mkdir /var/cache/nginx/uwsgi_temp
+RUN mkdir /var/cache/nginx/client_temp
+RUN mkdir /var/cache/nginx/proxy_temp
+RUN mkdir /var/cache/nginx/fastcgi_temp
+RUN mkdir /var/cache/nginx/scgi_temp
+# support running as arbitrary user which belogs to the root group
+RUN chmod g+rwx /var/cache/nginx /var/run /var/log/nginx /var/cache/nginx/client_temp
 
-# Copy i18n files
-COPY config/i18n/lang /usr/share/nginx/html/lang
+COPY runtimeconfig.sh /
 
-# Copy and make the runtime configuration script executable
-COPY runtimeconfig.sh /usr/local/bin/runtimeconfig.sh
-# Convert line endings to Unix-style
-RUN sed -i 's/\r$//' /usr/local/bin/runtimeconfig.sh
-RUN chmod +x /usr/local/bin/runtimeconfig.sh
+RUN chmod +x /runtimeconfig.sh
+RUN dos2unix /runtimeconfig.sh
+RUN chmod a+rw /usr/share/nginx/html/
+RUN chmod a+rw /usr/share/nginx/html/assets
+RUN chmod a+rw /usr/share/nginx/html/assets/*
+RUN chmod a+rw /usr/share/nginx/html/app.*.js
 
-# Expose the port nginx is listening on
-EXPOSE 8080
-
-# The command to run the application
-CMD ["/usr/local/bin/runtimeconfig.sh"]
+CMD [ "/runtimeconfig.sh" ]
