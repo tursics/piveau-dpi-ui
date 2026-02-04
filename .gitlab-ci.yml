@@ -56,9 +56,9 @@ register develop as latest:
     - docker build --pull -t "$CI_REGISTRY_IMAGE":latest .
     - docker push "$CI_REGISTRY_IMAGE":latest
     - echo IMAGE_DIGEST=$(docker inspect --format="{{index .RepoDigests 0}}" "$CI_REGISTRY_IMAGE":latest | rev | cut -d":" -f1 | rev) >> digest.env
-  artifacts:
-    reports:
-      dotenv: digest.env
+#  artifacts:
+#    reports:
+#     dotenv: digest.env
 
 deploy to gcp-staging:
   variables:
