@@ -32,7 +32,7 @@ build-asset:
 # =============================================================================
 # This stage compiles the Vue.js application and builds a Docker image
 build-and-push:
-  stage: build
+  stage: register
   image: docker:latest
   services:
     - docker:dind # Docker-in-Docker service for building images

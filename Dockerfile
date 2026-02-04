@@ -3,7 +3,7 @@ FROM nginx:alpine
 MAINTAINER majid.salehi.ghamsari@fokus.fraunhofer.de
 
 EXPOSE 8080
-ADD dist /usr/share/nginx/html/
+COPY dist /usr/share/nginx/html/
 COPY nginx.vh.default.conf /etc/nginx/conf.d/default.conf
 
 RUN apk add --no-cache dos2unix
