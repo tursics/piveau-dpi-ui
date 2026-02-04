@@ -6,6 +6,7 @@ stages:
   - build
   - register
   - deploy
+  - deploy-openshift
   - publish
 
 
@@ -24,6 +25,17 @@ build-asset:
     paths:
       - dist
 
+
+deploy to openshift:
+  stage: deploy-openshift
+  image: openshift/origin-cli:latest
+  only:
+    - develop
+  script:
+    - oc login $OPENSHIFT_SERVER --token=$OPENSHIFT_TOKEN
+    - oc project $OPENSHIFT_PROJECT
+    - oc set image deployment/dpi-ui dpi-ui=$CI_REGISTRY_IMAGE:latest
+    - oc rollout status deployment/dpi-ui
 ################################################
 # NO MORE MODIFICATIONS BELOW THIS COMMENT !!! #
 ################################################
@@ -68,3 +80,4 @@ deploy to gcp-staging:
     - git add $TF_IMAGES
     - git commit -m "CI Update \"$CI_PROJECT_NAME\" image to sha256:${IMAGE_DIGEST:0:6}"
     - git push origin HEAD:main
+
