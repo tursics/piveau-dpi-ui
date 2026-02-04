@@ -1,0 +1,30 @@
+version: '3.8'
+services:
+  dpi-ui:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      # API Configuration
+      # Adjust these URLs to point to your backend services
+      - VITE_API_BASE_URL=http://localhost:8080/api
+      - VITE_API_HUB_URL=http://localhost:8080/hub
+      - VITE_API_SPARQL_URL=https://example.com/sparql
+
+      # Authentication Configuration (example with Keycloak)
+      # Set these values to match your Keycloak setup
+      - VITE_AUTHENTICATION_USE_SERVICE=keycloak
+      - VITE_AUTHENTICATION_KEYCLOAK_URL=https://demo.piveau.io/auth
+      - VITE_AUTHENTICATION_KEYCLOAK_REALM=vanilla
+      - VITE_AUTHENTICATION_KEYCLOAK_CLIENT_ID=piveau-hub-ui
+
+      # General Application Settings
+      - VITE_METADATA_TITLE=piveau-hub-ui
+      - VITE_LANGUAGES_LOCALE=de
+      - VITE_LANGUAGES_FALLBACK_LOCALE=de
+      - VITE_LANGUAGES_USE_LANGUAGE_SELECTOR=true
+      - VITE_LANGUAGES_LOCALE_URL_PREFIX=/lang
+
+      # Add other VITE_* environment variables as needed.
+      # You can find a full list of available variables in the
+      # 'config/runtime-config.ts' file.
