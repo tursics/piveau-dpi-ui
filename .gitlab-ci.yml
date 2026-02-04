@@ -5,10 +5,7 @@ cache:
 stages:
   - build
   - register
-  - deploy
   - deploy-openshift
-  - publish
-
 
 build-asset:
   stage: build
