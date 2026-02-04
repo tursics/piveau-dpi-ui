@@ -99,7 +99,7 @@ deploy-to-openshift:
     - develop # Only deploy from develop branch
 
   dependencies:
-    - build-and-push # This job depends on successful completion of build stage
+    - build-asset # This job depends on successful completion of build stage
 
 
 ################################################
