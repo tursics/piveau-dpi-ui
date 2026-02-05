@@ -6,6 +6,10 @@ EXPOSE 8080
 COPY dist /usr/share/nginx/html/
 COPY nginx.vh.default.conf /etc/nginx/conf.d/default.conf
 
+# Accept build argument for base path
+ARG VITE_BASE_PATH
+ENV VITE_BASE_PATH=$VITE_BASE_PATH
+
 RUN apk add --no-cache dos2unix
 
 # The following steps are needed because of the OpenShift security constraints

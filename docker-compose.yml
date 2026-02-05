@@ -1,16 +1,17 @@
 version: '3.8'
 services:
   dpi-ui:
-    build: .
+    build:
+      context: .
+      args:
+        - VITE_BASE_PATH=/dpi/
     ports:
       - "8080:8080"
     environment:
       # API Configuration
       # Adjust these URLs to point to your backend services
-      # - VITE_API_BASE_URL=http://localhost:8080/api
-      - VITE_API_BASE_URL=https://piveau-hub-search-data-europa-eu.apps.osc.fokus.fraunhofer.de/
-      #- VITE_API_HUB_URL=http://localhost:8080/hub
-      - VITE_API_HUB_URL=https://piveau-hub-repo-data-europa-eu.apps.osc.fokus.fraunhofer.de/
+      - VITE_API_BASE_URL=http://localhost:8080/api
+      - VITE_API_HUB_URL=http://localhost:8080/hub
       - VITE_API_SPARQL_URL=https://example.com/sparql
 
       # Authentication Configuration (example with Keycloak)
@@ -21,9 +22,15 @@ services:
       - VITE_AUTHENTICATION_KEYCLOAK_CLIENT_ID=piveau-hub-ui
 
       # General Application Settings
-      - VITE_METADATA_TITLE=dpi-ui
-      - VITE_LANGUAGES_LOCALE=de
-      - VITE_LANGUAGES_FALLBACK_LOCALE=de
+      - VITE_METADATA_TITLE=piveau-hub-ui
+      - VITE_LANGUAGES_LOCALE=en
+      - VITE_LANGUAGES_FALLBACK_LOCALE=en
       - VITE_LANGUAGES_USE_LANGUAGE_SELECTOR=true
       - VITE_LANGUAGES_LOCALE_URL_PREFIX=/lang
 
+      # Base path for the application (Runtime variable if needed, though mostly baked in at build)
+      - VITE_BASE_PATH=/dpi/
+
+      # Add other VITE_* environment variables as needed.
+      # You can find a full list of available variables in the
+      # 'config/runtime-config.ts' file.
