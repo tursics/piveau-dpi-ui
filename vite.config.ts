@@ -13,15 +13,8 @@ const isSymlink = (pkg: string) => {
   }
 }
 
-const normalizeBasePath = (value?: string) => {
-  if (!value) return '/';
-  const trimmed = value.trim();
-  if (trimmed === '/') return '/';
-  return trimmed.endsWith('/') ? trimmed : `${trimmed}/`;
-};
-
 const buildConfig = {
-  BASE_PATH: normalizeBasePath(process.env.VITE_BASE_PATH || process.env.VITE_ROUTING_ROUTER_OPTIONS_BASE),
+  BASE_PATH: '/',
   SERVICE_URL: undefined
 };
 
