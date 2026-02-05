@@ -19,7 +19,7 @@ services:
       - VITE_AUTHENTICATION_KEYCLOAK_CLIENT_ID=piveau-hub-ui
 
       # General Application Settings
-      - VITE_METADATA_TITLE=piveau-hub-ui
+      - VITE_METADATA_TITLE=dpi-ui
       - VITE_LANGUAGES_LOCALE=de
       - VITE_LANGUAGES_FALLBACK_LOCALE=de
       - VITE_LANGUAGES_USE_LANGUAGE_SELECTOR=true
@@ -28,3 +28,6 @@ services:
       # Add other VITE_* environment variables as needed.
       # You can find a full list of available variables in the
       # 'config/runtime-config.ts' file.
+
+      - VITE_BASE_PATH=/dpi/
+      - VITE_ROUTING_ROUTER_OPTIONS_BASE=/dpi/

@@ -379,7 +379,7 @@ export async function createRouter(hubSearchApiBaseUrl) {
   const routes = generateRoutes({ isOdp: _isOdp });
 
   const router = new Router({
-    base: "/",
+    base: GLUE_CONFIG.routing.routerOptions.base || "/",
     mode: GLUE_CONFIG.routing.routerOptions.mode,
     linkActiveClass: "active",
     scrollBehavior(to, from, savedPosition) {
@@ -455,7 +455,7 @@ export async function createRouter(hubSearchApiBaseUrl) {
             component: InputPage,
             props: true
           },
-      
+
           // {
           //   path: ":property/:page",
           //   name: "DataProviderInterface-Input",
